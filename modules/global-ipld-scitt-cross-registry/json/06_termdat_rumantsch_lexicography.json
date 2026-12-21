@@ -1,0 +1,151 @@
+{
+  "dataset": "06_termdat_rumantsch_lexicography",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 18,
+  "records": [
+    {
+      "source_institution": "TERMDAT (FCh / I14Y)",
+      "entry_id": "I14Y ff0c37eb-2f7c-4ff6-996e-d22b77bf52fc",
+      "concept_or_work": "TERMDAT Platform & Public REST API v2",
+      "multilingual_equivalents": "DE / FR / IT / RM / EN",
+      "verified_notes": "140 collections, 23 subject classifications, v3.6.5 (2026); API https://api.termdat.bk.admin.ch/v2/ (JSON:API, OpenAPI 3.0.4).",
+      "source_url": "https://www.i14y.admin.ch/en/catalog/dataservices/ff0c37eb-2f7c-4ff6-996e-d22b77bf52fc"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 3039",
+      "concept_or_work": "Swiss National Bank",
+      "multilingual_equivalents": "DE: Schweizerische Nationalbank | FR: Banque nationale suisse | IT: Banca nazionale svizzera | RM: Banca naziunala svizra | EN: Swiss National Bank",
+      "verified_notes": "SR 951.11; updated 2025-02-05.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/3039"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 520701",
+      "concept_or_work": "Agentic AI",
+      "multilingual_equivalents": "DE: agentische KI | FR: IA agentique | IT: IA agentica | EN: agentic AI",
+      "verified_notes": "Collection KI_AI_2022; modified 2025-05-13.",
+      "source_url": "https://www.termdat.bk.admin.ch/search/entry/520701"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 48994",
+      "concept_or_work": "Artificial Neuron",
+      "multilingual_equivalents": "DE: künstliches Neuron | FR: neurone artificiel | IT: neurone artificiale | RM: neuron artifizial | EN: artificial neuron",
+      "verified_notes": "GR Chanzlia chantunala RM entry (DOM: intelligenza artifiziala).",
+      "source_url": "https://www.termdat.bk.admin.ch/search/entry/48994"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 503147",
+      "concept_or_work": "Prompt / Textaufforderung",
+      "multilingual_equivalents": "DE: Textaufforderung | EN: prompt",
+      "verified_notes": "Domain: Artificial intelligence / generative AI (2024-11-17).",
+      "source_url": "https://www.termdat.bk.admin.ch/search/entry/503147"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 501889",
+      "concept_or_work": "Reduction of CO2 Emissions",
+      "multilingual_equivalents": "DE: Reduktion von CO2-Emissionen | FR: réduction des émissions de CO2 | IT: riduzione delle emissioni di CO2 | RM: reducziun da las emissiuns da CO2 | EN: reduction of CO2 emissions",
+      "verified_notes": "SR 641.71 CO2 Act; cites GR Umwelt-Info Davos.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/501889"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 52527",
+      "concept_or_work": "Data Processing",
+      "multilingual_equivalents": "DE: Datenbearbeitung | EN: data processing",
+      "verified_notes": "FADP SR 235.1 Art. 5 lit. d (status 2025-04).",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/52527"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 503149",
+      "concept_or_work": "Data Protection Policy",
+      "multilingual_equivalents": "DE: Datenschutzpolitik | FR: politique de protection des données | IT: politica di protezione dei dati | EN: data protection policy",
+      "verified_notes": "Created 2024-06-20.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/503149"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 503324",
+      "concept_or_work": "Data Policy",
+      "multilingual_equivalents": "DE: Datenpolitik | FR: politique des données | IT: politica dei dati | EN: data policy",
+      "verified_notes": "OFCOM/BAKOM reference; 2024-08-21.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/503324"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 108806",
+      "concept_or_work": "Execute a Sanction",
+      "multilingual_equivalents": "DE: eine Sanktion vollziehen | FR: exécuter une sanction | IT: eseguire una sanzione | RM: exequir ina sancziun | EN: execute a sanction",
+      "verified_notes": "Criminal/sanctions enforcement terminology.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/108806"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 78930",
+      "concept_or_work": "Archive Copy",
+      "multilingual_equivalents": "DE: Archivexemplar | FR: exemplaire d'archives | IT: esemplare d'archivio | RM: exemplar d'archiv | EN: archive copy",
+      "verified_notes": "SR 231.1 Art. 24 (2022-09-13).",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/78930"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 133603",
+      "concept_or_work": "National Language",
+      "multilingual_equivalents": "DE: Landessprache | FR: langue nationale | IT: lingua nazionale | RM: lingua naziunala | EN: national language",
+      "verified_notes": "Federal Constitution SR 101 Art. 4.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/133603"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 56982",
+      "concept_or_work": "Draft Act",
+      "multilingual_equivalents": "DE: Gesetzesentwurf | FR: projet de loi | IT: disegno di legge | RM: sboz da lescha | EN: draft act",
+      "verified_notes": "Parliament Act SR 171.10 Art. 77.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/56982"
+    },
+    {
+      "source_institution": "TERMDAT (FCh)",
+      "entry_id": "Entry 64371 & 503139",
+      "concept_or_work": "Data Catalogue & Dereference",
+      "multilingual_equivalents": "EN: data catalogue | EN: dereference / FR: déréférencer / IT: dereferenziare",
+      "verified_notes": "Open Data / Linked Data (opendata.swiss) terminology.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/64371"
+    },
+    {
+      "source_institution": "IDRG / DRG",
+      "entry_id": "DICTIONARYPORTAL.EU/84",
+      "concept_or_work": "Dicziunari Rumantsch Grischun (DRG)",
+      "multilingual_equivalents": "All 5 Romansh idioms + dialects",
+      "verified_notes": "Founded Dec 1904; 14 completed vols (a–mindramainta); Vol. 15 (2026–2027); online.drg.ch covers A–MÖBLAR; ~2M archive slips.",
+      "source_url": "https://online.drg.ch/"
+    },
+    {
+      "source_institution": "Lia Rumantscha",
+      "entry_id": "DICTIONARYPORTAL.EU/139",
+      "concept_or_work": "Pledari Grond (Bidirectional DE–RM)",
+      "multilingual_equivalents": "Rumantsch Grischun + Sursilvan, Sutsilvan, Surmiran, Puter, Vallader",
+      "verified_notes": "~250,000 entries; Rumantsch Grischun data released under Creative Commons.",
+      "source_url": "https://www.pledarigrond.ch/"
+    },
+    {
+      "source_institution": "Vocabulari Sursilvan",
+      "entry_id": "DICTIONARYPORTAL.EU/415",
+      "concept_or_work": "Niev Vocabulari Sursilvan",
+      "multilingual_equivalents": "Sursilvan (Vorderrhein / Surselva)",
+      "verified_notes": "Recognized educational Sursilvan dictionary feeding official Graubünden dictionary apps.",
+      "source_url": "https://www.pledarigrond.ch/sursilvan"
+    },
+    {
+      "source_institution": "Fedlex / Pledari Grond",
+      "entry_id": "SR 101 / SR 231.1",
+      "concept_or_work": "Core Legal/Governance Terms in Rumantsch",
+      "multilingual_equivalents": "RG: constituziun, lescha (Ladin: ledscha), contract internaziunal, banca, taglia, suveranitad, protecziun da datas, archiv, Confederaziun svizra, chantun Grischun",
+      "verified_notes": "Verified from official Romansh Federal Constitution (SR 101) and Pledari Grond.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1999/404/rm"
+    }
+  ]
+}

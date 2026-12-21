@@ -1,0 +1,2924 @@
+[
+  {
+    "discrepancy_id": "DISC-001",
+    "rec_id": "REC-002",
+    "source_file": "real1.pdf",
+    "entity_name": "Bologna Process / European Higher Education Area (EHEA) / Bologna Follow-Up Group (BFUG)",
+    "discrepancy_detail": "PDF lists Romania and Moldova as 'Co-chairs BFUG Secretariat 2024–2027' without naming the rotating political Co-Chairs; Romania and Moldova host the 2024–2027 BFUG Secretariat, while the active rotating BFUG Co-Chairs for July–December 2026 are Ireland and Montenegro.",
+    "verified_2026_state": "On 1 July 2026, Montenegro began its six-month term as rotating BFUG Co-Chair alongside Ireland (through 31 December 2026). At the Dublin BFUG meeting on 5 November 2026, the group approved the final draft of ESG 2027 ahead of the 2027 Ministerial Conference.",
+    "primary_source_urls": [
+      "https://akokvo.me/en/bologna-process/",
+      "https://irish-presidency.consilium.europa.eu/en/events/meeting-of-bologna-follow-up-group/",
+      "https://www.enqa.eu/news/esg-2027-approved-by-bologna-follow-up-group/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-002",
+    "rec_id": "REC-011",
+    "source_file": "real1.pdf",
+    "entity_name": "Bayh-Dole Act / University and Small Business Patent Procedures Act of 1980",
+    "discrepancy_detail": "PDF phrasing 'red. do Pub. L. 119-154' could be misread as implying Pub. L. 119-154 amended § 200; in fact, Pub. L. 119-154 (2 Dec 2026) is the U.S. Code currency cutoff date, while the most recent substantive amendment to 35 U.S.C. § 200 itself was Pub. L. 106-404 (2000).",
+    "verified_2026_state": "The official U.S. House Office of the Law Revision Counsel listing for 35 U.S.C. § 200 reflects federal statutory law in effect through Public Law 119-154 (2 December 2026). Effective date of the original act was 1 July 1981 (Section 8(f) of Pub. L. 96-517).",
+    "primary_source_urls": [
+      "https://uscode.house.gov/us/usc/t35/s200/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-003",
+    "rec_id": "REC-013",
+    "source_file": "real1.pdf",
+    "entity_name": "Springer Nature Group",
+    "discrepancy_detail": "PDF labels Harsh Jegadeesan as 'CPO' without specifying whether Product or Publishing; his official title is Chief Publishing Officer.",
+    "verified_2026_state": "Verified directly against the Springer Nature Group Executive Team page: Patric Somlo (formerly SVP Corporate Finance at Lonza Group AG) joined as CFO and Management Board member in November 2026, alongside CEO Frank Vrancken Peeters (since Sept 2019) and Chief Publishing Officer Harsh Jegadeesan (since March 2023).",
+    "primary_source_urls": [
+      "https://www.springernature.com/gp/group/about-us/executive-team"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-004",
+    "rec_id": "REC-022",
+    "source_file": "real1.pdf",
+    "entity_name": "World Economic Forum (WEF)",
+    "discrepancy_detail": "PDF lists Alois Zwinggi as 'President & CEO' without indicating his official interim designation ('Interim President and CEO') established in the 26 February 2026 transition announcement.",
+    "verified_2026_state": "On 26 February 2026, WEF Co-Chairs André Hoffmann and Larry Fink issued a press statement marking the conclusion of an independent review and Børge Brende's departure after 8.5 years, with Alois Zwinggi appointed Interim President and CEO.",
+    "primary_source_urls": [
+      "https://www.weforum.org/about/leadership-and-governance",
+      "https://www.weforum.org/media/press-statement-from-co-chairs-andre-hoffmann-and-larry-fink-on-behalf-of-the-board-of-trustees"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-005",
+    "rec_id": "REC-026",
+    "source_file": "real1.pdf",
+    "entity_name": "Directorate of Defense Trade Controls (DDTC), U.S. Department of State — International Traffic in Arms Regulations (ITAR)",
+    "discrepancy_detail": "PDF states Michael J. Vaccaro's start date as '07.08.2026', whereas Federal Register notices signed by him as Deputy Assistant Secretary for Defense Trade Controls already appeared in December 2025 and April 2026 (likely indicating an earlier acting/permanent tenure transition date).",
+    "verified_2026_state": "Official Federal Register filings from December 2025 (FR Doc. 2025-22525) and April 2026 (91 FR, FR Doc. 2026-06664) confirm Michael J. Vaccaro serving as Deputy Assistant Secretary for Defense Trade Controls administering ITAR compliance and electronic disclosure systems.",
+    "primary_source_urls": [
+      "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M/part-120",
+      "https://www.federalregister.gov/documents/2025/12/11/2025-22525/30-day-notice-of-proposed-information-collection-statement-of-political-contributions-fees-and",
+      "https://www.pmddtc.state.gov/sys_attachment.do?sys_id=64ac35fc971c07580083b3b0f053af5a"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-006",
+    "rec_id": "REC-036",
+    "source_file": "real1.pdf",
+    "entity_name": "Prussian / Factory School Model",
+    "discrepancy_detail": "PDF notes 'J. G. Fichte and H. Mann not confirmed in this excerpt'; historical scholarship confirms both Fichte (1808 Addresses to the German Nation) and Horace Mann (Massachusetts transfer of Prussian school methods) as standard figures linked to the model's lineage.",
+    "verified_2026_state": "Historical educational model widely documented in comparative education literature. Primary distinction clarified: Wilhelm von Humboldt advocated broad neohumanist Bildung and academic freedom (1809), whereas Fichte's 1808 Addresses and later U.S. industrial administrative writers (Cubberley, 1916) emphasized standardized shaping and factory-like scheduling.",
+    "primary_source_urls": [
+      "https://collectivearchive.org/the-prussian-blueprint",
+      "https://en.wikipedia.org/wiki/Prussian_education_system"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-007",
+    "rec_id": "REC-054",
+    "source_file": "real1.pdf",
+    "entity_name": "The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power",
+    "discrepancy_detail": "PDF cites a secondary Pakistani blog article (paradigmshift.com.pk) rather than the publisher's primary bibliographic record.",
+    "verified_2026_state": "Verified directly via Hachette Book Group / PublicAffairs catalog (704 pages, published 15 January 2019).",
+    "primary_source_urls": [
+      "https://www.hachettebookgroup.com/titles/shoshana-zuboff/the-age-of-surveillance-capitalism/9781610395700/?lens=publicaffairs"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-008",
+    "rec_id": "REC-055",
+    "source_file": "real1.pdf",
+    "entity_name": "Technofeudalism: What Killed Capitalism",
+    "discrepancy_detail": "PDF notes Cédric Durand was unconfirmed in its excerpt; Durand is the author of a separate book ('Technofeudalism: Critique of Digital Economy', 2020/2024), not a co-author of Varoufakis's 2023 book.",
+    "verified_2026_state": "Verified monograph bibliographic entry (Yanis Varoufakis, 2023, ISBN-13 978-1685891244).",
+    "primary_source_urls": [
+      "https://www.barnesandnoble.com/w/technofeudalism-yanis-varoufakis/1143158583?ean=9781685891244"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-009",
+    "rec_id": "REC-065",
+    "source_file": "real2.pdf",
+    "entity_name": "Level 0-1: Closed Operational, Physical, and Classification Layer",
+    "discrepancy_detail": "Minor PDF typography issue only ('closed-weigh t' OCR spacing artifact). Substantive layer framing and example URLs verified.",
+    "verified_2026_state": "Active systemic tier as of Dec 18, 2026. Primary-source anchors confirmed: DARPA operates under the official U.S. Department of War banner led by Stephen Winchell; NVIDIA unanimously reinstated Jensen Huang as President, CEO, and Board Director on Nov 23, 2026 while opening a search for a Chief Compliance Officer; ISOO administers Executive Order 13526 classification oversight.",
+    "primary_source_urls": [
+      "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "https://www.archives.gov/isoo/policy-documents/cnsi-eo.html",
+      "https://www.darpa.mil/about/people/stephen-winchell"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-010",
+    "rec_id": "REC-066",
+    "source_file": "real2.pdf",
+    "entity_name": "Level 2: Capital, Monetary, Legal, and Intellectual Property Enclosure Layer",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Clearinghous es', 'Organization s', 'clearingrails'). Substantive layer description verified.",
+    "verified_2026_state": "Active systemic tier as of Dec 18, 2026. Key Dec 2026 transition: BIS General Manager Pablo Hernández de Cos concluded his term on Dec 17, 2026 upon appointment as ECB President, with Deputy GM Andréa M. Maechler becoming Acting GM on Dec 18, 2026. SEC Chairman Paul Atkins oversees U.S. capital markets and PCAOB governance (Jan 30, 2026 appointments).",
+    "primary_source_urls": [
+      "https://www.bis.org/about/organisation/management",
+      "https://www.bis.org/author/andrea-m-maechler",
+      "https://www.sec.gov/newsroom/press-releases/2026-16-sec-appoints-new-chairman-board-members-pcaob",
+      "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-011",
+    "rec_id": "REC-067",
+    "source_file": "real2.pdf",
+    "entity_name": "Level 3: Technical Standards, Network, and Protocol Layer",
+    "discrepancy_detail": "None beyond minor whitespace before comma in 'specifications ,'.",
+    "verified_2026_state": "Active systemic tier as of Dec 18, 2026. Notable 2026 milestones include publication of ISO 9001:2026 (first major revision since 2015, announced Sept 2026), ITU PP-26 re-election of Secretary-General Doreen Bogdan-Martin (Nov 12, 2026), and 3GPP completion of Release 19 (5G-Advanced) with transition to Release 20/6G studies.",
+    "primary_source_urls": [
+      "https://standards.ieee.org/about/bog/",
+      "https://www.iab.org/announcements/iab-2026-2027-appointments-announced-by-ietf-nomcom/",
+      "https://www.icann.org/en/ceo-corner",
+      "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-12-SG-Election.aspx"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-012",
+    "rec_id": "REC-068",
+    "source_file": "real2.pdf",
+    "entity_name": "Level 4: Academic Filtering and Publishing Enclosure Layer",
+    "discrepancy_detail": "Minor PDF OCR artifact ('APC/subscri ption'). PDF places this row under Section 1 ('Educational Standards, Credentialing & Testing') although it conceptually completes the Section 0 systemic hierarchy.",
+    "verified_2026_state": "Active systemic tier as of Dec 18, 2026. Verified 2026 developments include NSF's $400 million four-year Programmable Cloud Lab announcement by Brian Stone (July 22, 2026) and labor action at Elsevier's The Lancet (first strike in its 200-year history, Sept 2026). Ioannidis (2005) citation confirmed verbatim on PLOS Medicine.",
+    "primary_source_urls": [
+      "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124",
+      "https://www.bmj.com/content/394/bmj-2026-100966",
+      "https://www.elsevier.com/about/leadership/kumsal-bayazit",
+      "https://www.nsf.gov/news/statement-nsf-chief-staff-brian-stone-performing-duties-nsf-1"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-013",
+    "rec_id": "REC-069",
+    "source_file": "real2.pdf",
+    "entity_name": "Level 5: Credentialist and Mass Education Layer",
+    "discrepancy_detail": "None on core substance or verified OECD/College Board actors.",
+    "verified_2026_state": "Active systemic tier as of Dec 18, 2026. OECD PISA leadership roster confirmed verbatim on oecd.org. David Coleman continues as CEO of the College Board. Carnegie Unit remains foundational to U.S. secondary/postsecondary credit-hour accounting.",
+    "primary_source_urls": [
+      "https://about.collegeboard.org/leadership/david-coleman",
+      "https://www.oecd.org/en/about/programmes/pisa/whos-who-in-pisa.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-014",
+    "rec_id": "REC-070",
+    "source_file": "real2.pdf",
+    "entity_name": "Level 6: Algorithmic Attention and Behavioral Layer",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('Conglomerat es'). URLs and 2026 financial/corporate anchors verified.",
+    "verified_2026_state": "Active systemic tier as of Dec 18, 2026. Meta reported Q3 2026 results on Oct 21, 2026 ($64,601M revenue, +26% YoY; $9.89B charge tied to an Aug 2026 agreement with 52 U.S. State Attorneys General over teen mental health litigation, up to ~$18.59B total). ByteDance CEO Liang Rubo consolidated direct control over its AI/Seed unit in late 2026 (36Kr, Dec 9, 2026).",
+    "primary_source_urls": [
+      "https://eu.36kr.com/en/p/4104847466579719",
+      "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-015",
+    "rec_id": "REC-071",
+    "source_file": "real2.pdf",
+    "entity_name": "Organisation for Economic Co-operation and Development (OECD) — PISA / Education 2030/2040",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Secretary-G eneral', '15-year-olds :'). All names, titles, and Sept 29, 2026 launch date verified.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Education at a Glance 2026 launched on Sept 29, 2026 with opening remarks by Secretary-General Mathias Cormann and key findings presented by Andreas Schleicher. All four named officials confirmed on official OECD pages.",
+    "primary_source_urls": [
+      "https://www.oecd.org/en/about/programmes/pisa/whos-who-in-pisa.html",
+      "https://www.oecd.org/en/events/2026/09/education-at-a-glance-2026.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-016",
+    "rec_id": "REC-072",
+    "source_file": "real2.pdf",
+    "entity_name": "Bologna Process / European Higher Education Area (EHEA) / Bologna Follow-Up Group (BFUG)",
+    "discrepancy_detail": "Minor PDF OCR artifact ('Member-Stat e'). Dublin Nov 4-6, 2026 BFUG meeting verified; enriched with Nov 5, 2026 ESG 2027 approval.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. At the BFUG meeting in Dublin (Nov 4-6, 2026, hosted by Ireland's Department of Further and Higher Education, Research, Innovation and Science), BFUG approved the final draft of ESG 2027 on Nov 5, 2026.",
+    "primary_source_urls": [
+      "https://irish-presidency.consilium.europa.eu/en/events/meeting-of-bologna-follow-up-group/",
+      "https://www.enqa.eu/news/esg-2027-approved-by-bologna-follow-up-group/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-017",
+    "rec_id": "REC-073",
+    "source_file": "real2.pdf",
+    "entity_name": "World Bank Group — Human Capital Index / Human Capital Index Plus (HCI+)",
+    "discrepancy_detail": "PDF describes the bank as 'transitioning to hciplus platform'; by 2026 the official World Bank Human Capital Project page already publishes HCI+ 2026 Findings Brief and Country Briefs.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Transition to HCI+ is live on worldbank.org as of 2026, measuring human capital across health, education, and employment over the working life. Country Briefs updated April 2026 cover 159 economies.",
+    "primary_source_urls": [
+      "https://humancapital.worldbank.org/en/indicator/WB_HCP_HCI",
+      "https://www.worldbank.org/en/publication/human-capital"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-018",
+    "rec_id": "REC-074",
+    "source_file": "real2.pdf",
+    "entity_name": "United Nations Educational, Scientific and Cultural Organization (UNESCO)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Director-Ge neral', 'intergovernm ental', 'education/sci ence'). PDF misfiled this row under Section 2 ('Intellectual Property') instead of Section 1 ('Educational Standards').",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official UNESCO Director-General portal confirms Khaled El-Enany in office in Dec 2026, receiving new Permanent Delegate credentials (Japan, Colombia, Bosnia and Herzegovina on Dec 15, 2026) and presiding over Dec 2026 heritage inscriptions.",
+    "primary_source_urls": [
+      "https://www.unesco.org/en/director-general"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-019",
+    "rec_id": "REC-075",
+    "source_file": "real2.pdf",
+    "entity_name": "Educational Testing Service (ETS)",
+    "discrepancy_detail": "PDF places ETS under Section 2 ('Intellectual Property') rather than Section 1 ('Educational Standards, Credentialing & Testing'). Leadership verified.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. CEO Amit Sevak published strategic outlook 'What's Next at ETS' on Sept 2, 2026 highlighting expansion through PSI and ACT and investments in AI and emerging technologies.",
+    "primary_source_urls": [
+      "https://www.ets.org/ceo-corner.html",
+      "https://www.ets.org/insights-and-perspectives/whats-next-at-ets.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-020",
+    "rec_id": "REC-076",
+    "source_file": "real2.pdf",
+    "entity_name": "College Board",
+    "discrepancy_detail": "PDF places College Board under Section 2 ('Intellectual Property') rather than Section 1 ('Educational Standards, Credentialing & Testing'). End-date 'Jan 1, 2030' could not be independently confirmed in primary search results.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official College Board leadership page confirms David Coleman continues as Chief Executive Officer. Exact contracted end date of 'Jan 1, 2030' cited in PDF was not independently confirmed from public official College Board page retrieved in search.",
+    "primary_source_urls": [
+      "https://about.collegeboard.org/leadership/david-coleman"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-021",
+    "rec_id": "REC-077",
+    "source_file": "real2.pdf",
+    "entity_name": "World Trade Organization (WTO) — TRIPS Agreement (Annex 1C)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('Okonjo-Iweal a', 'Director-Ge neral'). Leadership and second term verified.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Director-General Ngozi Okonjo-Iweala addressed members at the Trade Negotiations Committee on Nov 30, 2026 urging concrete text-based outcomes ahead of MC15.",
+    "primary_source_urls": [
+      "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm",
+      "https://www.wto.org/english/thewto_e/dg_e/dg_e.htm"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-022",
+    "rec_id": "REC-078",
+    "source_file": "real2.pdf",
+    "entity_name": "World Intellectual Property Organization (WIPO)",
+    "discrepancy_detail": "Minor PDF OCR artifact ('Director-Ge neral'). Exact second-term dates verified word-for-word against WIPO press release.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. On April 21, 2026 (PR/2026/951), WIPO Member States appointed Daren Tang to a second six-year term running Oct 1, 2026 through Sept 30, 2032, following his Feb 2026 nomination by the Coordination Committee.",
+    "primary_source_urls": [
+      "https://www.wipo.int/pressroom/en/articles/2026/article_0007.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-023",
+    "rec_id": "REC-079",
+    "source_file": "real2.pdf",
+    "entity_name": "United States Patent and Trademark Office (USPTO)",
+    "discrepancy_detail": "None on leadership or mandate; enriched with Nov 10, 2026 PTAB merits-based institution update.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official USPTO leadership page (~$5B operation, 14,000+ employees) confirms John A. Squires as Director. On Nov 10, 2026, Director Squires issued an update returning to PTAB merits-based considerations in IPR and PGR institution decisions.",
+    "primary_source_urls": [
+      "https://www.uspto.gov/about-us/john-squires",
+      "https://www.uspto.gov/about-us/news-updates/uspto-director-returns-ptab-merits-based-considerations-involved-making-ipr"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-024",
+    "rec_id": "REC-081",
+    "source_file": "real2.pdf",
+    "entity_name": "Bayh-Dole Act (Patent and Trademark Law Amendments Act, Pub. L. 96-517)",
+    "discrepancy_detail": "FACTUAL ERROR IN PDF: The PDF writes 'amended through Pub. L. 119-154, Dec 2, 2026.' In fact, Pub. L. 119-154 (H.R. 8454, enacted Dec 2, 2026) is an unrelated California federal land-transfer statute; 'through Public Law 119-154' is merely the U.S. Code website's currency banner for the entire Code. 35 U.S.C. § 200 was last amended by Pub. L. 106-404 (Nov 1, 2000).",
+    "verified_2026_state": "Statute remains in force as codified in the U.S. Code current through Public Law 119-154 (Dec 2, 2026). The last direct statutory amendment to 35 U.S.C. § 200 itself was Pub. L. 106-404, § 5 (Nov 1, 2000; 114 Stat. 1745).",
+    "primary_source_urls": [
+      "https://uscode.house.gov/us/usc/t35/partII-chapter18.html",
+      "https://www.govinfo.gov/app/details/PLAW-119publ154"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-025",
+    "rec_id": "REC-082",
+    "source_file": "real2.pdf",
+    "entity_name": "RELX plc / Elsevier",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('peer-reviewe d', 'institutional/c orporate'). Leadership verified.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. All three executives confirmed via 2026 official/primary reporting. In Sept 2026, editorial/production staff at Elsevier's The Lancet conducted the first strike in the journal's 200-year history (BMJ, Sept 24, 2026).",
+    "primary_source_urls": [
+      "https://www.bmj.com/content/394/bmj-2026-100966",
+      "https://www.elsevier.com/about/leadership/kumsal-bayazit",
+      "https://www.nuj.org.uk/resource/workers-strike-first-time-the-lancet-200-year-history.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-026",
+    "rec_id": "REC-083",
+    "source_file": "real2.pdf",
+    "entity_name": "Springer Nature Group",
+    "discrepancy_detail": "PDF lists 'Patric Somlo (CFO, from Nov 2026)'; Springer Nature's official press release announcing Patric Somlo's appointment as CFO is dated Dec 11, 2026.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official Springer Nature press release dated Dec 11, 2026 confirms the appointment of Patric Somlo as Chief Financial Officer under CEO Frank Vrancken Peeters.",
+    "primary_source_urls": [
+      "https://www.springernature.com/gp/group/about-us/executive-team",
+      "https://www.springernature.com/gp/group/media/press-releases/new-cfo/53199074"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-027",
+    "rec_id": "REC-084",
+    "source_file": "real2.pdf",
+    "entity_name": "John Wiley & Sons, Inc. (Wiley)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('corporateresearch'). Note Wiley's insights page also refers to Rafat's title as 'SVP, Chief AI & Data Analytics Officer' alongside 'Chief AI & Data Services Officer' on the leadership page.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. On May 6, 2026, Wiley formally named Jessica Kowalski EVP & GM of Research under CEO Matthew Kissner. Official leadership page confirms Armughan Rafat as Chief AI & Data Services Officer.",
+    "primary_source_urls": [
+      "https://newsroom.wiley.com/press-releases/press-release-details/2026/Wiley-Names-Jessica-Kowalski-Executive-Vice-President-and-General-Manager-Research/default.aspx",
+      "https://www.wiley.com/en-us/about-us/leadership",
+      "https://www.wiley.com/en-us/insights/the-danger-of-almost-right"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-028",
+    "rec_id": "REC-085",
+    "source_file": "real2.pdf",
+    "entity_name": "Informa plc / Taylor & Francis",
+    "discrepancy_detail": "PDF files Informa/Taylor & Francis under Section 3 ('Global Capital, Central Banking, Clearing') instead of Section 2 ('Intellectual Property, Statutory Enclosures').",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official Informa executive management profile confirms Penny Ladkin-Brand as CEO of Taylor & Francis and member of Informa's Executive Management team.",
+    "primary_source_urls": [
+      "https://www.informa.com/about-us/board-of-directors/stephen-carter/",
+      "https://www.informa.com/about-us/executivemanagement/penny-ladkinbrand/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-029",
+    "rec_id": "REC-086",
+    "source_file": "real2.pdf",
+    "entity_name": "Sage Publications (Sage)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('peer-reviewe d', 'research-met hods'). Also misfiled under Section 3 instead of Section 2.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Blaise Simqu confirmed as CEO of Sage, leading the independent academic publisher through its 60th-anniversary Independence with Impact reporting cycle.",
+    "primary_source_urls": [
+      "https://www.sagepub.com/explore-our-content/press-office/press-releases/2025/02/11/sage-begins-60th-year-highlighting-progress-in-new-independence-with-impact-report"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-030",
+    "rec_id": "REC-087",
+    "source_file": "real2.pdf",
+    "entity_name": "BlackRock, Inc.",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('capital-marke t'). Core leadership and strategic themes verified.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Larry Fink's 2026 Chairman's Letter emphasizes capital markets growth, retirement ownership expansion, and asset tokenization (joint op-ed with COO Rob Goldstein in The Economist).",
+    "primary_source_urls": [
+      "https://www.blackrock.com/ch/individual/en/larry-fink-annual-chairmans-letter-overview"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-031",
+    "rec_id": "REC-088",
+    "source_file": "real2.pdf",
+    "entity_name": "The Vanguard Group, Inc.",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('index-trackin g'). Leadership verified.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. CEO Salim Ramji published his 2026 Letter to Investors ('Our unwavering commitment to you') on May 1, 2026.",
+    "primary_source_urls": [
+      "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/salim-letter-to-investors-2026.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-032",
+    "rec_id": "REC-089",
+    "source_file": "real2.pdf",
+    "entity_name": "State Street Corporation",
+    "discrepancy_detail": "Minor PDF spacing artifact ('management ,'). Leadership verified.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official State Street leadership profile confirms Ronald P. O'Hanley remains Chairman and CEO in 2026.",
+    "primary_source_urls": [
+      "https://www.statestreet.com/je/en/about/our-people/leadership/ronaldohanley"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-033",
+    "rec_id": "REC-090",
+    "source_file": "real2.pdf",
+    "entity_name": "Bank for International Settlements (BIS)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('policy/payme nts'). Leadership transition dates verified to the exact day; enriched with Hernández de Cos's appointment as ECB President.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026 — EXACT DATE OF TRANSITION. Official BIS pages confirm Pablo Hernández de Cos served July 1, 2025 to Dec 17, 2026 and departed upon appointment as President of the ECB; Deputy GM Andréa M. Maechler assumed Acting General Manager on Dec 18, 2026.",
+    "primary_source_urls": [
+      "https://www.bis.org/about/organisation/management",
+      "https://www.bis.org/author/andrea-m-maechler",
+      "https://www.bis.org/author/pablo-hernandez-de-cos"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-034",
+    "rec_id": "REC-093",
+    "source_file": "real2.pdf",
+    "entity_name": "IFRS Foundation (IASB / ISSB)",
+    "discrepancy_detail": "PDF lists only generic bodies ('Trustees...; IASB & ISSB Boards'); enriched with exact 2026 Chairs (Maijoor, Woods, Faber).",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Major 2026 leadership transition announced Aug 11, 2026: Steven Maijoor (De Nederlandsche Bank / former ESMA Chair) succeeded Erkki Liikanen as Chair of the 22 Trustees, and Sam Woods (former Bank of England Deputy Governor / PRA CEO) succeeded Andreas Barckow as IASB Chair.",
+    "primary_source_urls": [
+      "https://www.ifrs.org/groups/international-sustainability-standards-board/profiles/emmanuel-faber/",
+      "https://www.ifrs.org/news-and-events/news/2026/08/steven-maijoor-chair-trustees-sam-woods-chair-iasb/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-035",
+    "rec_id": "REC-094",
+    "source_file": "real2.pdf",
+    "entity_name": "Financial Accounting Standards Board (FASB)",
+    "discrepancy_detail": "PDF lists only generic governance bodies; enriched with verified 2026 Chair Richard R. Jones and Incoming Chair Hillary H. Salo.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official FASB board roster confirms Richard R. Jones serves as Chair through June 30, 2027, with Vice Chair Hillary H. Salo named in 2026 as Incoming Chair effective July 1, 2027.",
+    "primary_source_urls": [
+      "https://www.fasb.org/about-us/board-members",
+      "https://www.fasb.org/about-us/board-members/richard-r-jones"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-036",
+    "rec_id": "REC-095",
+    "source_file": "real2.pdf",
+    "entity_name": "Depository Trust & Clearing Corporation (DTCC)",
+    "discrepancy_detail": "PDF lists only 'DTCC Board of Directors'; enriched with verified 2026 Executive Committee led by CEO Frank La Salla and 2H 2026 tokenization launch.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Supervised by the SEC and Federal Reserve. DTCC rolled out tokenization capabilities for DTC-custodied assets in 2H 2026 and launched 10 capital relief initiatives.",
+    "primary_source_urls": [
+      "https://www.dtcc.com/about/leadership",
+      "https://www.dtcc.com/dtcc-connection/articles/2026/january/29/dtcc-leaders-on-2025-highlights"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-037",
+    "rec_id": "REC-096",
+    "source_file": "real2.pdf",
+    "entity_name": "Euroclear",
+    "discrepancy_detail": "PDF lists only the generic Board; enriched with Group CEO Valérie Urbain and Oct 21, 2026 Euroclear Bank CEO Guillaume Eliet.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. In Oct 2026, Euroclear appointed Guillaume Eliet as CEO of Euroclear Bank and Marie-Anne Haegeman as Group CRO in a senior leadership reshuffle, followed by Nov 2026 European Markets leadership changes.",
+    "primary_source_urls": [
+      "https://www.assetservicingtimes.com/assetservicesnews/peoplemovesarticle.php?article_id=15218",
+      "https://www.securitiesfinancetimes.com/securitieslendingnews/peoplemovesarticle.php?article_id=229087"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-038",
+    "rec_id": "REC-097",
+    "source_file": "real2.pdf",
+    "entity_name": "Society for Worldwide Interbank Financial Telecommunication (SWIFT)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Telecommuni cation', 'authenticate d'). Enriched with CEO Javier Pérez-Tasso and Nov 2026 ISO 20022 status.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Swift issued its Nov 14, 2026 call-to-action on 'ISO 20022 in bytes for payments' and CEO Javier Pérez-Tasso addressed TradFi/DeFi convergence at Sibos.",
+    "primary_source_urls": [
+      "https://www.swift.com/ru/node/310723",
+      "https://www.swift.com/ru/node/310812"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-039",
+    "rec_id": "REC-098",
+    "source_file": "real2.pdf",
+    "entity_name": "S&P Global Ratings / Moody's Ratings / Fitch Ratings (Big Three Credit Rating Agencies)",
+    "discrepancy_detail": "Minor PDF OCR artifact ('default-proba bility'). Enriched with verified 2026 CEOs and the Nov 17, 2026 Fitch Group succession announcement.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. All three CEOs verified from official corporate pages; notable transition announced Nov 17, 2026 at Hearst-owned Fitch Group, where Fitch Ratings President Ian Linnell will succeed Paul Taylor as CEO on Apr 2, 2027.",
+    "primary_source_urls": [
+      "https://www.fitchratings.com/research/corporate-finance/paul-taylor-fitch-group-ceo-to-step-down-ian-linnell-fitch-ratings-president-to-succeed-him-17-11-2026",
+      "https://www.moodys.com/web/en/us/about-us/leadership/robert-fauber.html",
+      "https://www.spglobal.com/en/who-we-are/about-sp-global/our-people/martina-cheung"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-040",
+    "rec_id": "REC-099",
+    "source_file": "real2.pdf",
+    "entity_name": "Big Four Audit (Deloitte, PwC, EY, KPMG) and Big Three Consulting (McKinsey, BCG, Bain)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('PCAOB-insp ected'). PDF misfiles this row under Section 4 ('Defense R&D') instead of Section 3 ('Global Capital, Central Banking, Clearing'). Enriched with all 7 firm leaders and Jan 2026 PCAOB reconstitution.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. On Jan 30, 2026, the U.S. SEC appointed Demetrios (Jim) Logothetis (retired 40-year EY partner) as PCAOB Chairman (term ending Oct 24, 2030), alongside Board members Mark Calabria, Kyle Hauptman, and Steven Laughton.",
+    "primary_source_urls": [
+      "https://www.businessinsider.com/mbb-leaders-consulting-firms-advising-leaders-and-ceos-2025-7",
+      "https://www.sec.gov/newsroom/press-releases/2026-16-sec-appoints-new-chairman-board-members-pcaob",
+      "https://www.theconsultingreport.com/the-top-25-consulting-firm-ceos-of-2025/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-041",
+    "rec_id": "REC-100",
+    "source_file": "real2.pdf",
+    "entity_name": "Defense Advanced Research Projects Agency (DARPA), U.S. Department of War",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('classified/unc lassified'). Department of War designation and Director Stephen Winchell both confirmed on darpa.mil.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official DARPA .mil website banner explicitly identifies the agency as 'an official U.S. Department of War organization' and lists Stephen Winchell as Director.",
+    "primary_source_urls": [
+      "https://www.darpa.mil/about/people/stephen-winchell"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-042",
+    "rec_id": "REC-101",
+    "source_file": "real2.pdf",
+    "entity_name": "U.S. National Science Foundation (NSF)",
+    "discrepancy_detail": "None; enriched with July 22, 2026 Programmable Cloud Lab initiative.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official NSF July 22, 2026 announcement confirms Brian Stone serves as 'NSF Chief of Staff, performing the duties of the NSF director' announcing a $400M investment for 20 Programmable Cloud Lab nodes.",
+    "primary_source_urls": [
+      "https://www.nsf.gov/about/leadership",
+      "https://www.nsf.gov/news/statement-nsf-chief-staff-brian-stone-performing-duties-nsf-1"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-043",
+    "rec_id": "REC-102",
+    "source_file": "real2.pdf",
+    "entity_name": "Bureau of Industry and Security (BIS) — Export Administration Regulations (15 CFR Parts 730-774, EAR)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Administratio n', 'export/re-exp ort'). Leadership and EAR regulatory citations verified.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official U.S. Department of Commerce BIS page confirms Jeffrey Kessler as Under Secretary for Industry and Security and lists the Nov 16, 2026 joint Commerce/DOJ statement on the Megaspeed export-control investigation.",
+    "primary_source_urls": [
+      "https://www.commerce.gov/bureaus-and-offices/bis",
+      "https://www.commerce.gov/news/press-releases/2026/11/joint-statement-department-commerce-and-department-justice-megaspeed"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-044",
+    "rec_id": "REC-103",
+    "source_file": "real2.pdf",
+    "entity_name": "Directorate of Defense Trade Controls (DDTC) — International Traffic in Arms Regulations (22 CFR Part 120, ITAR)",
+    "discrepancy_detail": "Nuance noted: State Dept biography lists Aug 7, 2026 – Present, though Federal Register filings (FR Doc. 2026-06209, Mar 31, 2026) already bore Michael J. Vaccaro's signature as Deputy Assistant Secretary, DDTC.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official DDTC portal confirms deployment of electronic ITAR Exemption Notifications in DECCS on Nov 19, 2026. Michael J. Vaccaro's State Dept biography lists Aug 7, 2026 – Present (note: he also signed Federal Register notices as Deputy Assistant Secretary, DDTC as early as Mar 30, 2026, indicating prior acting/earlier service).",
+    "primary_source_urls": [
+      "https://www.pmddtc.state.gov/ddtc_public?id=ddtc_public_portal_news_and_events",
+      "https://www.regulations.gov/document/DOS_FRDOC_0001-7110",
+      "https://www.state.gov/biographies/michael-j-vaccaro"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-045",
+    "rec_id": "REC-104",
+    "source_file": "real2.pdf",
+    "entity_name": "North Atlantic Treaty Organization (NATO)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('interoperabilit y', 'defense-indu strial'). Enriched with verified Secretary General Mark Rutte.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Secretary General Mark Rutte delivered opening remarks at the North Atlantic Council in Foreign Ministers Session on Dec 2, 2026 and outlined the NATO 3.0 framework in June 2026.",
+    "primary_source_urls": [
+      "https://www.nato.int/en/news-and-events/events/transcripts/2026/06/25/atlantic-council-front-page-conversation-with-nato-secretary-general-mark-rutte"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-046",
+    "rec_id": "REC-105",
+    "source_file": "real2.pdf",
+    "entity_name": "Five Eyes / UKUSA Intelligence Alliance",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Signals-Intelli gence', 'raw/processe d').",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Ongoing operational intelligence partnership with documented 2025-2026 selective sharing limits (e.g., U.S. ODNI directive restricting sharing on Russia-Ukraine negotiations as NOFORN, Aug 2025 reporting).",
+    "primary_source_urls": [
+      "https://www.cbsnews.com/news/gabbard-barred-sharing-intelligence-russia-ukraine-negotiations-five-eyes-partners/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-047",
+    "rec_id": "REC-106",
+    "source_file": "real2.pdf",
+    "entity_name": "U.S. National Security Classification System (Executive Order 13526)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('classification s', 'declassificati on'). PDF misfiles this row under Section 5 ('Compute Silicon, Closed AI, Cloud') instead of Section 4 ('Defense R&D, Classification & Dual-Use Export').",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Executive Order 13526 (Dec 29, 2009) remains the governing presidential order for U.S. classified national security information, overseen by ISOO under NARA.",
+    "primary_source_urls": [
+      "https://www.archives.gov/about/organization/senior-staff/director-isoo",
+      "https://www.archives.gov/isoo/policy-documents/cnsi-eo.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-048",
+    "rec_id": "REC-107",
+    "source_file": "real2.pdf",
+    "entity_name": "Alphabet Inc. / Google LLC",
+    "discrepancy_detail": "Minor PDF spacing artifact ('infrastructure ,').",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Sundar Pichai confirmed as CEO of Alphabet and Google across 2026 earnings and major public keynotes (Google I/O 2026, AI Impact Summit 2026).",
+    "primary_source_urls": [
+      "https://aimagazine.com/news/big-tech-earnings-alphabet-leads-cloud-growth"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-049",
+    "rec_id": "REC-109",
+    "source_file": "real2.pdf",
+    "entity_name": "Meta Platforms, Inc.",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('recommenda tion'). Enriched with verified Q3 2026 financial and litigation figures.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Q3 2026 earnings release (Oct 21, 2026): $64,601M revenue (+26% YoY), $9,860M net income, $82.45B cash/marketable securities, 66,775 headcount (-15% YoY), Q4 2026 revenue guidance $73-76B; recorded $9.89B Q3 charge tied to Aug 2026 settlement agreement with 52 U.S. State Attorneys General (up to ~$18.59B total).",
+    "primary_source_urls": [
+      "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+      "https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-050",
+    "rec_id": "REC-110",
+    "source_file": "real2.pdf",
+    "entity_name": "Amazon.com, Inc.",
+    "discrepancy_detail": "Minor PDF spacing artifact ('Amazon.com , Inc.').",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Andy Jassy confirmed as President and CEO in 2026 earnings reporting.",
+    "primary_source_urls": [
+      "https://aimagazine.com/news/big-tech-earnings-alphabet-leads-cloud-growth"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-051",
+    "rec_id": "REC-111",
+    "source_file": "real2.pdf",
+    "entity_name": "Apple Inc.",
+    "discrepancy_detail": "None on leadership change; enriched with the exact Sept 1, 2026 transition effective date.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Apple announced on Apr 20, 2026 that Tim Cook would become Executive Chairman and John Ternus would become CEO; John Ternus officially assumed office on Sept 1, 2026, ending Tim Cook's 15-year tenure as CEO.",
+    "primary_source_urls": [
+      "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+      "https://www.pbs.org/newshour/nation/apples-new-ceo-john-ternus-takes-over-from-tim-cook-at-a-pivotal-time-for-the-company"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-052",
+    "rec_id": "REC-112",
+    "source_file": "real2.pdf",
+    "entity_name": "ByteDance Ltd.",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('recommenda tion', 'LLM/RL/infr a'). Strategic consolidation confirmed.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Per 36Kr (Dec 9, 2026), ByteDance returned to a mid-platform strategy in late 2026 with CEO Liang Rubo directly consolidating management of AI, Seed, Infra, Pretrain Data, and Horizon RL alongside core information platform and transaction services sectors.",
+    "primary_source_urls": [
+      "https://eu.36kr.com/en/p/4104847466579719"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-053",
+    "rec_id": "REC-113",
+    "source_file": "real2.pdf",
+    "entity_name": "NVIDIA Corporation",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('closed/optimi zed'). Nov 23, 2026 reinstatement confirmed verbatim; enriched with Dec 1, 2026 Vera Rubin NVL72 SpaceX announcement.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official NVIDIA Newsroom release (Nov 23, 2026) confirms the Board voted unanimously to reinstate Jensen Huang as President, CEO, and Director effective immediately, while initiating a search for a new Chief Compliance Officer and continuing cooperation with ongoing government inquiries.",
+    "primary_source_urls": [
+      "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-054",
+    "rec_id": "REC-116",
+    "source_file": "real2.pdf",
+    "entity_name": "ASML Holding N.V. (PDF split row part 1 of 2 — see REC-117)",
+    "discrepancy_detail": "PDF TABLE SPLIT ARTIFACT: REC-116 and REC-117 are two fragments of one row ('ASML Holding N.V.' / 'Board of Management & Supervisory Board' / 'Manufactures and services EUV/DUV lithography systems under strict export regimes'). Reconciled with full 2026 Board of Management.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Board of Management led by President & CEO Christophe Fouquet (four-year term begun Apr 25, 2024). NOTE: In real2.pdf, the single ASML row split across a page boundary into REC-116 ('ASML') and REC-117 ('Holding N.V.').",
+    "primary_source_urls": [
+      "https://www.asml.com/en/company/stories/2024/christophe-fouquet-asml-ceo",
+      "https://www.unifygtm.com/insights/executives/asml-ceo"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-055",
+    "rec_id": "REC-117",
+    "source_file": "real2.pdf",
+    "entity_name": "ASML Holding N.V. (PDF split row part 2 of 2 — continuation of REC-116)",
+    "discrepancy_detail": "PDF TABLE SPLIT ARTIFACT: Fragment of REC-116 ('Holding N.V.' / 'Management & Supervisory Board' / 's and services EUV/DUV lithography systems under strict export regimes'). Should be merged with REC-116 under Section 5.",
+    "verified_2026_state": "Verified as the second fragment of the split ASML Holding N.V. row from real2.pdf (misassigned to Section 6 header during PDF parsing; belongs to Section 5 Compute Silicon). See REC-116 for full details.",
+    "primary_source_urls": [
+      "https://www.asml.com/en/company/stories/2024/christophe-fouquet-asml-ceo",
+      "https://www.unifygtm.com/insights/executives/asml-ceo"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-056",
+    "rec_id": "REC-118",
+    "source_file": "real2.pdf",
+    "entity_name": "Taiwan Semiconductor Manufacturing Company Limited (TSMC)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Semiconduct or', 'Manufacturin g'). Enriched with verified Chairman & CEO C.C. Wei and CFO Wendell Huang.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. C.C. Wei remains Chairman and CEO; CFO Wendell Huang led the Oct 15, 2026 earnings call highlighting advanced-silicon demand exceeding supply capacity.",
+    "primary_source_urls": [
+      "https://247wallst.com/investing/2026/12/16/immense-market-demand-for-advanced-silicon-says-tsmc-ceo-c-c-wei-taiwan-semiconductor-just-rose-3-as-goldman-sachs-lifts-its-target-to-700/",
+      "https://en.wikipedia.org/wiki/Che-Chia_Wei"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-057",
+    "rec_id": "REC-119",
+    "source_file": "real2.pdf",
+    "entity_name": "Arm Holdings plc",
+    "discrepancy_detail": "PDF misfiles Arm Holdings under Section 6 ('Global Technical Standards') rather than Section 5 ('Compute Silicon, Closed AI, Cloud'). Enriched with CEO Rene Haas and Nov 23, 2026 agreement.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official Arm Newsroom press release (Nov 23, 2026) confirms CEO Rene Haas affirmed a long-term commitment supported by a new agreement extending through 2033.",
+    "primary_source_urls": [
+      "https://newsroom.arm.com/news/arm-ceo-rene-haas-long-term-commitment-to-lead-companys-next-phase-of-growth"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-058",
+    "rec_id": "REC-120",
+    "source_file": "real2.pdf",
+    "entity_name": "International Organization for Standardization (ISO) (PDF split row part 1 of 2 — see REC-121)",
+    "discrepancy_detail": "PDF TABLE SPLIT ARTIFACT: REC-120 and REC-121 are two fragments of one row ('International Organization for Standardization (ISO)'). Enriched with Secretary-General Sergio Mujica and ISO 9001:2026.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Notable 2026 milestone: ISO published ISO 9001:2026 in September 2026 (first major revision since 2015), briefed by Secretary-General Sergio Mujica. NOTE: In real2.pdf, this single ISO row split across a page boundary into REC-120 ('International') and REC-121 ('Organization for Standardization (ISO)').",
+    "primary_source_urls": [
+      "https://qualityhub.com/iso-90012026-arrives-what-the-first-major-revision-since-2015-means-for-quality-teams/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-059",
+    "rec_id": "REC-121",
+    "source_file": "real2.pdf",
+    "entity_name": "International Organization for Standardization (ISO) (PDF split row part 2 of 2 — continuation of REC-120)",
+    "discrepancy_detail": "PDF TABLE SPLIT ARTIFACT: Fragment of REC-120 ('Organization for Standardizati on (ISO)' / '& Technical Management Board...' / 'industrial, cryptographic...'). Should be merged with REC-120.",
+    "verified_2026_state": "Verified as the second fragment of the split ISO row from real2.pdf. See REC-120 for full verified 2026 status and ISO 9001:2026 publication.",
+    "primary_source_urls": [
+      "https://qualityhub.com/iso-90012026-arrives-what-the-first-major-revision-since-2015-means-for-quality-teams/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-060",
+    "rec_id": "REC-122",
+    "source_file": "real2.pdf",
+    "entity_name": "International Electrotechnical Commission (IEC)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Electrotechni cal', 'Standardizati on', 'power-syste m'). Enriched with Secretary-General Philippe Metzger.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official IEC leadership profile confirms Philippe Metzger as Secretary-General.",
+    "primary_source_urls": [
+      "https://www.iec.ch/basecamp/philippe-metzger"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-061",
+    "rec_id": "REC-123",
+    "source_file": "real2.pdf",
+    "entity_name": "International Telecommunication Union (ITU)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifacts ('Telecommuni cation', 'Radiocommu nication', 'Standardizati on'). Enriched with PP-26 re-election.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. At the ITU Plenipotentiary Conference (PP-26, Doha, Nov 2026), Member States re-elected Doreen Bogdan-Martin as Secretary-General on Nov 12, 2026 for a second term.",
+    "primary_source_urls": [
+      "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-12-SG-Election.aspx"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-062",
+    "rec_id": "REC-124",
+    "source_file": "real2.pdf",
+    "entity_name": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "discrepancy_detail": "None on core mandate; enriched with 2026 IEEE and IEEE SA officers.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official IEEE SA Board of Governors 2026 roster confirms Dorothy Stanley as IEEE SA President and Lei Wang as SASB Chair; 2026 IEEE President & CEO confirmed as Mary Ellen Randall.",
+    "primary_source_urls": [
+      "https://standards.ieee.org/about/bog/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-063",
+    "rec_id": "REC-125",
+    "source_file": "real2.pdf",
+    "entity_name": "Internet Engineering Task Force (IETF)",
+    "discrepancy_detail": "PDF misfiles IETF under Section 7 ('Governing Doctrines, Paradigms, Control Theories') instead of Section 6 ('Global Technical Standards, Spectrum & Internet'). Enriched with verified 2026 leadership.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official IAB announcement (Jan 12, 2026) confirms the 2026-2027 IAB slate seated at IETF 125 (March 2026) and Roman Danyliw serving as IETF Chair.",
+    "primary_source_urls": [
+      "https://datatracker.ietf.org/doc/ad/roman.danyliw",
+      "https://www.iab.org/announcements/iab-2026-2027-appointments-announced-by-ietf-nomcom/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-064",
+    "rec_id": "REC-126",
+    "source_file": "real2.pdf",
+    "entity_name": "Internet Corporation for Assigned Names and Numbers (ICANN)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('Multi-Stakeh older'). Misfiled under Section 7 instead of Section 6. Enriched with CEO Kurtis Lindqvist.",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. Official ICANN CEO Corner confirms Kurtis Lindqvist as President & CEO overseeing ICANN87, monthly board reporting, and alternative naming systems technical studies.",
+    "primary_source_urls": [
+      "https://www.icann.org/en/ceo-corner"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-065",
+    "rec_id": "REC-127",
+    "source_file": "real2.pdf",
+    "entity_name": "3rd Generation Partnership Project (3GPP)",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('next-generati on'). Misfiled under Section 7 instead of Section 6. Enriched with Release 19 freeze and PCG#57 (Oct 2026).",
+    "verified_2026_state": "Verified active as of Dec 18, 2026. 3GPP froze Release 19 (5G-Advanced) specifications and transitioned in 2026 to Release 20 6G study items; PCG#57 met on Oct 21, 2026 reviewing 6G AI traffic characterization and media testbeds.",
+    "primary_source_urls": [
+      "https://www.5g-mag.com/news/pcg57-update/",
+      "https://www.mcxtend.com/news/3gpp-freezes-release-19-5g-advanced-complete-6g-studies-advance-public-safety-implications"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-066",
+    "rec_id": "REC-128",
+    "source_file": "real2.pdf",
+    "entity_name": "Prussian / Factory School Model",
+    "discrepancy_detail": "Minor PDF OCR spacing artifact ('attendancediscipline'). Core historical actors and dates verified.",
+    "verified_2026_state": "Historical governing doctrine remaining structurally embedded in modern mass schooling systems as of Dec 18, 2026. Ellwood P. Cubberley's 1916 textbook 'Public School Administration' (p. 325) explicitly likened schools to 'factories in which the raw products (children) are to be shaped and fashioned into products to meet the various demands of life.'",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Factory_model_school",
+      "https://la.utexas.edu/users/hcleaver/330T/350kPEECallahanCh5ExpertsTable.pdf"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-067",
+    "rec_id": "REC-129",
+    "source_file": "real2.pdf",
+    "entity_name": "General Education Board (GEB, 1903–1964)",
+    "discrepancy_detail": "PDF cites '~$94M' (which reflects early/selected medical school disbursements rather than total GEB lifetime expenditures) and conflates Abraham Flexner's 1910 Flexner Report (commissioned by the Carnegie Foundation for the Advancement of Teaching) with his subsequent role as GEB Secretary implementing medical school grants.",
+    "verified_2026_state": "Dissolved in 1964; archival records remain preserved and publicly accessible through the Rockefeller Archive Center as of December 2026. Historical philanthropic grantmaking totaled over $324 million across its 1903–1964 lifespan (including major medical education grants following Flexner's 1910 Carnegie report).",
+    "primary_source_urls": [
+      "https://resource.rockarch.org/story/the-general-education-board-1903-1964/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-068",
+    "rec_id": "REC-132",
+    "source_file": "real2.pdf",
+    "entity_name": "Public Opinion (Part 1 of Split PDF Row: 'Public')",
+    "discrepancy_detail": "PDF table extraction error split a single bibliographic entry ('Public Opinion' by 'Walter Lippmann (1922)') across two separate rows: REC-132 ('Public' / 'Walter' / 'Formalizes') and REC-133 ('Opinion' / 'Lippmann (1922)' / 'stereotypes, mediated perception, and expert-bureau mediation of complex reality'). Both rows are retained to preserve 64/64 rec_id alignment.",
+    "verified_2026_state": "Public-domain seminal text in media studies and political science (1922, 427 pp.), verified via Internet Archive and Cambridge Core archival records as of December 2026.",
+    "primary_source_urls": [
+      "https://archive.org/details/publicopinionhar0000walt",
+      "https://www.cambridge.org/core/journals/american-political-science-review/article/public-opinion-by-walter-lippmann-new-york-harcourt-brace-and-company-1922-pp-x-427/980CEDE2500673A4A4E17A22E10ACACA",
+      "https://www.gutenberg.org/ebooks/6456"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-069",
+    "rec_id": "REC-133",
+    "source_file": "real2.pdf",
+    "entity_name": "Public Opinion (Part 2 of Split PDF Row: 'Opinion')",
+    "discrepancy_detail": "PDF table extraction error split 'Public Opinion' / 'Walter Lippmann (1922)' across REC-132 and REC-133, and inserted a line-break hyphenation artifact ('expert-burea u').",
+    "verified_2026_state": "Continuation of REC-132 from the split PDF row. Public-domain foundational work (1922) widely cited in 2026 media literacy, platform curation, and synthetic-public-opinion research.",
+    "primary_source_urls": [
+      "https://archive.org/details/publicopinionhar0000walt",
+      "https://en.wikipedia.org/wiki/Public_Opinion_(book)",
+      "https://www.gutenberg.org/ebooks/6456"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-070",
+    "rec_id": "REC-135",
+    "source_file": "real2.pdf",
+    "entity_name": "Manufacturing Consent: The Political Economy of the Mass Media",
+    "discrepancy_detail": "Minor PDF hyphenation artifact in title ('Manufacturin g').",
+    "verified_2026_state": "Seminal media political-economy framework (Orwell Award, 1989), verified via University of Toronto Library catalog and bibliographic records as of December 2026.",
+    "primary_source_urls": [
+      "https://archive.org/details/manufacturingcon0000herm",
+      "https://librarysearch.library.utoronto.ca/nde/fulldisplay/alma991105921950506196/01UTORONTO_INST:UTORONTO_NDE"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-071",
+    "rec_id": "REC-137",
+    "source_file": "real2.pdf",
+    "entity_name": "Job Market Signaling (Credentialism / Asymmetric Information)",
+    "discrepancy_detail": "Minor PDF line-break artifact ('Credentialis m').",
+    "verified_2026_state": "Foundational information-economics framework remaining active in labor market credentialing, licensing, and AI-era hiring-signal debates as of December 2026.",
+    "primary_source_urls": [
+      "https://academic.oup.com/qje/article-abstract/87/3/355/1909092",
+      "https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf",
+      "https://www.sfu.ca/~allen/Spence.pdf"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-072",
+    "rec_id": "REC-139",
+    "source_file": "real2.pdf",
+    "entity_name": "Pedagogy of the Oppressed",
+    "discrepancy_detail": "Multiple PDF hyphenation artifacts ('monologue-b ased', 'consciousne ss', 'conscientiza tion').",
+    "verified_2026_state": "Active foundational text in critical pedagogy, adult literacy, and participatory education theory as of December 2026.",
+    "primary_source_urls": [
+      "https://www.bloomsbury.com/us/pedagogy-of-the-oppressed-9781501314162/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-073",
+    "rec_id": "REC-141",
+    "source_file": "real2.pdf",
+    "entity_name": "Reproduction in Education, Society and Culture / Discipline and Punish / Power/Knowledge",
+    "discrepancy_detail": "Minor PDF hyphenation artifacts ('Power/Knowl edge', 'cultural-capit al', 'expert-define d').",
+    "verified_2026_state": "Foundational sociological and post-structural frameworks active across education, surveillance studies, and algorithmic governance scholarship as of December 2026.",
+    "primary_source_urls": [
+      "https://plato.stanford.edu/archives/sum2011/entries/relativism/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-074",
+    "rec_id": "REC-142",
+    "source_file": "real2.pdf",
+    "entity_name": "Mont Pelerin Society / Washington Consensus",
+    "discrepancy_detail": "Minor PDF spacing artifacts ('Treasury/IMF /Think Tanks', 'lending/refor m'). Note that Gabriel Calzada's listed 2021–2024 presidency term preceded the 2025–2026 meetings; current post-2024 MPS officer roster is not publicly indexed on the retrieved pages.",
+    "verified_2026_state": "Mont Pelerin Society remains active in December 2026, having convened its 2025 meeting in Mexico City and 2026 meeting in Indianapolis. Washington Consensus framework remains a reference benchmark debated in sovereign debt and industrial-policy discourse.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Mont_Pelerin_Society",
+      "https://montpelerin.org/past-meetings/",
+      "https://www.piie.com/blogs/realtime-economics/2021/what-washington-consensus"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-075",
+    "rec_id": "REC-143",
+    "source_file": "real2.pdf",
+    "entity_name": "The Managerial Revolution",
+    "discrepancy_detail": "Minor PDF line-break artifact ('equity/democ ratic').",
+    "verified_2026_state": "Historical political-economy treatise (1941/1942) remaining widely cited in 2026 debates on corporate governance, administrative state capacity, and institutional control.",
+    "primary_source_urls": [
+      "https://archive.org/details/in.ernet.dli.2015.17923"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-076",
+    "rec_id": "REC-145",
+    "source_file": "real2.pdf",
+    "entity_name": "Critical Theory (Frankfurt School / Institute for Social Research)",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('cultural-indus try homogenizati on').",
+    "verified_2026_state": "Active philosophical and sociological tradition documented in the Stanford Encyclopedia of Philosophy as of December 2026.",
+    "primary_source_urls": [
+      "https://plato.stanford.edu/entries/critical-theory/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-077",
+    "rec_id": "REC-146",
+    "source_file": "real2.pdf",
+    "entity_name": "Designing Organizations for an Information-Rich World",
+    "discrepancy_detail": "Minor PDF line-break artifacts ('Organization s', 'Information- Rich').",
+    "verified_2026_state": "Foundational essay (1971) widely cited in 2026 information-architecture, attention-economy, and AI retrieval/summarization system design.",
+    "primary_source_urls": [
+      "https://atelierdesfuturs.org/wp-content/uploads/2025/07/1971-simon.pdf",
+      "https://veryinteractive.net/pdfs/simon_designing-organizations-for-an-information-rich-world.pdf"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-078",
+    "rec_id": "REC-147",
+    "source_file": "real2.pdf",
+    "entity_name": "The Age of Surveillance Capitalism: The Fight for a Human Future at the New Frontier of Power",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('behavioral-fu tures').",
+    "verified_2026_state": "Major contemporary political-economy critique of platform adtech (2019), remaining heavily referenced in 2026 privacy, AI training-data, and antitrust debates.",
+    "primary_source_urls": [
+      "https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9211541&fileOId=9211543"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-079",
+    "rec_id": "REC-148",
+    "source_file": "real2.pdf",
+    "entity_name": "Technofeudalism: What Killed Capitalism",
+    "discrepancy_detail": "Minor PDF line-break artifact ('Technofeudal ism').",
+    "verified_2026_state": "Active economic debate in 2026 regarding Big Tech capital expenditure, platform take-rates, app-store fees, and AI cloud infrastructure concentration.",
+    "primary_source_urls": [
+      "https://www.researchgate.net/publication/399165015_Technofeudalism_and_Intellectual_Monopoly_Capitalism_A_Critical_Review",
+      "https://www.savageminds.co/p/technofeudalism-and-the-future-of"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-080",
+    "rec_id": "REC-149",
+    "source_file": "real2.pdf",
+    "entity_name": "On Teaching Mathematics (Arnold) / A Mathematician's Lament (Lockhart)",
+    "discrepancy_detail": "Minor PDF line-break artifact ('Mathematicia n's Lament').",
+    "verified_2026_state": "Widely recommended mathematical-pedagogy essays as of 2026 (cited in Terence Tao's September 2026 resource list).",
+    "primary_source_urls": [
+      "https://archive.org/details/AMathematiciansLament",
+      "https://terrytao.wordpress.com/2026/09/12/crowdsourcing-a-list-of-general-resources-on-the-purpose-value-and-nature-of-mathematics/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-081",
+    "rec_id": "REC-150",
+    "source_file": "real2.pdf",
+    "entity_name": "The Great Transformation: The Political and Economic Origins of Our Time",
+    "discrepancy_detail": "Minor PDF line-break artifacts ('Transformati on', 'self-regulati ng').",
+    "verified_2026_state": "Foundational economic-history and institutional-economics classic (1944), actively referenced in 2026 trade, industrial-policy, and social-protection debates.",
+    "primary_source_urls": [
+      "https://www.sup.org/files/supress/media/file/so2_supplementalreadings.pdf",
+      "https://www.tandfonline.com/doi/abs/10.1080/00213624.2021.1945884"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-082",
+    "rec_id": "REC-151",
+    "source_file": "real2.pdf",
+    "entity_name": "Why Nations Fail (Extractive vs. Inclusive Institutions)",
+    "discrepancy_detail": "PDF cites only Acemoglu & Robinson (book co-authors) and omits Simon Johnson, who shared the 2024 Nobel Prize in Economic Sciences with them for the underlying institutional research.",
+    "verified_2026_state": "Nobel-recognized institutional economics framework (awarded Oct 2024), active benchmark in comparative development, rule-of-law, and sovereign-risk analysis in December 2026.",
+    "primary_source_urls": [
+      "https://news.uchicago.edu/story/james-robinson-shares-nobel-prize-research-global-inequality",
+      "https://www.nobelprize.org/uploads/2024/10/advanced-economicsciencesprize2024.pdf"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-083",
+    "rec_id": "REC-154",
+    "source_file": "real2.pdf",
+    "entity_name": "Statistical Consequences of Fat Tails: Real World Preasymptotics, Epistemology, and Applications",
+    "discrepancy_detail": "Minor PDF line-break artifacts ('Consequenc es', 'arXiv:2001.1 0488').",
+    "verified_2026_state": "Active technical monograph; Taleb released the 3rd edition in September 2025 alongside ongoing updates on arXiv:2001.10488.",
+    "primary_source_urls": [
+      "https://arxiv.org/abs/2001.10488",
+      "https://nassimtaleb.org/2025/09/3rd-edition-statistical-consequences-of-fat-tails/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-084",
+    "rec_id": "REC-156",
+    "source_file": "real2.pdf",
+    "entity_name": "What Is Life? The Physical Aspect of the Living Cell",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('physical-ther modynamic').",
+    "verified_2026_state": "Classic biophysics and complexity-science monograph (1944), remaining central to theoretical biology and non-equilibrium thermodynamics as of December 2026.",
+    "primary_source_urls": [
+      "https://www.researchgate.net/publication/296323677_Complexity_and_organization-environment_relations_Revisiting_Ashby's_law_of_requisite_variety"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-085",
+    "rec_id": "REC-157",
+    "source_file": "real2.pdf",
+    "entity_name": "The Collapse of Complex Societies",
+    "discrepancy_detail": "Minor PDF line-break artifact ('energy/resou rce').",
+    "verified_2026_state": "Foundational historical-systems monograph (1988), widely cited in 2026 discussions of fiscal strain, regulatory overhead, and institutional fragility.",
+    "primary_source_urls": [
+      "https://archive.org/details/collapseofcomple0000tain"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-086",
+    "rec_id": "REC-159",
+    "source_file": "real3.pdf",
+    "entity_name": "Thomson Reuters Corporation / Reuters News",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('market-movi ng').",
+    "verified_2026_state": "Active public information services and global wire conglomerate as of December 2026; leadership team verified on Thomson Reuters official executive page.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Reuters",
+      "https://www.thomsonreuters.com/en/about-us/executive-team"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-087",
+    "rec_id": "REC-160",
+    "source_file": "real3.pdf",
+    "entity_name": "Agence France-Presse (AFP)",
+    "discrepancy_detail": "Minor PDF hyphenation artifacts ('Agence France-Press e', 'Chairman-C EO', 'digital-verific ation').",
+    "verified_2026_state": "Active global news agency as of December 2026; Fabrice Fries continues as Chairman & CEO while facing workplace-abuse legal complaint filings reported in February 2025.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Fabrice_Fries",
+      "https://wan-ifra.org/event_speakers/fabrice-fries/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-088",
+    "rec_id": "REC-161",
+    "source_file": "real3.pdf",
+    "entity_name": "Bloomberg L.P. / Bloomberg News",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('messaging/a nalytics').",
+    "verified_2026_state": "Privately held global financial data and media firm active as of December 2026. In July 2026, Bloomberg responded to IPO-talk reports by stating founder Michael Bloomberg had 'no plans to sell.'",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Bloomberg_L.P.",
+      "https://www.thewrap.com/industry-news/business/bloomberg-responds-semafor-ipo-report/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-089",
+    "rec_id": "REC-162",
+    "source_file": "real3.pdf",
+    "entity_name": "News Corporation (Dow Jones / WSJ) & Fox Corporation",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('broadcast/str eaming').",
+    "verified_2026_state": "Both separately traded public companies remain active under Murdoch family control as of December 2026. News Corp launched the California Post in January 2026; Nevada probate litigation over family trust governance continued to draw public attention in 2024–2026.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/News_Corp",
+      "https://mumbrella.com.au/murdoch-planned-to-elegantly-exit-news-corp-ceo-robert-thomson-934244"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-090",
+    "rec_id": "REC-163",
+    "source_file": "real3.pdf",
+    "entity_name": "The Walt Disney Company",
+    "discrepancy_detail": "PDF lists generic 'CEO' without reflecting the March 18, 2026 succession of Bob Iger by Josh D'Amaro; minor PDF typo ('merchandisin g').",
+    "verified_2026_state": "Major CEO transition completed in 2026: on February 3, 2026, Disney named Disney Experiences Chair Josh D'Amaro to succeed Bob Iger as CEO effective March 18, 2026, alongside Dana Walden as President & Chief Creative Officer.",
+    "primary_source_urls": [
+      "https://investors.thewaltdisneycompany.com/news/news-details/2026/Josh-DAmaro-Named-Next-Chief-Executive-Officer-of-The-Walt-Disney-Company/default.aspx",
+      "https://www.pbs.org/newshour/nation/disney-names-parks-head-josh-damaro-to-succeed-bob-iger-as-ceo"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-091",
+    "rec_id": "REC-164",
+    "source_file": "real3.pdf",
+    "entity_name": "Comcast Corporation (NBCUniversal / Sky; Versant Spinoff)",
+    "discrepancy_detail": "PDF incorrectly describes Comcast as currently operating CNBC/MSNBC under one roof; Versant Media Group (housing CNBC and cable networks) spun off Jan 2, 2026, and Comcast announced a full NBCUniversal/Sky spinoff on June 29, 2026. Also updated from single CEO to Co-CEOs (Roberts & Cavanagh).",
+    "verified_2026_state": "Two major structural breakups in 2026: (1) Versant Media Group officially spun off from Comcast/NBCUniversal on January 2, 2026; (2) on June 29, 2026, Comcast announced plans to spin off NBCUniversal and Sky (expected to close mid-2027).",
+    "primary_source_urls": [
+      "https://corporate.comcast.com/press/releases/mike-cavanagh-brian-roberts-co-chief-executive-officer",
+      "https://www.cmcsa.com/static-files/8a2ae730-efbd-41c5-a2a9-b96aef03ced2",
+      "https://www.xmedia.com/news/comcast-spins-off-nbcuniversal-what-it-means-for-advertisers/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-092",
+    "rec_id": "REC-165",
+    "source_file": "real3.pdf",
+    "entity_name": "Warner Bros. Discovery, Inc. (Acquired by Paramount Skydance → Skydance Corporation)",
+    "discrepancy_detail": "MAJOR OUTDATED STATUS: PDF treats Warner Bros. Discovery as an independent company. As of October 6, 2026, WBD's acquisition by Paramount Skydance was completed, resulting in the combined Skydance Corporation led by Co-CEOs David Ellison and Ynon Kreiz.",
+    "verified_2026_state": "After announcing a planned split into two public companies on June 9, 2025, WBD became the target of an acquisition by Paramount Skydance initiated February 27, 2026 and completed October 6, 2026, forming the combined Skydance Corporation.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Acquisition_of_Warner_Bros._Discovery_by_Paramount_Skydance",
+      "https://www.wbd.com/news/warner-bros-discovery-separate-two-leading-media-companies"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-093",
+    "rec_id": "REC-166",
+    "source_file": "real3.pdf",
+    "entity_name": "Sony Group Corporation (Sony Pictures / Sony Music / PlayStation)",
+    "discrepancy_detail": "PDF omits leadership transition; Hiroki Totoki succeeded Kenichiro Yoshida as President & CEO on April 1, 2025.",
+    "verified_2026_state": "Active global entertainment and electronics conglomerate as of December 2026. In a December 17, 2026 IR interview, CEO Hiroki Totoki indicated strong PS5 demand and no urgency to accelerate a PS6 generational hardware transition amid rising DRAM/SSD/memory costs.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Hiroki_Totoki",
+      "https://uk.pcmag.com/migrated-84555-gaming/169080/sony-ceo-indicates-hes-in-no-rush-to-release-playstation-6",
+      "https://www.sony.com/en/SonyInfo/IR/news/20261217/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-094",
+    "rec_id": "REC-168",
+    "source_file": "real3.pdf",
+    "entity_name": "Spotify Technology S.A.",
+    "discrepancy_detail": "PDF refers to singular 'CEO, Spotify Technology S.A.' — outdated as of January 1, 2026, when Spotify moved to a Co-CEO model (Alex Norström & Gustav Söderström) with Daniel Ek as Executive Chairman.",
+    "verified_2026_state": "Major leadership transition executed January 1, 2026 (announced September 30, 2025): founder Daniel Ek transitioned from CEO to Executive Chairman while Alex Norström and Gustav Söderström became Co-CEOs.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Daniel_Ek",
+      "https://newsroom.spotify.com/2025-09-30/spotify-announcement-daniel-ek-executive-chairman/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-095",
+    "rec_id": "REC-169",
+    "source_file": "real3.pdf",
+    "entity_name": "X Corp.",
+    "discrepancy_detail": "PDF notes 'Executive Leadership' generically; Linda Yaccarino departed in 2025 and had not been replaced as of November 2026. Minor PDF hyphenation artifact ('data/assistan t').",
+    "verified_2026_state": "Privately held Nevada corporation (headquarters relocated from San Francisco to Bastrop, Texas in September 2024). Operating without a permanent replacement CEO following Linda Yaccarino's 2025 departure; CFO Mahmoud Reza Banki announced departure in late 2026.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/X_Corp.",
+      "https://kalshi.com/markets/kxnewrolex/x/kxnewrolex-27jan?op_market_ticker=KXNEWROLEX-27JAN-ELON&op_side=buy&op_order_side=yes&op_order_type=dollars&referral=PREDICT60"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-096",
+    "rec_id": "REC-170",
+    "source_file": "real3.pdf",
+    "entity_name": "Reddit, Inc.",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('volunteer-mo derated', 'data-licensin g').",
+    "verified_2026_state": "Publicly traded social platform active as of December 2026 under CEO Steve Huffman, reporting roughly 1.2B MAU / 70M+ DAU scale estimates in 2026 third-party platform tracking.",
+    "primary_source_urls": [
+      "https://adamconnell.me/social-media-platforms/",
+      "https://www.nbksocial.com/journal/topics/people/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-097",
+    "rec_id": "REC-171",
+    "source_file": "real3.pdf",
+    "entity_name": "Snap Inc. / Discord Inc.",
+    "discrepancy_detail": "PDF does not note Discord's April 2025 CEO transition (Humam Sakhnini succeeding Jason Citron). Minor PDF hyphenation artifact ('camera/strea k').",
+    "verified_2026_state": "Both platforms active as of December 2026; Discord underwent a CEO transition in April 2025 with Humam Sakhnini taking over from Jason Citron.",
+    "primary_source_urls": [
+      "https://adamconnell.me/social-media-platforms/",
+      "https://www.nbksocial.com/journal/topics/people/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-098",
+    "rec_id": "REC-172",
+    "source_file": "real3.pdf",
+    "entity_name": "Telegram Messenger",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('Toncoin-adja cent').",
+    "verified_2026_state": "Active global messaging platform as of December 2026; Pavel Durov appeared at Blockchain Life 2026 in Dubai (December 2026) announcing new platform features. Following his 2024 arrest/release in France (travel restrictions lifted March 2025), Russia issued an arrest warrant and 'terrorist/extremist' designation against Durov in July 2026.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Pavel_Durov",
+      "https://www.rferl.org/a/russia-telegram-durov-terrorist-extremist-internet-crackdown/33818974.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-099",
+    "rec_id": "REC-174",
+    "source_file": "real3.pdf",
+    "entity_name": "Roblox Corporation / Epic Games, Inc. / Valve Corporation (Steam)",
+    "discrepancy_detail": "Minor PDF hyphenation artifacts ('user-generat ed', 'Engine/Fortni te').",
+    "verified_2026_state": "All three interactive-platform operators active as of December 2026 under their respective founder-executives.",
+    "primary_source_urls": [
+      "https://globalbusinessleaders.net/david-baszucki-the-visionary-behind-roblox-and-the-future-of-the-metaverse",
+      "https://www.dscsrasta.in/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-100",
+    "rec_id": "REC-175",
+    "source_file": "real3.pdf",
+    "entity_name": "WPP plc / Publicis Groupe / Omnicom Group (incl. IPG) / Edelman",
+    "discrepancy_detail": "PDF omits the November 26, 2025 Omnicom acquisition of Interpublic Group (IPG) and WPP's September 1, 2025 CEO change (Cindy Rose succeeding Mark Read). Minor PDF hyphenation artifact ('Holding-Com pany', 'corporate/sta te').",
+    "verified_2026_state": "Historic consolidation in 2025–2026: Omnicom completed its ~$13.5B acquisition of Interpublic Group (IPG) on November 26, 2025, passing WPP by revenue. WPP exited the FTSE 100 in December 2025 and launched its 'Elevate28' restructuring under new CEO Cindy Rose (returning to slight Q3 2026 revenue growth). Publicis agreed in 2026 to acquire LiveRamp (~$2.2B). April 2026 FTC settlement addressed ad-boycott allegations with WPP, Publicis, and Dentsu.",
+    "primary_source_urls": [
+      "https://everything-pr.com/the-pr-agency-consolidation-study-2026-how-the-big-six-became-three-and-what-the-industry-lost-in-the-process",
+      "https://everything-pr.com/wpp-approves-11-1-million-for-cindy-rose-despite-25-percent-shareholder-revolt",
+      "https://www.shadow.inc/reports/agency-sector"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-101",
+    "rec_id": "REC-176",
+    "source_file": "real3.pdf",
+    "entity_name": "Nielsen Holdings / Gallup / Pew Research Center",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('public-opinio n').",
+    "verified_2026_state": "All three measurement and polling institutions active as of December 2026. On December 7, 2026, Nielsen unveiled a reorganized four-unit corporate structure (Nielsen Co.) led by CEO Karthik Rao.",
+    "primary_source_urls": [
+      "https://www.concordialive.com/AnnualSummit2026/speaker/2440284/jon-clifton",
+      "https://www.morningstar.com/news/pr-newswire/20261207ny13038/nielsen-unveils-new-company-structure-to-accelerate-next-phase-of-growth",
+      "https://www.nielsen.com/about-us/karthik-rao/",
+      "https://www.pewresearch.org/about/our-leadership-and-staff/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-102",
+    "rec_id": "REC-177",
+    "source_file": "real3.pdf",
+    "entity_name": "Acxiom LLC (Omnicom Group) / LexisNexis Risk Solutions (RELX PLC)",
+    "discrepancy_detail": "PDF lists 'Interpublic/Acxiom' — outdated after Omnicom's November 26, 2025 acquisition of IPG made Acxiom a subsidiary of Omnicom Group. Also omits Mike Walsh succeeding Mark Kelsey at LexisNexis Risk Solutions (effective July 1, 2026).",
+    "verified_2026_state": "Significant 2025–2026 ownership and leadership shifts: Acxiom moved from standalone IPG into Omnicom Group on Nov 26, 2025; RELX appointed Mike Walsh CEO of LexisNexis Risk Solutions effective July 1, 2026 (replacing Mark Kelsey). RELX reported 2025 Risk segment revenue of £3,485 million.",
+    "primary_source_urls": [
+      "https://lexisnexisrisk.com/en-us/press-room/2026/ceo-announcement",
+      "https://nooneshappy.com/article/data-brokers-unregulated-forensic-analysis/",
+      "https://www.bankingnewsai.com/vendors/lexisnexis-risk-solutions"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-103",
+    "rec_id": "REC-178",
+    "source_file": "real3.pdf",
+    "entity_name": "Wikimedia Foundation (Wikipedia / Wikidata)",
+    "discrepancy_detail": "PDF omits the January 20, 2026 CEO transition from Maryana Iskander to Bernadette Meehan. Minor PDF spacing artifacts ('Wikipedia/Wi kidata', 'reliable-sourc es').",
+    "verified_2026_state": "Active nonprofit foundation as of December 2026 (marking Wikipedia's 25th anniversary in 2026). Bernadette Meehan assumed office as CEO on January 20, 2026 (announced December 9, 2025).",
+    "primary_source_urls": [
+      "https://diff.wikimedia.org/2025/12/09/welcoming-the-wikimedia-foundations-new-ceo/",
+      "https://wikimediafoundation.org/news/2025/12/09/wikimedia-foundation-appoints-bernadette-meehan-as-chief-executive-officer/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-104",
+    "rec_id": "REC-179",
+    "source_file": "real3.pdf",
+    "entity_name": "Federal Reserve System (United States)",
+    "discrepancy_detail": "PDF lists generic 'Board of Governors & FOMC' without identifying the May 22, 2026 Chair transition from Jerome H. Powell to Kevin M. Warsh.",
+    "verified_2026_state": "Major leadership transition in 2026: Kevin M. Warsh succeeded Jerome H. Powell as Chair on May 22, 2026. Active policy debates in late 2026 include Basel III capital re-proposals and interest-rate path divergence.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Kevin_Warsh",
+      "https://www.consumerfinancemonitor.com/2026/05/21/warsh-to-be-sworn-in-as-fed-chair-on-may-22/",
+      "https://www.federalreserve.gov/newsevents/pressreleases/other20260515a.htm"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-105",
+    "rec_id": "REC-180",
+    "source_file": "real3.pdf",
+    "entity_name": "European Central Bank (ECB)",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('deposit/refina ncing', 'asset-purcha se').",
+    "verified_2026_state": "Active as of December 2026. On December 17, 2026, ECB delivered a 25 bp rate hike with Lagarde and Vice-President Boris Vujčić reiterating calls to finish Digital Euro legislation (approved by EP ECON Committee 43–14 in June 2026, in trilogue). Eurosystem's Pontes DLT-TARGET settlement service launched September 21, 2026.",
+    "primary_source_urls": [
+      "https://internationalbanker.com/banking/the-digital-euro-and-europes-monetary-sovereignty/",
+      "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "https://www.ecb.europa.eu/pub/pdf/ire/ecb.ire202606.en.pdf"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-106",
+    "rec_id": "REC-181",
+    "source_file": "real3.pdf",
+    "entity_name": "Bank of Japan (BOJ) / Bank of England (BOE)",
+    "discrepancy_detail": "Minor PDF hyphenation artifacts ('yield-curve/gi lt', 'financial-stab ility').",
+    "verified_2026_state": "Both central banks active as of December 17–18, 2026: BOE unexpectedly held rates steady under Governor Andrew Bailey, while BOJ Governor Kazuo Ueda maintained hawkish currency-vigilance signaling amid diverging global central-bank hike speeds.",
+    "primary_source_urls": [
+      "https://live.euronext.com/en/financial-news/global-central-banks-enter-2027-different-hike-speeds",
+      "https://www.ctvnews.ca/business/article/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-107",
+    "rec_id": "REC-182",
+    "source_file": "real3.pdf",
+    "entity_name": "People's Bank of China (PBOC)",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('reserve-requi rement').",
+    "verified_2026_state": "Active central bank as of December 2026 under Governor Pan Gongsheng. In October 2026, China announced upgrades to e-CNY infrastructure targeting broader digital-deposit functionality.",
+    "primary_source_urls": [
+      "https://www.chinadaily.com.cn/a/202610/28/WS6ae14da1e4b06d4aa056587e.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-108",
+    "rec_id": "REC-183",
+    "source_file": "real3.pdf",
+    "entity_name": "Visa Inc. / Mastercard Incorporated",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('merchant-cat egory').",
+    "verified_2026_state": "Both networks active global duopoly leaders as of December 2026. In October 2026, Visa received regulatory approval to prepare a domestic bank-card clearing business in China. In December 2026, Visa CEO Ryan McInerney publicly opposed U.S. proposals to cap credit-card interest rates. Both firms expanded stablecoin and AI-agentic payment protocols in 2026.",
+    "primary_source_urls": [
+      "https://247wallst.com/investing/2026/08/18/mastercards-ceo-explains-the-next-big-opportunity-machines-paying-machines/",
+      "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
+      "https://www.wsls.com/business/2026/10/13/visa-wins-approval-to-prepare-a-bank-card-clearing-business-in-china/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-109",
+    "rec_id": "REC-184",
+    "source_file": "real3.pdf",
+    "entity_name": "PayPal Holdings, Inc. / Stripe, Inc.",
+    "discrepancy_detail": "PDF omits PayPal's March 1, 2026 CEO transition (Enrique Lores succeeding Alex Chriss) and the mid-2026 Stripe/Advent ~$53B bid (abandoned Aug 28, 2026).",
+    "verified_2026_state": "Major 2026 developments: PayPal replaced CEO Alex Chriss with Enrique Lores effective March 1, 2026, reorganized into three business units in April 2026, and saw a ~$53B ($60.50/share) acquisition approach from a Stripe/Advent International consortium rejected as inadequate and abandoned August 28, 2026. Stripe hit a $159B valuation in a February 2026 employee tender offer (reportedly discussing >$200B subsequently).",
+    "primary_source_urls": [
+      "https://gentyrecruitment.io/news/stripe-advent-paypal-acquisition-us53-billion-deal",
+      "https://market.us/press-release/payment-gateway-leaders-compared/",
+      "https://observer.com/2026/02/paypals-new-ceo-enrique-lores-promises-aggressive-innovation/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-110",
+    "rec_id": "REC-185",
+    "source_file": "real3.pdf",
+    "entity_name": "CME Group Inc.",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('clearinghous es').",
+    "verified_2026_state": "Active global derivatives exchange operator as of December 2026 (market capitalization ~$101B as of September 4, 2026), expanding competition in U.S. Treasury central clearing alongside ICE and DTCC.",
+    "primary_source_urls": [
+      "https://www.fi-desk.com/competition-in-us-treasury-clearing-could-sustain-vicious-exchange-battle/",
+      "https://www.latticework.com/p/industry-primer-podcast-exchanges-part-two"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-111",
+    "rec_id": "REC-186",
+    "source_file": "real3.pdf",
+    "entity_name": "Intercontinental Exchange, Inc. (ICE / NYSE)",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('clearinghous es').",
+    "verified_2026_state": "Active global exchange, clearing, and financial-data infrastructure operator as of December 2026 (market capitalization ~$90.5B as of September 4, 2026); active entrant preparing for U.S. Treasury central clearing mandates and exploring 24/7 smart-contract/prediction-market infrastructure.",
+    "primary_source_urls": [
+      "https://www.fi-desk.com/competition-in-us-treasury-clearing-could-sustain-vicious-exchange-battle/",
+      "https://www.latticework.com/p/industry-primer-podcast-exchanges-part-two"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-112",
+    "rec_id": "REC-188",
+    "source_file": "real3.pdf",
+    "entity_name": "JPMorgan Chase & Co. / The Goldman Sachs Group, Inc. / Morgan Stanley",
+    "discrepancy_detail": "Minor PDF hyphenation artifacts ('Fed-designa ted', 'Treasuries/b onds', 'market-maki ng').",
+    "verified_2026_state": "All three major U.S. G-SIBs active as of December 2026 under unchanged CEOs (Dimon, Solomon, Pick); 2025 executive compensation disclosures reported in Feb 2026 showed $43M (Dimon), $47M (Solomon), and $45M (Pick).",
+    "primary_source_urls": [
+      "https://www.5wpr.com/reputation/jamie-dimon/",
+      "https://www.bankingdive.com/news/morgan-stanley-45-milion-pay-ted-pick-gorman-dimon-solomon-32-percent-raise-scharf-fairbank-40/812104/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-113",
+    "rec_id": "REC-189",
+    "source_file": "real3.pdf",
+    "entity_name": "Blackstone Inc. / Apollo Global Management, Inc. / KKR & Co. Inc.",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('buyouts/direc t').",
+    "verified_2026_state": "All three alternative-asset giants active and exceeding historic scale benchmarks as of December 2026 (Blackstone >$1.27T AUM, KKR targeting $1T AUM by decade's end while sunsetting founder preferred-share voting control by late 2026, Apollo expanding investment-grade private credit).",
+    "primary_source_urls": [
+      "https://fortune.com/2023/07/31/private-equity-power-players-new-guard-blackstone-apollo-vista-kkr/",
+      "https://rockandturner.substack.com/p/kkr-blackstone-and-apollo-part-2"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-114",
+    "rec_id": "REC-191",
+    "source_file": "real3.pdf",
+    "entity_name": "Fair Isaac Corporation (FICO)",
+    "discrepancy_detail": "Minor PDF hyphenation artifact ('Fannie/Fred die').",
+    "verified_2026_state": "Active credit-scoring and decision-software leader as of December 2026 (marking 70 years at FICO World 2026). Notable 2026 regulatory/competitive pressure: FHFA Director Bill Pulte publicly criticized FICO's mortgage score royalty hikes (rising from $0.60 in 2022 to $10.00 in 2026) amid ongoing VantageScore competition debates.",
+    "primary_source_urls": [
+      "https://seekingalpha.com/article/4880922-fico-earnings-prove-business-has-never-been-stronger-rating-upgrade",
+      "https://www.fico.com/en/latest-thinking/video/ficos-legacy-innovation-nikhil-behl-and-will-lansing-fico-world-26",
+      "https://www.fico.com/en/will-lansing"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-115",
+    "rec_id": "REC-193",
+    "source_file": "real3.pdf",
+    "entity_name": "Munich Re / Swiss Re / Lloyd's of London",
+    "discrepancy_detail": "PDF lists only generic 'Executive & Underwriting Boards' without naming 2026 leadership transitions (Christoph Jurecka at Munich Re effective Jan 2026; Patrick Tiernan at Lloyd's).",
+    "verified_2026_state": "As of December 2026, Christoph Jurecka leads Munich Re (succeeding Joachim Wenning in January 2026; Munich Re agreed to acquire U.S. cyber insurer At-Bay for $575M in August 2026). Andreas Berger leads Swiss Re (reported H1 2026 earnings in August 2026). Patrick Tiernan serves as CEO of Lloyd's of London (named May 2025).",
+    "primary_source_urls": [
+      "https://www.lloyds.com/",
+      "https://www.munichre.com/",
+      "https://www.reinsurancene.ws/patrick-tiernan-named-lloyds-ceo/",
+      "https://www.swissre.com/",
+      "https://www.swissre.com/profile/Andreas_Berger/ip_0b7490"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-116",
+    "rec_id": "REC-196",
+    "source_file": "real3.pdf",
+    "entity_name": "Saudi Aramco / ExxonMobil / Chevron / Shell / BP",
+    "discrepancy_detail": "PDF spells 'petrochemica l' with a line-break artifact and omits the 2026 BP CEO transition to Meg O'Neill.",
+    "verified_2026_state": "As of December 2026, Meg O'Neill leads BP (succeeding Murray Auchincloss; leading North Sea divestment and hydrocarbon focus in Aug 2026). Amin Nasser (Aramco), Darren Woods (ExxonMobil), Mike Wirth (Chevron), and Wael Sawan (Shell) navigated 2026 Strait of Hormuz supply disruptions, LNG competition, and AI/data-center power demand.",
+    "primary_source_urls": [
+      "https://corporate.exxonmobil.com/",
+      "https://wellficent.com/en/insights/oil-gas-ceo-interviews-2026",
+      "https://www.aramco.com/",
+      "https://www.bp.com/",
+      "https://www.chevron.com/",
+      "https://www.shell.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-117",
+    "rec_id": "REC-197",
+    "source_file": "real3.pdf",
+    "entity_name": "ENTSO-E / PJM Interconnection / ERCOT / State Grid Corporation of China",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('Interconnecti on', 'interconnecti on') and omits PJM's May 2026 CEO appointment of David E. Mills.",
+    "verified_2026_state": "On May 1, 2026, the PJM Board of Managers appointed David E. Mills as PJM Interconnection's fifth permanent President & CEO (after serving as interim CEO since January 2026). Regional grid operators in 2026 face acute load-growth pressure from hyperscale AI data centers and interconnection backlogs.",
+    "primary_source_urls": [
+      "https://insidelines.pjm.com/pjm-board-names-david-e-mills-as-pjm-president-and-ceo/",
+      "https://www.entsoe.eu/",
+      "https://www.ercot.com/",
+      "https://www.pjm.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-118",
+    "rec_id": "REC-198",
+    "source_file": "real3.pdf",
+    "entity_name": "Glencore / BHP / Rio Tinto / Contemporary Amperex Technology Co., Limited (CATL)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('manufacture s').",
+    "verified_2026_state": "In January 2026, market discussions around a potential Rio Tinto–Glencore consolidation intensified under Glencore CEO Gary Nagle. In March 2026, CATL and Rio Tinto announced collaboration to advance mine electrification, following BHP's prior MoU with CATL.",
+    "primary_source_urls": [
+      "https://resourcingtomorrow.com/news/industry/catl-rio-tinto-to-advance-mine-electrification",
+      "https://www.bhp.com/",
+      "https://www.catl.com/",
+      "https://www.glencore.com/",
+      "https://www.riotinto.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-119",
+    "rec_id": "REC-199",
+    "source_file": "real3.pdf",
+    "entity_name": "MSC / A.P. Moller–Maersk / CMA CGM / COSCO Shipping",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('A.P. Moller–Maer sk').",
+    "verified_2026_state": "As of mid-2026 (Alphaliner data), MSC leads global container capacity (~7.3M TEU), followed by Maersk (~4.7M TEU) and CMA CGM (~4.4M TEU), with CMA CGM's orderbook projected to challenge Maersk for second place by late 2027. Strategic competition in 2026 increasingly centers on port terminal control.",
+    "primary_source_urls": [
+      "https://maritimebizreview.com/?p=2311",
+      "https://www.cma-cgm.com/",
+      "https://www.maersk.com/",
+      "https://www.msc.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-120",
+    "rec_id": "REC-200",
+    "source_file": "real3.pdf",
+    "entity_name": "Suez Canal Authority (SCA)",
+    "discrepancy_detail": "PDF splits a single table row across REC-200 ('Suez Canal' / 'Sovereign' / 'Sets transit') and REC-201 ('Authority / Panama Canal Authority (+ Hormuz & Malacca Chokepoints)').",
+    "verified_2026_state": "As of December 2026, Osama Rabie continues to chair the Suez Canal Authority (term renewed by Egyptian presidential decree). The canal remains a primary sovereign revenue artery and critical maritime chokepoint recovering from Red Sea security disruptions.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Osama_Rabie",
+      "https://www.suezcanal.gov.eg/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-121",
+    "rec_id": "REC-201",
+    "source_file": "real3.pdf",
+    "entity_name": "Panama Canal Authority (ACP) (+ Strait of Hormuz & Strait of Malacca Chokepoints)",
+    "discrepancy_detail": "PDF splits this row from REC-200 across a page break between Section 10 and Section 11, placing the second half of the maritime chokepoints entry under Agriculture/Health headers.",
+    "verified_2026_state": "On May 21, 2026, the Panama Canal Board of Directors appointed Ilya Espino de Marotta as Administrator for the 2026–2033 term (succeeding Ricaurte Vásquez Morales). In 2026, Strait of Hormuz disruptions triggered the IEA's largest-ever emergency oil reserve release (March 11, 2026).",
+    "primary_source_urls": [
+      "https://pancanal.com/",
+      "https://pancanal.com/en/panama-canal-board-of-directors-appoints-ilya-espino-de-marotta-as-administrator-for-the-2026-2033-term/",
+      "https://www.suezcanal.gov.eg/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-122",
+    "rec_id": "REC-202",
+    "source_file": "real3.pdf",
+    "entity_name": "Boeing / Airbus / International Air Transport Association (IATA)",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('Manufacture s', 'passenger/ca rgo/defense').",
+    "verified_2026_state": "As of December 2026, Willie Walsh remains IATA Director General (led IATA AGM 2026). Airbus CEO Guillaume Faury continues his tenure ahead of a board succession review expected by 2027 (prior to his April 2028 term end).",
+    "primary_source_urls": [
+      "https://www.airbus.com/",
+      "https://www.boeing.com/",
+      "https://www.iata.org/",
+      "https://www.iata.org/en/events/agm/agm-2026/speakers/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-123",
+    "rec_id": "REC-203",
+    "source_file": "real3.pdf",
+    "entity_name": "FedEx / UPS / DHL Group",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('hub-and-spo ke', 'union/non-un ion').",
+    "verified_2026_state": "As of late 2026, Tobias Meyer remains CEO of DHL Group; in September 2026 DHL Express launched its Heavy Weight Express service for U.S. businesses. Global express integrators in 2026 continue integrating AI-driven routing, customs automation, and warehouse robotics.",
+    "primary_source_urls": [
+      "https://group.dhl.com/",
+      "https://www.fedex.com/",
+      "https://www.ups.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-124",
+    "rec_id": "REC-205",
+    "source_file": "real3.pdf",
+    "entity_name": "Bayer / Corteva / Syngenta Group",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('crop-protecti on') and does not reflect Syngenta Group's August 2026 CEO transition to Hengde Qin.",
+    "verified_2026_state": "In August 2026, Hengde Qin succeeded Jeff Rowe as CEO of Syngenta Group (owned by Sinochem/ChemChina, Chairman Li Fanrong). The three groups continue to dominate global patented seed genetics and agrochemical inputs.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Syngenta",
+      "https://www.bayer.com/",
+      "https://www.corteva.com/",
+      "https://www.syngenta.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-125",
+    "rec_id": "REC-206",
+    "source_file": "real3.pdf",
+    "entity_name": "Nestlé / PepsiCo / The Coca-Cola Company",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Manufacture s') and omits the 2025–2026 CEO transitions at Nestlé (Philipp Navratil) and Coca-Cola (Henrique Braun).",
+    "verified_2026_state": "Both Nestlé and Coca-Cola underwent CEO transitions entering 2026: Philipp Navratil became Nestlé CEO on September 1, 2025; Henrique Braun succeeded James Quincey as Coca-Cola CEO in 2026 (Quincey moved to Executive Chairman). Ramon Laguarta remains Chairman & CEO of PepsiCo.",
+    "primary_source_urls": [
+      "https://www.coca-colacompany.com/",
+      "https://www.coca-colacompany.com/media-center/the-coca-cola-company-announces-ceo-succession-plan",
+      "https://www.nestle.com/",
+      "https://www.nestle.com/media/pressreleases/allpressreleases/executive-board-changes-september-2025",
+      "https://www.pepsico.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-126",
+    "rec_id": "REC-207",
+    "source_file": "real3.pdf",
+    "entity_name": "World Health Organization (WHO)",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('Director-Gen eral', 'essential-me dicines').",
+    "verified_2026_state": "On August 31, 2026, WHO convened the First Meeting of the States Parties Committee for the Implementation of the International Health Regulations, marking nearly one year since the 2024 IHR amendments entered into force. Tedros Adhanom Ghebreyesus continues as Director-General.",
+    "primary_source_urls": [
+      "https://www.who.int/",
+      "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-first-meeting-of-the-states-parties-committee-for-the-implementation-of-the-international-health-regulations-31-august-2026"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-127",
+    "rec_id": "REC-208",
+    "source_file": "real3.pdf",
+    "entity_name": "Food and Agriculture Organization of the United Nations (FAO) / Codex Alimentarius Commission",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Member-Stat e').",
+    "verified_2026_state": "As of December 2026, Qu Dongyu remains FAO Director-General, jointly leading World Food Safety Day 2026 initiatives with WHO Director-General Tedros Adhanom Ghebreyesus and harmonizing global food-safety standards through Codex Alimentarius.",
+    "primary_source_urls": [
+      "https://www.fao.org/",
+      "https://www.fao.org/fao-who-codexalimentarius/",
+      "https://www.fao.org/food-safety/news/detail/world-food-safety-day-2026--turning-evidence-into-action-for-safer-food/en"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-128",
+    "rec_id": "REC-209",
+    "source_file": "real3.pdf",
+    "entity_name": "U.S. Food and Drug Administration (FDA) / Centers for Disease Control and Prevention (CDC) / European Medicines Agency (EMA)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Commission ers') and lacks the September 2026 FDA center-director appointments.",
+    "verified_2026_state": "In September 2026, HHS announced key FDA center leadership selections including Michael Davis (CDER), Karim Mikhail (CBER), and Bret Koplow (CTP), alongside a new FDA role focused on AI innovation and regulatory modernization under the Trump Administration's HHS/MAHA agenda. HHS also launched its 'Radical Transparency' portal in November 2026.",
+    "primary_source_urls": [
+      "https://www.cdc.gov/",
+      "https://www.ema.europa.eu/",
+      "https://www.fda.gov/",
+      "https://www.hhs.gov/press-room/hhs-announces-key-fda-leadership-selections.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-129",
+    "rec_id": "REC-210",
+    "source_file": "real3.pdf",
+    "entity_name": "Pfizer / Johnson & Johnson / Roche / Novartis / Eli Lilly / Novo Nordisk",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('direct-to-con sumer') and omits Novo Nordisk's August 2025 CEO change to Maziar Mike Doustdar and April 2026 U.S. branded-drug tariffs.",
+    "verified_2026_state": "As of December 2026, Eli Lilly crossed a $1 trillion market capitalization under CEO David Ricks; Novartis pursued major deals (e.g., $12B Avidity Biosciences acquisition); Novo Nordisk restructured under CEO Mike Doustdar (appointed Aug 2025). In April 2026, the Trump administration imposed new tariffs on branded drugs from pharma firms without U.S. price-reduction deals.",
+    "primary_source_urls": [
+      "https://www.jnj.com/",
+      "https://www.lilly.com/",
+      "https://www.novartis.com/",
+      "https://www.novonordisk.com/about/executive-management/maziar-mike-doustdar.html",
+      "https://www.pfizer.com/",
+      "https://www.roche.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-130",
+    "rec_id": "REC-211",
+    "source_file": "real3.pdf",
+    "entity_name": "Gavi, the Vaccine Alliance / Coalition for Epidemic Preparedness Innovations (CEPI)",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('Public-Privat e', 'manufacturer s').",
+    "verified_2026_state": "In June 2026, Gavi CEO Sania Nishtar and CEPI CEO Richard Hatchett launched a coordinated emergency response to the Bundibugyo Ebola virus outbreak, mobilizing Gavi's Day Zero Financing Facility / First Response Fund and up to $40M for vaccine candidates. In mid-2026, U.S. Congressional leaders pressed HHS to release appropriated Gavi funding.",
+    "primary_source_urls": [
+      "https://cepi.net/",
+      "https://www.gavi.org/",
+      "https://www.gavi.org/vaccineswork/collaboration-will-be-key-inrace-vaccine-controlrare-ebola-strain",
+      "https://www.shaheen.senate.gov/news/press/shaheen-meets-with-gavi-and-cepi-ceos-reiterates-importance-of-releasing-global-vaccine-funding-amid-hhs-holdup"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-131",
+    "rec_id": "REC-212",
+    "source_file": "real3.pdf",
+    "entity_name": "UnitedHealth Group (Optum) / CVS Health (Caremark) / The Cigna Group (Express Scripts)",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('Intermediate s', 'employer/gov ernment').",
+    "verified_2026_state": "In December 2026, UnitedHealth Group (CEO Stephen Hemsley) reorganized its pharmacy/clinical division amid ongoing regulatory scrutiny of PBMs and issued 2027 adjusted EPS guidance of at least $23.50. CVS Health (David Joyner) and Cigna (David Cordani) faced Congressional oversight hearings in January 2026.",
+    "primary_source_urls": [
+      "https://www.cvshealth.com/",
+      "https://www.healthcaredive.com/news/unitedhealth-restructures-pharmacy-division-amid-scrutiny/886133/",
+      "https://www.thecignagroup.com/",
+      "https://www.unitedhealthgroup.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-132",
+    "rec_id": "REC-213",
+    "source_file": "real3.pdf",
+    "entity_name": "AT&T / Verizon / T-Mobile US / Vodafone / China Mobile",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('cellular/broad band', 'phone-numb er', 'emergency/in tercept') and omits the late-2025 CEO changes at Verizon (Dan Schulman) and T-Mobile US (Srini Gopalan).",
+    "verified_2026_state": "Both Verizon and T-Mobile US executed CEO transitions entering 2026: Dan Schulman took over Verizon in October 2025 and Srini Gopalan became T-Mobile US CEO on November 1, 2025 (with T-Mobile's Charter/Comcast business MVNO deal taking effect in 2026). John Stankey (AT&T) and Margherita Della Valle (Vodafone) remain in post.",
+    "primary_source_urls": [
+      "https://www.att.com/",
+      "https://www.sdxcentral.com/news/att-ceo-unfazed-by-verizon-t-mobile-exec-changes/",
+      "https://www.t-mobile.com/",
+      "https://www.verizon.com/",
+      "https://www.vodafone.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-133",
+    "rec_id": "REC-214",
+    "source_file": "real3.pdf",
+    "entity_name": "Ericsson / Nokia / Huawei Technologies",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('SEP-patente d') and does not reflect Ericsson's June 2026 CEO transition to Per Narvinger or Huawei's Oct 2026 Rotating Chairman rotation.",
+    "verified_2026_state": "On June 16, 2026, Ericsson appointed Per Narvinger as President & CEO, succeeding Börje Ekholm. Justin Hotard leads Nokia (signed the February 2026 Trusted Tech Alliance and May 2026 EU digital competitiveness letter). At Huawei, Eric Xu began a six-month term as Rotating Chairman on October 1, 2026 (through March 31, 2027).",
+    "primary_source_urls": [
+      "https://www.ericsson.com/",
+      "https://www.ericsson.com/en/news/2026/5/european-tech-creators-sign-digital-competitiveness-op-ed",
+      "https://www.huawei.com/",
+      "https://www.huawei.com/en/news/2026/9/rotating-chairman",
+      "https://www.nokia.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-134",
+    "rec_id": "REC-215",
+    "source_file": "real3.pdf",
+    "entity_name": "SpaceX (Space Exploration Technologies Corp.) / Starlink",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('sovereign/co mmercial').",
+    "verified_2026_state": "As of December 2026, SpaceX remains led by Elon Musk, operating sovereign/commercial launch services, global Starlink LEO broadband, and Starshield government/defense communications networks.",
+    "primary_source_urls": [
+      "https://www.spacex.com/",
+      "https://www.starlink.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-135",
+    "rec_id": "REC-216",
+    "source_file": "real3.pdf",
+    "entity_name": "Equinix / Digital Realty Trust",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('power/coolin g', 'cross-connec ts').",
+    "verified_2026_state": "As of December 2026, Adaire Fox-Martin leads Equinix as CEO & President (world's largest data center REIT) and Andrew P. Power leads Digital Realty Trust, expanding hyperscale power and liquid-cooling capacity for AI workloads.",
+    "primary_source_urls": [
+      "https://www.digitalrealty.com/",
+      "https://www.equinix.com/",
+      "https://www.equinix.com/about/leadership"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-136",
+    "rec_id": "REC-218",
+    "source_file": "real3.pdf",
+    "entity_name": "CrowdStrike Holdings (paired in PDF with Palo Alto Networks)",
+    "discrepancy_detail": "PDF splits a single table row across REC-218 ('CrowdStrike / Palo Alto' / 'Corporate Boards &' / 'Deploys continuous') and REC-219 ('Networks' / 'Executive Leadership' / 'OS-level monitoring...').",
+    "verified_2026_state": "At RSAC 2026 (March 2026), CrowdStrike CEO George Kurtz launched GA of Falcon AIDR, Falcon Data Security, Agentic MDR, and Microsoft Defender integration within Falcon Next-Gen SIEM, refocusing endpoint enforcement on human and AI-agent activity.",
+    "primary_source_urls": [
+      "https://www.crn.com/news/security/2026/5-cybersecurity-companies-making-big-ai-moves-at-rsac-2026",
+      "https://www.crowdstrike.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-137",
+    "rec_id": "REC-219",
+    "source_file": "real3.pdf",
+    "entity_name": "Palo Alto Networks (split continuation of CrowdStrike / Palo Alto Networks)",
+    "discrepancy_detail": "PDF splits 'Palo Alto Networks' across REC-218 and REC-219; REC-219 holds only the trailing word 'Networks' and the second half of the row's actor/process text.",
+    "verified_2026_state": "As of December 2026, Palo Alto Networks continues to provide integrated network, cloud, and security-operations monitoring and automated threat prevention alongside CrowdStrike.",
+    "primary_source_urls": [
+      "https://www.paloaltonetworks.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-138",
+    "rec_id": "REC-220",
+    "source_file": "real3.pdf",
+    "entity_name": "CA/Browser Forum",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Representati ves') and omits Ballot SC-081v3's 47-day TLS validity schedule.",
+    "verified_2026_state": "Following adoption of Ballot SC-081v3 (April 2025), global Web PKI operators throughout 2026 are executing automated certificate lifecycle management (CLM) transitions to comply with the multi-year schedule reducing maximum TLS certificate lifetimes from 398 days to 47 days.",
+    "primary_source_urls": [
+      "https://cabforum.org/",
+      "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-139",
+    "rec_id": "REC-221",
+    "source_file": "real3.pdf",
+    "entity_name": "Palantir Technologies / Anduril Industries",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('intelligence/l ogistics', 'Gotham/Fou ndry/AIP', 'weapon/rada r').",
+    "verified_2026_state": "As of December 2026, Palantir Technologies and Anduril Industries remain leading defense-technology and intelligence-ontology vendors supporting sovereign military and logistics deployments.",
+    "primary_source_urls": [
+      "https://www.anduril.com/",
+      "https://www.palantir.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-140",
+    "rec_id": "REC-222",
+    "source_file": "real3.pdf",
+    "entity_name": "Linux Foundation / OpenJS Foundation / Python Software Foundation",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('CNCF/Kuber netes').",
+    "verified_2026_state": "As of December 2026, all three foundations continue to serve as critical neutral governance hosts for foundational open-source infrastructure (Linux, Kubernetes/CNCF, Node.js, Python) supported by enterprise memberships and foundation sponsorships.",
+    "primary_source_urls": [
+      "https://openjsf.org/",
+      "https://www.linuxfoundation.org/",
+      "https://www.python.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-141",
+    "rec_id": "REC-223",
+    "source_file": "real3.pdf",
+    "entity_name": "CLEAR Secure / ID.me / World (Tools for Humanity)",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('government-I D', 'airport/benefi ts/online').",
+    "verified_2026_state": "In June 2026, CLEAR convened its Identity Summit highlighting CLEAR1 identity-assurance architecture tailored to AI-era spoofing and fraud threats. ID.me and World continue biometric/ID-matching operations across public-sector, travel, and digital-identity ecosystems.",
+    "primary_source_urls": [
+      "https://identity.clearme.com/post/mission-ready-identity-summit-takeaways",
+      "https://world.org/",
+      "https://www.clearme.com/",
+      "https://www.id.me/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-142",
+    "rec_id": "REC-224",
+    "source_file": "real3.pdf",
+    "entity_name": "U.S. Department of the Treasury — OFAC & FinCEN",
+    "discrepancy_detail": "PDF lists only generic titles without naming Treasury Secretary Scott Bessent or the July 2026 FinCEN transition to Acting Director Jenna Casanova.",
+    "verified_2026_state": "As of December 2026, Scott Bessent serves as Treasury Secretary (chaired Sept 29, 2026 FSOC meeting with Fed Chair Kevin Warsh, SEC Chair Paul Atkins, FDIC Chair Travis Hill, CFTC Chair Michael Selig). FinCEN Director Andrea Gacki stepped down in July 2026 to join Citi; Jenna Casanova became Acting FinCEN Director.",
+    "primary_source_urls": [
+      "https://bankingjournal.aba.com/2026/07/gacki-leaving-fincen-for-private-sector-job/",
+      "https://home.treasury.gov/news/press-releases/sb0638",
+      "https://ofac.treasury.gov/",
+      "https://www.fincen.gov/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-143",
+    "rec_id": "REC-225",
+    "source_file": "real3.pdf",
+    "entity_name": "U.S. Department of Justice (DOJ) & Federal Trade Commission (FTC)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Commission ers') and omits the April 2026 AG transition from Pam Bondi to Todd Blanche.",
+    "verified_2026_state": "On April 2, 2026, Pam Bondi was removed as Attorney General and replaced by Todd Blanche (active AG as of December 2026; defending DOJ challenges following Congress's Dec 17, 2026 veto override on Epstein records). FTC Chairman Andrew N. Ferguson issued a proposed Enforcement Policy Statement on personalized pricing (August 19, 2026) and sued Toast with state AGs (Oct 29, 2026).",
+    "primary_source_urls": [
+      "https://www.americanbar.org/groups/business_law/resources/business-law-today/2025-december/december-2025-in-brief-business-regulation-regulated-industries/",
+      "https://www.crowell.com/en/insights?p=38094&nt=62862",
+      "https://www.ftc.gov/",
+      "https://www.justice.gov/",
+      "https://www.lawcommentary.com/articles/epstein-survivors-sue-todd-blanche-doj-exposed-identities"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-144",
+    "rec_id": "REC-226",
+    "source_file": "real3.pdf",
+    "entity_name": "U.S. Environmental Protection Agency (EPA)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Environment al').",
+    "verified_2026_state": "As of late 2026, EPA Administrator Lee Zeldin pursued regulatory reconsiderations (including October 27, 2026 proposals reconsidering prior rules). On July 1, 2026, EPA proposed UCMR 6 for public water systems, deferring microplastics monitoring.",
+    "primary_source_urls": [
+      "https://www.crowell.com/en/insights?p=38094&nt=62862",
+      "https://www.epa.gov/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-145",
+    "rec_id": "REC-227",
+    "source_file": "real3.pdf",
+    "entity_name": "European Commission (DG COMP / DG CONNECT — DMA, DSA, AI Act)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Commission ers').",
+    "verified_2026_state": "As of December 2026, the European Commission remains the sole enforcer of the DMA under Executive Vice-President Teresa Ribera via a joint DG COMP/DG CONNECT team, alongside ongoing DSA, GDPR, and phased EU AI Act enforcement.",
+    "primary_source_urls": [
+      "https://commission.europa.eu/",
+      "https://digital-markets-act.ec.europa.eu/index_en"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-146",
+    "rec_id": "REC-228",
+    "source_file": "real3.pdf",
+    "entity_name": "Financial Action Task Force (FATF) & INTERPOL",
+    "discrepancy_detail": "PDF does not specify FATF's July 2026 Presidency transition to Giles Thomson or INTERPOL Secretary General Valdecy Urquiza.",
+    "verified_2026_state": "On July 1, 2026, Giles Thomson (UK) assumed the FATF Presidency through June 30, 2028, succeeding Elisa de Anda Madrazo (Mexico), and issued updated Grey/Black Lists on October 30, 2026 (plus December 2026 focus on nations hosting scam compounds). Valdecy Urquiza continues as INTERPOL Secretary General.",
+    "primary_source_urls": [
+      "https://www.fatf-gafi.org/",
+      "https://www.fatf-gafi.org/en/the-fatf/fatf-presidency.html",
+      "https://www.interpol.int/",
+      "https://www.interpol.int/Who-we-are/General-Secretariat/Secretary-General/Biography-of-Valdecy-Urquiza"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-147",
+    "rec_id": "REC-229",
+    "source_file": "real3.pdf",
+    "entity_name": "United Nations Security Council (UNSC)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('peacekeepin g').",
+    "verified_2026_state": "As of December 2026, the UN Security Council continues operating under its permanent-five (P5) veto architecture established by the 1945 UN Charter, issuing sanctions reviews, peacekeeping mandate renewals, and crisis resolutions.",
+    "primary_source_urls": [
+      "https://www.un.org/securitycouncil/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-148",
+    "rec_id": "REC-230",
+    "source_file": "real3.pdf",
+    "entity_name": "International Court of Justice (ICJ) & International Criminal Court (ICC)",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('Member-Stat e', 'warrants/indi ctments').",
+    "verified_2026_state": "As of late 2026, Yuji Iwasawa serves as ICJ President and Tomoko Akane serves as ICC President. On July 24, 2026, the ICC ASP President issued a formal statement following the conclusion of ad hoc Panel disciplinary proceedings involving Prosecutor Karim Khan.",
+    "primary_source_urls": [
+      "https://www.icc-cpi.int/",
+      "https://www.icc-cpi.int/news/statement-asp-president-following-conclusion-disciplinary-proceedings-involving-prosecutor",
+      "https://www.icj-cij.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-149",
+    "rec_id": "REC-231",
+    "source_file": "real3.pdf",
+    "entity_name": "NSA / CIA / FBI / DHS (CISA)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('metadata/co mms') and omits 2026 agency heads and leadership changes.",
+    "verified_2026_state": "In December 2026, the White House announced the selection of Gen. Joshua M. Rudd to helm NSA and U.S. Cyber Command, alongside CISA scaling up hiring by 200+ mission-critical staff. In August 2026, CIA Director John Ratcliffe traveled to Moscow for direct meetings with Russian officials, the first sitting CIA director visit in 13 years; FBI Director Kash Patel also engaged on counterpart channels. Congress and the White House debated FISA renewal/surveillance authorities in December 2026.",
+    "primary_source_urls": [
+      "https://www.cia.gov/",
+      "https://www.cisa.gov/",
+      "https://www.fbi.gov/",
+      "https://www.nsa.gov/",
+      "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-strengthens-american-cybersecurity-in-the-era-of-super-intelligence/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-150",
+    "rec_id": "REC-232",
+    "source_file": "real3.pdf",
+    "entity_name": "MI5 / MI6 / GCHQ (UK); MSS (China); FSB (Russia); Mossad (Israel)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('influence/sab otage') and does not name UK intelligence chiefs in post as of December 2026.",
+    "verified_2026_state": "In the UK, Blaise Metreweli leads MI6 (appointed Oct 1, 2025), Sir Ken McCallum leads MI5 (warned on Oct 13, 2026 that state-threat caseloads quadrupled over a decade), and Anne Keast-Butler leads GCHQ (delivered first annual lecture on May 27, 2026 marking 80 years of UKUSA). Adrian Bird became UK JIC Chair on July 3, 2026.",
+    "primary_source_urls": [
+      "https://www.competitivefutures.com/british-intelligence-chiefs/",
+      "https://www.gchq.gov.uk/",
+      "https://www.mi5.gov.uk/",
+      "https://www.sis.gov.uk/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-151",
+    "rec_id": "REC-234",
+    "source_file": "real3.pdf",
+    "entity_name": "Business Roundtable / U.S. Chamber of Commerce / PhRMA / AIPAC",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Trade-Associ ation').",
+    "verified_2026_state": "As of mid-to-late 2026, Joshua Bolten (CEO, Business Roundtable) and Suzanne Clark (President & CEO, U.S. Chamber of Commerce) remain top Washington advocacy leaders alongside PhRMA and AIPAC coordinating legislative outreach and PAC activity.",
+    "primary_source_urls": [
+      "https://washingtonian.com/2026/05/05/washington-dcs-500-most-influential-people-of-2026/",
+      "https://www.aipac.org/",
+      "https://www.businessroundtable.org/",
+      "https://www.phrma.org/",
+      "https://www.uschamber.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-152",
+    "rec_id": "REC-236",
+    "source_file": "real3.pdf",
+    "entity_name": "Lockheed Martin Corporation (paired in PDF with RTX / Northrop Grumman / General Dynamics / BAE / Rheinmetall)",
+    "discrepancy_detail": "PDF splits a single table row across REC-236 ('Lockheed' / 'Corporate' / 'Manufacture') and REC-237 ('Martin / RTX / Northrop Grumman / General Dynamics / BAE / Rheinmetall').",
+    "verified_2026_state": "As of December 2026, major U.S. defense primes continue accelerating munitions and missile-propulsion manufacturing capacity under multi-year sovereign defense backlogs while defending capital-return commitments.",
+    "primary_source_urls": [
+      "https://www.airandspaceforces.com/defense-primes-dividend-production-investment/",
+      "https://www.lockheedmartin.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-153",
+    "rec_id": "REC-237",
+    "source_file": "real3.pdf",
+    "entity_name": "RTX / Northrop Grumman / General Dynamics / BAE Systems / Rheinmetall (split continuation of Lockheed Martin row)",
+    "discrepancy_detail": "PDF splits 'Lockheed Martin' across REC-236 (Section 13) and REC-237 (Section 14), leaving the trailing fragment 'Martin / ...' and 's fighters, missiles...' under the Housing/Labor section header.",
+    "verified_2026_state": "In January 2026, RTX CEO Chris Calio, Northrop Grumman CEO Kathy Warden, and General Dynamics CEO Phebe Novakovic affirmed elevated capex and munitions production alongside dividend commitments. In November 2026, BAE Systems (Charles Woodburn) won new vehicle contracts while Rheinmetall (Armin Papperger) trimmed its 2030 sales target.",
+    "primary_source_urls": [
+      "https://www.airandspaceforces.com/defense-primes-dividend-production-investment/",
+      "https://www.baesystems.com/",
+      "https://www.ctol.digital/news/defence-spending-contractor-valuations-cash-flow-2027/",
+      "https://www.gd.com/",
+      "https://www.lockheedmartin.com/",
+      "https://www.northropgrumman.com/",
+      "https://www.rtx.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-154",
+    "rec_id": "REC-238",
+    "source_file": "real3.pdf",
+    "entity_name": "Zillow Group / CoStar Group / RealPage",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('residential/co mmercial') and omits the Dec 2025 DOJ–RealPage proposed settlement and June 2026 CoStar CRE price-fixing suit.",
+    "verified_2026_state": "In December 2025, RealPage reached a proposed DOJ antitrust settlement (requiring a court-appointed monitor and limiting use of active lease data to train predictive pricing models, with no financial penalties). On June 17, 2026, CoStar Group (CEO Andy Florance) was hit with an antitrust lawsuit alleging hub-and-spoke CRE rent price-fixing alongside five brokerages; Zillow faced MLS feed disputes (e.g., MRED).",
+    "primary_source_urls": [
+      "https://therealdeal.com/national/2026/06/17/costar-hit-with-lawsuit-alleging-price-fixing-for-cre-rents/",
+      "https://www.bakermckenzie.com/en/insights/united-states-doj-settles-realpage-case",
+      "https://www.costargroup.com/",
+      "https://www.realpage.com/",
+      "https://www.zillowgroup.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-155",
+    "rec_id": "REC-240",
+    "source_file": "real3.pdf",
+    "entity_name": "Uber / Lyft / DoorDash / Instacart / Airbnb",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Matchesdrivers/courie rs/hosts').",
+    "verified_2026_state": "As of December 2026, all five platforms operate algorithmic dispatch, dynamic fee/take-rate pricing, and automated quality/rating gating across global urban mobility, delivery, and short-term lodging markets.",
+    "primary_source_urls": [
+      "https://www.airbnb.com/",
+      "https://www.doordash.com/",
+      "https://www.instacart.com/",
+      "https://www.lyft.com/",
+      "https://www.uber.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-156",
+    "rec_id": "REC-241",
+    "source_file": "real3.pdf",
+    "entity_name": "Walmart / Costco Wholesale / Alibaba Group / PDD Holdings (Temu)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('direct-from-fa ctory') and omits Walmart's February 1, 2026 CEO transition to John Furner.",
+    "verified_2026_state": "On February 1, 2026, John Furner (former head of Walmart U.S.) succeeded Doug McMillon as President & CEO of Walmart. Ron Vachris leads Costco and Eddie Wu leads Alibaba Group; all four retailers dominate global volume distribution and algorithmic pricing.",
+    "primary_source_urls": [
+      "https://corporate.walmart.com/",
+      "https://www.alibabagroup.com/",
+      "https://www.businessinsider.com/new-retail-ceos-leading-walmart-target-more-2026-4",
+      "https://www.costco.com/",
+      "https://www.pddholdings.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-157",
+    "rec_id": "REC-242",
+    "source_file": "real3.pdf",
+    "entity_name": "Shareholder Primacy (Friedman Doctrine)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('compensatio n').",
+    "verified_2026_state": "Active foundational corporate-governance doctrine as of December 2026, shaping executive compensation design, activist-investor campaigns, and Delaware fiduciary-duty jurisprudence.",
+    "primary_source_urls": [
+      "https://www.nobelprize.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-158",
+    "rec_id": "REC-243",
+    "source_file": "real3.pdf",
+    "entity_name": "Lender of Last Resort (Bagehot's Dictum)",
+    "discrepancy_detail": "PDF splits a single table row across REC-243 ('Lender of Last Resort / \"Too Big to' / 'Walter Bagehot (1873);') and REC-244 ('Fail\" Moral Hazard' / 'active: Central Banks & Treasuries').",
+    "verified_2026_state": "Core crisis-management doctrine actively maintained in central-bank legal frameworks (e.g., Fed discount window and Section 13(3) emergency lending facilities) as of December 2026.",
+    "primary_source_urls": [
+      "https://www.federalreservehistory.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-159",
+    "rec_id": "REC-244",
+    "source_file": "real3.pdf",
+    "entity_name": "\"Too Big to Fail\" Moral Hazard (split continuation of Lender of Last Resort row)",
+    "discrepancy_detail": "PDF splits the single doctrine entry across REC-243 and REC-244 and leaves `urls` empty on REC-244.",
+    "verified_2026_state": "Ongoing structural tension in global banking supervision as of December 2026, balancing G-SIB resolution regimes and capital surcharges against implicit systemic backstops.",
+    "primary_source_urls": [
+      "https://www.federalreservehistory.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-160",
+    "rec_id": "REC-245",
+    "source_file": "real3.pdf",
+    "entity_name": "Cantillon Effect",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('spatial-tempo ral').",
+    "verified_2026_state": "Enduring heterodox/classical economic mechanism actively referenced in 2026 monetary-policy, asset-inflation, and distributional-effects debates.",
+    "primary_source_urls": [
+      "https://www.jstor.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-161",
+    "rec_id": "REC-246",
+    "source_file": "real3.pdf",
+    "entity_name": "Triffin Dilemma (Reserve-Currency Paradox)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Reserve-Cur rency').",
+    "verified_2026_state": "Widely cited in 2026 international-macro, U.S. tariff, and sovereign-debt policy debates examining dollar reserve dominance and global trade imbalances.",
+    "primary_source_urls": [
+      "https://www.federalreservehistory.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-162",
+    "rec_id": "REC-247",
+    "source_file": "real3.pdf",
+    "entity_name": "Regulatory Capture (Theory of Economic Regulation)",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('public-interes t', 'revolving-doo r').",
+    "verified_2026_state": "Foundational public-choice and industrial-organization doctrine actively applied in 2026 critiques of AI licensing, healthcare/PBM oversight, financial supervision, and pharmaceutical user-fee regimes.",
+    "primary_source_urls": [
+      "https://www.nobelprize.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-163",
+    "rec_id": "REC-248",
+    "source_file": "real3.pdf",
+    "entity_name": "Investor-State Dispute Settlement (ISDS)",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('Investor-Stat e', 'Bilateral/Multi lateral').",
+    "verified_2026_state": "Active international investment-law mechanism as of December 2026, subject to ongoing UNCITRAL Working Group III reform discussions and European treaty withdrawals.",
+    "primary_source_urls": [
+      "https://www.jstor.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-164",
+    "rec_id": "REC-249",
+    "source_file": "real3.pdf",
+    "entity_name": "Planned Obsolescence",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Obsolescenc e').",
+    "verified_2026_state": "Active manufacturing and lifecycle strategy in 2026, increasingly contested by EU ecodesign/right-to-repair directives and U.S. state right-to-repair laws.",
+    "primary_source_urls": [
+      "https://archive.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-165",
+    "rec_id": "REC-252",
+    "source_file": "real3.pdf",
+    "entity_name": "Understanding Media: The Extensions of Man (\"The Medium Is the Message\")",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Understandin g').",
+    "verified_2026_state": "Canonical communication-theory text remaining central to 2026 media-ecology analysis of generative AI, short-form video, and networked platforms.",
+    "primary_source_urls": [
+      "https://archive.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-166",
+    "rec_id": "REC-254",
+    "source_file": "real3.pdf",
+    "entity_name": "Overton Window (Window of Discourse)",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('activist/medi a').",
+    "verified_2026_state": "Widely used political-communication heuristic in 2026 analyzing rapid norm shifts across digital media, think-tank messaging, and electoral politics.",
+    "primary_source_urls": [
+      "https://www.mackinac.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-167",
+    "rec_id": "REC-255",
+    "source_file": "real3.pdf",
+    "entity_name": "Agenda-Setting Theory",
+    "discrepancy_detail": "PDF contains OCR spacing artifact ('Agenda-Setti ng').",
+    "verified_2026_state": "Canonical empirical communication-science theory actively tested in 2026 research on news-room salience, algorithmic ranking, and search/LLM visibility.",
+    "primary_source_urls": [
+      "https://www.jstor.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-168",
+    "rec_id": "REC-256",
+    "source_file": "real3.pdf",
+    "entity_name": "Spiral of Silence Theory",
+    "discrepancy_detail": "PDF contains OCR spacing artifacts ('Noelle-Neum ann', 'quasi-statisti cal').",
+    "verified_2026_state": "Canonical political-communication theory remaining central to 2026 empirical studies of online self-censorship, social-media backlash, and polarization dynamics.",
+    "primary_source_urls": [
+      "https://www.jstor.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-169",
+    "rec_id": "REC-265",
+    "source_file": "real3.pdf",
+    "entity_name": "Conway's Law",
+    "discrepancy_detail": "PDF cites year as 1967. Conway originally submitted the paper in 1967 (to Harvard Business Review, which rejected it), but it was formally published in Datamation in April 1968 (Vol. 14, No. 4, pp. 28–31).",
+    "verified_2026_state": "Verified via Melvin Conway's official archive and original Datamation April 1968 PDF. Remains a core systems-engineering and software-architecture principle in 2026 (including Inverse Conway Maneuver in distributed/microservice teams).",
+    "primary_source_urls": [
+      "https://www.melconway.com/Home/pdf/committees.pdf",
+      "https://www.melconway.com/research/committees.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-170",
+    "rec_id": "REC-272",
+    "source_file": "real3.pdf",
+    "entity_name": "Platform Decay (\"Enshittification\")",
+    "discrepancy_detail": "PDF covers only 2022–2023 origin essays; omits the October 7, 2025 book 'Enshittification' and its 2026 Locus Award for Nonfiction.",
+    "verified_2026_state": "Major 2025–2026 update: Cory Doctorow's book 'Enshittification: Why Everything Suddenly Got Worse and What to Do About It' was published on October 7, 2025 (Farrar, Straus and Giroux), became a New York Times Bestseller, and won the 2026 Locus Award for Nonfiction.",
+    "primary_source_urls": [
+      "https://booksaremagic.net/item/f10yIDkbWsvyks5nLQjTnA",
+      "https://theoverspill.blog/2023/01/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-171",
+    "rec_id": "REC-276",
+    "source_file": "real4.pdf",
+    "entity_name": "Cadence Design Systems, Inc. (Split PDF Row 1 of 2 — Company Name Fragment)",
+    "discrepancy_detail": "PDF extraction split a single row ('Cadence Design Systems') across REC-276 and REC-277.",
+    "verified_2026_state": "Verified directly on Cadence's official leadership page. Note: REC-276 and REC-277 represent a single PDF table row for Cadence Design Systems split across two lines during extraction ('Cadence Design' / 'Systems', 'Dr. Anirudh' / 'Devgan', 'Appointment of Marc' / 'Taxay'). Both records are preserved with complete unified details.",
+    "primary_source_urls": [
+      "https://www.cadence.com/en_US/home/company/leadership-team.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-172",
+    "rec_id": "REC-277",
+    "source_file": "real4.pdf",
+    "entity_name": "Cadence Design Systems, Inc. (Split PDF Row 2 of 2 — Company Name Continuation)",
+    "discrepancy_detail": "PDF extraction split a single row ('Cadence Design Systems') across REC-276 and REC-277.",
+    "verified_2026_state": "Verified directly on Cadence's official leadership page. Continuation fragment of REC-276 ('Systems' / 'Devgan' / 'Taxay').",
+    "primary_source_urls": [
+      "https://www.cadence.com/en_US/home/company/leadership-team.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-173",
+    "rec_id": "REC-278",
+    "source_file": "real4.pdf",
+    "entity_name": "Intel Corporation / Advanced Micro Devices (AMD) / Broadcom Inc. / Qualcomm Incorporated",
+    "discrepancy_detail": "Minor date refinement: Lip-Bu Tan's fireside chat remarks on potential AMD cooperation occurred on October 24, 2026 (reported Oct 28, 2026), slightly earlier than the PDF's 'November 2026' phrasing.",
+    "verified_2026_state": "All four CEOs verified as of December 2026. Intel's Lip-Bu Tan discussed potential AMD cooperation in late October 2026 (reported Oct 28, 2026). Note that the Russian PDF dated the cooperation report to November 2026.",
+    "primary_source_urls": [
+      "https://pr.tsmc.com/japanese/news/3358",
+      "https://www.techpowerup.com/354221/intels-lip-bu-tan-discusses-possible-amd-cooperation-lays-out-cpu-and-foundry-plans"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-174",
+    "rec_id": "REC-282",
+    "source_file": "real4.pdf",
+    "entity_name": "International Atomic Energy Agency (IAEA) / Électricité de France (EDF) / Orano S.A. / Westinghouse Electric Company",
+    "discrepancy_detail": "Enrichment: PDF noted Westinghouse CEO was not specified in its output; Westinghouse announced Patrick Fragman's departure (Jan 9, 2025) and Cameco confirmed Dan Sumner became Interim President & CEO effective April 1, 2025.",
+    "verified_2026_state": "Verified EDF Chairman & CEO Bernard Fontana and Orano CEO Nicolas Maes via World Nuclear Exhibition session listings. Confirmed Westinghouse CEO transition: Patrick Fragman departed March 31, 2025, with Dan Sumner serving as Interim President & CEO starting April 1, 2025 (enriching the Russian PDF which noted Westinghouse CEO was unspecified).",
+    "primary_source_urls": [
+      "https://info.westinghousenuclear.com/news/westinghouse-announces-departure-of-president-and-ceo-patrick-fragman",
+      "https://www.cameco.com/media/news/cameco-acknowledges-resignation-of-westinghouse-president-and-ceo",
+      "https://www.world-nuclear-exhibition.com/fr-fr/programme/conferences1.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-175",
+    "rec_id": "REC-284",
+    "source_file": "real4.pdf",
+    "entity_name": "SAP SE / Oracle Corporation / Salesforce, Inc. / Adobe Inc. / ServiceNow, Inc. / Workday, Inc. / Snowflake Inc.",
+    "discrepancy_detail": "PDF lists Carl Eschenbach as Workday CEO; he was replaced by co-founder Aneel Bhusri in February 2026. PDF also truncated Snowflake CEO's name ('Sri' → Sridhar Ramaswamy) and omitted Shantanu Narayen's March 12, 2026 transition announcement.",
+    "verified_2026_state": "Multiple major updates verified as of December 2026. Most notably, Workday replaced Carl Eschenbach with co-founder Aneel Bhusri in February 2026, and Adobe CEO Shantanu Narayen announced a leadership transition plan on March 12, 2026 (remaining CEO until a successor is named).",
+    "primary_source_urls": [
+      "https://getleadwave.io/blog/top-saas-companies",
+      "https://news.adobe.com/news/2026/03/leadership-update"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-176",
+    "rec_id": "REC-287",
+    "source_file": "real4.pdf",
+    "entity_name": "Tether Holdings Limited / Circle Internet Group, Inc. / Coinbase Global, Inc. / Binance / Ethereum Foundation",
+    "discrepancy_detail": "Minor date refinement: DBS and Circle's press release is dated November 17, 2026 (PDF says November 18, 2026); PDF attributes $6.3B Binance hack to Oct 29, 2026 while FBI's official Oct 31, 2026 alert cites '$6 Billion+'.",
+    "verified_2026_state": "Major late-2026 incidents verified directly from primary government and corporate sources: FBI issued an official cyber alert on October 31, 2026 attributing the $6B+ Binance attack to North Korean TraderTraitor actors; DBS Bank and Circle announced expanded institutional USDC access on November 17, 2026; Tether surpassed $7.2B cumulative frozen USDT by December 2026.",
+    "primary_source_urls": [
+      "https://www.binance.com/en/square/post/395069165554789",
+      "https://www.dbs.com/newsroom/DBS_and_Circle_expand_institutional_access_to_USDC_in_Asia",
+      "https://www.dlnews.com/articles/defi/ethereum-foundation-co-director-resigns/",
+      "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
+      "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-177",
+    "rec_id": "REC-288",
+    "source_file": "real4.pdf",
+    "entity_name": "Coursera, Inc. (Combined with Udemy) & Instructure, Inc. (Canvas)",
+    "discrepancy_detail": "PDF states Instructure acquisition by KKR was 'announced Aug. 2024' without noting it completed on November 13, 2024.",
+    "verified_2026_state": "Confirmed directly via Coursera's May 11, 2026 investor release and Instructure's official press release. Note that KKR & Dragoneer completed the Instructure take-private acquisition on November 13, 2024 (PDF only mentioned 'announced Aug 2024').",
+    "primary_source_urls": [
+      "https://investor.coursera.com/news/news-details/2026/Coursera-Completes-Combination-with-Udemy-to-Build-the-Worlds-Most-Comprehensive-Skills-Platform/default.aspx",
+      "https://market.us/press-release/top-10-edtech-companies/",
+      "https://www.instructure.com/press-release/kkr-and-dragoneer-complete-acquisition-instructure"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-178",
+    "rec_id": "REC-293",
+    "source_file": "real4.pdf",
+    "entity_name": "Proxy Advisory Duopoly (Institutional Shareholder Services / ISS & Glass Lewis)",
+    "discrepancy_detail": "PDF left the processes column blank ('—'); verified both firms' 2026 proxy-season pay-for-performance methodology overhauls.",
+    "verified_2026_state": "Enriched substantially beyond the PDF (which had an empty processes field): verified major February 2026 compensation methodology overhauls by both ISS and Glass Lewis via Proskauer Rose LLP.",
+    "primary_source_urls": [
+      "https://www.proskauer.com/blog/iss-and-glass-lewis-release-compensation-related-updates-for-2026-proxy-season"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-179",
+    "rec_id": "REC-294",
+    "source_file": "real4.pdf",
+    "entity_name": "Global Bank Capital Standards (BIS / Basel III Endgame — U.S., EU, UK)",
+    "discrepancy_detail": "PDF left processes blank ('—') and omitted the reason for Hernández de Cos's departure on December 18, 2026 (leaving for the ECB presidency) as well as the finalized U.S. Basel III Endgame rule (effective Jan 1, 2028).",
+    "verified_2026_state": "Major same-day December 18, 2026 verification: Andréa Maechler named Acting General Manager of BIS as Pablo Hernández de Cos departs for the ECB presidency! Additionally, U.S. banking agencies finalized the Basel III Endgame capital overhaul in December 2026 (taking effect January 1, 2028), enriching the PDF's blank processes field.",
+    "primary_source_urls": [
+      "https://www.stblaw.com/the-basel-iii-endgame-arrives-banking-agencies-finalize-basel-iii-capital-overhaul/",
+      "https://www.theasianbanker.com/press-releases/andr-a-maechler-named-acting-general-manager-of-bis-as-hern-ndez-de-cos-leaves-for-ecb-presidency"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-180",
+    "rec_id": "REC-296",
+    "source_file": "real4.pdf",
+    "entity_name": "International Olympic Committee (IOC) & FIFA",
+    "discrepancy_detail": "PDF only notes the February 2026 start of the IOC neutrality inquiry; by July 24, 2026, the IOC resolved not to pursue ethics sanctions against Infantino.",
+    "verified_2026_state": "Confirmed both leaders in office in 2026. Key update: on July 24, 2026, The Washington Post reported the IOC Executive Board chaired by President Kirsty Coventry decided it would NOT pursue ethics disciplinary action against IOC member Gianni Infantino.",
+    "primary_source_urls": [
+      "https://www.dailysabah.com/sports/iocs-coventry-urged-to-take-page-from-infantinos-playbook-on-trump/news",
+      "https://www.washingtonpost.com/sports/olympics/2026/07/24/ioc-fifa-ethics-complaint-infantino/832563d8-8782-11f1-9cec-0fb26676f07e_story.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-181",
+    "rec_id": "REC-297",
+    "source_file": "real4.pdf",
+    "entity_name": "British Broadcasting Corporation (BBC) & U.S. Agency for Global Media (USAGM)",
+    "discrepancy_detail": "Enrichment: PDF omitted the December 9, 2026 GAO legal finding that USAGM under Kari Lake violated congressional notification requirements during its mass staffing cuts.",
+    "verified_2026_state": "Confirmed Matt Brittin became 18th Director-General of the BBC on May 18, 2026, with Rhodri Talfan Davies as Deputy DG. On December 9, 2026, the U.S. Government Accountability Office (GAO) ruled USAGM under Kari Lake broke the law by cutting Voice of America staff without notifying Congress.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Matt_Brittin",
+      "https://www.washingtonpost.com/business/2026/12/09/global-media-agency-under-kari-lake-broke-law-by-cutting-staff-without-notifying-congress-gao-says/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-182",
+    "rec_id": "REC-299",
+    "source_file": "real4.pdf",
+    "entity_name": "Kering S.A. / Toyota Motor Corporation / Volkswagen AG",
+    "discrepancy_detail": "PDF stated Oliver Blume had 'announced plans to leave dual Porsche AG role'; in fact, Dr. Michael Leiters formally assumed the role of Porsche AG CEO on January 1, 2026, completing the separation while Oliver Blume remains VW Group CEO through 2030.",
+    "verified_2026_state": "Confirmed all three transitions directly from official corporate press releases (L'Oréal/Kering March 31, 2026; Toyota official executive biography of Kenta Kon; Volkswagen AG press release on Oliver Blume & Porsche AG CEO Michael Leiters).",
+    "primary_source_urls": [
+      "https://global.toyota/en/company/profile/executives/kenta_kon.html",
+      "https://www.loreal-finance.com/eng/press-release/loreal-completes-acquisition-kering-beaute-within-framework-its-strategic-alliance",
+      "https://www.volkswagen-group.com/en/press-releases/volkswagen-ags-supervisory-board-appoints-oliver-blume-as-ceo-until-the-end-of-2030-19896"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-183",
+    "rec_id": "REC-302",
+    "source_file": "real4.pdf",
+    "entity_name": "U.S. Supreme Court — Chatrie v. United States (No. 25-112, 609 U.S. ___)",
+    "discrepancy_detail": "Vote-count correction: PDF states '5–4'; SCOTUSblog confirms the judgment was **6–3** (5 justices joined Justice Kagan's majority opinion — Roberts, Kagan, Sotomayor, Kavanaugh, Jackson — and Justice Gorsuch concurred in the judgment).",
+    "verified_2026_state": "Verified directly against the official Supreme Court slip opinion (25-112_0am4.pdf), Justia, and SCOTUSblog. Judgment was vacated and remanded **6–3** (5 justices joined Kagan's majority opinion, plus Justice Gorsuch concurring in the judgment).",
+    "primary_source_urls": [
+      "https://supreme.justia.com/cases/federal/us/609/25-112/",
+      "https://www.scotusblog.com/cases/chatrie-v-united-states/",
+      "https://www.supremecourt.gov/opinions/25pdf/25-112_0am4.pdf"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-184",
+    "rec_id": "REC-321",
+    "source_file": "real5.pdf",
+    "entity_name": "Programmatic AdTech & Identity Graph Ecosystem (The Trade Desk, AppLovin, Unity Software, LiveRamp)",
+    "discrepancy_detail": "PDF lists general corporate boards without noting AppLovin's Dec 2026 $1.5B Criteo acquisition agreement, leadership transitions at AppLovin (new CTO/CLO) and The Trade Desk (Interim CFO Jan 2026), or Unity's CEO transition to Matthew Bromberg.",
+    "verified_2026_state": "As of Dec 2026, AppLovin announced a $1.5B all-cash agreement to acquire Criteo (Dec 16, 2026) at a 55% premium to expand European consumer and retail media advertising. The Trade Desk appointed Tahnil Davis as Interim CFO in Jan 2026. AppLovin promoted Giovanni Ge to CTO (Jul 2026) and Corina Cacovean to CLO (Aug 2026); Adam Foroughi stepped down as Board Chair in Apr 2026 while remaining CEO. LiveRamp and Unity continue operating under Scott Howe and Matthew Bromberg, respectively.",
+    "primary_source_urls": [
+      "https://investors.applovin.com/governance/leadership/default.aspx",
+      "https://mobilegamer.biz/applovin-set-to-acquire-fellow-adtech-firm-criteo-in-1-5bn-deal/",
+      "https://unity.com/news/unity-appoints-matthew-bromberg-as-new-ceo",
+      "https://www.thetradedesk.com/about-us/our-leadership",
+      "https://www.unifygtm.com/insights/executives/liveramp-ceo",
+      "https://www.unifygtm.com/insights/executives/the-trade-desk-ceo"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-185",
+    "rec_id": "REC-323",
+    "source_file": "real5.pdf",
+    "entity_name": "Principal Trading Firms, Electronic Market Makers & Quantitative Hedge Funds (Citadel, Citadel Securities, Virtu Financial, Jane Street, Two Sigma, Jump Trading, Renaissance Technologies)",
+    "discrepancy_detail": "PDF has minor OCR hyphenation/spacing artifact ('statistical/opti ons hedging').",
+    "verified_2026_state": "As of 2026, Peng Zhao remains CEO of Citadel Securities and Douglas A. Cifu remains CEO of Virtu Financial. Electronic market makers and quantitative firms continue to supply continuous liquidity across U.S. equities, options, fixed income, and ETFs via internalizing retail order flow and automated hedging.",
+    "primary_source_urls": [
+      "https://www.citadelsecurities.com/",
+      "https://www.janestreet.com/",
+      "https://www.twosigma.com/",
+      "https://www.virtu.com/",
+      "https://www.zippia.com/jane-street-group-careers-1565351/competitors/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-186",
+    "rec_id": "REC-324",
+    "source_file": "real5.pdf",
+    "entity_name": "Cross-Border FX & RMB Settlement Infrastructures (CLS Group, Cross-Border Interbank Payment System [CIPS])",
+    "discrepancy_detail": "PDF has minor OCR artifact ('payment-ver sus-payment'). Does not mention the Feb 1, 2026 revised CIPS rules or CLS's Oct 2026 infrastructure modernization milestone.",
+    "verified_2026_state": "China revised the rules governing CIPS, refining settlement mechanisms, queue management, transaction cancellations, and returns; the revised rules took effect on Feb 1, 2026. CLS Group completed a major infrastructure modernization milestone in Oct 2026 and won Euromoney's 'World's Best FX Post-Trade Solution' for a second consecutive year in Sep 2026, settling ~$6.6T+ average daily value (record $16.0T single-day value achieved Dec 2023 on $78B funding).",
+    "primary_source_urls": [
+      "https://currencyresearch.com/from-herstatt-to-settling-6-6-trillion-per-day-with-marc-bayle-de-jesse-episode-18/",
+      "https://english.www.gov.cn/news/202512/27/content_WS694f8842c6d00ca5f9a084c9.html",
+      "https://www.cips.com.cn/",
+      "https://www.cls-group.com/about/annual-report-2023/chief-executive-officer-s-report/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-187",
+    "rec_id": "REC-326",
+    "source_file": "real5.pdf",
+    "entity_name": "U.S. Housing Finance Government-Sponsored Enterprises & Agencies (Fannie Mae, Freddie Mac, Ginnie Mae; FHFA & HUD Oversight)",
+    "discrepancy_detail": "PDF does not note the March 14, 2025 appointment of FHFA Director William J. Pulte or the 2026 equity drawdown and conservatorship-exit policy debates.",
+    "verified_2026_state": "As of Dec 2026, Fannie Mae (FNMA) and Freddie Mac (FMCC) remain in government conservatorship overseen by FHFA Director William J. Pulte. FNMA and FMCC share prices declined roughly 67% during 2026 amid ongoing policy debate over conservatorship exit timing, relisting, and potential restructuring ahead of 2027 milestones.",
+    "primary_source_urls": [
+      "https://stocktwits.com/news-articles/markets/equity/bill-ackman-fannie-freddie-stock-conservatorship-exit-2027-trump/cNddfN5RaPX",
+      "https://www.fanniemae.com/",
+      "https://www.fhfa.gov/about/leadership/william-j-pulte",
+      "https://www.freddiemac.com/",
+      "https://www.ginniemae.gov/",
+      "https://www.pbs.org/newshour/politics/new-acting-spy-chief-will-be-bill-pulte-housing-finance-director-whos-attacked-perceived-trump-foes"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-188",
+    "rec_id": "REC-327",
+    "source_file": "real5.pdf",
+    "entity_name": "Proxy Advisory Firms (Institutional Shareholder Services [ISS], Glass Lewis)",
+    "discrepancy_detail": "PDF has minor OCR hyphenation artifact ('Private-Equit y/Corporate'). Does not note Glass Lewis's 2026 shift from A–F grades to a 0–100 six-test scorecard.",
+    "verified_2026_state": "Ahead of the 2026 proxy season (announced Dec 2025), both ISS and Glass Lewis overhauled executive compensation methodologies: Glass Lewis replaced its single A–F letter grade for pay-versus-performance alignment with a 0–100 scorecard across six five-year tests; ISS broadened scrutiny of multi-year and egregious single-year excessive or problematic pay practices.",
+    "primary_source_urls": [
+      "https://www.foley.com/insights/publications/2025/12/iss-and-glass-lewis-executive-compensation-benchmark-policy-updates-for-the-2026/",
+      "https://www.glasslewis.com/",
+      "https://www.issgovernance.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-189",
+    "rec_id": "REC-328",
+    "source_file": "real5.pdf",
+    "entity_name": "Global Systemically Important Banks (G-SIBs: HSBC, UBS, BNP Paribas, Deutsche Bank, Barclays, MUFG, ICBC, CCB, ABC, BOC)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Intermediate s'). Does not capture the Nov 25, 2026 FSB G-SIB bucket reclassifications (BNP Paribas up to Bucket 3; MUFG down to Bucket 1).",
+    "verified_2026_state": "On Nov 25, 2026, the Financial Stability Board (FSB) published the 2026 List of G-SIBs (using end-2025 data). It retains 29 G-SIBs (identical roster to 2025) with two bucket shifts: BNP Paribas moved UP from Bucket 2 to Bucket 3, and Mitsubishi UFJ Financial Group (MUFG) moved DOWN from Bucket 2 to Bucket 1.",
+    "primary_source_urls": [
+      "https://group.bnpparibas/",
+      "https://www.db.com/",
+      "https://www.fsb.org/2026/11/2026-list-of-global-systemically-important-banks-g-sibs/",
+      "https://www.hsbc.com/",
+      "https://www.ubs.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-190",
+    "rec_id": "REC-329",
+    "source_file": "real5.pdf",
+    "entity_name": "Offshore & Low-Tax Corporate Jurisdictions (Cayman Islands, BVI, Delaware, Luxembourg, Ireland, Jersey, Switzerland, Singapore)",
+    "discrepancy_detail": "PDF has minor spacing typo ('structuresminimizing'). Does not reflect 2026 CIMA binding AML/sanctions rules, independent audit mandate, CRS 2.0 transition, or Jan 2027 fee increases.",
+    "verified_2026_state": "In 2026, Cayman Islands implemented binding CIMA AML and Financial Sanctions Rules (with updated FAQs Sep 24, 2026) introducing mandatory independent AML audits and initial AML returns for restricted/private trust companies (issued Nov 1, 2026; due Dec 31, 2026). General Registry annual fees were increased by US$122 (CI$100) effective Jan 1, 2027. Cayman entered the CFATF 5th-round mutual evaluation assessment phase in Sep 2026 (on-site visit scheduled Dec 2027).",
+    "primary_source_urls": [
+      "https://corp.delaware.gov/",
+      "https://taxjustice.net/",
+      "https://thecatalystgroup.com/2026-compliance-calendar-for-cayman-islands-investment-funds/",
+      "https://www.apexgroup.com/reports/cayman-islands-compliance-and-regulatory-updates-q3-2026/",
+      "https://www.cima.ky/",
+      "https://www.jtcgroup.com/insights/2026-cima-aml-and-sanction-rules/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-191",
+    "rec_id": "REC-330",
+    "source_file": "real5.pdf",
+    "entity_name": "Regional Stock & Derivatives Exchanges (Deutsche Börse / Eurex, Euronext, HKEX, JPX, SSE, NSE India, Tadawul)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('clearinghous es'). Does not reflect Euronext's Nov 2, 2026 nomination of David Knibbe or Stephan Leithner's 2025 assumption of the Deutsche Börse CEO role.",
+    "verified_2026_state": "Deutsche Börse CEO Stephan Leithner completed his second year leading the group in 2026. On Nov 2, 2026, Euronext announced its intention to nominate David Knibbe as CEO (replacing Stéphane Boujnah, subject to regulatory approvals and May 20, 2027 AGM). In Oct 2026, HKEX marked 40 years of the modern Stock Exchange of Hong Kong, reporting international cornerstone investors in over 80% of 2026 IPOs and launching four cross-market ETFs in late Sep 2026.",
+    "primary_source_urls": [
+      "https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2026/11/FCMKW111157_20261102.pdf",
+      "https://www.deutsche-boerse.com/dbg-en/investor-relations/corporate-governance/cv-leithner",
+      "https://www.euronext.com/en/about/media/euronext-press-releases/euronext-intends-nominate-david-knibbe-chief-executive-officer",
+      "https://www.hkexgroup.com/Media-Centre/Insight/Insight/2026/Bonnie-Y-CHAN/Meeting-the-Moment?sc_lang=en",
+      "https://www.jpx.co.jp/",
+      "https://www.nseindia.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-192",
+    "rec_id": "REC-331",
+    "source_file": "real5.pdf",
+    "entity_name": "Retail Brokerages & Event-Contract Prediction Markets (Robinhood, Interactive Brokers, Polymarket, Kalshi)",
+    "discrepancy_detail": "PDF characterizes Polymarket solely alongside 'Protocol Foundations' without reflecting its 2026 transition to operating a CFTC-regulated U.S. Designated Contract Market (Polymarket US / QCX).",
+    "verified_2026_state": "Prediction markets surged throughout 2026: on Feb 10, 2026, Robinhood CEO Vlad Tenev called prediction markets the fastest-growing business in company history and predicted a 'prediction market supercycle.' By Dec 2026, Polymarket operated a CFTC-regulated U.S. entity (Polymarket US via the acquired QCX designated contract market) competing directly with Kalshi, with sports and the 2026 World Cup driving peak trading volumes.",
+    "primary_source_urls": [
+      "https://kalshi.com/",
+      "https://polymarket.com/",
+      "https://robinhood.com/",
+      "https://www.businessinsider.com/robinhood-ceo-vlad-tenev-prediction-markets-supercyle-kalshi-polymarket-olympics-2026-2",
+      "https://www.foxsports.com/stories/predictions/polymarket-vs-kalshi",
+      "https://www.interactivebrokers.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-193",
+    "rec_id": "REC-332",
+    "source_file": "real5.pdf",
+    "entity_name": "Global Elite Law Firms & International Commercial Arbitration (Kirkland & Ellis, Latham & Watkins, Skadden, Baker McKenzie, ICC International Court of Arbitration)",
+    "discrepancy_detail": "PDF does not reflect the June 1, 2026 entry into force of the revised 2026 ICC Rules of Arbitration (replacing 2021 Rules).",
+    "verified_2026_state": "The revised 2026 ICC Rules of Arbitration entered into force on Jun 1, 2026, replacing the 2021 Rules with 16 substantive changes. In Dec 2025, ICC registered its 30,000th case since 1923; 2025 recorded 881 new filings with $299B in pending disputes.",
+    "primary_source_urls": [
+      "https://iccwbo.org/news-publications/news/new-icc-rules-of-arbitration-enhance-efficiency-clarity-and-usability/",
+      "https://iccwbo.org/news-publications/news/rewriting-the-icc-rules-of-arbitration-balancing-rules-and-social-norms/",
+      "https://legalblogs.wolterskluwer.com/arbitration-blog/sixteen-changes-one-direction-what-the-icc-2026-rules-reveal-about-the-future-of-institutional-arbitration/",
+      "https://www.legal500.com/intelligence/switzerland/litigation-mediation-arbitration/new-2026-icc-arbitration-rules"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-194",
+    "rec_id": "REC-333",
+    "source_file": "real5.pdf",
+    "entity_name": "Major Public Pension Funds & Labor Federations (CalPERS, GPIF Japan, Ontario Teachers', ITUC, AFL-CIO)",
+    "discrepancy_detail": "PDF has minor spacing typo ('Allocatestrillions'). Current GPIF leadership has transitioned to President Kazuto Uchida.",
+    "verified_2026_state": "As of 2026, Marcie Frost continues as CEO of CalPERS. GPIF is led by President Kazuto Uchida with Yuri Okina chairing the Board of Governors and Yusuke Yoshizawa serving as CIO (note: Masataka Miyazono is no longer listed as President on GPIF's official executives roster). Liz Shuler remains AFL-CIO President and represents U.S. labor on the ITUC Executive Bureau.",
+    "primary_source_urls": [
+      "https://aflcio.org/about-us/our-unions-and-allies/global-unions",
+      "https://www.calpers.ca.gov/about/organization/executive-officers/marcie-frost",
+      "https://www.gpif.go.jp/en/about/executives.html",
+      "https://www.ituc-csi.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-195",
+    "rec_id": "REC-334",
+    "source_file": "real5.pdf",
+    "entity_name": "Carbon Credit Standards, Emissions Markets & ESG Rating Bodies (Verra, Gold Standard, EU ETS, CDP, MSCI ESG)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Standard-Set ting', 'ESG-weighte d'). Does not include the Aug/Nov 2026 Verra–Gold Standard Article 6.2 CA Reporting Tool or Dec 2026 methodology releases.",
+    "verified_2026_state": "On Aug 20, 2026, Gold Standard and Verra jointly launched the Article 6.2 Corresponding Adjustments Reporting Tool (updated to v1.1 on Nov 5, 2026) to help host countries report authorized carbon credit adjustments in their 2026 Biennial Transparency Reports. In Dec 2026, Verra released an updated IFM Methodology (Dec 10) and REDD Module VMD0055 (Dec 9), while Gold Standard appointed three new board directors (Dec 17, 2026).",
+    "primary_source_urls": [
+      "https://carbonherald.com/gold-standard-appoints-three-new-members-to-board-of-directors/",
+      "https://climate.ec.europa.eu/",
+      "https://verra.org/gold-standard-and-verra-launch-tool-to-support-article-6-2-reporting/",
+      "https://www.cdp.net/",
+      "https://www.msci.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-196",
+    "rec_id": "REC-335",
+    "source_file": "real5.pdf",
+    "entity_name": "Multilateral Development Banks & Regional Blocs (BRICS, NDB, SCO, AU, ASEAN, EIB, ADB, AIIB, IDB)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Member-Stat e', 'local-currenc y'). Does not reflect the Jan 2026 AIIB presidential transition from Jin Liqun to Zou Jiayi.",
+    "verified_2026_state": "In 2026, AIIB transitioned leadership from founding President Jin Liqun to Zou Jiayi (former Chinese Vice Minister of Finance) effective Jan 2026. NDB President Dilma Rousseff led the bank's participation at the World Artificial Intelligence Conference (WAIC) in July 2026, emphasizing digital and AI integration across BRICS development portfolios.",
+    "primary_source_urls": [
+      "https://asean.org/",
+      "https://au.int/",
+      "https://www.adb.org/",
+      "https://www.eib.org/",
+      "https://www.ndb.int/event/ndb-at-world-artificial-intelligence-conference-waic-2026/",
+      "https://www.scmp.com/opinion/china-opinion/article/3317731/after-10-years-aiib-welcomes-new-leadership-and-fresh-us-challenges"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-197",
+    "rec_id": "REC-336",
+    "source_file": "real5.pdf",
+    "entity_name": "United Nations System & Specialized Agencies (UNGA, UNDP, UNHCR, UNICEF, UNEP, ILO, UNCTAD, IMO, ICAO)",
+    "discrepancy_detail": "PDF does not note the impending end of António Guterres's term on Dec 31, 2026 or the Dec 2026 Security Council deadlock on his successor.",
+    "verified_2026_state": "As of Dec 16, 2026, the UN Security Council failed for an 11th time to agree on a candidate to succeed Secretary-General António Guterres, whose 10-year tenure concludes at the end of December 2026.",
+    "primary_source_urls": [
+      "https://apnews.com/article/un-secretary-general-guterres-us-russia-china-c99b2dee827c08803284a4cc6e8f31fc",
+      "https://www.icao.int/",
+      "https://www.ilo.org/",
+      "https://www.imo.org/",
+      "https://www.un.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-198",
+    "rec_id": "REC-337",
+    "source_file": "real5.pdf",
+    "entity_name": "UN Climate & Biodiversity Treaty Bodies (UNFCCC, IPCC, Convention on Biological Diversity [CBD])",
+    "discrepancy_detail": "PDF has minor OCR artifact ('peer-reviewe d').",
+    "verified_2026_state": "COP31 convened in Antalya in Nov 2026 with UNFCCC Executive Secretary Simon Stiell, IPCC Chair Jim Skea, and COP30 President André Corrêa do Lago participating in ongoing implementation of Paris Agreement NDCs and transparency reporting.",
+    "primary_source_urls": [
+      "https://enb.iisd.org/antalya-un-climate-change-conference-cop31-09Nov2026",
+      "https://unfccc.int/",
+      "https://www.cbd.int/",
+      "https://www.ipcc.ch/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-199",
+    "rec_id": "REC-338",
+    "source_file": "real5.pdf",
+    "entity_name": "Global Religious Institutions & Sovereign Authorities (Holy See / Vatican, OIC & Al-Azhar, Eastern Orthodox Patriarchates, Global Evangelical Networks)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Sovereign/Cl erical'). Does not reflect the leadership transitions to Pope Leo XIV (Holy See) or Ismail Ould Cheikh Ahmed (OIC, Aug 2026).",
+    "verified_2026_state": "As of Dec 2026, the Holy See is led by Pope Leo XIV (official 2026 letters and chirographs published on vatican.va). At the OIC, Hissein Brahim Taha concluded his tenure on Aug 27, 2026 and was succeeded by Ismail Ould Cheikh Ahmed as 13th Secretary General.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Hissein_Brahim_Taha",
+      "https://www.oic-oci.org/",
+      "https://www.vatican.va/content/leo-xiv/en/letters/2026.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-200",
+    "rec_id": "REC-339",
+    "source_file": "real5.pdf",
+    "entity_name": "Global Real Estate, Infrastructure, Water & Materials Firms (CBRE, JLL, Brookfield, Veolia, Holcim)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Values/lease s', 'office-industri al').",
+    "verified_2026_state": "CBRE enacted senior executive leadership promotions effective Jan 1, 2026 across CBRE Investment Management and Trammell Crow Company to align its global real estate services and development lines.",
+    "primary_source_urls": [
+      "https://www.brookfield.com/",
+      "https://www.cbre.com/",
+      "https://www.holcim.com/",
+      "https://www.investing.com/news/company-news/cbre-announces-executive-leadership-changes-effective-january-2026-93CH-4411494",
+      "https://www.jll.com/",
+      "https://www.veolia.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-201",
+    "rec_id": "REC-340",
+    "source_file": "real5.pdf",
+    "entity_name": "Global Luxury, Fast-Fashion & Apparel Groups (LVMH, Kering, Inditex [Zara], Shein, Nike)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('endorsement s', 'trend-to-facto ry'). Does not note Elliott Hill as Nike CEO or Alexandre Arnault joining Nike's board in Sep 2026.",
+    "verified_2026_state": "In Sep 2026, LVMH executive and heir Alexandre Arnault joined Nike's board of directors as Nike worked through a turnaround under CEO Elliott Hill following eight straight quarters of declining China sales and removal from the S&P 100. LVMH navigated slower luxury demand in 2026 with Fashion & Leather Goods down 1% organic revenue and 7% profit YoY in H1 2026.",
+    "primary_source_urls": [
+      "https://about.nike.com/",
+      "https://fortune.com/2026/09/17/nike-alexandre-arnault-board-director-lvmh/",
+      "https://www.inditex.com/",
+      "https://www.lvmh.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-202",
+    "rec_id": "REC-341",
+    "source_file": "real5.pdf",
+    "entity_name": "Global Automakers & Tier-1 Suppliers (Toyota, Volkswagen, Tesla, BYD, Hyundai-Kia, Bosch)",
+    "discrepancy_detail": "PDF does not reflect Toyota's Apr 1, 2026 CEO transition from Koji Sato to Kenta Kon.",
+    "verified_2026_state": "On Feb 6, 2026, Toyota Motor Corp. announced a major executive shakeup effective Apr 1, 2026: CFO Kenta Kon (also CFO of Woven by Toyota) succeeded Koji Sato as President and CEO, while Sato moved to Vice Chairman and Chief Industry Officer and Yoichi Miyazaki assumed the CFO role.",
+    "primary_source_urls": [
+      "https://global.toyota/en/newsroom/corporate/43951723.html",
+      "https://insideevs.com/news/786580/toyota-new-ceo-2026/",
+      "https://www.bosch.com/",
+      "https://www.byd.com/",
+      "https://www.tesla.com/",
+      "https://www.volkswagen-group.com/",
+      "https://www.wardsauto.com/news/toyota-names-new-chief-executive-ceo-kenta-kon-koji-sato/811593/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-203",
+    "rec_id": "REC-342",
+    "source_file": "real5.pdf",
+    "entity_name": "Healthcare IT, Diagnostics, MedTech & Hospital Operators (Epic Systems, Thermo Fisher, Danaher, Abbott, Medtronic, Siemens Healthineers, HCA Healthcare)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Private/Nonp rofit', 'lab/imaginggear'). Does not note the Aug 14, 2026 departure of Epic President Sumit Rana.",
+    "verified_2026_state": "As of Oct 2026, Epic Systems founder and CEO Judy Faulkner (age 83) remains in active leadership with no retirement plans after longtime President and presumed heir Sumit Rana departed on Aug 14, 2026. Under Epic's long-term governance plan, Faulkner's voting shares will eventually transfer to a trust governed by four family members and five senior employees.",
+    "primary_source_urls": [
+      "https://hcahealthcare.com/",
+      "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/what-happens-to-epic-after-judy-faulkner/",
+      "https://www.epic.com/",
+      "https://www.medtronic.com/",
+      "https://www.thermofisher.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-204",
+    "rec_id": "REC-344",
+    "source_file": "real5.pdf",
+    "entity_name": "Open Scholarly Infrastructure & Digital Archives (arXiv, Crossref, DataCite, ORCID, Zenodo [CERN], Internet Archive, Library of Congress, PubMed [NIH])",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('DOIs/ORCID s', 'pre-publicatio n'). Does not note arXiv's Jul 1, 2026 spin-out from Cornell University into an independent nonprofit.",
+    "verified_2026_state": "Major governance milestone: on Jul 1, 2026, arXiv officially spun out of Cornell University to become an independent nonprofit organization with an endowment-style launch and founding-Member board, while retaining the arxiv.org domain, free open access, staff, and moderation workflows.",
+    "primary_source_urls": [
+      "https://archive.org/",
+      "https://arxiv.org/",
+      "https://casrai.org/news/arxiv-independent-nonprofit-cornell-spinout",
+      "https://orcid.org/",
+      "https://www.crossref.org/",
+      "https://zenodo.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-205",
+    "rec_id": "REC-345",
+    "source_file": "real5.pdf",
+    "entity_name": "Sovereign Space, Biomedical & High-Energy Physics Agencies (NASA, ESA, CNSA, ISRO, JAXA, NIH, CERN)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Intergovernm ental'). Does not reflect the 2025–2026 appointments of NASA Administrator Jared Isaacman or NIH Director Jay Bhattacharya.",
+    "verified_2026_state": "Jared Isaacman became NASA's 15th Administrator on Dec 18, 2025, restructuring the Artemis program (Artemis II crewed flyby in Apr 2026; Artemis IV targeted for 2028 landing). Jay Bhattacharya leads NIH under HHS, advancing reduced reliance on animal testing (Sep 2026) and transparency initiatives. Josef Aschbacher continues as ESA Director General.",
+    "primary_source_urls": [
+      "https://home.cern/",
+      "https://www.esa.int/leaderships/news-media/news/josef-aschbacher",
+      "https://www.hhs.gov/about/leadership/jay-bhattacharya.html",
+      "https://www.iafastro.org/biographie/joseph-aschbacher.html",
+      "https://www.nasa.gov/news-release/nasa-welcomes-15th-administrator-jared-isaacman/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-206",
+    "rec_id": "REC-346",
+    "source_file": "real5.pdf",
+    "entity_name": "Global Public, State & Entertainment Media Groups (BBC, USAGM, Al Jazeera, CGTN, RT, DW, NHK, HYBE)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Entertainmen t'). Does not note Tim Davie's Apr 2026 departure or Matt Brittin's May 18, 2026 appointment as BBC Director-General.",
+    "verified_2026_state": "Major leadership change at the BBC: following editorial-bias controversies that emerged in Nov 2025, Director-General Tim Davie stepped down on Apr 2, 2026 (alongside BBC News CEO Deborah Turness's resignation). Former Google executive Matt Brittin took office as the BBC's 18th Director-General on May 18, 2026.",
+    "primary_source_urls": [
+      "https://en.wikipedia.org/wiki/Tim_Davie",
+      "https://www.aljazeera.com/",
+      "https://www.bbc.com/",
+      "https://www.dw.com/",
+      "https://www.nhk.or.jp/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-207",
+    "rec_id": "REC-348",
+    "source_file": "real5.pdf",
+    "entity_name": "Global Sports Governing Bodies, Leagues & Betting Operators (FIFA, IOC, NFL, NBA, TKO, Liberty Media / F1, DraftKings, Flutter, Sportradar)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('host/broadca st'). Does not note Kirsty Coventry's election as IOC President (replacing Thomas Bach).",
+    "verified_2026_state": "Kirsty Coventry (former Zimbabwe sports minister) leads the IOC as its first female president, overseeing the Milan-Cortina 2026 Winter Olympics. In Feb 2026, the IOC reviewed FIFA President and IOC member Gianni Infantino's political neutrality after his appearance at the Board of Peace launch in Washington. Infantino declared his intent to run for re-election in Sep 2026, and in Dec 2026 faced scrutiny over executive tax arrangements.",
+    "primary_source_urls": [
+      "https://apnews.com/article/winter-olympics-ioc-coventry-infantino-trump-a1c98f5d681c27f29c72f39cefc81ca1",
+      "https://olympics.com/ioc",
+      "https://www.draftkings.com/",
+      "https://www.fifa.com/",
+      "https://www.flutter.com/",
+      "https://www.theguardian.com/football/2026/feb/05/infantino-and-coventry-backing-russias-return-shows-sports-soft-power-is-in-rotten-hands"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-208",
+    "rec_id": "REC-349",
+    "source_file": "real5.pdf",
+    "entity_name": "Online Dating & Creator-Economy Platforms (Match Group [Tinder/Hinge], Bumble, Aylo, Fenix International [OnlyFans])",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Tinder/Hing e', 'swipe/rankin g', 'commission-t aking'). Does not note Spencer Rascoff as Match Group CEO or Whitney Wolfe Herd's return and Aug 2026 product reversal at Bumble.",
+    "verified_2026_state": "Spencer Rascoff serves as CEO of Match Group (hosting CEO Connection Series Dec 16, 2026). At Bumble, founder Whitney Wolfe Herd returned as CEO in early 2025 and in Aug 2026 ended the platform's signature 'women make the first move' restriction allowing men to message first.",
+    "primary_source_urls": [
+      "https://bumble.com/",
+      "https://fortune.com/2026/08/12/bumble-ends-women-make-the-first-move-men-messages-whitney-wolfe-herd-identity/",
+      "https://ir.mtch.com/investor-relations/news-events/news-events/news-details/2026/Match-Group-Announces-Date-of-Upcoming-CEO-Connection-Series/default.aspx",
+      "https://mtch.com/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-209",
+    "rec_id": "REC-351",
+    "source_file": "real5.pdf",
+    "entity_name": "Transnational Cartels, Dark-Tanker 'Shadow Fleet', Ransomware Syndicates & Hawala Networks",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Transnationa l', 'Decentralize d'). Does not include the Dec 17, 2026 EU 22nd sanctions package expanding the sanctioned shadow fleet to 735 vessels.",
+    "verified_2026_state": "On Dec 17, 2026, the European Union adopted its 22nd sanctions package against Russia, adding 74 vessels to the shadow fleet sanctions list and removing 11—bringing the total sanctioned shadow fleet to 735 vessels—and extending economic sanctions by 36 months through yearend 2029. Nine additional refining/LNG equipment categories were placed under transit ban.",
+    "primary_source_urls": [
+      "https://www.europol.europa.eu/",
+      "https://www.ogj.com/general-interest/economics-markets/news/55425938/eu-expands-sanctions-on-russian-energy-sector-shadow-fleet",
+      "https://www.unodc.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-210",
+    "rec_id": "REC-352",
+    "source_file": "real5.pdf",
+    "entity_name": "Open-Source, Encryption, Digital Rights & OSINT Nonprofits (Signal Foundation, Tor Project, EFF, Mozilla, RISC-V International, OpenStreetMap, FSF, Bellingcat)",
+    "discrepancy_detail": "PDF has minor spacing typo ('geopoliticalevents'). Does not note Anthony Enzor-DeMeo's Dec 2025 appointment as Mozilla CEO.",
+    "verified_2026_state": "On Dec 16, 2025, Anthony Enzor-DeMeo took office as CEO of Mozilla Corporation, shifting Firefox toward transparent, opt-in AI controls and revenue diversification beyond search. In Dec 2026, Signal President Meredith Whittaker warned publicly that OS-level AI agents with deep device access could threaten end-to-end chat privacy within two years unless OS makers isolate sensitive app data.",
+    "primary_source_urls": [
+      "https://africa.businessinsider.com/news/signals-president-put-a-2-year-clock-on-ai-agent-infiltration/6qb3gh7",
+      "https://blog.mozilla.org/en/mozilla/leadership/mozillas-next-chapter-anthony-enzor-demeo-new-ceo/",
+      "https://riscv.org/",
+      "https://signalfoundation.org/",
+      "https://www.bellingcat.com/",
+      "https://www.eff.org/",
+      "https://www.openstreetmap.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-211",
+    "rec_id": "REC-353",
+    "source_file": "real5.pdf",
+    "entity_name": "Supreme & Constitutional Courts (U.S. Supreme Court, CJEU, ECHR) & Emergency-Powers Statutes",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Supreme/Co nstitutional', 'Constitutiona l', 'administrativ e'). Does not note Mattias Guyomar's May 2025 assumption of the ECHR Presidency.",
+    "verified_2026_state": "Mattias Guyomar assumed office as President of the European Court of Human Rights on May 30, 2025 (judge since Jun 2020) and continues leading the Strasbourg court through 2026. Koen Lenaerts continues as President of the CJEU.",
+    "primary_source_urls": [
+      "https://curia.europa.eu/",
+      "https://www.coe.int/en/web/portal/-/european-court-of-human-rights-elects-new-president",
+      "https://www.echr.coe.int/",
+      "https://www.law.berkeley.edu/podcast-episode/european-union-court-of-justice-series-interview-with-president-koen-lenaerts/",
+      "https://www.supremecourt.gov/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-212",
+    "rec_id": "REC-354",
+    "source_file": "real5.pdf",
+    "entity_name": "Campaign-Finance & Electoral Architecture (Super PACs, Ballot-Access & Gerrymandering Laws)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Campaign-Fi nance', 'Ballot-Acces s', 'Gerrymander ing', 'Commissions ,'). Does not note the FEC's 19-month loss of quorum during 2025–2026.",
+    "verified_2026_state": "As of Dec 8, 2026, the U.S. Federal Election Commission was on the cusp of regaining its statutory quorum after 19 months without one (following resignations of two Republican commissioners and the firing of Democratic Commissioner Ellen Weintraub), as the U.S. Senate prepared to vote on pending nominees.",
+    "primary_source_urls": [
+      "https://electionlawblog.org/2026/fec-on-the-cusp-of-regaining-quorum-as-senate-prepares-to-vote/",
+      "https://www.fec.gov/",
+      "https://www.opensecrets.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-213",
+    "rec_id": "REC-355",
+    "source_file": "real5.pdf",
+    "entity_name": "OECD/G20 Inclusive Framework (Pillar Two Global Minimum Tax), Paris Club & Sovereign Debt Restructuring",
+    "discrepancy_detail": "PDF does not reflect the 2026 Pillar Two Side-by-Side safe harbour package, May 2026 Consolidated Commentary, or first 2026 GIR XML Schema filings.",
+    "verified_2026_state": "In 2026, the OECD/G20 Inclusive Framework issued its Consolidated Commentary incorporating Agreed Administrative Guidance through May 2026, operationalized the Side-by-Side safe harbour system (exempting eligible-regime MNEs from foreign IIR/UTPR while preserving QDMTTs), and released GIR XML Schema guidance for the first GloBE filings and exchanges in 2026. The Paris Club convened its annual meeting with private-sector creditors on Sep 15, 2026 to assess sovereign debt architecture.",
+    "primary_source_urls": [
+      "https://clubdeparis.org/en/clubdeparis/accueil/donnees-publications/actualites/reunion-annuelle-du-club-de-paris-avec-les-creanciers-du-secteur-prive.html",
+      "https://www.oecd.org/en/topics/sub-issues/global-minimum-tax.html",
+      "https://www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-214",
+    "rec_id": "REC-357",
+    "source_file": "real5.pdf",
+    "entity_name": "Liability Shields, Sovereign Immunity & Mandatory Arbitration (Section 230, PREP Act, Federal Arbitration Act)",
+    "discrepancy_detail": "PDF has minor spacing typo ('manufacturer /platform').",
+    "verified_2026_state": "In July 2026, California incorporated federal FAA exclusions—including the transportation-worker interstate commerce exemption and the Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act (EFAA)—directly into state law. Section 230 and PREP Act remain core statutory liability shields codified in the U.S. Code.",
+    "primary_source_urls": [
+      "https://hrcalifornia.calchamber.com/articles/california-adds-federal-arbitration-act-exclusions-to-state-law",
+      "https://uscode.house.gov/",
+      "https://www.law.cornell.edu/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-215",
+    "rec_id": "REC-358",
+    "source_file": "real5.pdf",
+    "entity_name": "World Customs Organization (WCO) & Origin/Tariff Regimes (U.S. CBP / Uyghur Forced Labor Prevention Act [UFLPA])",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Export-Contr ol' in adjacent rows; 'Origin/Tariff Regimes'). Does not reflect the Aug 3 and Oct 29, 2026 UFLPA Entity List expansions.",
+    "verified_2026_state": "The DHS UFLPA Entity List expanded substantially in 2026, including a major wave of additions effective Aug 3, 2026 (covering metals, food, cotton/textiles, electronics, and pharmaceutical suppliers) and the addition of BGI Genomics Co., Ltd. effective Oct 29, 2026.",
+    "primary_source_urls": [
+      "https://www.cbp.gov/",
+      "https://www.dhs.gov/uflpa-entity-list",
+      "https://www.wcoomd.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-216",
+    "rec_id": "REC-359",
+    "source_file": "real5.pdf",
+    "entity_name": "Diagnostic Taxonomies (DSM-5-TR [American Psychiatric Association] & ICD-11 [World Health Organization])",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Intergovernm ental'). Does not note WHO's Feb 16, 2026 ICD-11 release or APA's planned early-2027 DSM-5-TR text/criteria updates.",
+    "verified_2026_state": "WHO published the ICD-11 2026 Release on Feb 16, 2026. The APA announced no ICD-10-CM code changes are planned for DSM-5-TR in 2026, with updated criteria and text revisions scheduled to be posted in early 2027.",
+    "primary_source_urls": [
+      "https://www.psychiatry.org/psychiatrists/practice/dsm/",
+      "https://www.who.int/news/item/16-02-2026-icd-11-2026-release"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-217",
+    "rec_id": "REC-360",
+    "source_file": "real5.pdf",
+    "entity_name": "Multilateral Export-Control Regimes (Wassenaar Arrangement, Nuclear Suppliers Group [NSG], Missile Technology Control Regime [MTCR], Australia Group)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Export-Contr ol'). Does not reflect the Dec 2, 2026 30th Wassenaar Plenary Control List updates and intangible technology transfer guidelines.",
+    "verified_2026_state": "On Dec 2, 2026, the Wassenaar Arrangement held its 30th Plenary meeting in Vienna (marking its 30th anniversary since July 1996), updating dual-use Control List entries, narrowing select technical parameters, introducing radar/optical-sight decontrol notes, and updating its Best Practice Guidelines for Intangible Transfer of Technology Controls.",
+    "primary_source_urls": [
+      "https://mtcr.info/",
+      "https://www.australiagroup.net/",
+      "https://www.nuclearsuppliersgroup.org/",
+      "https://www.wassenaar.org/",
+      "https://www.wassenaar.org/wp-content/uploads/2026/12/Statement-by-the-Plenary-Chair-2026-Outcomes.pdf"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-218",
+    "rec_id": "REC-361",
+    "source_file": "real5.pdf",
+    "entity_name": "Bounded Rationality & Satisficing (Herbert A. Simon, 1956)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('default-optio n').",
+    "verified_2026_state": "Canonical 1956 citation verified in PubMed (PMID: 13310708, DOI: 10.1037/h0042769). Remains foundational across organizational theory, AI agent planning, and behavioral policy.",
+    "primary_source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/13310708/",
+      "https://www.nobelprize.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-219",
+    "rec_id": "REC-364",
+    "source_file": "real5.pdf",
+    "entity_name": "Principal–Agent Problem & Agency Costs (Michael C. Jensen & William H. Meckling, 1976)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Principal–Ag ent').",
+    "verified_2026_state": "Canonical 1976 citation and DOI verified (10.1016/0304-405X(76)90026-X). Widely applied to corporate governance, AI alignment, and delegated-authority systems.",
+    "primary_source_urls": [
+      "https://www.sciencedirect.com/",
+      "https://www.scirp.org/reference/referencespapers?referenceid=2201700"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-220",
+    "rec_id": "REC-366",
+    "source_file": "real5.pdf",
+    "entity_name": "Power-Law & Pareto Distribution (Vilfredo Pareto, 1896; George Kingsley Zipf)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Characterize s', 'average-per son').",
+    "verified_2026_state": "Standard mathematical foundation in economics, network science, quantitative risk, and extreme-value theory.",
+    "primary_source_urls": [
+      "https://www.jstor.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-221",
+    "rec_id": "REC-367",
+    "source_file": "real5.pdf",
+    "entity_name": "Gödel's Incompleteness Theorems & Turing's Halting Problem (Kurt Gödel, 1931; Alan Turing, 1936)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Incompletene ss', 'bureaucratic/ computationa l').",
+    "verified_2026_state": "Fundamental mathematical theorems of logic and computer science; extensively cited in formal verification, AI safety, and governance theory.",
+    "primary_source_urls": [
+      "https://plato.stanford.edu/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-222",
+    "rec_id": "REC-369",
+    "source_file": "real5.pdf",
+    "entity_name": "Agnotology / Culturally Induced Ignorance (Robert N. Proctor, 1995)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Manufacture d').",
+    "verified_2026_state": "Widely cited across science-policy, climate disinformation, and public-health historiography.",
+    "primary_source_urls": [
+      "https://www.stanford.edu/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-223",
+    "rec_id": "REC-371",
+    "source_file": "real5.pdf",
+    "entity_name": "Obedience to Authority & Diffusion of Responsibility (Stanley Milgram, 1963; John M. Darley & Bibb Latané, 1968)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Responsibilit y', 'legitimate-ap pearing'). Note exact author order on the 1968 paper is Darley & Latané.",
+    "verified_2026_state": "Darley & Latané (1968) verified in PubMed (PMID: 5645600, DOI: 10.1037/h0025589); Milgram (1963) journal metadata verified (J. Abnorm. Soc. Psychol. 67(4):371–378).",
+    "primary_source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/5645600/",
+      "https://www.apa.org/",
+      "https://www.simplypsychology.org/milgram.html"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-224",
+    "rec_id": "REC-372",
+    "source_file": "real5.pdf",
+    "entity_name": "Dunbar's Number / Cognitive-Social Group Size Limit (Robin I. M. Dunbar, 1992)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('(Cognitive-S ocial Limit)', 'accountabilit y').",
+    "verified_2026_state": "Canonical 1992 paper and DOI verified (10.1016/0047-2484(92)90081-J) alongside the 1993 Behavioral and Brain Sciences follow-up.",
+    "primary_source_urls": [
+      "https://pdodds.w3.uvm.edu/files/papers/others/1993/dunbar1993a.pdf",
+      "https://www.jstor.org/",
+      "https://www.scirp.org/reference/referencespapers?referenceid=2375477"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-225",
+    "rec_id": "REC-375",
+    "source_file": "real5.pdf",
+    "entity_name": "Second-Order Cybernetics & Reflexivity (Heinz von Foerster, 1974; George Soros, 1987)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Second-Orde r', 'measuremen t').",
+    "verified_2026_state": "Core conceptual framework in systems theory, macro finance, and modern socio-technical feedback analysis.",
+    "primary_source_urls": [
+      "https://archive.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-226",
+    "rec_id": "REC-376",
+    "source_file": "real5.pdf",
+    "entity_name": "Information Asymmetry — 'Market for Lemons' (First half of split PDF row; see REC-377) (George A. Akerlof, 1970)",
+    "discrepancy_detail": "PDF extraction error: a single logical row ('Information Asymmetry (\"Market for Lemons\")', 'George A. Akerlof (1970, Nobel 2001)', 'Models adverse-selection price collapse under asymmetric verification access') was split across REC-376 ('Information' / 'George A.' / 'Models') and REC-377 ('Asymmetry (\"Market for Lemons\")' / 'Akerlof (1970, Nobel 2001)' / 'adverse-sele ction price collapse...').",
+    "verified_2026_state": "Canonical 1970 QJE article verified via Oxford Academic (Vol. 84, Issue 3, pp. 488–500). This record contains the first fragment of a single row split across REC-376 and REC-377 during PDF extraction.",
+    "primary_source_urls": [
+      "https://academic.oup.com/qje/article-abstract/84/3/488/1896241",
+      "https://www.nobelprize.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-227",
+    "rec_id": "REC-377",
+    "source_file": "real5.pdf",
+    "entity_name": "Information Asymmetry — 'Market for Lemons' (Second half of split PDF row; see REC-376) (George A. Akerlof, 1970)",
+    "discrepancy_detail": "PDF extraction error: second fragment of the row split with REC-376, plus OCR artifact ('adverse-sele ction') and empty URL list in raw extraction.",
+    "verified_2026_state": "Canonical 1970 QJE article verified via Oxford Academic (Vol. 84, Issue 3, pp. 488–500). Logically duplicates REC-376 due to PDF line-wrap splitting.",
+    "primary_source_urls": [
+      "https://academic.oup.com/qje/article-abstract/84/3/488/1896241",
+      "https://www.nobelprize.org/"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-228",
+    "rec_id": "REC-378",
+    "source_file": "real5.pdf",
+    "entity_name": "Rent-Seeking Theory (Gordon Tullock, 1967; Anne O. Krueger, 1974)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Rent-Seekin g').",
+    "verified_2026_state": "Both seminal papers verified: Tullock (1967) DOI 10.1111/j.1465-7295.1967.tb01923.x and Krueger (1974) AER 64(3):291–303 (PDF hosted on aeaweb.org).",
+    "primary_source_urls": [
+      "https://ideas.repec.org/a/aea/aecrev/v64y1974i3p291-303.html",
+      "https://www.aeaweb.org/aer/top20/64.3.291-303.pdf",
+      "https://www.scirp.org/reference/referencespapers?referenceid=1912359"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-229",
+    "rec_id": "REC-380",
+    "source_file": "real5.pdf",
+    "entity_name": "Financial Instability Hypothesis (Hyman P. Minsky, 1986)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('balance-she et').",
+    "verified_2026_state": "Verified directly via Levy Economics Institute Working Paper No. 74 (wp74.pdf).",
+    "primary_source_urls": [
+      "https://www.levyinstitute.org/pubs/wp74.pdf"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-230",
+    "rec_id": "REC-381",
+    "source_file": "real5.pdf",
+    "entity_name": "Thermodynamic Energy Return on Energy Invested (EROI) (Charles A. S. Hall, 1986; R. Buckminster Fuller, 1938)",
+    "discrepancy_detail": "PDF has minor OCR artifacts ('Thermodyna mic', 'extraction/infr astructure').",
+    "verified_2026_state": "Hall's monograph DOI (10.1007/978-3-319-47821-0) verified. EROI continues to serve as a core biophysical constraint metric in energy-transition and grid-infrastructure modeling.",
+    "primary_source_urls": [
+      "https://www.mdpi.com/",
+      "https://www.researchgate.net/publication/312008285_Energy_Return_on_Investment"
+    ]
+  },
+  {
+    "discrepancy_id": "DISC-231",
+    "rec_id": "REC-382",
+    "source_file": "real5.pdf",
+    "entity_name": "Algorithmic Governmentality & Epistemic Injustice (Antoinette Rouvroy & Thomas Berns, 2013; Miranda Fricker, 2007)",
+    "discrepancy_detail": "PDF has minor OCR artifact ('Government ality').",
+    "verified_2026_state": "Both primary works verified with exact DOIs: Rouvroy & Berns (2013) via Cairn.info (DOI: 10.3917/res.177.0163) and Fricker (2007) via Oxford Academic (DOI: 10.1093/acprof:oso/9780198237907.001.0001, ISBN 978-0-19-823790-7).",
+    "primary_source_urls": [
+      "https://academic.oup.com/book/32817",
+      "https://shs.cairn.info/journal-reseaux-2013-1-page-163?lang=en"
+    ]
+  }
+]

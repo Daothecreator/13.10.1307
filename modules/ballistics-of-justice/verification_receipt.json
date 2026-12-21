@@ -1,0 +1,38 @@
+{
+  "verified_at": "2026-12-19T05:27:30.132589+00:00",
+  "overall_status": "PASS",
+  "checks_passed": 6,
+  "checks_total": 6,
+  "checks": [
+    {
+      "check": "manifest_sha256",
+      "passed": true,
+      "detail": "Verified 6 files; mismatches=0"
+    },
+    {
+      "check": "sqlite_1504_entities",
+      "passed": true,
+      "detail": "dossier_entities_1504=1504/1504"
+    },
+    {
+      "check": "worm_sqlstate_55000",
+      "passed": true,
+      "detail": "4/4 blocked=True"
+    },
+    {
+      "check": "english_purity",
+      "passed": true,
+      "detail": "Cyrillic chars=0"
+    },
+    {
+      "check": "zero_placeholder_and_na_gate",
+      "passed": true,
+      "detail": "Hits=[]"
+    },
+    {
+      "check": "markdown_1504_entity_parity",
+      "passed": true,
+      "detail": "Indexed ENT tags in MD=1504/1504"
+    }
+  ]
+}

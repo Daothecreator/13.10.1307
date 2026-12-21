@@ -1,0 +1,259 @@
+{
+  "type": "FeatureCollection",
+  "name": "swiss_global_nexus_nodes",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.140556,
+          46.226667
+        ]
+      },
+      "properties": {
+        "institution": "UNOG — Palais des Nations",
+        "domain_tag": "INST-DIPLOMACY",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Avenue de la Paix 8–14, 1211 Geneva",
+        "crs_origin": "WGS84",
+        "source_url": "https://en.wikipedia.org/wiki/United_Nations_Office_at_Geneva"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.134636,
+          46.233281
+        ]
+      },
+      "properties": {
+        "institution": "World Health Organization (WHO) HQ",
+        "domain_tag": "INST-HEALTH",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Avenue Appia 20, 1211 Geneva",
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q1188366"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.149444,
+          46.224167
+        ]
+      },
+      "properties": {
+        "institution": "World Trade Organization (WTO) — Centre William Rappard",
+        "domain_tag": "INST-TRADE",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Rue de Lausanne 154, 1211 Geneva",
+        "crs_origin": "WGS84",
+        "source_url": "https://en.wikipedia.org/wiki/World_Trade_Organization"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.136944,
+          46.221944
+        ]
+      },
+      "properties": {
+        "institution": "International Telecommunication Union (ITU) HQ",
+        "domain_tag": "INST-TELECOM",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Place des Nations, 1211 Geneva",
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q14621831"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.045939,
+          46.2344
+        ]
+      },
+      "properties": {
+        "institution": "CERN — Meyrin Main Site",
+        "domain_tag": "INST-SCIENCE",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Esplanade des Particules 1, 1217 Meyrin",
+        "crs_origin": "WGS84",
+        "source_url": "https://wiki.openstreetmap.org/wiki/CERN"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.591769,
+          47.548069
+        ]
+      },
+      "properties": {
+        "institution": "Bank for International Settlements (BIS) Tower",
+        "domain_tag": "INST-FINANCE",
+        "canton": "Basel-Stadt (BS)",
+        "address_and_grid": "Centralbahnplatz 2, 4051 Basel",
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q18202208"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.444481,
+          46.947127
+        ]
+      },
+      "properties": {
+        "institution": "Swiss National Bank (SNB) — Bern HQ",
+        "domain_tag": "INST-FINANCE",
+        "canton": "Bern (BE)",
+        "address_and_grid": "Bundesplatz 1, 3011 Bern",
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q19362507"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.189497,
+          46.225273
+        ]
+      },
+      "properties": {
+        "institution": "World Economic Forum (WEF) HQ",
+        "domain_tag": "INST-POLICY",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Route de la Capite 91–93, 1223 Cologny",
+        "crs_origin": "WGS84",
+        "source_url": "https://openei.org/wiki/World_Economic_Forum"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.831111,
+          46.800833
+        ]
+      },
+      "properties": {
+        "institution": "Davos Congress Centre (WEF Annual Meeting)",
+        "domain_tag": "GR-DAVOS",
+        "canton": "Graubünden (GR)",
+        "address_and_grid": "Talstrasse 49A, 7270 Davos Platz",
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q5242108"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2,
+          46.667
+        ]
+      },
+      "properties": {
+        "institution": "Swiss National Park (Parc Naziunal Svizzer)",
+        "domain_tag": "GR-SNP",
+        "canton": "Graubünden (GR)",
+        "address_and_grid": "Zernez / Engadine, Graubünden (170.3 km²)",
+        "crs_origin": "WGS84",
+        "source_url": "https://www.bafu.admin.ch/de/ch-nationalpark"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.53339,
+          46.85111
+        ]
+      },
+      "properties": {
+        "institution": "Staatsarchiv Graubünden (KGS-Nr. 8782)",
+        "domain_tag": "GR-CHUR",
+        "canton": "Graubünden (GR)",
+        "address_and_grid": "Karlihofplatz / Reichsgasse 37, 7001 Chur (LV95: 2759800 / 1190890)",
+        "crs_origin": "LV95->WGS84",
+        "source_url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/ueberuns/Seiten/StandortundAdresse.aspx"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.53301,
+          46.85127
+        ]
+      },
+      "properties": {
+        "institution": "Cantonal Government Building Graubünden (KGS-Nr. 2926)",
+        "domain_tag": "GR-CHUR",
+        "canton": "Graubünden (GR)",
+        "address_and_grid": "Reichsgasse 35, 7001 Chur (LV95: 2759771 / 1190907)",
+        "crs_origin": "LV95->WGS84",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_von_nationaler_Bedeutung_im_Kanton_Graub%C3%BCnden"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54032,
+          47.36795
+        ]
+      },
+      "properties": {
+        "institution": "Swiss National Bank (SNB) — Zurich HQ (KGS-Nr. 7996)",
+        "domain_tag": "INST-FINANCE",
+        "canton": "Zürich (ZH)",
+        "address_and_grid": "Börsenstrasse 15/17, 8001 Zürich (LV95: 2683240 / 1246912)",
+        "crs_origin": "LV95->WGS84",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Z%C3%BCrich/Kreis_1_(West)"
+      }
+    }
+  ]
+}

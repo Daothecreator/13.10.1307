@@ -1,0 +1,241 @@
+{
+  "dataset": "03_swiss_opendata_geospatial_catalog",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 26,
+  "records": [
+    {
+      "portal_agency": "opendata.swiss (FSO)",
+      "dataset_title_id": "CKAN Action API (api/3/action/)",
+      "formats": "JSON / REST API",
+      "crs": "Metadata",
+      "domain_tag": "CORE-API",
+      "description": "Programmatic open government data catalog API (https://ckan.opendata.swiss/api/3/action/).",
+      "source_url": "https://handbook.opendata.swiss/en/content/nutzen/api-nutzen.html"
+    },
+    {
+      "portal_agency": "opendata.swiss (FSO)",
+      "dataset_title_id": "DCAT-AP CH Metadata Profile",
+      "formats": "RDF / XML / Turtle",
+      "crs": "Metadata",
+      "domain_tag": "CORE-API",
+      "description": "Swiss Linked Data catalog standard for dcat:Catalog and dcat:Dataset harvesting.",
+      "source_url": "https://handbook.opendata.swiss/fr/content/glossar/bibliothek/dcat-ap-ch.html"
+    },
+    {
+      "portal_agency": "geo.admin.ch / swisstopo",
+      "dataset_title_id": "FSDI STAC API v1 (/api/stac/v1/)",
+      "formats": "STAC JSON / GeoJSON",
+      "crs": "EPSG:4326 / EPSG:2056",
+      "domain_tag": "CORE-API",
+      "description": "Federal dataset download API and STAC Browser for Swiss geodata.",
+      "source_url": "https://data.geo.admin.ch/api/stac/static/spec/v1/api.html"
+    },
+    {
+      "portal_agency": "geo.admin.ch / swisstopo",
+      "dataset_title_id": "WMS-BGDI & WMTS-BGDI & REST MapServer",
+      "formats": "WMS 1.3.0 / WMTS 1.0.0 / REST",
+      "crs": "EPSG:2056 / EPSG:4326 / EPSG:3857",
+      "domain_tag": "CORE-API",
+      "description": "Federal web map, tile, and feature query services.",
+      "source_url": "https://docs.geo.admin.ch/get-started/overview.html"
+    },
+    {
+      "portal_agency": "geodienste.ch (KGK)",
+      "dataset_title_id": "National Official Surveying Aggregation (av)",
+      "formats": "WMS / WFS / INTERLIS",
+      "crs": "EPSG:2056",
+      "domain_tag": "CORE-API",
+      "description": "Intercantonal cadastral surveying portal across Swiss cantons (AG, BE, GE, GR, VD, ZH).",
+      "source_url": "https://www.geodienste.ch/services/av"
+    },
+    {
+      "portal_agency": "swisstopo",
+      "dataset_title_id": "swissBOUNDARIES3D (2026 edition)",
+      "formats": "SHP / GPKG / WMS / Linked Data",
+      "crs": "EPSG:2056 / EPSG:4326",
+      "domain_tag": "ADMIN-BOUNDARIES",
+      "description": "National, 26 cantonal, district, and municipal boundaries of Switzerland and Liechtenstein.",
+      "source_url": "https://www.swisstopo.admin.ch/en/landscape-model-swissboundaries3d"
+    },
+    {
+      "portal_agency": "swisstopo / geo.ld.admin.ch",
+      "dataset_title_id": "swissBOUNDARIES3D Linked Data (cantons/districts)",
+      "formats": "RDF / GeoJSON",
+      "crs": "EPSG:4326",
+      "domain_tag": "ADMIN-BOUNDARIES",
+      "description": "Semantic Linked Data endpoints for Swiss administrative boundaries.",
+      "source_url": "https://geo.ld.admin.ch/data/swissBOUNDARIES3D:cantons"
+    },
+    {
+      "portal_agency": "swisstopo",
+      "dataset_title_id": "swissNAMES3D (April 2026 edition)",
+      "formats": "GPKG / SHP / CSV / WMS",
+      "crs": "EPSG:2056",
+      "domain_tag": "ADMIN-BOUNDARIES",
+      "description": "Over 490,000 georeferenced Swiss geographic names.",
+      "source_url": "https://www.swisstopo.admin.ch/en/landscape-model-swissnames3d"
+    },
+    {
+      "portal_agency": "Canton ZH (GIS-ZH)",
+      "dataset_title_id": "ZH GIS-Browser (maps.zh.ch)",
+      "formats": "Web GIS / OGD / WMS / WFS",
+      "crs": "EPSG:2056",
+      "domain_tag": "CANTON-ZH",
+      "description": "Canton of Zurich interactive GIS-Browser and OGD geoinformation.",
+      "source_url": "https://maps.zh.ch/"
+    },
+    {
+      "portal_agency": "Canton GE (SITG)",
+      "dataset_title_id": "Système d'information du territoire genevois",
+      "formats": "SHP / GeoJSON / WMS",
+      "crs": "EPSG:2056",
+      "domain_tag": "CANTON-GE",
+      "description": "Geneva cantonal geodata catalog and interactive territory map.",
+      "source_url": "https://sitg.ge.ch/"
+    },
+    {
+      "portal_agency": "Canton VD (OIT/ASIT)",
+      "dataset_title_id": "Guichet cartographique cantonal (geo.vd.ch)",
+      "formats": "Web GIS / WMS / WMTS",
+      "crs": "EPSG:2056",
+      "domain_tag": "CANTON-VD",
+      "description": "Canton of Vaud cartographic viewer and public OGC WMS service.",
+      "source_url": "https://www.geo.vd.ch/"
+    },
+    {
+      "portal_agency": "Canton BE (AGI)",
+      "dataset_title_id": "Geoportal Kanton Bern (geo.be.ch)",
+      "formats": "SHP / GPKG / GeoParquet / STAC",
+      "crs": "EPSG:2056",
+      "domain_tag": "CANTON-BE",
+      "description": "Canton of Bern open geodata downloads and STAC collections.",
+      "source_url": "https://www.geo.be.ch/"
+    },
+    {
+      "portal_agency": "Canton AG (AGIS)",
+      "dataset_title_id": "Aargauisches GIS (AGIS)",
+      "formats": "Direct Download / WMS",
+      "crs": "EPSG:2056",
+      "domain_tag": "CANTON-AG",
+      "description": "Canton of Aargau AGIS geoportal and opendata.swiss catalog.",
+      "source_url": "https://www.ag.ch/de/themen/staat-politik/daten-und-zahlen/geoportal"
+    },
+    {
+      "portal_agency": "Canton GR (ALG / GeoGR)",
+      "dataset_title_id": "Geoportal Graubünden (geo.gr.ch) & Amtliche Vermessung 01-AV-GR",
+      "formats": "Web GIS / WMS / WFS / INTERLIS / ÖREB",
+      "crs": "EPSG:2056",
+      "domain_tag": "CANTON-GR",
+      "description": "Canton of Graubünden geodata portal, cadastral parcels, and GeoGR hub.",
+      "source_url": "https://geo.gr.ch/"
+    },
+    {
+      "portal_agency": "BFE / Swissgrid",
+      "dataset_title_id": "Electricity Transmission Lines SÜL (ch.bfe.sachplan-uebertragungsleitungen_kraft)",
+      "formats": "WMS / WMTS / REST",
+      "crs": "EPSG:2056",
+      "domain_tag": "ENERGY-GRID",
+      "description": "220/380 kV high-voltage transmission corridors (~6,760 km, 147 substations).",
+      "source_url": "https://www.bfe.admin.ch/en/sp-electricity-lines"
+    },
+    {
+      "portal_agency": "BFE / geo.admin.ch",
+      "dataset_title_id": "Hydropower Plants WASTA (ch.bfe.statistik-wasserkraftanlagen)",
+      "formats": "GPKG / CSV / INTERLIS / REST",
+      "crs": "EPSG:2056",
+      "domain_tag": "ENERGY-HYDRO",
+      "description": "704 Swiss hydropower plants >= 300 kW (as of Jan 1, 2025).",
+      "source_url": "https://data.geo.admin.ch/ch.bfe.statistik-wasserkraftanlagen/statistik-wasserkraftanlagen/statistik-wasserkraftanlagen_2056.gpkg"
+    },
+    {
+      "portal_agency": "BFE / geo.admin.ch",
+      "dataset_title_id": "Federally Supervised Dams (ch.bfe.stauanlagen-bundesaufsicht)",
+      "formats": "GPKG / CSV / INTERLIS / REST",
+      "crs": "EPSG:2056",
+      "domain_tag": "ENERGY-HYDRO",
+      "description": "Federally supervised dams and reservoirs with height and volume metadata.",
+      "source_url": "https://opendata.swiss/en/dataset/stauanlagen-unter-bundesaufsicht"
+    },
+    {
+      "portal_agency": "ENSI / BFE",
+      "dataset_title_id": "Nuclear Power Plants & Emergency Protection Zones (GeoIV 178)",
+      "formats": "ZIP (MGDM) / Web Portal",
+      "crs": "EPSG:2056",
+      "domain_tag": "ENERGY-NUCLEAR",
+      "description": "Zone 1 (3–5 km) and Zone 2 (~20 km) around Beznau, Leibstadt, Gösgen, Mühleberg, PSI, Zwilag.",
+      "source_url": "https://ensi.admin.ch/de/notfallschutzzonen/"
+    },
+    {
+      "portal_agency": "swisstopo",
+      "dataset_title_id": "Geothermal Potential & Deep Geothermal Projects",
+      "formats": "STAC / REST / WMS",
+      "crs": "EPSG:2056",
+      "domain_tag": "ENERGY-GEOTHERMAL",
+      "description": "Regional geothermal potential studies and deep geothermal projects in CH/LI.",
+      "source_url": "https://opendata.swiss/en/dataset/regionale-geothermische-potenzialstudien-in-der-schweiz-und-im-furstentum-liechtenstein"
+    },
+    {
+      "portal_agency": "BAKOM / geo.admin.ch",
+      "dataset_title_id": "5G NR Antennas & Broadband Atlas (ch.bakom.mobil-antennenstandorte-5g)",
+      "formats": "WMS / Download / 100m Grid",
+      "crs": "EPSG:2056",
+      "domain_tag": "TELECOM-5G",
+      "description": "Locations/power of 5G NR base stations and fixed fiber/gigabit broadband coverage.",
+      "source_url": "https://www.bakom.admin.ch/en/broadband-atlas"
+    },
+    {
+      "portal_agency": "swisstopo / SBB",
+      "dataset_title_id": "swissTLM3D Railway Network & SBB Open Data",
+      "formats": "SHP / GPKG / DXF / CKAN API",
+      "crs": "EPSG:2056 / EPSG:4326",
+      "domain_tag": "TRANSPORT-RAIL",
+      "description": "Full 3D standard- and narrow-gauge railway track geometry and SBB operational open data.",
+      "source_url": "https://data.sbb.ch/explore/dataset/ist-daten-sbb/"
+    },
+    {
+      "portal_agency": "GLAMOS (ETHZ/UZH/UniFR)",
+      "dataset_title_id": "Swiss Glacier Inventory 2023 (inventory_sgi2023_r2026)",
+      "formats": "SHP (ZIP)",
+      "crs": "EPSG:2056",
+      "domain_tag": "CLIMATE-GLACIER",
+      "description": "Glacier outlines, debris cover, ice divides (2021–2024 release 2026, CC BY 4.0).",
+      "source_url": "https://doi.glamos.ch/data/inventory/inventory_sgi2023_r2026.html"
+    },
+    {
+      "portal_agency": "FOEN (BAFU)",
+      "dataset_title_id": "Potential Permafrost Distribution (ch.bafu.permafrost)",
+      "formats": "ZIP / STAC / WMS",
+      "crs": "EPSG:2056",
+      "domain_tag": "CLIMATE-PERMAFROST",
+      "description": "Modeled permafrost distribution above ~2,400 m elevation across Switzerland.",
+      "source_url": "https://opendata.swiss/de/dataset/hinweiskarte-der-potenziellen-permafrostverbreitung"
+    },
+    {
+      "portal_agency": "FOEN (BAFU)",
+      "dataset_title_id": "Surface Runoff & Natural Hazard Maps",
+      "formats": "SHP / GPKG / STAC / WMS",
+      "crs": "EPSG:2056",
+      "domain_tag": "HAZARDS-FLOOD",
+      "description": "National surface runoff hazard map and cantonal flood/landslide/avalanche hazard layers.",
+      "source_url": "https://www.bafu.admin.ch/de/oberflaechenabfluss"
+    },
+    {
+      "portal_agency": "FOEN (BAFU)",
+      "dataset_title_id": "Protected Areas: BLN (162), Emerald (37), Ramsar (11), Swiss National Park (170.3 km²)",
+      "formats": "ZIP / STAC / WMS / REST",
+      "crs": "EPSG:2056",
+      "domain_tag": "BIODIVERSITY",
+      "description": "Federal landscapes/monuments, Council of Europe Emerald sites, Ramsar wetlands, and SNP (GR).",
+      "source_url": "https://opendata.swiss/en/dataset/smaragd-gebiete"
+    },
+    {
+      "portal_agency": "FOEN (BAFU) / Hydrodaten",
+      "dataset_title_id": "Surface Water Basic Monitoring Network (ch.bafu.hydrologie-hydromessstationen)",
+      "formats": "ZIP / STAC / WMS / Live Web",
+      "crs": "EPSG:2056",
+      "domain_tag": "WATER-HYDRO",
+      "description": "~260 gauging stations (200 river discharge + lake levels) with real-time flood telemetry.",
+      "source_url": "https://opendata.swiss/en/dataset/basismessnetz-oberflachengewasser"
+    }
+  ]
+}

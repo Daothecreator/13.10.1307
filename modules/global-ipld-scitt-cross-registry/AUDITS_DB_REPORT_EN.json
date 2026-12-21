@@ -1,0 +1,640 @@
+{
+  "database_path": "artifacts/file_generation/ttl=63d/intermediate/AUDITS_DB.sqlite",
+  "database_sha256": "44e9b382070d7cf97c2d422aaa250eee7edbe9a9fa39516c42c54ccea43cae81",
+  "table_row_counts": {
+    "01_budget_treasury_tas": 15,
+    "02_icfr_material_weaknesses": 4,
+    "03_tangible_assets_property": 1,
+    "04_it_systems_ffmia_compliance": 3,
+    "05_procurement_contracts_ai": 4,
+    "06_off_balance_sheet_distortions": 1,
+    "07_statutory_violations_oversight": 3,
+    "08_journal_voucher_adjustments": 1,
+    "09_component_audit_opinions": 2,
+    "10_remediation_cap_milestones": 1,
+    "11_causal_accountability_graph": 3
+  },
+  "worm_trigger_tests": {
+    "update_blocked": "PASS_BLOCKED: WORM_VIOLATION: 01_budget_treasury_tas is append-only under FLA-POL-2026-ZA01",
+    "delete_blocked": "PASS_BLOCKED: WORM_VIOLATION: 01_budget_treasury_tas is append-only under FLA-POL-2026-ZA01"
+  },
+  "views": {
+    "vw_01_tas_budgetary_fbwt_variances": {
+      "row_count": 1,
+      "rows": [
+        {
+          "tas_id": "TAS-2026-097-4930",
+          "tas_code": "097-4930-000",
+          "agency_identifier": "097",
+          "main_account_code": "4930",
+          "sub_account_code": "000",
+          "appropriation_title": "Defense Working Capital Fund, Defense",
+          "appropriation_category": "REVOLVING_MANAGEMENT_FUNDS",
+          "total_budgetary_resources_usd": 209773392019.14,
+          "new_budget_authority_usd": 209773392019.14,
+          "obligations_incurred_usd": 209773392019.14,
+          "gross_outlays_usd": 209773392019.14,
+          "fbwt_ending_balance_usd": 209773392019.14,
+          "fbwt_unreconciled_variance_usd": 79469847985.65,
+          "unobligated_balance_usd": 0.0,
+          "unexpended_obligations_usd": 0.0,
+          "audit_opinion_status": "DISCLAIMER",
+          "validation_status": "CRITICAL: MATERIAL_FBWT_VARIANCE_OVER_1B",
+          "quantified_discrepancy_usd": 79469847985.65
+        }
+      ]
+    },
+    "vw_02_zero_field_anomalies": {
+      "row_count": 12,
+      "rows": [
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-011-8242",
+          "tas_id": "TAS-2026-011-8242",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 388758356934.36
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-017-1804",
+          "tas_id": "TAS-2026-017-1804",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 90369820579.99
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-021-2020",
+          "tas_id": "TAS-2026-021-2020",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 79611260977.2
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-097-0100",
+          "tas_id": "TAS-2026-097-0100",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 75641529687.07
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-057-3400",
+          "tas_id": "TAS-2026-057-3400",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 75615455441.74
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-057-3600",
+          "tas_id": "TAS-2026-057-3600",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 74129296962.52
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-097-0400",
+          "tas_id": "TAS-2026-097-0400",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 71419674709.04
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-021-2010",
+          "tas_id": "TAS-2026-021-2010",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 61937350026
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-017-1611",
+          "tas_id": "TAS-2026-017-1611",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 58830282057.27
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-097-0130",
+          "tas_id": "TAS-2026-097-0130",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 52767137433.6
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-057-3010",
+          "tas_id": "TAS-2026-057-3010",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 46990816612.09
+        },
+        {
+          "source_table": "01_budget_treasury_tas",
+          "record_id": "TAS-2026-017-1453",
+          "tas_id": "TAS-2026-017-1453",
+          "anomaly_type": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE",
+          "zero_field_detail": "fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "reference_amount_usd": 43126200617.51
+        }
+      ]
+    },
+    "vw_03_unsupported_journal_vouchers": {
+      "row_count": 1,
+      "rows": [
+        {
+          "jv_audit_id": "JVA-2026-0001",
+          "jv_batch_number": "FY26-P12-FBWT-RECON-097",
+          "accounting_period": "FY26-P12",
+          "jv_category": "FBWT_RECONCILIATION_FORCE",
+          "tas_code": "097-4930-000",
+          "appropriation_title": "Defense Working Capital Fund, Defense",
+          "weakness_code": "MW-FBWT-01",
+          "system_acronym": "DAI",
+          "ffmia_compliance_status": "NONCOMPLIANT",
+          "debit_amount_usd": 79469847985.65,
+          "credit_amount_usd": 79469847985.65,
+          "out_of_balance_delta_usd": 0.0,
+          "absolute_adjustment_usd": 79469847985.65,
+          "has_audit_trail_documentation": 0,
+          "preparer_approver_segregated": 0,
+          "jv_discrepancy_flags": "MISSING_AUDIT_TRAIL_SUPPORT | SOD_PREPARER_APPROVER_VIOLATION | POSTED_IN_NONCOMPLIANT_FFMIA_SYSTEM"
+        }
+      ]
+    },
+    "vw_04_tangible_assets_property_gaps": {
+      "row_count": 1,
+      "rows": [
+        {
+          "asset_record_id": "AST-2026-0001",
+          "tas_code": "057-3010-000",
+          "appropriation_category": "PROCUREMENT",
+          "weakness_code": "MW-PPE-03",
+          "asset_class": "GFP",
+          "program_or_platform": "F-35 Lightning II Global Spares Pool & Aircraft Procurement",
+          "accountable_property_system": "ALIS / ODIN / DPAS",
+          "audit_assertion_failed": "EXISTENCE_AND_OCCURRENCE",
+          "reported_net_book_value_usd": 46990816612.09,
+          "verified_valuation_usd": 46961076612.09,
+          "valuation_variance_usd": 29740000,
+          "existence_completeness_gap_pct": 15,
+          "implied_existence_gap_usd": 7048622491.81,
+          "asset_discrepancy_class": "MATERIAL_VALUATION_VARIANCE"
+        }
+      ]
+    },
+    "vw_05_ffmia_systems_ai_audit_gaps": {
+      "row_count": 3,
+      "rows": [
+        {
+          "system_id": "SYS-2026-0001",
+          "system_acronym": "ADVANA",
+          "system_name": "Advancing Analytics Enterprise Data Platform",
+          "ditpr_id": "DITPR-ADVANA-097",
+          "component_owner": "OUSD(Comptroller) / CDAO",
+          "system_tier": "AI_AUDIT_ANALYTICS",
+          "tas_code": "097-0100-000",
+          "weakness_code": "MW-IT-02",
+          "ffmia_compliance_status": "UNDETERMINED",
+          "sgl_standard_posting_compliant": 0,
+          "automated_control_deficiencies": 5,
+          "ai_audit_readiness_tier": "ADVANA_INTEGRATED",
+          "linked_contract_count": 2,
+          "total_contract_obligations_usd": 857000000.0,
+          "total_contract_disputed_usd": 62000000.0,
+          "linked_jv_count": 0,
+          "total_jv_volume_usd": 0.0,
+          "unsupported_jv_volume_usd": 0.0
+        },
+        {
+          "system_id": "SYS-2026-0002",
+          "system_acronym": "DAI",
+          "system_name": "Defense Agencies Initiative Core ERP",
+          "ditpr_id": "DITPR-DAI-097",
+          "component_owner": "Defense Logistics Agency / Fourth Estate",
+          "system_tier": "CORE_ERP",
+          "tas_code": "097-4930-000",
+          "weakness_code": "MW-IT-02",
+          "ffmia_compliance_status": "NONCOMPLIANT",
+          "sgl_standard_posting_compliant": 0,
+          "automated_control_deficiencies": 12,
+          "ai_audit_readiness_tier": "PARTIAL_FEED",
+          "linked_contract_count": 1,
+          "total_contract_obligations_usd": 950000000.0,
+          "total_contract_disputed_usd": 428000000.0,
+          "linked_jv_count": 1,
+          "total_jv_volume_usd": 79469847985.65,
+          "unsupported_jv_volume_usd": 79469847985.65
+        },
+        {
+          "system_id": "SYS-2026-0003",
+          "system_acronym": "DEAMS",
+          "system_name": "Defense Enterprise Accounting and Management System",
+          "ditpr_id": "DITPR-DEAMS-057",
+          "component_owner": "Department of the Air Force",
+          "system_tier": "CORE_ERP",
+          "tas_code": "057-3400-000",
+          "weakness_code": "MW-IT-02",
+          "ffmia_compliance_status": "NONCOMPLIANT",
+          "sgl_standard_posting_compliant": 0,
+          "automated_control_deficiencies": 9,
+          "ai_audit_readiness_tier": "SILOED_LEGACY",
+          "linked_contract_count": 1,
+          "total_contract_obligations_usd": 46990816612.09,
+          "total_contract_disputed_usd": 41040000.0,
+          "linked_jv_count": 0,
+          "total_jv_volume_usd": 0.0,
+          "unsupported_jv_volume_usd": 0.0
+        }
+      ]
+    },
+    "vw_06_procurement_obs_distortions": {
+      "row_count": 3,
+      "rows": [
+        {
+          "contract_audit_id": "CNT-2026-0001",
+          "piid": "FA8615-F35-LRIP-TINA",
+          "prime_contractor_uei": "LMC000F35001",
+          "prime_contractor_name": "Lockheed Martin Corporation",
+          "acquisition_domain": "MAJOR_DEFENSE_ACQUISITION",
+          "contract_pricing_type": "FFP",
+          "tas_code": "057-3010-000",
+          "weakness_code": "MW-PPE-03",
+          "obligated_amount_usd": 46990816612.09,
+          "unliquidated_obligations_usd": 10000000000,
+          "questioned_costs_usd": 29740000,
+          "unsupported_costs_usd": 11300000,
+          "total_disputed_contract_costs_usd": 41040000.0,
+          "distortion_id": null,
+          "mechanism_type": null,
+          "reported_amount_usd": null,
+          "off_balance_sheet_exposure_usd": null,
+          "fiscal_distortion_delta_usd": null,
+          "disclosure_omission_flag": null,
+          "procurement_obs_flags": "QUESTIONED_OR_UNSUPPORTED_COSTS"
+        },
+        {
+          "contract_audit_id": "CNT-2026-0003",
+          "piid": "RTX-DOJ-2024-FCA-950M",
+          "prime_contractor_uei": "RTX000000001",
+          "prime_contractor_name": "Raytheon Company (RTX Corporation)",
+          "acquisition_domain": "MAJOR_DEFENSE_ACQUISITION",
+          "contract_pricing_type": "FFP",
+          "tas_code": "097-0100-000",
+          "weakness_code": "MW-IT-02",
+          "obligated_amount_usd": 950000000,
+          "unliquidated_obligations_usd": 0,
+          "questioned_costs_usd": 428000000,
+          "unsupported_costs_usd": 0,
+          "total_disputed_contract_costs_usd": 428000000.0,
+          "distortion_id": null,
+          "mechanism_type": null,
+          "reported_amount_usd": null,
+          "off_balance_sheet_exposure_usd": null,
+          "fiscal_distortion_delta_usd": null,
+          "disclosure_omission_flag": null,
+          "procurement_obs_flags": "QUESTIONED_OR_UNSUPPORTED_COSTS"
+        },
+        {
+          "contract_audit_id": "CNT-2026-0004",
+          "piid": "L3T-DOJ-2025-FCA-62M",
+          "prime_contractor_uei": "L3T000000001",
+          "prime_contractor_name": "L3 Technologies Inc.",
+          "acquisition_domain": "RDT_AND_E",
+          "contract_pricing_type": "FFP",
+          "tas_code": "097-0400-000",
+          "weakness_code": "MW-OVS-04",
+          "obligated_amount_usd": 62000000,
+          "unliquidated_obligations_usd": 0,
+          "questioned_costs_usd": 62000000,
+          "unsupported_costs_usd": 0,
+          "total_disputed_contract_costs_usd": 62000000.0,
+          "distortion_id": null,
+          "mechanism_type": null,
+          "reported_amount_usd": null,
+          "off_balance_sheet_exposure_usd": null,
+          "fiscal_distortion_delta_usd": null,
+          "disclosure_omission_flag": null,
+          "procurement_obs_flags": "QUESTIONED_OR_UNSUPPORTED_COSTS"
+        }
+      ]
+    },
+    "vw_07_statutory_compliance_crossover": {
+      "row_count": 3,
+      "rows": [
+        {
+          "violation_id": "VIO-2026-01",
+          "statute_code": "FFMIA_1996",
+          "usc_citation": "31 U.S.C. 3512 note (P.L. 104-208)",
+          "finding_reference": "DOWIG-2027-032 / FFMIA FY2027",
+          "violation_severity": "STATUTORY_NONCOMPLIANCE",
+          "quantified_violation_usd": 75641529687.07,
+          "referred_to_doj_or_osc": 0,
+          "oversight_body_notified": "Congress / OMB / GAO",
+          "tas_code": "097-0100-000",
+          "weakness_code": "MW-IT-02",
+          "system_acronym": "DAI",
+          "ffmia_compliance_status": "NONCOMPLIANT",
+          "linked_obs_mechanism": null,
+          "linked_obs_delta_usd": null,
+          "linked_cap_count": 0,
+          "statutory_crossover_flags": "NO_CORRECTIVE_ACTION_PLAN_MAPPED"
+        },
+        {
+          "violation_id": "VIO-2026-02",
+          "statute_code": "DATA_ACT_2014",
+          "usc_citation": "31 U.S.C. 6101 note (P.L. 113-101)",
+          "finding_reference": "USAspending Agency 097 FY26 P12",
+          "violation_severity": "MATERIAL_NONCOMPLIANCE",
+          "quantified_violation_usd": 79469847985.65,
+          "referred_to_doj_or_osc": 0,
+          "oversight_body_notified": "OMB / Treasury / GAO",
+          "tas_code": "097-4930-000",
+          "weakness_code": "MW-FBWT-01",
+          "system_acronym": "DAI",
+          "ffmia_compliance_status": "NONCOMPLIANT",
+          "linked_obs_mechanism": "INTRA_GOVERNMENTAL_ELIMINATION_GAP",
+          "linked_obs_delta_usd": 1721742306829.84,
+          "linked_cap_count": 0,
+          "statutory_crossover_flags": "OBS_EXPOSURE_EXCEEDS_QUANTIFIED_VIOLATION | NO_CORRECTIVE_ACTION_PLAN_MAPPED"
+        },
+        {
+          "violation_id": "VIO-2026-03",
+          "statute_code": "CFO_ACT_1990",
+          "usc_citation": "31 U.S.C. 901-903 / 3515",
+          "finding_reference": "GAO-27-108941 / DOWIG-2027-032",
+          "violation_severity": "STATUTORY_NONCOMPLIANCE",
+          "quantified_violation_usd": 71419674709.04,
+          "referred_to_doj_or_osc": 0,
+          "oversight_body_notified": "House & Senate Armed Services Committees",
+          "tas_code": "097-0400-000",
+          "weakness_code": "MW-OVS-04",
+          "system_acronym": "ADVANA",
+          "ffmia_compliance_status": "UNDETERMINED",
+          "linked_obs_mechanism": null,
+          "linked_obs_delta_usd": null,
+          "linked_cap_count": 1,
+          "statutory_crossover_flags": null
+        }
+      ]
+    },
+    "vw_08_component_cap_lineage_discrepancies": {
+      "row_count": 2,
+      "rows": [
+        {
+          "component_opinion_id": "CMP-2026-01",
+          "component_code": "DOW-CONSOLIDATED",
+          "component_name": "Department of Defense / Department of War Agency-Wide Consolidated",
+          "reporting_entity_tier": "DEPARTMENT_WIDE_CONSOLIDATED",
+          "audit_opinion": "DISCLAIMER",
+          "total_assets_usd": 4100000000000,
+          "total_liabilities_usd": 4300000000000,
+          "net_position_usd": -200000000000.0,
+          "reported_mw_count": 14,
+          "linked_mw_rows": 1,
+          "total_caps": 1,
+          "max_cap_slippage_days": 1036,
+          "avg_cap_completion_pct": 25.0,
+          "causal_dag_edge_count": 3,
+          "component_lineage_flags": "REPORTED_MW_COUNT_MISMATCHES_TABLE_02 | FIAR_CAP_SCHEDULE_SLIPPAGE_DETECTED"
+        },
+        {
+          "component_opinion_id": "CMP-2026-02",
+          "component_code": "MERHCF",
+          "component_name": "DoD Medicare-Eligible Retiree Health Care Fund",
+          "reporting_entity_tier": "TRUST_OR_RETIREMENT_FUND",
+          "audit_opinion": "UNMODIFIED",
+          "total_assets_usd": 83166157492.69,
+          "total_liabilities_usd": 83166157492.69,
+          "net_position_usd": 0.0,
+          "reported_mw_count": 0,
+          "linked_mw_rows": 1,
+          "total_caps": 0,
+          "max_cap_slippage_days": 0,
+          "avg_cap_completion_pct": 0.0,
+          "causal_dag_edge_count": 0,
+          "component_lineage_flags": "REPORTED_MW_COUNT_MISMATCHES_TABLE_02 | ORPHAN_COMPONENT_MISSING_CAUSAL_DAG_EDGE"
+        }
+      ]
+    },
+    "vw_09_master_cross_table_reconciliation": {
+      "row_count": 26,
+      "rows": [
+        {
+          "audit_domain": "TAS_BUDGETARY_FBWT",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-097-4930",
+          "entity_label": "097-4930-000",
+          "finding_code": "CRITICAL: MATERIAL_FBWT_VARIANCE_OVER_1B",
+          "variance_or_exposure_usd": 79469847985.65
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-011-8242",
+          "entity_label": "TAS-2026-011-8242",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 388758356934.36
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-017-1804",
+          "entity_label": "TAS-2026-017-1804",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 90369820579.99
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-021-2020",
+          "entity_label": "TAS-2026-021-2020",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 79611260977.2
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-097-0100",
+          "entity_label": "TAS-2026-097-0100",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 75641529687.07
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-057-3400",
+          "entity_label": "TAS-2026-057-3400",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 75615455441.74
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-057-3600",
+          "entity_label": "TAS-2026-057-3600",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 74129296962.52
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-097-0400",
+          "entity_label": "TAS-2026-097-0400",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 71419674709.04
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-021-2010",
+          "entity_label": "TAS-2026-021-2010",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 61937350026
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-017-1611",
+          "entity_label": "TAS-2026-017-1611",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 58830282057.27
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-097-0130",
+          "entity_label": "TAS-2026-097-0130",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 52767137433.6
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-057-3010",
+          "entity_label": "TAS-2026-057-3010",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 46990816612.09
+        },
+        {
+          "audit_domain": "ZERO_FIELD_ANOMALY",
+          "primary_table": "01_budget_treasury_tas",
+          "entity_id": "TAS-2026-017-1453",
+          "entity_label": "TAS-2026-017-1453",
+          "finding_code": "ZERO_BUDGET_OR_MASKED_FBWT_VARIANCE: fbwt_unreconciled_variance_usd = 0.00 under DISCLAIMER opinion",
+          "variance_or_exposure_usd": 43126200617.51
+        },
+        {
+          "audit_domain": "JOURNAL_VOUCHER_CONTROL",
+          "primary_table": "08_journal_voucher_adjustments",
+          "entity_id": "JVA-2026-0001",
+          "entity_label": "FY26-P12-FBWT-RECON-097 (FY26-P12)",
+          "finding_code": "MISSING_AUDIT_TRAIL_SUPPORT | SOD_PREPARER_APPROVER_VIOLATION | POSTED_IN_NONCOMPLIANT_FFMIA_SYSTEM",
+          "variance_or_exposure_usd": 79469847985.65
+        },
+        {
+          "audit_domain": "TANGIBLE_ASSETS_PROPERTY",
+          "primary_table": "03_tangible_assets_property",
+          "entity_id": "AST-2026-0001",
+          "entity_label": "F-35 Lightning II Global Spares Pool & Aircraft Procurement [GFP]",
+          "finding_code": "MATERIAL_VALUATION_VARIANCE (EXISTENCE_AND_OCCURRENCE)",
+          "variance_or_exposure_usd": 29740000.0
+        },
+        {
+          "audit_domain": "FFMIA_IT_SYSTEMS",
+          "primary_table": "04_it_systems_ffmia_compliance",
+          "entity_id": "SYS-2026-0001",
+          "entity_label": "ADVANA (OUSD(Comptroller) / CDAO)",
+          "finding_code": "UNDETERMINED / ADVANA_INTEGRATED",
+          "variance_or_exposure_usd": 857000000.0
+        },
+        {
+          "audit_domain": "FFMIA_IT_SYSTEMS",
+          "primary_table": "04_it_systems_ffmia_compliance",
+          "entity_id": "SYS-2026-0002",
+          "entity_label": "DAI (Defense Logistics Agency / Fourth Estate)",
+          "finding_code": "NONCOMPLIANT / PARTIAL_FEED",
+          "variance_or_exposure_usd": 80419847985.65
+        },
+        {
+          "audit_domain": "FFMIA_IT_SYSTEMS",
+          "primary_table": "04_it_systems_ffmia_compliance",
+          "entity_id": "SYS-2026-0003",
+          "entity_label": "DEAMS (Department of the Air Force)",
+          "finding_code": "NONCOMPLIANT / SILOED_LEGACY",
+          "variance_or_exposure_usd": 46990816612.09
+        },
+        {
+          "audit_domain": "PROCUREMENT_AND_OBS",
+          "primary_table": "05_procurement_contracts_ai -> 06_off_balance_sheet_distortions",
+          "entity_id": "CNT-2026-0001",
+          "entity_label": "FA8615-F35-LRIP-TINA (Lockheed Martin Corporation)",
+          "finding_code": "QUESTIONED_OR_UNSUPPORTED_COSTS",
+          "variance_or_exposure_usd": 41040000.0
+        },
+        {
+          "audit_domain": "PROCUREMENT_AND_OBS",
+          "primary_table": "05_procurement_contracts_ai -> 06_off_balance_sheet_distortions",
+          "entity_id": "CNT-2026-0003",
+          "entity_label": "RTX-DOJ-2024-FCA-950M (Raytheon Company (RTX Corporation))",
+          "finding_code": "QUESTIONED_OR_UNSUPPORTED_COSTS",
+          "variance_or_exposure_usd": 428000000.0
+        },
+        {
+          "audit_domain": "PROCUREMENT_AND_OBS",
+          "primary_table": "05_procurement_contracts_ai -> 06_off_balance_sheet_distortions",
+          "entity_id": "CNT-2026-0004",
+          "entity_label": "L3T-DOJ-2025-FCA-62M (L3 Technologies Inc.)",
+          "finding_code": "QUESTIONED_OR_UNSUPPORTED_COSTS",
+          "variance_or_exposure_usd": 62000000.0
+        },
+        {
+          "audit_domain": "STATUTORY_COMPLIANCE",
+          "primary_table": "07_statutory_violations_oversight",
+          "entity_id": "VIO-2026-01",
+          "entity_label": "FFMIA_1996 (31 U.S.C. 3512 note (P.L. 104-208))",
+          "finding_code": "STATUTORY_NONCOMPLIANCE | NO_CORRECTIVE_ACTION_PLAN_MAPPED",
+          "variance_or_exposure_usd": 75641529687.07
+        },
+        {
+          "audit_domain": "STATUTORY_COMPLIANCE",
+          "primary_table": "07_statutory_violations_oversight",
+          "entity_id": "VIO-2026-02",
+          "entity_label": "DATA_ACT_2014 (31 U.S.C. 6101 note (P.L. 113-101))",
+          "finding_code": "MATERIAL_NONCOMPLIANCE | OBS_EXPOSURE_EXCEEDS_QUANTIFIED_VIOLATION | NO_CORRECTIVE_ACTION_PLAN_MAPPED",
+          "variance_or_exposure_usd": 79469847985.65
+        },
+        {
+          "audit_domain": "STATUTORY_COMPLIANCE",
+          "primary_table": "07_statutory_violations_oversight",
+          "entity_id": "VIO-2026-03",
+          "entity_label": "CFO_ACT_1990 (31 U.S.C. 901-903 / 3515)",
+          "finding_code": "STATUTORY_NONCOMPLIANCE",
+          "variance_or_exposure_usd": 71419674709.04
+        },
+        {
+          "audit_domain": "COMPONENT_CAP_LINEAGE",
+          "primary_table": "09_component_audit_opinions -> 10_cap -> 11_dag",
+          "entity_id": "CMP-2026-01",
+          "entity_label": "DOW-CONSOLIDATED (DISCLAIMER)",
+          "finding_code": "REPORTED_MW_COUNT_MISMATCHES_TABLE_02 | FIAR_CAP_SCHEDULE_SLIPPAGE_DETECTED",
+          "variance_or_exposure_usd": 4100000000000
+        },
+        {
+          "audit_domain": "COMPONENT_CAP_LINEAGE",
+          "primary_table": "09_component_audit_opinions -> 10_cap -> 11_dag",
+          "entity_id": "CMP-2026-02",
+          "entity_label": "MERHCF (UNMODIFIED)",
+          "finding_code": "REPORTED_MW_COUNT_MISMATCHES_TABLE_02 | ORPHAN_COMPONENT_MISSING_CAUSAL_DAG_EDGE",
+          "variance_or_exposure_usd": 83166157492.69
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "VAKNAINSTARVERTHALOK: Closed Reality Reconstruction Organism & Sovereign Formal Verification / HPC Orchestration Stack"
+message: "If you use or reference this software, formal proofs, or forensic evidence schemas, please cite it using these metadata."
+type: software
+authors:
+  - given-names: Davyd
+    family-names: Kochuhur
+    alias: "Zero Azimuth / Vivifactor"
+    email: raresoundbox@gmail.com
+    orcid: "https://orcid.org/0009-0001-2102-3821"
+repository-code: "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK"
+url: "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK"
+abstract: >-
+  Dual-plane public-domain deterministic verification and evidence-reconstruction workbench unifying
+  (1) a zero-dependency local spatiotemporal, physical-sensing, and entity-graph reality verification terminal
+  with bitemporal SQLite3 WORM ledgers and Ed25519 + SPHINCS+/SHA3-256 dual-sealed offline-verifiable archives, and
+  (2) a cross-layer formal verification and HPC orchestration stack enforcing Bell-LaPadula MLS non-interference
+  across Lean 4, Coq/Rocq, Isabelle/HOL, SMT-CDCL, Solidity/EVM, SystemVerilog RTL SVA, WebAssembly 1.0,
+  .NET CoreCLR, ONNX, C11/C++20, and 7 exascale HPC job fabrics.
+keywords:
+  - formal-verification
+  - multilevel-security
+  - worm-ledger
+  - bitemporal-database
+  - geospatial-dggs
+  - forensic-verification
+  - causal-inference
+  - post-quantum-cryptography
+  - w3c-did
+  - hpc-orchestration
+  - zero-trust
+  - open-source-intelligence
+license: Unlicense
+version: "2.0.0-424242-HPC"
+date-released: "2026-12-04"

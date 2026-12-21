@@ -1,0 +1,26 @@
+{
+  "utc_verified": "2026-12-17T18:17:17Z",
+  "summary": {
+    "dossier_file": "us_israel_bilateral_architecture_causal_dossier_2026.md",
+    "dossier_sha256": "4476afd9465e79a556502d2aff41521bf2622da786b8e732e3f1fff7b9f7049d",
+    "extracted_counts": {
+      "public_law": 12,
+      "us_code": 21,
+      "cfr_citation": 4,
+      "fec_committee_id": 4,
+      "irs_ein": 11,
+      "unsc_resolution": 7,
+      "iaea_doc": 4,
+      "hcj_case": 2,
+      "executive_order": 4,
+      "primary_urls": 36,
+      "structured_table_rows": 80
+    },
+    "total_audit_records": 185
+  },
+  "records_inserted": 185,
+  "csv_exported_rows": 185,
+  "worm_chain_valid": true,
+  "worm_chain_length": 1,
+  "worm_tip_hash": "7c498428efd14c0291a869552088d529d409998b6d9c00a5d8e8e945b685bc83"
+}

@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "VAKNAINSTARVERTHALOK",
+  "codeRepository": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK",
+  "url": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK",
+  "license": "https://unlicense.org",
+  "version": "2.0.0-424242-HPC",
+  "datePublished": "2026-12-04",
+  "programmingLanguage": [
+    "Python",
+    "C++",
+    "C",
+    "TypeScript",
+    "Solidity",
+    "SystemVerilog",
+    "Lean",
+    "Coq",
+    "Isabelle",
+    "SQL"
+  ],
+  "description": "Public-domain dual-plane deterministic evidence-reconstruction engine (M0-M7, bitemporal WORM, DGGS, dual Ed25519+SPHINCS+ seals) and cross-layer MLS formal verification & 7-fabric HPC orchestration stack.",
+  "creator": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0001-2102-3821",
+    "givenName": "Davyd",
+    "familyName": "Kochuhur",
+    "alternateName": "Zero Azimuth / Vivifactor",
+    "email": "raresoundbox@gmail.com"
+  },
+  "keywords": "Formal Verification, Bell-LaPadula MLS, WORM Ledger, Bitemporal Database, Discrete Global Grid Systems, Uber H3, Google S2, Structural Causal Models, Post-Quantum Cryptography, SLH-DSA, W3C DID, Exascale HPC"
+}

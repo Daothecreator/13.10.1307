@@ -1,0 +1,82 @@
+{
+  "schema": "Palantir-Foundry-AIP-OSv2-OntologySpec",
+  "policy_anchor": "FLA-POL-2026-ZA01",
+  "protocol_id": "a8f3c9d2e1b40571",
+  "rest_api_v2_base_template": "https://{tenant}.palantirfoundry.com/api/v2/ontologies/{ontologyRid}",
+  "arrow_flight_sql_endpoint_template": "grpc+tls://{tenant}.palantirfoundry.com:443",
+  "catalog_provenance": {
+    "catalog_sha256": "9db3fa7824a1df14a55ab5cb024f4f5f83a979ade60ee9ec73c2b627b40afd8f",
+    "catalog_cid_blake2b": "bafk2bzacebhgd3gnvn3vai37xemlxh2gkrq4hudojm4hnxpz2hycewnr5a662",
+    "total_entries": 136,
+    "boundary_summary": {
+      "AIR_GAPPED_OFFLINE_ONLY": 32,
+      "AUTH_REQUIRED_API": 12,
+      "PHYSICAL_VAULT_ONLY": 1,
+      "PUBLIC_API": 30,
+      "PUBLIC_BULK_DOWNLOAD": 8,
+      "PUBLIC_WEB_CATALOG": 53
+    }
+  },
+  "object_types": [
+    {
+      "apiName": "GlobalArchiveNode",
+      "primaryKey": "entry_id",
+      "properties": [
+        "entry_id",
+        "category_id",
+        "category_name",
+        "source_name",
+        "physical_facility",
+        "network_fabric_or_path",
+        "technical_architecture",
+        "access_boundary",
+        "sha256",
+        "cid_blake2b"
+      ]
+    },
+    {
+      "apiName": "PhysicalFacilityAnchor",
+      "primaryKey": "facility_h3_key",
+      "properties": [
+        "entry_id",
+        "dms_raw",
+        "lat",
+        "lon",
+        "h3_res15_hex",
+        "h3_res9_u64",
+        "s2_level14_token",
+        "mgrs_1m",
+        "olc_plus_code"
+      ]
+    },
+    {
+      "apiName": "EvidenceArchivePackage",
+      "primaryKey": "query_id",
+      "properties": [
+        "query_id",
+        "merkle_root_sha256",
+        "worm_seal_hash",
+        "ed25519_sig",
+        "sphincs_sig",
+        "zip_sha256"
+      ]
+    }
+  ],
+  "action_types": [
+    {
+      "apiName": "registerVerifiedEvidenceArchive",
+      "httpMethod": "POST",
+      "endpoint": "/actions/registerVerifiedEvidenceArchive/apply",
+      "precondition": "WORM_SYMMETRIC_RECEIPT_COMMITTED_AND_DUAL_SEAL_VERIFIED"
+    }
+  ],
+  "python_transform_meta_yaml": {
+    "transform_name": "global_archive_catalog_osv2_sync",
+    "input_dataset": "/BiCA/raw/global_archive_catalog_json",
+    "output_datasets": [
+      "/BiCA/ontology/global_archive_nodes_parquet",
+      "/BiCA/ontology/physical_facility_anchors_parquet"
+    ],
+    "compute_profile": "RUBIX_SPARK_DETERMINISTIC"
+  }
+}

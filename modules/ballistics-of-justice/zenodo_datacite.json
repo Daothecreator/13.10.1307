@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "title": "daothecreator/deep-black: Full-Repository Sovereign Forensic Ingestion, Decision-Utility Synthesis & Multi-Ecosystem Index (2026)",
+    "upload_type": "dataset",
+    "publication_date": "2026-11-28",
+    "description": "Primary-source forensic corpus (31 files, 49,470,236 B uncompressed, commit 7c57ed44c88e009a36a5727bb60efac0231c1671) auditing sovereign governance, Tier-1 SIFMU securities clearing (DTCC/NSCC/FICC), Alphabet antitrust, DOGE/OPM federal telemetry, WEF/Wallenberg interlocks, Gang of Eight/G7 statutes, NC3 deterrence, Enewetak nuclear legacy, biosecurity, and planetary energy abundance under policy FLA-POL-2026-ZA01.",
+    "creators": [
+      {
+        "name": "Kochuhur, Davyd",
+        "affiliation": "Zero Azimuth / Full Liability Authority (ZAFLA)",
+        "orcid": "0009-0001-2102-3821"
+      }
+    ],
+    "access_right": "open",
+    "license": "gpl-3.0-or-later",
+    "keywords": [
+      "SIFMU",
+      "DTCC",
+      "Antitrust",
+      "Alphabet",
+      "FinCEN",
+      "BOI",
+      "DOGE",
+      "OPM",
+      "WEF Davos",
+      "Wallenberg",
+      "Gang of Eight",
+      "NC3",
+      "Enewetak",
+      "Runit Dome",
+      "Biosecurity",
+      "DURC",
+      "Offshore Finance",
+      "ICANN RDAP",
+      "FLA-POL-2026-ZA01",
+      "Zero Azimuth"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/daothecreator/deep-black/tree/7c57ed44c88e009a36a5727bb60efac0231c1671",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.5281/zenodo.23047989",
+        "relation": "isPartOf",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.22521582",
+        "relation": "isPartOf",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.22163685",
+        "relation": "isPartOf",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.22172493",
+        "relation": "isPartOf",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.23669859",
+        "relation": "isPartOf",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.24053313",
+        "relation": "isPartOf",
+        "scheme": "doi"
+      }
+    ],
+    "communities": [
+      {
+        "identifier": "zero_azimuth_vivifactor"
+      }
+    ],
+    "version": "7c57ed44c88e"
+  }
+}

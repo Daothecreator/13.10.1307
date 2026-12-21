@@ -1,0 +1,252 @@
+{
+  "schema_version": "2026.12.17",
+  "compiled_utc": "2026-12-17T18:15:00Z",
+  "scope": "U.S.-Israel Bilateral Defense, Intelligence, Legislative, Lobbying, Diplomatic, Regional, Maritime, and Economic Primary-Source Audit Registry",
+  "apis": [
+    {
+      "source_id": "fec_committee_totals",
+      "domain": "campaign_finance",
+      "authority": "Federal Election Commission (OpenFEC v1)",
+      "endpoint_url": "https://api.open.fec.gov/v1/committee/{committee_id}/totals/",
+      "http_method": "GET",
+      "auth_mode": "query:api_key (DEMO_KEY or FEC_API_KEY)",
+      "rate_limit_spec": "1000 req/hr with key; 30 req/hr DEMO_KEY",
+      "response_encoding": "utf-8",
+      "targets": {
+        "AIPAC_PAC": "C00797670",
+        "UNITED_DEMOCRACY_PROJECT": "C00799031",
+        "JSTREETPAC": "C00441949",
+        "J_STREET_ACTION_FUND": "C00815753",
+        "DCCC": "C00000935",
+        "DSCC": "C00042366",
+        "NRCC": "C00075820",
+        "NRSC": "C00027466"
+      }
+    },
+    {
+      "source_id": "fec_independent_expenditures",
+      "domain": "campaign_finance",
+      "authority": "Federal Election Commission (OpenFEC v1)",
+      "endpoint_url": "https://api.open.fec.gov/v1/schedules/schedule_e/by_candidate/",
+      "http_method": "GET",
+      "auth_mode": "query:api_key",
+      "rate_limit_spec": "1000 req/hr with key",
+      "response_encoding": "utf-8",
+      "targets": {
+        "UNITED_DEMOCRACY_PROJECT": "C00799031",
+        "J_STREET_ACTION_FUND": "C00815753"
+      }
+    },
+    {
+      "source_id": "senate_lda_filings",
+      "domain": "lobbying_disclosure",
+      "authority": "U.S. Senate Office of Public Records (LDA API v1)",
+      "endpoint_url": "https://lda.senate.gov/api/v1/filings/",
+      "http_method": "GET",
+      "auth_mode": "optional header Authorization: Token <LDA_API_KEY> (keyless supported at reduced rate)",
+      "rate_limit_spec": "15 req/min anonymous; 120 req/min authenticated",
+      "response_encoding": "utf-8",
+      "targets": {
+        "AIPAC": "2718",
+        "ADL": "Anti-Defamation League",
+        "J_STREET": "J Street",
+        "RTX": "RTX Corporation",
+        "BOEING": "Boeing Company",
+        "LOCKHEED_MARTIN": "Lockheed Martin",
+        "ELBIT_AMERICA": "Elbit Systems of America"
+      }
+    },
+    {
+      "source_id": "senate_lda_contributions",
+      "domain": "lobbying_disclosure",
+      "authority": "U.S. Senate Office of Public Records (LDA API v1 LD-203)",
+      "endpoint_url": "https://lda.senate.gov/api/v1/contributions/",
+      "http_method": "GET",
+      "auth_mode": "optional header Authorization: Token <LDA_API_KEY>",
+      "rate_limit_spec": "15 req/min anonymous; 120 req/min authenticated",
+      "response_encoding": "utf-8"
+    },
+    {
+      "source_id": "doj_fara_active_registrants",
+      "domain": "foreign_agents_registration",
+      "authority": "U.S. Department of Justice National Security Division FARA Unit",
+      "endpoint_url": "https://efile.fara.gov/api/v1/Registrants/json/Active",
+      "http_method": "GET",
+      "auth_mode": "none",
+      "rate_limit_spec": "5 requests per 10 seconds rolling window (HTTP 429 on breach)",
+      "response_encoding": "iso-8859-1"
+    },
+    {
+      "source_id": "doj_fara_foreign_principals",
+      "domain": "foreign_agents_registration",
+      "authority": "U.S. Department of Justice National Security Division FARA Unit",
+      "endpoint_url": "https://efile.fara.gov/api/v1/ForeignPrincipals/json/Active/{registration_number}",
+      "http_method": "GET",
+      "auth_mode": "none",
+      "rate_limit_spec": "5 requests per 10 seconds rolling window",
+      "response_encoding": "iso-8859-1"
+    },
+    {
+      "source_id": "doj_fara_regdocs",
+      "domain": "foreign_agents_registration",
+      "authority": "U.S. Department of Justice National Security Division FARA Unit",
+      "endpoint_url": "https://efile.fara.gov/api/v1/RegDocs/json/{registration_number}",
+      "http_method": "GET",
+      "auth_mode": "none",
+      "rate_limit_spec": "5 requests per 10 seconds rolling window",
+      "response_encoding": "iso-8859-1"
+    },
+    {
+      "source_id": "usaspending_awards",
+      "domain": "defense_procurement",
+      "authority": "U.S. Department of the Treasury (USASpending.gov v2)",
+      "endpoint_url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+      "http_method": "POST",
+      "auth_mode": "none",
+      "rate_limit_spec": "100 records/page; sort key must appear in fields array",
+      "response_encoding": "utf-8",
+      "targets": [
+        "RAYTHEON COMPANY",
+        "RTX CORPORATION",
+        "ELBIT SYSTEMS OF AMERICA",
+        "THE BOEING COMPANY",
+        "LOCKHEED MARTIN CORPORATION",
+        "GENERAL DYNAMICS ORDNANCE AND TACTICAL SYSTEMS",
+        "OSHKOSH DEFENSE"
+      ]
+    },
+    {
+      "source_id": "sec_edgar_submissions",
+      "domain": "corporate_filings",
+      "authority": "U.S. Securities and Exchange Commission (EDGAR)",
+      "endpoint_url": "https://data.sec.gov/submissions/CIK{cik10}.json",
+      "http_method": "GET",
+      "auth_mode": "custom User-Agent required",
+      "rate_limit_spec": "10 requests/second max",
+      "response_encoding": "utf-8",
+      "targets": {
+        "RTX_CORP": "0000101829",
+        "ELBIT_SYSTEMS": "0001027664",
+        "BOEING": "0000012927",
+        "LOCKHEED_MARTIN": "0000936468",
+        "ALPHABET": "0001652044",
+        "PALO_ALTO_NETWORKS": "0001327567",
+        "CHEVRON": "0000093410",
+        "SERVICENOW": "0001373715"
+      }
+    },
+    {
+      "source_id": "propublica_nonprofit_990",
+      "domain": "nonprofit_think_tanks",
+      "authority": "IRS Form 990 via ProPublica Nonprofit Explorer API v2",
+      "endpoint_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/{ein}.json",
+      "http_method": "GET",
+      "auth_mode": "none",
+      "rate_limit_spec": "respectful polling (>= 1 req/sec)",
+      "response_encoding": "utf-8",
+      "targets": {
+        "AIPAC": "530217164",
+        "AJC": "135563393",
+        "ADL": "131818723",
+        "APN": "133509867",
+        "WINEP": "521376034",
+        "JINSA": "521233683",
+        "FDD": "134174402",
+        "AEI": "530218495",
+        "BROOKINGS": "530196577",
+        "CAP": "300126510",
+        "CNAS": "208084828"
+      }
+    },
+    {
+      "source_id": "census_intltrade_exports",
+      "domain": "bilateral_trade",
+      "authority": "U.S. Census Bureau International Trade API",
+      "endpoint_url": "https://api.census.gov/data/timeseries/intltrade/exports/hs",
+      "http_method": "GET",
+      "auth_mode": "optional query:key",
+      "rate_limit_spec": "500 req/day keyless",
+      "response_encoding": "utf-8",
+      "parameters": {
+        "CTY_CODE": "5081",
+        "HS_CHAPTERS": ["85", "93", "84", "71", "88", "30", "90"]
+      }
+    },
+    {
+      "source_id": "census_intltrade_imports",
+      "domain": "bilateral_trade",
+      "authority": "U.S. Census Bureau International Trade API",
+      "endpoint_url": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
+      "http_method": "GET",
+      "auth_mode": "optional query:key",
+      "rate_limit_spec": "500 req/day keyless",
+      "response_encoding": "utf-8",
+      "parameters": {
+        "CTY_CODE": "5081",
+        "HS_CHAPTERS": ["85", "30", "71", "90", "98"]
+      }
+    },
+    {
+      "source_id": "federal_register_docs",
+      "domain": "executive_regulatory",
+      "authority": "Office of the Federal Register API v1",
+      "endpoint_url": "https://www.federalregister.gov/api/v1/documents/{document_number}.json",
+      "http_method": "GET",
+      "auth_mode": "none",
+      "rate_limit_spec": "open public API",
+      "response_encoding": "utf-8",
+      "targets": {
+        "PROCLAMATION_9852_GOLAN": "2019-06199",
+        "EO_14199_UNRWA": "2025-02504",
+        "DOJ_FARA_NPRM_90FR40": "2024-30871"
+      }
+    },
+    {
+      "source_id": "govinfo_public_laws",
+      "domain": "statutory_legislation",
+      "authority": "U.S. Government Publishing Office (GovInfo API)",
+      "endpoint_url": "https://api.govinfo.gov/packages/{package_id}/summary",
+      "http_method": "GET",
+      "auth_mode": "query:api_key (DEMO_KEY or GOVINFO_API_KEY)",
+      "rate_limit_spec": "1000 req/hr with key",
+      "response_encoding": "utf-8",
+      "targets": {
+        "PL_104_45_JERUSALEM_EMBASSY": "PLAW-104publ45",
+        "PL_110_429_QME": "PLAW-110publ429",
+        "PL_112_150_ENHANCED_SECURITY": "PLAW-112publ150",
+        "PL_113_296_STRATEGIC_PARTNERSHIP": "PLAW-113publ296",
+        "PL_118_31_FY24_NDAA": "PLAW-118publ31",
+        "PL_118_47_UNRWA_PAUSE": "PLAW-118publ47",
+        "PL_118_50_ISRAEL_SUPPLEMENTAL": "PLAW-118publ50",
+        "PL_119_75_FY26_APPROPRIATIONS": "PLAW-119publ75"
+      }
+    },
+    {
+      "source_id": "eia_steo_chokepoints",
+      "domain": "energy_maritime_security",
+      "authority": "U.S. Energy Information Administration API v2",
+      "endpoint_url": "https://api.eia.gov/v2/steo/data/",
+      "http_method": "GET",
+      "auth_mode": "query:api_key",
+      "rate_limit_spec": "5000 rows/request",
+      "response_encoding": "utf-8"
+    }
+  ],
+  "immutable_document_anchors": [
+    {"id": "UNSC-478", "date": "1980-08-20", "url": "https://digitallibrary.un.org/record/25618"},
+    {"id": "UNSC-487", "date": "1981-06-19", "url": "https://digitallibrary.un.org/record/22225?ln=en"},
+    {"id": "UNSC-497", "date": "1981-12-17", "url": "https://digitallibrary.un.org/record/26751"},
+    {"id": "UNSC-1701", "date": "2006-08-11", "url": "https://digitallibrary.un.org/record/581053"},
+    {"id": "UNSC-2334", "date": "2016-12-23", "url": "https://digitallibrary.un.org/record/853446"},
+    {"id": "UNSC-2735", "date": "2024-06-10", "url": "https://www.un.org/unispal/document/sres2735-2024-10jun24/"},
+    {"id": "UNSC-2790", "date": "2025-08-29", "url": "https://peacekeeping.un.org/en/news/security-council-extends-unifils-mandate-resolution-2790-2025"},
+    {"id": "UNSC-2803", "date": "2025-11-17", "url": "https://digitallibrary.un.org/record/4093207"},
+    {"id": "ICJ-CASE-186", "date": "2024-07-19", "url": "https://www.icj-cij.org/case/186"},
+    {"id": "ICJ-CASE-196", "date": "2025-10-22", "url": "https://www.icj-cij.org/case/196"},
+    {"id": "IAEA-GOV-2026-8", "date": "2026-02-27", "url": "https://www.iaea.org/sites/default/files/gov2026-8.pdf"},
+    {"id": "IAEA-GOV-2026-50", "date": "2026-09-01", "url": "https://www.iaea.org/sites/default/files/gov2026-50.pdf"},
+    {"id": "WB-GAZA-RDNA-2026", "date": "2026-04-19", "url": "https://thedocs.worldbank.org/en/doc/e539cbf23b348c3d4fc69b8a7e9c9d7d-0280062026/original/Gaza-RDNA-2026-Final-April-19.pdf"},
+    {"id": "HCJ-5658-23", "date": "2024-01-01", "url": "https://versa.cardozo.yu.edu/opinions/movement-quality-government-israel-v-knesset"},
+    {"id": "KNESSET-26-RESULTS", "date": "2026-11-01", "url": "https://www.gov.il/en/pages/results-26"}
+  ]
+}

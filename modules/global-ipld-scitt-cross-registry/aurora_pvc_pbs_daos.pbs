@@ -1,0 +1,11 @@
+#!/bin/bash
+#PBS -N bica_aurora_pvc
+#PBS -l select=4:system=aurora
+#PBS -l walltime=02:00:00
+#PBS -l filesystems=flare:daos_user_fs
+#PBS -j oe
+# Aurora (Xeon Max + PVC 1550 / PBS Pro + Cray PALS + DAOS)
+set -euo pipefail
+export LD_PRELOAD=/usr/lib64/libpil4dfs.so
+export POLICY_ANCHOR=FLA-POL-2026-ZA01
+mpiexec -ppn 12 --depth=8 gpu_tile_compact.sh   python3 reality_terminal.py   --cli-event "${BICA_EVENT:-Global archive spatiotemporal correlation}"   --cli-subject "${BICA_SUBJECT:-GlobalArchiveCatalog}"

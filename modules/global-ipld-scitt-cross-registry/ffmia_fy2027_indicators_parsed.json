@@ -1,0 +1,310 @@
+[
+  {
+    "goal": "FFMIA Category / Goal",
+    "category": "Indicator Category",
+    "indicator": "Indicator",
+    "fmcf_ref": "Applicable FMCF Reference(s)",
+    "evidence": "Indicator Evidence"
+  },
+  {
+    "goal": "1.0 Federal Financial Information Management and Reporting",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "1.1.1 Recording Financial Information",
+    "indicator": "1.1.1.1 Federal funds, assets, liabilities, revenue (collections and receivables), expenditures (obligations and payments), and costs are consistently, completely, and accurately recorded in a timely manner in the agency's core financial system (Core FS) based on financial information received.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.010.010 Budget Setup and Maintenance;\nFFM.020.010 Financial Asset Information Processing - Property, Plant, and Equipment;\nFFM.020.020 Financial Asset Information Processing - Loans;\nFFM.020.030 Financial Asset Information Processing - Heritage Assets;\nFFM.020.040 Financial Asset Information Processing - Federal Oil and Gas Resources;\nFFM.020.050 Financial Asset Information Processing - Other Federal Assets;\nFFM.030.020 Obligation Management;\nFFM.030.030 Payment Processing \u2013 Intragovernmental Payments;\nFFM.030.040 Payment Processing \u2013 Payroll Payments;\nFFM.030.050 Payment Processing \u2013 Travel Temporary Duty (TDY) and Local Payments;\nFFM.030.060 Payment Processing \u2013 Travel PCS Payments;\nFFM.030.070 Payment Processing \u2013 Commercial Payments;\nFFM.030.080 Payment Processing \u2013 Grant Payments;\nFFM.030.090 Payment Processing \u2013 Loan Payments;\nFFM.030.100 Payment Processing \u2013 Other Payments;\nFFM.030.110 Payment Disbursement;\nFFM.030.120 Payment Confirmation and Issue Resolution;\nFFM.040.010 Revenue Processing;",
+    "evidence": "Documentation that provides evidence Federal funds, assets, liabilities, revenue (collections and receivables), expenditures (obligations and payments), and costs are consistently, completely, and accurately recorded in a timely manner in the agency's core financial system (Core FS) based on financial information received."
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM.060.020 Public Receivable Setup and Billing Invoicing;\nFFM.060.030 Public Receipt Processing;\nFFM.060.040 Public Receivable Credit Memo and Adjustment Processing;\nFFM.060.050 Public Receivable Monitoring and Maintenance;\nFFM.060.070 Intragovernmental Receivable Set-Up and Maintenance;\nFFM.060.080 Intragovernmental Receivable Settlement;\nFFM.080.020 Cost Accumulation and Allocation;\nFFM.090.030 Accrual and Liability/Asset Processing",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM Business Use Cases:\n010.FFM.L1.01 Budget Authority Set-Up;\n010.FFM.L1.02 Spending Authority from Offsetting Collections (Reimbursables);\n010.FFM.L1.03 Budget Authority Transfers;\n010.FFM.L1.04 Continuing Resolution;\n010.FFM.L3.01 Special Authorities;\n020.FFM.L1.01 Purchased and Leased Equipment;\n020.FFM.L1.02 Bulk Purchases;\n020.FFM.L1.03 Bulk Purchase Immediately Distributed;\n020.FFM.L2.01 Complex Systems;\n020.FFM.L2.02 Leased Real Property;\n020.FFM.L2.03 Real Property Construction, Rental, and Disposal;\n020.FFM.L3.01 Multi-Use Heritage Asset Construction and Impairment;\n030.FFM.L1.01 Procurement Within a Single Fiscal Year;\n030.FFM.L1.02 Procurement During Continuing Resolution;\n030.FFM.L2.01 Procurement Across Fiscal Years Using Multi-Year Funds;\n030.FFM.L2.02 Single Award from Multiple Procurement Requests;\n040.FFM.L1.01 Expenditures Within a Single Fiscal Year;\n040.FFM.L1.02 Acquiring Services;\n040.FFM.L2.01 Expenditures Across Fiscal Years Using Multi-Year Funds with Invoicing Options;\n040.FFM.L2.02 Four-Way Match;\n040.FFM.L2.03 Purchase Card; \n040.FFM.L2.04 Novation;",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "050.FFM.L1.01 Vendor Refund Receivable Submitted to Treasury;\n050.FFM.L1.02 Travel Advance Overpayment Receivable;\n050.FFM.L2.01 Delinquent Debt Processing;\n050.FFM.L2.02 Aggregated Custodial Revenues;\n060.FFM.L1.01 Period End Adjustments and Reporting;\n060.FFM.L2.01 Consolidated Financial Statements;\n070.FFM.L1.01 Intragovernmental Buy/Sell Activity \u2013 Seller\u2019s Perspective;\n070.FFM.L1.02 Intragovernmental Buy/Sell Activity \u2013 Buyer\u2019s Perspective; \n070.FFM.L1.03 Streamlined Intragovernmental Buy/Sell Activity \u2013 Seller\u2019s Perspective;\n070.FFM.L3.01 Reimbursable Services for a Non-Federal Government Entity;\n080.FFM.L1.01 Grants Paid Through Payment Processing Service;\n080.FFM.L2.01 Grants Paid Through Financial Management System;\n090.FFM.L1.01 Post Payroll;\n100.FFM.L1.01 Temporary Duty (TDY) Travel;\n100.FFM.L2.01 Permanent Change of Station;\n100.FFM.L3.01 Travel Sponsored by Non-Federal Source;\n110.FFM.L2.01 Federal Government Direct Loans Subject to Credit Reform;\n110.FFM.L2.02 Federal Government Guaranteed Loans Subject to Credit Reform;\n120.FFM.L2.01 Government Benefit Payments and Check Cancellations",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM Business Capabilities:\nFFM.010.010.012;\nFFM.020.010.012;\nFFM.020.020.012;\nFFM.020.030.012;\nFFM.020.040.012;\nFFM.020.050.012;\nFFM.030.020.012;\nFFM.030.020.022;\nFFM.030.020.041;\nFFM.030.020.047;\nFFM.030.030.015;\nFFM.030.030.023;\nFFM.030.050.012;\nFFM.030.060.012;\nFFM.030.070.012;\nFFM.030.080.012;\nFFM.030.090.012;\nFFM.030.100.012;\nFFM.030.110.022;\nFFM.030.120.042;\nFFM.040.010.013;\nFFM.040.010.016;\nFFM.040.010.022;",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM.060.020.012;\nFFM.060.040.032;\nFFM.060.050.032;\nFFM.060.070.013;\nFFM.060.080.015;\nFFM.080.020.011;\nFFM.090.030.022\n\nCore FS Pre-Built Business Information Exchanges (BIEs):\nCIR-FFM BIE;\nCRS-FFM BIE;\nGINV Order-FFM BIE;\nGINV PerformSettle-FFM BIE;\nGINV 7600EZ-FFM BIE;\nPACER Pmt Funds Ret-FFM BIE;\nPIVOT-FFM BIE;\nPAM Acceptance-FFM BIE;\nACQ-FFM BIE;\nGRM-FFM BIE;\nRPM-FFM BIE;\nTRT-FFM BIE",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "Core FS Pre-Built Business Reports:\nTransaction Detail\n\nFFM Performance Measures:\nFFM.010.010.0012 Budget Document Processing Timeliness;\nFFM.030.030.0011 Intragovernmental Funds Transfer Payment Request Entry Timeliness;\nFFM.030.040.0012 Payroll Payment Posting Timeliness;\nFFM.030.050.0031 Traveler Payment Request Processing Timeliness;\nFFM.030.070.0011 Small Business Payment Request Processing Timeliness;\nFFM.030.070.0022 Centrally Billed Account Payment Request Processing Timeliness;\nFFM.030.070.0023 Travel and Fleet Charge Card Statement Processing Timeliness;\nFFM.030.070.0033 Commercial Invoice Payment Request Processing Timeliness;\nFFM.030.080.0012 Grant Payment Request Entry Timeliness;\nFFM.060.030.0017 Public Receipt Collections Posting Timeliness",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "1.1.2 Accounting for Financial Information",
+    "indicator": "1.1.2.1 Federal funds, assets, liabilities, revenue (collections and receivables), expenditures (obligations and payments), and costs are consistently, completely, and accurately accounted for in the agency's core financial system (Core FS) general ledger based on FASAB and Treasury accounting standards.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.090.020 General Ledger Posting\n\nFFM Business Use Cases:\n010.FFM.L1.01 Budget Authority Set-Up;\n010.FFM.L1.02 Spending Authority from Offsetting Collections (Reimbursables);\n010.FFM.L1.03 Budget Authority Transfers;\n010.FFM.L1.04 Continuing Resolution;\n010.FFM.L3.01 Special Authorities;\n020.FFM.L1.01 Purchased and Leased Equipment;\n020.FFM.L1.02 Bulk Purchases;\n020.FFM.L1.03 Bulk Purchase Immediately Distributed;\n020.FFM.L2.01 Complex Systems;\n020.FFM.L2.02 Leased Real Property;\n020.FFM.L2.03 Real Property Construction, Rental and Disposal;\n020.FFM.L3.01 Multi-Use Heritage Asset Construction and Impairment;\n030.FFM.L1.01 Procurement Within a Single Fiscal Year;\n030.FFM.L1.02 Procurement During Continuing Resolution;\n030.FFM.L2.01 Procurement Across Fiscal Years Using Multi-Year Funds;\n030.FFM.L2.02 Single Award from Multiple Procurement Requests;\n040.FFM.L1.01 Expenditures Within a Single Fiscal Year;\n040.FFM.L1.02 Acquiring Services;\n040.FFM.L2.01 Expenditures Across Fiscal Years Using Multi-Year Funds with Invoicing Options;",
+    "evidence": "Documentation that provides evidence Federal funds, assets, liabilities, revenue (collections and receivables), expenditures (obligations and payments), and costs are consistently, completely, and accurately accounted for in the agency's core financial system (Core FS) general ledger based on FASAB and Treasury accounting standards."
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "040.FFM.L2.02 Four-Way Match;\n040.FFM.L2.03 Purchase Card; \n040.FFM.L2.04 Novation;\n050.FFM.L1.01 Vendor Refund Receivable Submitted to Treasury; \n050.FFM.L1.02 Travel Advance Overpayment Receivable;\n050.FFM.L2.01 Delinquent Debt Processing;\n050.FFM.L2.02 Aggregated Custodial Revenues;\n060.FFM.L1.01 Period End Adjustments and Reporting;\n060.FFM.L2.01 Consolidated Financial Statements;\n070.FFM.L1.01 Intragovernmental Buy/Sell Activity \u2013 Seller\u2019s Perspective;\n070.FFM.L1.02 Intragovernmental Buy/Sell Activity \u2013 Buyer\u2019s Perspective; \n070.FFM.L1.03 Streamlined Intragovernmental Buy/Sell Activity \u2013 Seller\u2019s Perspective;\n070.FFM.L3.01 Reimbursable Services for a Non-Federal Government Entity;\n080.FFM.L1.01 Grants Paid Through Payment Processing Service;\n080.FFM.L2.01 Grants Paid Through Financial Management System;\n090.FFM.L1.01 Post Payroll;\n100.FFM.L1.01 Temporary Duty (TDY) Travel;\n100.FFM.L2.01 Permanent Change of Station;\n100.FFM.L3.01 Travel Sponsored by Non-Federal Source;\n110.FFM.L2.01 Federal Government Direct Loans Subject to Credit Reform;\n110.FFM.L2.02 Federal Government Guaranteed Loans Subject to Credit Reform;\n120.FFM.L2.01 Government Benefit Payments and Check Cancellations",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM Business Capabilities:\nFFM.010.010.013;\nFFM.010.020.031;\nFFM.020.010.013;\nFFM.020.020.013;\nFFM.020.030.013;\nFFM.020.040.013;\nFFM.020.050.013;\nFFM.030.020.013;\nFFM.030.020.023;\nFFM.030.030.016;\nFFM.030.030.024;\nFFM.030.050.013;\nFFM.030.060.013;\nFFM.030.070.013;\nFFM.030.080.013;\nFFM.030.090.013;\nFFM.030.100.013;\nFFM.040.010.017;\nFFM.040.010.023;",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM.060.020.013;\nFFM.060.070.014;\nFFM.060.080.016;\nFFM.070.010.041;\nFFM.080.020.012;\nFFM.090.020.011;\nFFM.090.020.012;\nFFM.090.030.023;\nFFM.100.030.014\n\nCore FS Pre-Built Business Reports:\nTransaction Detail;\nTrial Balance\n\nFFM Performance Measures:\nFFM.100.010.0011 Proprietary (B2P) Account Balancing;\nFFM.100.010.0012 Budgetary to Proprietary Reconciliations Ratio;\nFFM.100.010.0014 Standard General Ledger (SGL) Normal Balance Ratio;\nFFM.100.010.0015 Suspense Account Reconciliation",
+    "evidence": ""
+  },
+  {
+    "goal": "1.1: Consistently, completely, and accurately record and account for federal funds, assets, liabilities, revenues, expenditures, and costs.",
+    "category": "1.1.3 Reconciling Financial Information",
+    "indicator": "1.1.3.1 Federal funds, assets, liabilities, revenue (collections and receivables), expenditures (obligations and payments), and costs that have been recorded and accounted for in the agency's core financial system (Core FS) general ledger are traceable to and reconciled with the source of information.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.100.010 Reconciliation of General Ledger and Subledgers;\nFFM.100.020 Reconciliation of Intragovernmental Activity;\nFFM.100.030 Reconciliation with Treasury Balance\n\nFFM Business Use Cases:\n060.FFM.L1.01 Period End Adjustments and Reporting\n\nFFM Business Capabilities:\nFFM.100.010.011;\nFFM.100.030.012\n\nCore FS Pre-Built Business Reports:\nTransaction Detail\n\nFFM Performance Measures:\nFFM.100.010.0011 General Ledger to Subledger Traceability;\nFFM.100.030.0011 Fund Balance with Treasury (FBWT)/1010 Reconciliation Aging;\nFFM.100.030.0012 Fund Balance with Treasury Percent Dollar Difference;\nFFM.100.030.0013 Trading Partner Code Accuracy;\nFFM.100.030.0014 Treasury Account Symbol (TAS) Certifications;\nFFM.100.030.0015 Treasury Shared Accounting Module (SAM) Default Account Reconciliation",
+    "evidence": "Documentation that provides evidence Federal funds, assets, liabilities, revenue (collections and receivables), expenditures (obligations and payments), and costs that have been recorded and accounted for in the agency's core financial system (Core FS) general ledger are traceable to and reconciled with the source of information."
+  },
+  {
+    "goal": "1.2: Provide timely and reliable Federal financial management information, of appropriate form and content to agency program managers for managing current government programs and activities.",
+    "category": "1.2.1 Providing Agency Budget Execution Information",
+    "indicator": "1.2.1.1 Timely and reliable budget execution information, of appropriate form and content, is provided to agency program managers.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.010.030 Budgetary Reporting\n\nCore FS Pre-Built Business Reports:\nStatus of Funding;\nObligation Status",
+    "evidence": "Documentation that provides evidence timely and reliable budget execution information, of appropriate form and content, is provided to agency program managers."
+  },
+  {
+    "goal": "1.2: Provide timely and reliable Federal financial management information, of appropriate form and content to agency program managers for managing current government programs and activities.",
+    "category": "1.2.2 Providing Agency Financial Asset Information",
+    "indicator": "1.2.2.1 Timely and reliable financial asset information, of appropriate form and content, is provided to agency program managers.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.020.060 Financial Asset Information Reporting",
+    "evidence": "Documentation that provides evidence timely and reliable financial asset information, of appropriate form and content, is provided to agency program managers."
+  },
+  {
+    "goal": "1.2: Provide timely and reliable Federal financial management information, of appropriate form and content to agency program managers for managing current government programs and activities.",
+    "category": "1.2.3 Providing Agency Payment Information",
+    "indicator": "1.2.3.1 Timely and reliable payment information, of appropriate form and content, is provided to agency program managers.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.030.130 Payment Reporting\n\nCore FS Pre-Built Business Reports:\nAP Invoice Status",
+    "evidence": "Documentation that provides evidence timely and reliable payment information, of appropriate form and content, is provided to agency program managers."
+  },
+  {
+    "goal": "1.2: Provide timely and reliable Federal financial management information, of appropriate form and content to agency program managers for managing current government programs and activities.",
+    "category": "1.2.4 Providing Agency Revenue, Collection, and Receivable Information",
+    "indicator": "1.2.4.1 Timely and reliable revenue, collection, and receivable information, of appropriate form and content, is provided to agency program managers.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.040.020 Revenue Reporting;\nFFM.060.060 Public Receivable and Collection Reporting;\nFFM.060.090 Intragovernmental Receivable Monitoring and Reporting\n\nFFM Business Capabilities:\nFFM.060.090.012;\nFFM.060.090.014\n\nCore FS Pre-Built Business Reports:\nReceivable Status;\nAged Receivables;\nReimbursable Agreement Status;\nReimbursable Agreement Analysis",
+    "evidence": "Documentation that provides evidence timely and reliable revenue, collection, and receivable information, of appropriate form and content, is provided to agency program managers."
+  },
+  {
+    "goal": "1.3: Provide timely and reliable federal financial management information of appropriate form and content for continuing use by stakeholders external to the agency, including the \nPresident, the Congress, and \nthe public.",
+    "category": "1.3.1 Providing Budgetary and Financial Information to OMB, Treasury, and the Public",
+    "indicator": "1.3.1.1 Timely and reliable budget execution information, in the specified form and with specified content, is provided to OMB.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.010.030 Budgetary Reporting;\nFFM.110.010 Treasury Reporting\n\nFFM Business Use Cases:\n060.FFM.L1.01 Period End Adjustments and Reporting\n\nFFM Business Capabilities:\nFFM.010.030.012\n\nCore FS Pre-Built Business Reports:\nCombined Schedule X (Schedule P data)\n\nCore FS Pre-Built Business Information Exchanges (BIEs):\nFFM-GTAS BIE\n\nFFM Performance Measures:\nFFM.010.030.0011 Budgetary Authority Submission Timeliness",
+    "evidence": "Documentation that provides evidence timely and reliable budget execution information, in the specified form and with specified content, is provided to OMB."
+  },
+  {
+    "goal": "1.3: Provide timely and reliable federal financial management information of appropriate form and content for continuing use by stakeholders external to the agency, including the \nPresident, the Congress, and \nthe public.",
+    "category": "",
+    "indicator": "1.3.1.2 Timely and reliable financial information, in the specified form and with specified content, is provided to Treasury.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.060.060 Public Receivable and Collection Reporting;\nFFM.070.030 Delinquent Debt Reporting;\nFFM.110.010 Treasury Reporting\n\nFFM Business Use Cases:\n060.FFM.L1.01 Period End Adjustments and Reporting\n\nFFM Business Capabilities:\nFFM.060.060.011;\nFFM.070.030.011;\nFFM.110.010.011\n\nCore FS Pre-Built Business Reports:\nTreasury Report on Receivables\n\nCore FS Pre-Built Business Information Exchanges (BIEs):\nCARS TASBETC-FFM BIE;\nFFM-DATA Act Files BIE;\nFFM-GTAS BIE\n\nFFM Performance Measures:\nFFM.110.010.0011 GTAS Submission Timeliness;\nFFM.110.010.0013 DATA Act Report Timeliness",
+    "evidence": "Documentation that provides evidence timely and reliable financial information, in the specified form and with specified content, is provided to Treasury."
+  },
+  {
+    "goal": "1.3: Provide timely and reliable federal financial management information of appropriate form and content for continuing use by stakeholders external to the agency, including the \nPresident, the Congress, and \nthe public.",
+    "category": "",
+    "indicator": "1.3.1.3 Timely and reliable financial statements, in the specified form and with specified content, are provided to Treasury and the public.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.110.020 Financial Statement Preparation\n\nFFM Business Use Cases:\n060.FFM.L1.01 Period End Adjustments and Reporting;\n060.FFM.L2.01 Consolidated Financial Statements\n\nCore FS Pre-Built Business Reports:\nFinancial Statements\n\nFFM Performance Measures:\nFFM.110.020.0012 Financial Statements Compliance;\nFFM.110.020.0013 Unaudited Interim Financial Statements Submission Timeliness;\nFFM.110.020.0014 Audited Final Financial Statements Submission Timeliness",
+    "evidence": "Documentation that provides evidence timely and reliable financial statements, in the specified form and with specified content, are provided to Treasury and the public."
+  },
+  {
+    "goal": "1.4: Provide timely and reliable federal financial management information of \nappropriate form and content \nthat can be linked to strategic\ngoals and performance information.",
+    "category": "1.4.1 Providing Agency Program Cost Information",
+    "indicator": "1.4.1.1 Agency costs accumulated by project, responsibility segment, and/or cost center are consistently, completely, and accurately attributed or allocated to major agency programs.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.010.020 Fund Allocation and Control;\nFFM.080.010 Cost Management Setup and Maintenance;\nFFM.080.020 Cost Accumulation and Allocation;\nFFM.080.030 Cost Reporting\n\nFFM Business Use Cases:\n070.FFM.L1.01 Intragovernmental Buy/Sell Activity \u2013 Seller\u2019s Perspective;\n070.FFM.L3.01 Reimbursable Services for a Non-Federal Government Entity\n\nFFM Business Capabilities:\nFFM.010.020.011;\nFFM.080.010.011;\nFFM.080.020.011\n\nCore FS Pre-Built Business Reports:\nStatus of Funding;\nObligation Status;\nReimbursable Agreement Analysis;\nTransaction Detail",
+    "evidence": "Documentation that provides evidence agency costs accumulated by project, responsibility segment, and/or cost center are consistently, completely, and accurately attributed or allocated to major agency programs."
+  },
+  {
+    "goal": "1.4: Provide timely and reliable federal financial management information of \nappropriate form and content \nthat can be linked to strategic\ngoals and performance information.",
+    "category": "",
+    "indicator": "1.4.1.2 Agency costs presented in the Statement of Net Costs are clearly linked to major agency programs.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.110.020 Financial Statement Preparation\n\nFFM Business Use Cases:\n060.FFM.L1.01 Period End Adjustments and Reporting;\n060.FFM.L2.01 Consolidated Financial Statements\n\nCore FS Pre-Built Business Reports:\nFinancial Statements\n\nFFM Performance Measures:\nFFM.110.020.0012 Financial Statements Compliance",
+    "evidence": "Documentation that provides evidence agency costs presented in the Statement of Net Costs are clearly linked to major agency programs."
+  },
+  {
+    "goal": "2.0 Financial Management and Internal Controls",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "",
+    "evidence": ""
+  },
+  {
+    "goal": "2.1: Provide internal control to restrict federal obligations and outlays to those\nauthorized by law and within the amount available.",
+    "category": "2.1.1 Controlling Funds",
+    "indicator": "2.1.1.1 Agency obligations and outlays are restricted to those authorized by law and within the amount available.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.010.020 Fund Allocation and Control\n\nFFM Business Use Cases:\n010.FFM.L1.01 Budget Authority Set-Up;\n010.FFM.L1.02 Spending Authority from Offsetting Collections (Reimbursables);\n010.FFM.L1.04 Continuing Resolution;\n010.FFM.L3.01 Special Authorities\n\nFFM Business Capabilities:\nFFM.010.020.021;\nFFM.010.020.022\n\nCore FS Pre-Built Business Reports:\nStatus of Funding",
+    "evidence": "Documentation that provides evidence agency obligations and outlays are restricted to those authorized by law and within the amount available."
+  },
+  {
+    "goal": "2.1: Provide internal control to restrict federal obligations and outlays to those\nauthorized by law and within the amount available.",
+    "category": "2.1.2 Reporting ADA Violations",
+    "indicator": "2.1.2.1 Anti-deficiency Act (ADA) violations are reported completely and timely.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.010.030 - Budgetary Reporting\n\nFFM Business Capabilities:\nFFM.010.030.012\n\nCore FS Pre-Built Business Reports:\nStatus of Funding\n\nFFM Performance Measures:\nFFM.010.030.0021 Anti-Deficiency Act (ADA) Violation Report Volume;\nFFM.010.030.0022 Anti-Deficiency Act (ADA) Violation Reporting Timeliness",
+    "evidence": "Documentation that provides evidence Anti-deficiency Act (ADA) violations are reported completely and timely."
+  },
+  {
+    "goal": "2.2: Perform Federal financial management operations effectively within resources available.",
+    "category": "2.2.1 Disbursing Payments",
+    "indicator": "2.2.1.1 Federal payments to commercial entities are disbursed as specified in the Prompt Payment Act.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.030.070 Payment Processing Commercial Payments\n\nFFM Business Use Cases:\n040.FFM.L1.01 Expenditures Within a Single Fiscal Year;\n040.FFM.L1.02 Acquiring Services;\n040.FFM.L2.01 Expenditures Across Fiscal Years Using Multi-Year Funds with Invoicing Options;\n040.FFM.L2.02 Four-Way Match;\n040.FFM.L2.03 Purchase Card;\n040.FFM.L2.04 Novation\n\nFFM Business Capabilities:\nFFM.030.070.021;\nFFM.030.070.022\n\nCore FS Pre-Built Business Reports:\nAP Prompt Pay\n\nCore FS Pre-Built Business Information Exchanges (BIEs):\nACQ-FFM BIE;\nIPP Invoice-FFM BIE",
+    "evidence": "Documentation that provides evidence federal payments to commercial entities are disbursed as specified in the Prompt Payment Act."
+  },
+  {
+    "goal": "2.2: Perform Federal financial management operations effectively within resources available.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM Performance Measures:\nFFM.030.070.0011 Small Business Payment Request Processing Timeliness;\nFFM.030.070.0022 Centrally Billed Account Payment Request Processing Timeliness;\nFFM.030.070.0033 Commercial Invoice Payment Request Processing Timeliness;\nFFM.030.070.0041 Commercial Invoice Payment Interest and Penalties Paid Amount",
+    "evidence": ""
+  },
+  {
+    "goal": "2.2: Perform Federal financial management operations effectively within resources available.",
+    "category": "",
+    "indicator": "2.2.1.2 Federal payments are disbursed electronically unless specifically exempted.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.030.110 Payment Disbursement\n\nCore FS Pre-Built Business Information Exchanges (BIEs):\nFFM-PAM BIE;\nFFM-SPS BIE\n\nFFM Performance Measures:\nFFM.030.110.0011 Non-Tax Payments via Electronic Funds Transfer (EFT) Ratio",
+    "evidence": "Documentation that provides evidence federal payments are disbursed electronically unless specifically exempted."
+  },
+  {
+    "goal": "2.2: Perform Federal financial management operations effectively within resources available.",
+    "category": "2.2.2 Collecting Federal Debts",
+    "indicator": "2.2.2.1 Debts owed to the federal \ngovernment are collected effectively and efficiently.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.060.020 Public Receivable Setup and Billing Invoicing;\nFFM.060.030 Public Receipt Processing;\nFFM.060.040 Public Receivable Credit Memo and Adjustment Processing;\nFFM.060.050 Public Receivable Monitoring and Maintenance;\nFFM.070.010 Delinquent Debt Collection;\nFFM.070.020 Delinquent Debt Write-off and Closeout;\nFFM.070.030 Delinquent Debt Reporting\n\nFFM Business Use Cases:\n020.FFM.L2.03 Real Property Construction, Rental, and Disposal;\n050.FFM.L1.01 Vendor Refund Receivable Submitted to Treasury; \n050.FFM.L2.01 Delinquent Debt Processing;\n070.FFM.L3.01 Reimbursable Services for a Non-Federal Government Entity;\n080.FFM.L2.01 Grants Paid Through Financial Management System;\n110.FFM.L2.02 Federal Government Guaranteed Loans Subject to Credit Reform",
+    "evidence": "Documentation that provides evidence debts owed to the federal government are collected effectively and efficiently."
+  },
+  {
+    "goal": "2.2: Perform Federal financial management operations effectively within resources available.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM Business Capabilities:\nFFM.060.020.011;\nFFM.060.020.012;\nFFM.060.020.013;\nFFM.060.020.021;\nFFM.060.030.021;\nFFM.060.030.031;\nFFM.060.040.031;\nFFM.060.040.032;\nFFM.060.040.033;\nFFM.060.050.031;\nFFM.060.050.032;\nFFM.060.050.033;\nFFM.070.010.011;\nFFM.070.010.021;\nFFM.070.010.031\n\nCore FS Pre-Built Business Reports:\nDunning Notice;\nReceivable Status;\nAged Receivables",
+    "evidence": ""
+  },
+  {
+    "goal": "2.2: Perform Federal financial management operations effectively within resources available.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "Core FS Pre-Built Business Information Exchanges (BIEs):\nFFM-CRS BIE;\nCRS-FFM BIE;\nCIR-FFM BIE;\nCross Servicing Debt Collection System (CSDCS)\n\nFFM Performance Measures:\nFFM.060.050.0016 Federal Accounts Receivable (AR) Aging Amount;\nFFM.060.050.0017 Federal Accounts Receivable (AR) Aging Count;\nFFM.060.050.0020 Non-Federal Accounts Receivable (AR) Over 120  Days Amount;\nFFM.060.050.0021 Non-Federal Accounts Receivable (AR) Over 120 Days Count;\nFFM.060.050.0023 Accounts Receivable (AR) Over 120 Days Percentage;\nFFM.070.010.0011 Due Process Action Completion Timeliness;\nFFM.070.010.0013 Delinquent Debt Referred to Treasury Timeliness;\nFFM.070.010.0014 Eligible Delinquent Debt Referral Rate;\nFFM.070.020.0012 Delinquent Debt Closeout Efficiency;\nFFM.070.020.0014 Delinquent Debt Closeout Timeliness",
+    "evidence": ""
+  },
+  {
+    "goal": "2.3: Minimize waste, loss, unauthorized use, or misappropriation of federal funds, property, and other assets within resources available.",
+    "category": "2.3.1 Ensuring Payment Integrity",
+    "indicator": "2.3.1.1 Entities receiving federal payments are consistently checked for eligibility to receive federal payments.",
+    "fmcf_ref": "FFM Functions and Activities:\nFFM.030.010 Payee Setup and Maintenance;\nFFM.030.100 Payment Processing \u2013 Other Payments;\nFFM.030.110 Payment Disbursement;\nFFM.030.120 Payment Confirmation and Issue Resolution\n\nFFM Business Use Cases:\n020.FFM.L2.02 Leased Real Property;\n020.FFM.L3.01 Multi-Use Heritage Asset Construction and Impairment; \n040.FFM.L1.01 Expenditures Within a Single Fiscal Year;\n040.FFM.L1.02 Acquiring Services;\n040.FFM.L2.01 Expenditures Across Fiscal Years Using Multi-Year Funds with Invoicing Options;\n040.FFM.L2.02 Four-Way Match;\n040.FFM.L2.04 Novation;\n080.FFM.L1.01 Grants Paid Through Payment Processing Service;\n080.FFM.L2.01 Grants Paid Through Financial Management System;\n100.FFM.L1.01 Temporary Duty (TDY) Travel;\n100.FFM.L2.01 Permanent Change of Duty Station;\n100.FFM.L3.01 Travel Sponsored by Non-Federal Source;\n110.FFM.L2.01 Federal Government Direct Loans Subject to Credit Reform;\n110.FFM.L2.02 Federal Government Guaranteed Loans Subject to Credit Reform;\n120.FFM.L2.01 Government Benefit Payments and Check Cancellations",
+    "evidence": "Documentation that provides evidence entities receiving federal payments are consistently checked for eligibility to receive federal payments."
+  },
+  {
+    "goal": "2.3: Minimize waste, loss, unauthorized use, or misappropriation of federal funds, property, and other assets within resources available.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "FFM Business Capabilities:\nFFM.030.010.012;\nFFM.030.010.013;\nFFM.030.010.021;\nFFM.030.010.022;\nFFM.030.010.023;\nFFM.030.100.031;\nFFM.030.110.014;\nFFM.030.120.021;\nFFM.030.120.022\n\nCore FS Pre-Built Business Information Exchanges (BIEs):\nDNP Pmt Risk-FFM BIE;\nFFM-DNP BIE;\nFFM-DNP Screening BIE;\nFFM-PAM Disb Sched BIE;\nGSA SAM-FFM BIE;\nPAM Acceptance-FFM BIE\n\nFFM Performance Measures:\nFFM.030.100.0021 Benefit Payables Canceled Volume;\nFFM.030.100.0022 Benefit Payables Canceled Amount;\nFFM.030.110.0021 Disbursement Schedule Payments Not Disbursed Volume",
+    "evidence": ""
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "2.4.1 Technology Design Security",
+    "indicator": "2.4.1.1: The agency FM solution/service is designed to meet applicable Federal Government requirements for secure technology access.",
+    "fmcf_ref": "Cybersecurity (CYB) Functions and Activities:\nCYB.220.010 System Categorization and Security Control Selection;\nCYB.310.010 Organizational User Authentication;\nCYB.310.020 Identity Management;\nCYB.310.040 Access Management;\nCYB.310.080 Privilege Access Management;\nCYB.350.020 Network Edge Security Management\n\nCYB Business Capabilities:\nCYB.220.010.011;\nCYB.220.010.021;\nCYB.220.010.041;\nCYB.310.010.011;\nCYB.310.010.012;\nCYB.310.010.031;\nCYB.310.010.032;\nCYB.310.010.041;\nCYB.310.010.042;\nCYB.310.010.043;\nCYB.310.020.011;\nCYB.310.040.011;\nCYB.310.040.021;\nCYB.310.040.022;\nCYB.310.040.023;",
+    "evidence": "Documentation the solution/service meets applicable Federal Government baseline security and confidentiality requirements including FedRAMP, NIST SP 800-37, NIST SP 800-53, NIST SP 800-122, NIST SP 800-171, NIST FIPS PIB 140-2, and NIST Cyber Security Framework, and capable of meeting agency-specific STIGs or USGCB."
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "CYB.310.060.011;\nCYB.310.080.011;\nCYB.310.090.011;\nCYB.310.090.021;\nCYB.350.020.011\n\nInformation Technology Services (ITS) Functions and Activities:\nITS.110.010 Enterprise Data Center;\nITS.350.030 Identity Governance and Administration (IGA)\n\nITS Business Capabilities:\nITS.110.010.021;\nITS.350.030.011;\nITS.350.030.021",
+    "evidence": ""
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "",
+    "indicator": "2.4.2.2: The agency FM solution/service is designed to meet Government requirements for data security and separation of data.",
+    "fmcf_ref": "CYB Functions and Activities:\nCYB.330.010 Secure Data-at-Rest;\nCYB.330.020 Data Loss Prevention;\nCYB.330.030 Fine-Grained Access Control;\nCYB.330.040 Secure Data-in-Use\n\nCYB Business Capabilities:\nCYB.310.010.044;\nCYB.330.020.011;\nCYB.330.020.012;\nCYB.330.020.021;\nCYB.330.020.031;\nCYB.330.020.041;\nCYB.330.030.011;\nCYB.330.040.011\n\nITS Functions and Activities:\nITS.120.050 Data Network;\nITS.140.040 Virtual Compute & Containers;\nITS.220.030 Data Management\n\nITS Business Capabilities:\nITS.120.050.011;\nITS.140.040.011;\nITS.220.030.041",
+    "evidence": "Documentation the solution/service design meets data security and separation/containerization requirements according to NIST FIPS PUB 140-2 and NIST SP 800-53."
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "2.4.2 Technology Operations Security",
+    "indicator": "2.4.2.1: The agency FM solution/service is able to monitor for security operations risk.",
+    "fmcf_ref": "CYB Functions and Activities:\nCYB.220.030 Vulnerability Scanning and Disclosure;\nCYB.230.020 Supply Chain Continuous Monitoring;\nCYB.310.080 Privilege Access Management;\nCYB.340.040 Logging and Log Management;\nCYB.420.030 Monitor and Detect Activity;\nCYB.420.050 User and Entity Behavior Analytics (UEBA);\nCYB.420.060 Data Activity Monitoring\n\nCYB Business Capabilities:\nCYB.220.030.011;\nCYB.220.030.182;\nCYB.230.020.011;\nCYB.310.080.011;\nCYB.310.090.011;\nCYB.310.090.021;\nCYB.340.040.011;\nCYB.340.040.012;\nCYB.420.030.053;\nCYB.420.030.081;\nCYB.420.030.082;\nCYB.420.030.083;\nCYB.420.050.021;\nCYB.420.060.011",
+    "evidence": "Documentation that describes how the solution/service monitors for security breaches, inadvertent access attempts, and creates audit log entries."
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "ITS Functions and Activities:\nITS.340.030 Event Management;\nITS.350.030 Identity Governance and Administration (IGA)\n\nITS Business Capabilities:\nITS.340.030.031;\nITS.350.030.021",
+    "evidence": ""
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "",
+    "indicator": "2.4.2.2: The agency FM solution/service's environment can be managed to reduce operational security risk.",
+    "fmcf_ref": "CYB Functions and Activities:\nCYB.110.010 Cyber Governance Mission and Mission Priorities;\nCYB.110.020 Cyber Governance Objectives, Requirements, and Expectations;\nCYB.220.020 System Risk Assessments;\nCYB.230.020 Supply Chain Continuous Monitoring;\nCYB.310.010 Organizational User Authentication;\nCYB.310.080 Privilege Access Management;\nCYB.340.040 Logging and Log Management;\nCYB.420.030 Monitor and Detect Activity;\nCYB.420.050 User and Entity Behavior Analytics (UEBA)\n\nCYB Business Capabilities:\nCYB.110.010.011;\nCYB.110.020.011;\nCYB.220.020.011;\nCYB.220.020.021;\nCYB.220.020.022;\nCYB.220.020.023;\nCYB.220.020.024;\nCYB.220.020.025;\nCYB.220.020.031;\nCYB.220.020.041;\nCYB.230.020.022;",
+    "evidence": "Documentation that the solution/service environment meets Federal government security requirements and includes tools and operations staff to manage operational security risk."
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "",
+    "indicator": "",
+    "fmcf_ref": "CYB.310.010.031;\nCYB.310.010.032;\nCYB.310.080.011;\nCYB.310.090.011;\nCYB.310.090.021;\nCYB.340.040.011;\nCYB.340.040.012;\nCYB.420.020.021;\nCYB.420.030.053;\nCYB.420.050.021 \n\nITS Function and Activities:\nITS.110.010 Enterprise Data Center;\nITS.320.010 Enterprise Architecture\n\nITS Business Capabilities:\nITS.110.010.021;\nITS.320.010.075",
+    "evidence": ""
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "",
+    "indicator": "2.4.2.3: The agency FM solution/service identifies and mitigates security weaknesses and vulnerabilities.",
+    "fmcf_ref": "CYB Functions and Activities:\nCYB.220.030 Vulnerability Scanning and Disclosure;\nCYB.230.020 Supply Chain Continuous Monitoring;\nCYB.320.010 Literacy Training and Awareness;\nCYB.340.050 Application Security Testing;\nCYB.420.030 Monitor and Detect Activity;\nCYB.420.050 User and Entity Behavior Analytics (UEBA);\nCYB.420.060 Data Activity Monitoring\n\nCYB Business Capabilities:\nCYB.220.030.182;\nCYB.230.020.011;\nCYB.320.010.011;\nCYB.340.050.021;\nCYB.420.030.053;\nCYB.420.050.021;\nCYB.420.060.011\n\nITS Functions and Activities:\nITS.340.010 Deployment & Administration;\nITS.340.040 IT Incident, Problem, and Change Management\n\nITS Business Capabilities:\nITS.340.010.031;\nITS.340.040.031",
+    "evidence": "Documentation that the solution/service includes tools and processes for identifying and mitigating security weaknesses and vulnerabilities."
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "2.4.3 Business Operations and Personnel Security",
+    "indicator": "2.4.3.1 The agency FM operations organization identifies and mitigates business operations security risks.",
+    "fmcf_ref": "CYB Functions and Activities:\nCYB.140.020 Cyber Governance Improvement;\nCYB.220.080 Readiness Testing and Exercises \n\nITS Functions and Activities:\nITS.350.050 Business Continuity & Disaster Recovery\n\nITS Business Capabilities:\nITS.350.050.011",
+    "evidence": "Documentation that the FM operations organization identifies and mitigates business operations security risks through cybersecurity exercises to validate security and business continuity processes and identify improvements."
+  },
+  {
+    "goal": "2.4: Minimize Federal financial management systems security risks to an acceptable level.",
+    "category": "",
+    "indicator": "2.4.3.2 The agency FM operations organization reduces personnel security risks.",
+    "fmcf_ref": "CYB Functions and Activities:\nCYB.220.090 Insider Threat Mitigation\nCYB.320.010 Literacy Training and Awareness\nCYB.320.020 Role-Based Training\nCYB.320.030 Cybersecurity Workforce Development\n\nCYB Business Capabilities:\nCYB.320.010.011",
+    "evidence": "Documentation that the FM operations organization reduces personnel security risks through training/development and insider threat monitoring/mitigation."
+  }
+]

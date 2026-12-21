@@ -1,0 +1,3674 @@
+[
+  {
+    "identifier_id": "ID-0001",
+    "identifier_value": "10.1007/978-3-319-47821-0",
+    "linked_rec_ids": [
+      "REC-381"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0002",
+    "identifier_value": "10.1016/0047-2484(92)90081-J",
+    "linked_rec_ids": [
+      "REC-372"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0003",
+    "identifier_value": "10.1016/0304-405X(76)90026-X",
+    "linked_rec_ids": [
+      "REC-364"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0004",
+    "identifier_value": "10.1016/s0169-5347(00)89171-5",
+    "linked_rec_ids": [
+      "REC-370"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0005",
+    "identifier_value": "10.1037/h0025589",
+    "linked_rec_ids": [
+      "REC-371"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0006",
+    "identifier_value": "10.1037/h0042769",
+    "linked_rec_ids": [
+      "REC-361"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0007",
+    "identifier_value": "10.1038/s41586-024-07566-y",
+    "linked_rec_ids": [
+      "REC-383"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0008",
+    "identifier_value": "10.1080/00207727008920220",
+    "linked_rec_ids": [
+      "REC-368"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0009",
+    "identifier_value": "10.1093/acprof:oso/9780198237907.001.0001",
+    "linked_rec_ids": [
+      "REC-382"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0010",
+    "identifier_value": "10.1111/j.1465-7295.1967.tb01923.x",
+    "linked_rec_ids": [
+      "REC-378"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0011",
+    "identifier_value": "10.3917/res.177.0163",
+    "linked_rec_ids": [
+      "REC-382"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0012",
+    "identifier_value": "10.48550/arXiv.1606.06565",
+    "linked_rec_ids": [
+      "REC-383"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0013",
+    "identifier_value": "107 F.4th 319",
+    "linked_rec_ids": [
+      "REC-302"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0014",
+    "identifier_value": "136 F.4th 100",
+    "linked_rec_ids": [
+      "REC-302"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0015",
+    "identifier_value": "15 CFR Parts 730-774",
+    "linked_rec_ids": [
+      "REC-066",
+      "REC-102"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0016",
+    "identifier_value": "15 CFR Parts 730–774",
+    "linked_rec_ids": [
+      "REC-025"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0017",
+    "identifier_value": "15 U.S.C. § 41",
+    "linked_rec_ids": [
+      "REC-301"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0018",
+    "identifier_value": "2024 Sveriges Riksbank Prize in Economic Sciences",
+    "linked_rec_ids": [
+      "REC-058"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0019",
+    "identifier_value": "21 U.S.C. § 301 et seq. (FD&C Act)",
+    "linked_rec_ids": [
+      "REC-209"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0020",
+    "identifier_value": "22 CFR Part 120",
+    "linked_rec_ids": [
+      "REC-066",
+      "REC-103"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0021",
+    "identifier_value": "22 CFR Parts 120–130",
+    "linked_rec_ids": [
+      "REC-026"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0022",
+    "identifier_value": "295 U.S. 602",
+    "linked_rec_ids": [
+      "REC-301"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0023",
+    "identifier_value": "31 CFR Chapter V (OFAC)",
+    "linked_rec_ids": [
+      "REC-224"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0024",
+    "identifier_value": "32 CFR Part 2001",
+    "linked_rec_ids": [
+      "REC-065"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0025",
+    "identifier_value": "35 U.S.C. Ch. 18",
+    "linked_rec_ids": [
+      "REC-081"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0026",
+    "identifier_value": "35 U.S.C. Ch. 18 (§ 200)",
+    "linked_rec_ids": [
+      "REC-011"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0027",
+    "identifier_value": "35 U.S.C. § 101",
+    "linked_rec_ids": [
+      "REC-009",
+      "REC-079"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0028",
+    "identifier_value": "35 U.S.C. § 200",
+    "linked_rec_ids": [
+      "REC-081"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0029",
+    "identifier_value": "3GPP Rel-19",
+    "linked_rec_ids": [
+      "REC-127"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0030",
+    "identifier_value": "3GPP Rel-20",
+    "linked_rec_ids": [
+      "REC-127"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0031",
+    "identifier_value": "3GPP Release 18/19 (5G-Advanced)",
+    "linked_rec_ids": [
+      "REC-214"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0032",
+    "identifier_value": "42 U.S.C. § 247d-6d",
+    "linked_rec_ids": [
+      "REC-357"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0033",
+    "identifier_value": "44 U.S.C. § 2203",
+    "linked_rec_ids": [
+      "REC-106"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0034",
+    "identifier_value": "47 U.S.C. § 230",
+    "linked_rec_ids": [
+      "REC-357"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0035",
+    "identifier_value": "501(c)(3) (Python Software Foundation)",
+    "linked_rec_ids": [
+      "REC-222"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0036",
+    "identifier_value": "501(c)(3) (U.S. nonprofit think tanks)",
+    "linked_rec_ids": [
+      "REC-233"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0037",
+    "identifier_value": "501(c)(4) (AIPAC)",
+    "linked_rec_ids": [
+      "REC-234"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0038",
+    "identifier_value": "501(c)(6) (Business Roundtable, U.S. Chamber, PhRMA)",
+    "linked_rec_ids": [
+      "REC-234"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0039",
+    "identifier_value": "501(c)(6) (Linux Foundation, OpenJS)",
+    "linked_rec_ids": [
+      "REC-222"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0040",
+    "identifier_value": "609 U.S. ___",
+    "linked_rec_ids": [
+      "REC-302"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0041",
+    "identifier_value": "9 U.S.C. § 1",
+    "linked_rec_ids": [
+      "REC-357"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0042",
+    "identifier_value": "91 FR 57787",
+    "linked_rec_ids": [
+      "REC-103"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0043",
+    "identifier_value": "94 Stat. 3018",
+    "linked_rec_ids": [
+      "REC-081"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0044",
+    "identifier_value": "ASC",
+    "linked_rec_ids": [
+      "REC-094"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0045",
+    "identifier_value": "ASX:BHP (BHP)",
+    "linked_rec_ids": [
+      "REC-198"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0046",
+    "identifier_value": "Agreement on an International Energy Program (IEP, 1974)",
+    "linked_rec_ids": [
+      "REC-195"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0047",
+    "identifier_value": "Bank Secrecy Act (31 U.S.C. § 5311 et seq.)",
+    "linked_rec_ids": [
+      "REC-224"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0048",
+    "identifier_value": "Bank of England Act 1998",
+    "linked_rec_ids": [
+      "REC-181"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0049",
+    "identifier_value": "Bank of Japan Act (1997)",
+    "linked_rec_ids": [
+      "REC-181"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0050",
+    "identifier_value": "CA/Browser Forum Ballot SC-081v3 (adopted April 2025)",
+    "linked_rec_ids": [
+      "REC-220"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0051",
+    "identifier_value": "CALEA (47 U.S.C. § 1001 et seq.)",
+    "linked_rec_ids": [
+      "REC-213"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0052",
+    "identifier_value": "CC BY 4.0 (WEO 2026)",
+    "linked_rec_ids": [
+      "REC-195"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0053",
+    "identifier_value": "CEPI Foundation Registration (Norway)",
+    "linked_rec_ids": [
+      "REC-211"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0054",
+    "identifier_value": "CIK: 0000093751",
+    "linked_rec_ids": [
+      "REC-019"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0055",
+    "identifier_value": "CIK: 0000320193",
+    "linked_rec_ids": [
+      "REC-031"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0056",
+    "identifier_value": "CIK: 0000789019",
+    "linked_rec_ids": [
+      "REC-028"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0057",
+    "identifier_value": "CIK: 0001018724",
+    "linked_rec_ids": [
+      "REC-030"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0058",
+    "identifier_value": "CIK: 0001045810",
+    "linked_rec_ids": [
+      "REC-033"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0059",
+    "identifier_value": "CIK: 0001326801",
+    "linked_rec_ids": [
+      "REC-029"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0060",
+    "identifier_value": "CIK: 0001364742 (legacy BlackRock, Inc. entity)",
+    "linked_rec_ids": [
+      "REC-017"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0061",
+    "identifier_value": "CIK: 0001652044",
+    "linked_rec_ids": [
+      "REC-027"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0062",
+    "identifier_value": "CIK: 0002012383",
+    "linked_rec_ids": [
+      "REC-017"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0063",
+    "identifier_value": "CIK:0000007084 (ADM)",
+    "linked_rec_ids": [
+      "REC-204"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0064",
+    "identifier_value": "CIK:0000012927 (Boeing)",
+    "linked_rec_ids": [
+      "REC-202"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0065",
+    "identifier_value": "CIK:0000021344 (The Coca-Cola Company)",
+    "linked_rec_ids": [
+      "REC-206"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0066",
+    "identifier_value": "CIK:0000034088 (ExxonMobil)",
+    "linked_rec_ids": [
+      "REC-196"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0067",
+    "identifier_value": "CIK:0000040533 (General Dynamics)",
+    "linked_rec_ids": [
+      "REC-237"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0068",
+    "identifier_value": "CIK:0000059478 (Eli Lilly)",
+    "linked_rec_ids": [
+      "REC-210"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0069",
+    "identifier_value": "CIK:0000064803 (CVS Health)",
+    "linked_rec_ids": [
+      "REC-212"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0070",
+    "identifier_value": "CIK:0000077476 (PepsiCo)",
+    "linked_rec_ids": [
+      "REC-206"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0071",
+    "identifier_value": "CIK:0000078003 (Pfizer)",
+    "linked_rec_ids": [
+      "REC-210"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0072",
+    "identifier_value": "CIK:0000093410 (Chevron)",
+    "linked_rec_ids": [
+      "REC-196"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0073",
+    "identifier_value": "CIK:0000101829 (RTX)",
+    "linked_rec_ids": [
+      "REC-237"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0074",
+    "identifier_value": "CIK:0000104169 (Walmart)",
+    "linked_rec_ids": [
+      "REC-241"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0075",
+    "identifier_value": "CIK:0000200406 (J&J)",
+    "linked_rec_ids": [
+      "REC-210"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0076",
+    "identifier_value": "CIK:0000313807 (BP)",
+    "linked_rec_ids": [
+      "REC-196"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0077",
+    "identifier_value": "CIK:0000353278 (Novo Nordisk)",
+    "linked_rec_ids": [
+      "REC-210"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0078",
+    "identifier_value": "CIK:0000717826 (Ericsson)",
+    "linked_rec_ids": [
+      "REC-214"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0079",
+    "identifier_value": "CIK:0000731766 (UnitedHealth Group)",
+    "linked_rec_ids": [
+      "REC-212"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0080",
+    "identifier_value": "CIK:0000732712 (Verizon)",
+    "linked_rec_ids": [
+      "REC-213"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0081",
+    "identifier_value": "CIK:0000732717 (AT&T)",
+    "linked_rec_ids": [
+      "REC-213"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0082",
+    "identifier_value": "CIK:0000883241",
+    "linked_rec_ids": [
+      "REC-275"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0083",
+    "identifier_value": "CIK:0000909832 (Costco)",
+    "linked_rec_ids": [
+      "REC-241"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0084",
+    "identifier_value": "CIK:0000924613 (Nokia)",
+    "linked_rec_ids": [
+      "REC-214"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0085",
+    "identifier_value": "CIK:0000936468 (Lockheed Martin)",
+    "linked_rec_ids": [
+      "REC-236"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0086",
+    "identifier_value": "CIK:0001048911 (FedEx)",
+    "linked_rec_ids": [
+      "REC-203"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0087",
+    "identifier_value": "CIK:0001057352 (CoStar Group)",
+    "linked_rec_ids": [
+      "REC-238"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0088",
+    "identifier_value": "CIK:0001086222 (Akamai Technologies)",
+    "linked_rec_ids": [
+      "REC-217"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0089",
+    "identifier_value": "CIK:0001090727 (UPS)",
+    "linked_rec_ids": [
+      "REC-203"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0090",
+    "identifier_value": "CIK:0001101239 (Equinix)",
+    "linked_rec_ids": [
+      "REC-216"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0091",
+    "identifier_value": "CIK:0001114448 (Novartis)",
+    "linked_rec_ids": [
+      "REC-210"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0092",
+    "identifier_value": "CIK:0001133421 (Northrop Grumman)",
+    "linked_rec_ids": [
+      "REC-237"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0093",
+    "identifier_value": "CIK:0001283699 (T-Mobile US)",
+    "linked_rec_ids": [
+      "REC-213"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0094",
+    "identifier_value": "CIK:0001297996 (Digital Realty Trust)",
+    "linked_rec_ids": [
+      "REC-216"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0095",
+    "identifier_value": "CIK:0001306965 (Shell)",
+    "linked_rec_ids": [
+      "REC-196"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0096",
+    "identifier_value": "CIK:0001321655 (Palantir Technologies)",
+    "linked_rec_ids": [
+      "REC-221"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0097",
+    "identifier_value": "CIK:0001327567 (Palo Alto Networks)",
+    "linked_rec_ids": [
+      "REC-219"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0098",
+    "identifier_value": "CIK:0001477333 (Cloudflare)",
+    "linked_rec_ids": [
+      "REC-217"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0099",
+    "identifier_value": "CIK:0001535527 (CrowdStrike Holdings)",
+    "linked_rec_ids": [
+      "REC-218"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0100",
+    "identifier_value": "CIK:0001543151 (Uber)",
+    "linked_rec_ids": [
+      "REC-240"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0101",
+    "identifier_value": "CIK:0001559720 (Airbnb)",
+    "linked_rec_ids": [
+      "REC-240"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0102",
+    "identifier_value": "CIK:0001577552 (Alibaba Group)",
+    "linked_rec_ids": [
+      "REC-241"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0103",
+    "identifier_value": "CIK:0001579091 (Instacart/Maplebear)",
+    "linked_rec_ids": [
+      "REC-240"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0104",
+    "identifier_value": "CIK:0001617640 (Zillow Group)",
+    "linked_rec_ids": [
+      "REC-238"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0105",
+    "identifier_value": "CIK:0001687229 (Invitation Homes Inc.)",
+    "linked_rec_ids": [
+      "REC-239"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0106",
+    "identifier_value": "CIK:0001737806 (PDD Holdings)",
+    "linked_rec_ids": [
+      "REC-241"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0107",
+    "identifier_value": "CIK:0001739940 (The Cigna Group)",
+    "linked_rec_ids": [
+      "REC-212"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0108",
+    "identifier_value": "CIK:0001755672 (Corteva)",
+    "linked_rec_ids": [
+      "REC-205"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0109",
+    "identifier_value": "CIK:0001759509 (Lyft)",
+    "linked_rec_ids": [
+      "REC-240"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0110",
+    "identifier_value": "CIK:0001792789 (DoorDash)",
+    "linked_rec_ids": [
+      "REC-240"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0111",
+    "identifier_value": "CIK:0001856314 (CLEAR Secure)",
+    "linked_rec_ids": [
+      "REC-223"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0112",
+    "identifier_value": "CIK:0001996862 (Bunge Global SA)",
+    "linked_rec_ids": [
+      "REC-204"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0113",
+    "identifier_value": "CISA Act of 2018 (6 U.S.C. § 651 et seq.)",
+    "linked_rec_ids": [
+      "REC-231"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0114",
+    "identifier_value": "CPH:MAERSK-B (Maersk)",
+    "linked_rec_ids": [
+      "REC-199"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0115",
+    "identifier_value": "Chartered by Act of U.S. Congress, January 12, 1903 (32 Stat. 768)",
+    "linked_rec_ids": [
+      "REC-129"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0116",
+    "identifier_value": "Clayton Act (15 U.S.C. § 12 et seq.)",
+    "linked_rec_ids": [
+      "REC-225"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0117",
+    "identifier_value": "Clean Air Act (42 U.S.C. § 7401 et seq.)",
+    "linked_rec_ids": [
+      "REC-226"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0118",
+    "identifier_value": "Clean Water Act (33 U.S.C. § 1251 et seq.)",
+    "linked_rec_ids": [
+      "REC-226"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0119",
+    "identifier_value": "Constantinople Convention (1888)",
+    "linked_rec_ids": [
+      "REC-200"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0120",
+    "identifier_value": "DOI: 10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4",
+    "linked_rec_ids": [
+      "REC-144"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0121",
+    "identifier_value": "DOI: 10.1007/s00712-007-0277-z (review of related work)",
+    "linked_rec_ids": [
+      "REC-058"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0122",
+    "identifier_value": "DOI: 10.1017/S0003598X00075256 (Antiquity 1988 review)",
+    "linked_rec_ids": [
+      "REC-064"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0123",
+    "identifier_value": "DOI: 10.1017/S002205070009714X (Journal of Economic History review)",
+    "linked_rec_ids": [
+      "REC-045"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0124",
+    "identifier_value": "DOI: 10.1371/journal.pmed.0020124",
+    "linked_rec_ids": [
+      "REC-059",
+      "REC-152"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0125",
+    "identifier_value": "DOI: 10.2307/1882010",
+    "linked_rec_ids": [
+      "REC-044"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0126",
+    "identifier_value": "DOI: 10.2307/1943740 (APSR 1922 review record)",
+    "linked_rec_ids": [
+      "REC-132",
+      "REC-133"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0127",
+    "identifier_value": "DOI: 10.48550/arXiv.2001.10488",
+    "linked_rec_ids": [
+      "REC-061"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0128",
+    "identifier_value": "DOI:10.1002/j.1538-7305.1948.tb00917.x",
+    "linked_rec_ids": [
+      "REC-266"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0129",
+    "identifier_value": "DOI:10.1002/j.1538-7305.1948.tb01338.x",
+    "linked_rec_ids": [
+      "REC-266"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0130",
+    "identifier_value": "DOI:10.1057/978-1-349-95121-5_2047-1",
+    "linked_rec_ids": [
+      "REC-269"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0131",
+    "identifier_value": "DOI:10.1086/267990",
+    "linked_rec_ids": [
+      "REC-255"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0132",
+    "identifier_value": "DOI:10.1111/j.1460-2466.1974.tb00367.x",
+    "linked_rec_ids": [
+      "REC-256"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0133",
+    "identifier_value": "DOI:10.1126/science.162.3859.1243",
+    "linked_rec_ids": [
+      "REC-269"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0134",
+    "identifier_value": "DOI:10.1145/1541948.1541999",
+    "linked_rec_ids": [
+      "REC-258"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0135",
+    "identifier_value": "DOI:10.1177/002234336900600301",
+    "linked_rec_ids": [
+      "REC-261"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0136",
+    "identifier_value": "DOI:10.2307/1914185",
+    "linked_rec_ids": [
+      "REC-257"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0137",
+    "identifier_value": "DOI:10.2307/3003160",
+    "linked_rec_ids": [
+      "REC-247"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0138",
+    "identifier_value": "DS-7787",
+    "linked_rec_ids": [
+      "REC-103"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0139",
+    "identifier_value": "DSM-5-TR",
+    "linked_rec_ids": [
+      "REC-359"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0140",
+    "identifier_value": "Declaration of Cooperation (2016)",
+    "linked_rec_ids": [
+      "REC-194"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0141",
+    "identifier_value": "Dodd-Frank Act Title II (12 U.S.C. § 5381 et seq.)",
+    "linked_rec_ids": [
+      "REC-244"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0142",
+    "identifier_value": "EAR",
+    "linked_rec_ids": [
+      "REC-102"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0143",
+    "identifier_value": "EO 13526",
+    "linked_rec_ids": [
+      "REC-065",
+      "REC-106"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0144",
+    "identifier_value": "EPA:AIR (Airbus)",
+    "linked_rec_ids": [
+      "REC-202"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0145",
+    "identifier_value": "EPA:BNP",
+    "linked_rec_ids": [
+      "REC-291"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0146",
+    "identifier_value": "EPA:KER",
+    "linked_rec_ids": [
+      "REC-299"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0147",
+    "identifier_value": "EPA:SU",
+    "linked_rec_ids": [
+      "REC-313"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0148",
+    "identifier_value": "EPC",
+    "linked_rec_ids": [
+      "REC-080"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0149",
+    "identifier_value": "EPO Strategic Plan 2028",
+    "linked_rec_ids": [
+      "REC-010"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0150",
+    "identifier_value": "ESG 2027",
+    "linked_rec_ids": [
+      "REC-072"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0151",
+    "identifier_value": "ESMA CRA",
+    "linked_rec_ids": [
+      "REC-098"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0152",
+    "identifier_value": "ETR:BAYN (Bayer)",
+    "linked_rec_ids": [
+      "REC-205"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0153",
+    "identifier_value": "ETR:DHL (DHL Group)",
+    "linked_rec_ids": [
+      "REC-203"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0154",
+    "identifier_value": "ETR:RHM (Rheinmetall)",
+    "linked_rec_ids": [
+      "REC-237"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0155",
+    "identifier_value": "EU Regulation (EU) 2019/943 (ENTSO-E)",
+    "linked_rec_ids": [
+      "REC-197"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0156",
+    "identifier_value": "Euronext Paris: PUB",
+    "linked_rec_ids": [
+      "REC-175"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0157",
+    "identifier_value": "Euronext:ASML",
+    "linked_rec_ids": [
+      "REC-116",
+      "REC-117"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0158",
+    "identifier_value": "European Review 5(3): 305–321 (1997)",
+    "linked_rec_ids": [
+      "REC-051"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0159",
+    "identifier_value": "Executive Order 12333",
+    "linked_rec_ids": [
+      "REC-231"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0160",
+    "identifier_value": "FAO Constitution (1945)",
+    "linked_rec_ids": [
+      "REC-208"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0161",
+    "identifier_value": "FATF 40 Recommendations",
+    "linked_rec_ids": [
+      "REC-228"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0162",
+    "identifier_value": "FCC Part 25 (Satellite Communications)",
+    "linked_rec_ids": [
+      "REC-215"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0163",
+    "identifier_value": "FCPA (15 U.S.C. § 78dd-1)",
+    "linked_rec_ids": [
+      "REC-225"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0164",
+    "identifier_value": "FERC Order No. 2023 (Interconnection Queues)",
+    "linked_rec_ids": [
+      "REC-197"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0165",
+    "identifier_value": "FIFRA (7 U.S.C. § 136 et seq.)",
+    "linked_rec_ids": [
+      "REC-205"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0166",
+    "identifier_value": "FINCEN-2026-0100",
+    "linked_rec_ids": [
+      "REC-224"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0167",
+    "identifier_value": "FISA (50 U.S.C. § 1801 et seq.)",
+    "linked_rec_ids": [
+      "REC-231"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0168",
+    "identifier_value": "FMCC",
+    "linked_rec_ids": [
+      "REC-290"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0169",
+    "identifier_value": "FNMA",
+    "linked_rec_ids": [
+      "REC-290"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0170",
+    "identifier_value": "FR Doc. 2026-06209",
+    "linked_rec_ids": [
+      "REC-103"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0171",
+    "identifier_value": "FR Doc. 2026-06664",
+    "linked_rec_ids": [
+      "REC-026"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0172",
+    "identifier_value": "FR Doc. 2026-23529",
+    "linked_rec_ids": [
+      "REC-025"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0173",
+    "identifier_value": "FR Y-15",
+    "linked_rec_ids": [
+      "REC-294"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0174",
+    "identifier_value": "FSB G-SIB List",
+    "linked_rec_ids": [
+      "REC-244"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0175",
+    "identifier_value": "FTC Act Section 5 (15 U.S.C. § 45)",
+    "linked_rec_ids": [
+      "REC-225"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0176",
+    "identifier_value": "Fair Credit Reporting Act, 15 U.S.C. § 1681 et seq.",
+    "linked_rec_ids": [
+      "REC-192"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0177",
+    "identifier_value": "Federal Reserve Act Section 13(3) (12 U.S.C. § 343(3))",
+    "linked_rec_ids": [
+      "REC-243"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0178",
+    "identifier_value": "Federal Reserve Act, 12 U.S.C. § 221 et seq.",
+    "linked_rec_ids": [
+      "REC-179"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0179",
+    "identifier_value": "Form DS-7787",
+    "linked_rec_ids": [
+      "REC-026"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0180",
+    "identifier_value": "Former NASDAQ: WBD (acquired Oct 6, 2026)",
+    "linked_rec_ids": [
+      "REC-165"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0181",
+    "identifier_value": "G 1/26",
+    "linked_rec_ids": [
+      "REC-010"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0182",
+    "identifier_value": "Gavi Alliance Statutes (Geneva)",
+    "linked_rec_ids": [
+      "REC-211"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0183",
+    "identifier_value": "HKEX: 0700",
+    "linked_rec_ids": [
+      "REC-173"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0184",
+    "identifier_value": "ICD-11",
+    "linked_rec_ids": [
+      "REC-359"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0185",
+    "identifier_value": "ICJ Statute (1945)",
+    "linked_rec_ids": [
+      "REC-230"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0186",
+    "identifier_value": "ICSID Convention (1965)",
+    "linked_rec_ids": [
+      "REC-248"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0187",
+    "identifier_value": "IEEE 754",
+    "linked_rec_ids": [
+      "REC-067",
+      "REC-124"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0188",
+    "identifier_value": "IEEE 802",
+    "linked_rec_ids": [
+      "REC-067",
+      "REC-124"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0189",
+    "identifier_value": "IEEPA (50 U.S.C. § 1701 et seq.)",
+    "linked_rec_ids": [
+      "REC-224"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0190",
+    "identifier_value": "IFRS 16",
+    "linked_rec_ids": [
+      "REC-093"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0191",
+    "identifier_value": "IHR (2005, as amended 2024; entered into force Sept 2025)",
+    "linked_rec_ids": [
+      "REC-207"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0192",
+    "identifier_value": "IMF PR/25/328",
+    "linked_rec_ids": [
+      "REC-091"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0193",
+    "identifier_value": "INTERPOL Constitution (1956)",
+    "linked_rec_ids": [
+      "REC-228"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0194",
+    "identifier_value": "IRS 501(c)(3) Private Foundations (U.S.)",
+    "linked_rec_ids": [
+      "REC-235"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0195",
+    "identifier_value": "ISBN-10: 0521340926 (hardback)",
+    "linked_rec_ids": [
+      "REC-064"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0196",
+    "identifier_value": "ISBN-10: 0679720340",
+    "linked_rec_ids": [
+      "REC-042"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0197",
+    "identifier_value": "ISBN-10: 0714508799",
+    "linked_rec_ids": [
+      "REC-047"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0198",
+    "identifier_value": "ISBN-10: 1501314149 (50th Anniversary ed.)",
+    "linked_rec_ids": [
+      "REC-046"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0199",
+    "identifier_value": "ISBN-10: 1610395697",
+    "linked_rec_ids": [
+      "REC-054"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0200",
+    "identifier_value": "ISBN-13: 978-0375714498 (reprint)",
+    "linked_rec_ids": [
+      "REC-042"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0201",
+    "identifier_value": "ISBN-13: 978-0679720348",
+    "linked_rec_ids": [
+      "REC-042"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0202",
+    "identifier_value": "ISBN-13: 978-0714508795",
+    "linked_rec_ids": [
+      "REC-047"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0203",
+    "identifier_value": "ISBN-13: 978-0807018828 (Beacon Press / Penguin Random House hardcover, July 2025 reissue)",
+    "linked_rec_ids": [
+      "REC-057"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0204",
+    "identifier_value": "ISBN-13: 978-0826412768 (30th Anniversary ed., Continuum, 2000)",
+    "linked_rec_ids": [
+      "REC-046"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0205",
+    "identifier_value": "ISBN-13: 978-1541758001 (Paperback, 2020)",
+    "linked_rec_ids": [
+      "REC-054"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0206",
+    "identifier_value": "ISBN-13: 978-1610395694 (Hardcover)",
+    "linked_rec_ids": [
+      "REC-054"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0207",
+    "identifier_value": "ISBN-13: 978-1610395700 (eBook)",
+    "linked_rec_ids": [
+      "REC-054"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0208",
+    "identifier_value": "ISBN-13: 978-1685891244",
+    "linked_rec_ids": [
+      "REC-055"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0209",
+    "identifier_value": "ISBN-13: 978-1839013188 (modern reprint edition)",
+    "linked_rec_ids": [
+      "REC-050"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0210",
+    "identifier_value": "ISBN-13: 979-8350502374 (2025 reprint edition)",
+    "linked_rec_ids": [
+      "REC-041"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0211",
+    "identifier_value": "ISBN: 0-226-04109-3 (2nd ed., 1975)",
+    "linked_rec_ids": [
+      "REC-136"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0212",
+    "identifier_value": "ISBN: 0-375-71449-9 (2002 ed.)",
+    "linked_rec_ids": [
+      "REC-135"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0213",
+    "identifier_value": "ISBN: 0-394-54926-0 (1988 hardcover)",
+    "linked_rec_ids": [
+      "REC-135"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0214",
+    "identifier_value": "ISBN: 0-7100-8391-2 (Routledge & Kegan Paul, 1976)",
+    "linked_rec_ids": [
+      "REC-045"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0215",
+    "identifier_value": "ISBN: 0-87014-513-4 (NBER 2nd ed.)",
+    "linked_rec_ids": [
+      "REC-136"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0216",
+    "identifier_value": "ISBN: 978-0-679-72034-8 (1988 paperback)",
+    "linked_rec_ids": [
+      "REC-135"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0217",
+    "identifier_value": "ISBN: 978-1-5013-1413-1 (paperback)",
+    "linked_rec_ids": [
+      "REC-139"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0218",
+    "identifier_value": "ISBN: 978-1-5013-1416-2 (Bloomsbury 50th Anniversary ed.)",
+    "linked_rec_ids": [
+      "REC-139"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0219",
+    "identifier_value": "ISBN: 979-8-238-06435-2",
+    "linked_rec_ids": [
+      "REC-039"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0220",
+    "identifier_value": "ISBN: 979-8-238-06456-7",
+    "linked_rec_ids": [
+      "REC-040"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0221",
+    "identifier_value": "ISBN:0-252-72546-8",
+    "linked_rec_ids": [
+      "REC-266"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0222",
+    "identifier_value": "ISBN:0-472-06521-1",
+    "linked_rec_ids": [
+      "REC-259"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0223",
+    "identifier_value": "ISBN:0127859209",
+    "linked_rec_ids": [
+      "REC-270"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0224",
+    "identifier_value": "ISBN:0393020258",
+    "linked_rec_ids": [
+      "REC-271"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0225",
+    "identifier_value": "ISBN:074562409X",
+    "linked_rec_ids": [
+      "REC-260"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0226",
+    "identifier_value": "ISBN:2-7186-0210-4",
+    "linked_rec_ids": [
+      "REC-259"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0227",
+    "identifier_value": "ISBN:978-0544935273",
+    "linked_rec_ids": [
+      "REC-271"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0228",
+    "identifier_value": "ISBN:9780127859200",
+    "linked_rec_ids": [
+      "REC-270"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0229",
+    "identifier_value": "ISBN:9780226458113",
+    "linked_rec_ids": [
+      "REC-262"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0230",
+    "identifier_value": "ISBN:9780226458120",
+    "linked_rec_ids": [
+      "REC-262"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0231",
+    "identifier_value": "ISBN:9780226458144",
+    "linked_rec_ids": [
+      "REC-262"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0232",
+    "identifier_value": "ISBN:9780393020250",
+    "linked_rec_ids": [
+      "REC-271"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0233",
+    "identifier_value": "ISBN:9780520267572",
+    "linked_rec_ids": [
+      "REC-270"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0234",
+    "identifier_value": "ISBN:9780745624099",
+    "linked_rec_ids": [
+      "REC-260"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0235",
+    "identifier_value": "ISBN:9780745624105",
+    "linked_rec_ids": [
+      "REC-260"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0236",
+    "identifier_value": "ISO 20022",
+    "linked_rec_ids": [
+      "REC-097"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0237",
+    "identifier_value": "ISO 20022 (payments interoperability)",
+    "linked_rec_ids": [
+      "REC-183"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0238",
+    "identifier_value": "ISO 8583 (card messaging)",
+    "linked_rec_ids": [
+      "REC-183"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0239",
+    "identifier_value": "ISO 9001:2026",
+    "linked_rec_ids": [
+      "REC-067",
+      "REC-120",
+      "REC-121"
+    ],
+    "record_count": 3
+  },
+  {
+    "identifier_id": "ID-0240",
+    "identifier_value": "ISO/ICAO Annex 6 & 8",
+    "linked_rec_ids": [
+      "REC-202"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0241",
+    "identifier_value": "ISSN:1547-366X",
+    "linked_rec_ids": [
+      "REC-380"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0242",
+    "identifier_value": "ITAR",
+    "linked_rec_ids": [
+      "REC-103"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0243",
+    "identifier_value": "ITU-D",
+    "linked_rec_ids": [
+      "REC-123"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0244",
+    "identifier_value": "ITU-R",
+    "linked_rec_ids": [
+      "REC-123"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0245",
+    "identifier_value": "ITU-T",
+    "linked_rec_ids": [
+      "REC-123"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0246",
+    "identifier_value": "Intelligence Services Act 1994 (UK)",
+    "linked_rec_ids": [
+      "REC-232"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0247",
+    "identifier_value": "JSTOR: 1882010",
+    "linked_rec_ids": [
+      "REC-137"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0248",
+    "identifier_value": "KRX:000660",
+    "linked_rec_ids": [
+      "REC-279",
+      "REC-309"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0249",
+    "identifier_value": "KRX:005930",
+    "linked_rec_ids": [
+      "REC-279",
+      "REC-309"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0250",
+    "identifier_value": "LEI:529900M5M959X8N1Z416",
+    "linked_rec_ids": [
+      "REC-193"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0251",
+    "identifier_value": "LSE: EXPN",
+    "linked_rec_ids": [
+      "REC-192"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0252",
+    "identifier_value": "LSE: LSEG",
+    "linked_rec_ids": [
+      "REC-187"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0253",
+    "identifier_value": "LSE: WPP / NYSE: WPP",
+    "linked_rec_ids": [
+      "REC-175"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0254",
+    "identifier_value": "LSE:BA (BAE Systems)",
+    "linked_rec_ids": [
+      "REC-237"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0255",
+    "identifier_value": "LSE:GLEN (Glencore)",
+    "linked_rec_ids": [
+      "REC-198"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0256",
+    "identifier_value": "LSE:INF",
+    "linked_rec_ids": [
+      "REC-085"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0257",
+    "identifier_value": "LSE:KAP",
+    "linked_rec_ids": [
+      "REC-314"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0258",
+    "identifier_value": "LSE:REL",
+    "linked_rec_ids": [
+      "REC-082"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0259",
+    "identifier_value": "Law No. 30 of 1975 (Egypt, SCA governance)",
+    "linked_rec_ids": [
+      "REC-200"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0260",
+    "identifier_value": "Law of the People's Republic of China on the People's Bank of China",
+    "linked_rec_ids": [
+      "REC-182"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0261",
+    "identifier_value": "Lobbying Disclosure Act of 1995 (2 U.S.C. § 1601 et seq.)",
+    "linked_rec_ids": [
+      "REC-234"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0262",
+    "identifier_value": "NASDAQ: AAPL",
+    "linked_rec_ids": [
+      "REC-031"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0263",
+    "identifier_value": "NASDAQ: AMZN",
+    "linked_rec_ids": [
+      "REC-030"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0264",
+    "identifier_value": "NASDAQ: CMCSA",
+    "linked_rec_ids": [
+      "REC-164"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0265",
+    "identifier_value": "NASDAQ: CME",
+    "linked_rec_ids": [
+      "REC-185"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0266",
+    "identifier_value": "NASDAQ: FOX / FOXA",
+    "linked_rec_ids": [
+      "REC-162"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0267",
+    "identifier_value": "NASDAQ: GOOGL",
+    "linked_rec_ids": [
+      "REC-027"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0268",
+    "identifier_value": "NASDAQ: META",
+    "linked_rec_ids": [
+      "REC-029"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0269",
+    "identifier_value": "NASDAQ: MSFT",
+    "linked_rec_ids": [
+      "REC-028"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0270",
+    "identifier_value": "NASDAQ: NDAQ",
+    "linked_rec_ids": [
+      "REC-187"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0271",
+    "identifier_value": "NASDAQ: NFLX",
+    "linked_rec_ids": [
+      "REC-167"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0272",
+    "identifier_value": "NASDAQ: NVDA",
+    "linked_rec_ids": [
+      "REC-033"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0273",
+    "identifier_value": "NASDAQ: NWS / NWSA",
+    "linked_rec_ids": [
+      "REC-162"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0274",
+    "identifier_value": "NASDAQ: PYPL",
+    "linked_rec_ids": [
+      "REC-184"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0275",
+    "identifier_value": "NASDAQ:AAPL",
+    "linked_rec_ids": [
+      "REC-111"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0276",
+    "identifier_value": "NASDAQ:ADBE",
+    "linked_rec_ids": [
+      "REC-284",
+      "REC-317"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0277",
+    "identifier_value": "NASDAQ:AMAT",
+    "linked_rec_ids": [
+      "REC-280",
+      "REC-308"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0278",
+    "identifier_value": "NASDAQ:AMD",
+    "linked_rec_ids": [
+      "REC-278",
+      "REC-310"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0279",
+    "identifier_value": "NASDAQ:AMZN",
+    "linked_rec_ids": [
+      "REC-110"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0280",
+    "identifier_value": "NASDAQ:ANT",
+    "linked_rec_ids": [
+      "REC-285"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0281",
+    "identifier_value": "NASDAQ:ARM",
+    "linked_rec_ids": [
+      "REC-119"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0282",
+    "identifier_value": "NASDAQ:ASML",
+    "linked_rec_ids": [
+      "REC-116",
+      "REC-117"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0283",
+    "identifier_value": "NASDAQ:AVGO",
+    "linked_rec_ids": [
+      "REC-278",
+      "REC-310"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0284",
+    "identifier_value": "NASDAQ:CDNS",
+    "linked_rec_ids": [
+      "REC-276",
+      "REC-277",
+      "REC-307"
+    ],
+    "record_count": 3
+  },
+  {
+    "identifier_id": "ID-0285",
+    "identifier_value": "NASDAQ:COIN",
+    "linked_rec_ids": [
+      "REC-287",
+      "REC-319"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0286",
+    "identifier_value": "NASDAQ:GOOG",
+    "linked_rec_ids": [
+      "REC-107"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0287",
+    "identifier_value": "NASDAQ:GOOGL",
+    "linked_rec_ids": [
+      "REC-107"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0288",
+    "identifier_value": "NASDAQ:HOOD",
+    "linked_rec_ids": [
+      "REC-292"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0289",
+    "identifier_value": "NASDAQ:INTC",
+    "linked_rec_ids": [
+      "REC-278",
+      "REC-310"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0290",
+    "identifier_value": "NASDAQ:KLAC",
+    "linked_rec_ids": [
+      "REC-308"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0291",
+    "identifier_value": "NASDAQ:LRCX",
+    "linked_rec_ids": [
+      "REC-308"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0292",
+    "identifier_value": "NASDAQ:MCO",
+    "linked_rec_ids": [
+      "REC-098"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0293",
+    "identifier_value": "NASDAQ:META",
+    "linked_rec_ids": [
+      "REC-070",
+      "REC-109"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0294",
+    "identifier_value": "NASDAQ:MSFT",
+    "linked_rec_ids": [
+      "REC-108"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0295",
+    "identifier_value": "NASDAQ:MU",
+    "linked_rec_ids": [
+      "REC-279",
+      "REC-309"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0296",
+    "identifier_value": "NASDAQ:NVDA",
+    "linked_rec_ids": [
+      "REC-065",
+      "REC-113"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0297",
+    "identifier_value": "NASDAQ:PLTR",
+    "linked_rec_ids": [
+      "REC-300"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0298",
+    "identifier_value": "NASDAQ:QCOM",
+    "linked_rec_ids": [
+      "REC-278",
+      "REC-310"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0299",
+    "identifier_value": "NASDAQ:SAIC",
+    "linked_rec_ids": [
+      "REC-300"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0300",
+    "identifier_value": "NASDAQ:SNPS",
+    "linked_rec_ids": [
+      "REC-275",
+      "REC-307"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0301",
+    "identifier_value": "NASDAQ:SPCX",
+    "linked_rec_ids": [
+      "REC-285",
+      "REC-318"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0302",
+    "identifier_value": "NASDAQ:WDAY",
+    "linked_rec_ids": [
+      "REC-284",
+      "REC-317"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0303",
+    "identifier_value": "NBER Book Series (January 1964, 1st ed.)",
+    "linked_rec_ids": [
+      "REC-043"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0304",
+    "identifier_value": "NIST SP 800-63 (Digital Identity Guidelines)",
+    "linked_rec_ids": [
+      "REC-223"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0305",
+    "identifier_value": "NYSE: APO",
+    "linked_rec_ids": [
+      "REC-189"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0306",
+    "identifier_value": "NYSE: BX",
+    "linked_rec_ids": [
+      "REC-189"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0307",
+    "identifier_value": "NYSE: DIS",
+    "linked_rec_ids": [
+      "REC-163"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0308",
+    "identifier_value": "NYSE: EFX",
+    "linked_rec_ids": [
+      "REC-192"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0309",
+    "identifier_value": "NYSE: FICO",
+    "linked_rec_ids": [
+      "REC-191"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0310",
+    "identifier_value": "NYSE: GS",
+    "linked_rec_ids": [
+      "REC-188"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0311",
+    "identifier_value": "NYSE: ICE",
+    "linked_rec_ids": [
+      "REC-186"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0312",
+    "identifier_value": "NYSE: JPM",
+    "linked_rec_ids": [
+      "REC-188"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0313",
+    "identifier_value": "NYSE: KKR",
+    "linked_rec_ids": [
+      "REC-189"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0314",
+    "identifier_value": "NYSE: MA",
+    "linked_rec_ids": [
+      "REC-183"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0315",
+    "identifier_value": "NYSE: MS",
+    "linked_rec_ids": [
+      "REC-188"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0316",
+    "identifier_value": "NYSE: OMC",
+    "linked_rec_ids": [
+      "REC-175"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0317",
+    "identifier_value": "NYSE: OMC (parent of Acxiom via IPG)",
+    "linked_rec_ids": [
+      "REC-177"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0318",
+    "identifier_value": "NYSE: RBLX",
+    "linked_rec_ids": [
+      "REC-174"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0319",
+    "identifier_value": "NYSE: RDDT",
+    "linked_rec_ids": [
+      "REC-170"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0320",
+    "identifier_value": "NYSE: RELX / LSE: REL (parent of LexisNexis Risk Solutions)",
+    "linked_rec_ids": [
+      "REC-177"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0321",
+    "identifier_value": "NYSE: SNAP",
+    "linked_rec_ids": [
+      "REC-171"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0322",
+    "identifier_value": "NYSE: SONY",
+    "linked_rec_ids": [
+      "REC-166"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0323",
+    "identifier_value": "NYSE: SPOT",
+    "linked_rec_ids": [
+      "REC-168"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0324",
+    "identifier_value": "NYSE: STT",
+    "linked_rec_ids": [
+      "REC-019"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0325",
+    "identifier_value": "NYSE: TRI",
+    "linked_rec_ids": [
+      "REC-159"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0326",
+    "identifier_value": "NYSE: TRU",
+    "linked_rec_ids": [
+      "REC-192"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0327",
+    "identifier_value": "NYSE: V",
+    "linked_rec_ids": [
+      "REC-183"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0328",
+    "identifier_value": "NYSE:BAH",
+    "linked_rec_ids": [
+      "REC-300"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0329",
+    "identifier_value": "NYSE:BCS",
+    "linked_rec_ids": [
+      "REC-291"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0330",
+    "identifier_value": "NYSE:BLK",
+    "linked_rec_ids": [
+      "REC-087"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0331",
+    "identifier_value": "NYSE:CLVT",
+    "linked_rec_ids": [
+      "REC-320"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0332",
+    "identifier_value": "NYSE:COUR",
+    "linked_rec_ids": [
+      "REC-288",
+      "REC-320"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0333",
+    "identifier_value": "NYSE:CRCL",
+    "linked_rec_ids": [
+      "REC-287",
+      "REC-319"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0334",
+    "identifier_value": "NYSE:CRM",
+    "linked_rec_ids": [
+      "REC-284",
+      "REC-317"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0335",
+    "identifier_value": "NYSE:DB",
+    "linked_rec_ids": [
+      "REC-291"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0336",
+    "identifier_value": "NYSE:ETN",
+    "linked_rec_ids": [
+      "REC-313"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0337",
+    "identifier_value": "NYSE:GEV",
+    "linked_rec_ids": [
+      "REC-281",
+      "REC-313"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0338",
+    "identifier_value": "NYSE:HSBC",
+    "linked_rec_ids": [
+      "REC-291"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0339",
+    "identifier_value": "NYSE:ICE",
+    "linked_rec_ids": [
+      "REC-292"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0340",
+    "identifier_value": "NYSE:INVH",
+    "linked_rec_ids": [
+      "REC-239"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0341",
+    "identifier_value": "NYSE:JBL",
+    "linked_rec_ids": [
+      "REC-311"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0342",
+    "identifier_value": "NYSE:LDOS",
+    "linked_rec_ids": [
+      "REC-300"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0343",
+    "identifier_value": "NYSE:NOW",
+    "linked_rec_ids": [
+      "REC-284",
+      "REC-317"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0344",
+    "identifier_value": "NYSE:ORCL",
+    "linked_rec_ids": [
+      "REC-284",
+      "REC-317"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0345",
+    "identifier_value": "NYSE:PSO",
+    "linked_rec_ids": [
+      "REC-320"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0346",
+    "identifier_value": "NYSE:RELX",
+    "linked_rec_ids": [
+      "REC-082"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0347",
+    "identifier_value": "NYSE:RIO (Rio Tinto)",
+    "linked_rec_ids": [
+      "REC-198"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0348",
+    "identifier_value": "NYSE:SAP",
+    "linked_rec_ids": [
+      "REC-284",
+      "REC-317"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0349",
+    "identifier_value": "NYSE:SNOW",
+    "linked_rec_ids": [
+      "REC-284",
+      "REC-318"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0350",
+    "identifier_value": "NYSE:SPGI",
+    "linked_rec_ids": [
+      "REC-098"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0351",
+    "identifier_value": "NYSE:STT",
+    "linked_rec_ids": [
+      "REC-089"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0352",
+    "identifier_value": "NYSE:TM",
+    "linked_rec_ids": [
+      "REC-299"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0353",
+    "identifier_value": "NYSE:TSM",
+    "linked_rec_ids": [
+      "REC-118",
+      "REC-274"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0354",
+    "identifier_value": "NYSE:UBS",
+    "linked_rec_ids": [
+      "REC-291"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0355",
+    "identifier_value": "NYSE:WLY",
+    "linked_rec_ids": [
+      "REC-084"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0356",
+    "identifier_value": "New York Convention (1958)",
+    "linked_rec_ids": [
+      "REC-248"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0357",
+    "identifier_value": "Nobel Prize in Economic Sciences (1976)",
+    "linked_rec_ids": [
+      "REC-242"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0358",
+    "identifier_value": "Nobel Prize in Economic Sciences (1982)",
+    "linked_rec_ids": [
+      "REC-247"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0359",
+    "identifier_value": "Nobel Prize in Economic Sciences (2024)",
+    "linked_rec_ids": [
+      "REC-151"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0360",
+    "identifier_value": "OCLC: 17877574",
+    "linked_rec_ids": [
+      "REC-135"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0361",
+    "identifier_value": "OCLC:7773126",
+    "linked_rec_ids": [
+      "REC-259"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0362",
+    "identifier_value": "OECD BEPS Pillar Two GloBE Model Rules",
+    "linked_rec_ids": [
+      "REC-306"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0363",
+    "identifier_value": "OPEC Statute (Vienna, 1960)",
+    "linked_rec_ids": [
+      "REC-194"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0364",
+    "identifier_value": "PCG#57",
+    "linked_rec_ids": [
+      "REC-127"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0365",
+    "identifier_value": "PDUFA VII",
+    "linked_rec_ids": [
+      "REC-209"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0366",
+    "identifier_value": "PLoS Med 2(8): e124",
+    "linked_rec_ids": [
+      "REC-059"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0367",
+    "identifier_value": "PMCID: PMC1182327",
+    "linked_rec_ids": [
+      "REC-152"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0368",
+    "identifier_value": "PMID: 16060722",
+    "linked_rec_ids": [
+      "REC-152"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0369",
+    "identifier_value": "PMID:13310708",
+    "linked_rec_ids": [
+      "REC-361"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0370",
+    "identifier_value": "PMID:21237093",
+    "linked_rec_ids": [
+      "REC-370"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0371",
+    "identifier_value": "PMID:39048682",
+    "linked_rec_ids": [
+      "REC-383"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0372",
+    "identifier_value": "PMID:5634379",
+    "linked_rec_ids": [
+      "REC-263"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0373",
+    "identifier_value": "PMID:5645600",
+    "linked_rec_ids": [
+      "REC-371"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0374",
+    "identifier_value": "PP-26",
+    "linked_rec_ids": [
+      "REC-123"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0375",
+    "identifier_value": "PR/2026/951",
+    "linked_rec_ids": [
+      "REC-008"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0376",
+    "identifier_value": "PR25/328",
+    "linked_rec_ids": [
+      "REC-021"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0377",
+    "identifier_value": "Proclamation 11012",
+    "linked_rec_ids": [
+      "REC-303"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0378",
+    "identifier_value": "Project Gutenberg eBook No. 6435",
+    "linked_rec_ids": [
+      "REC-039"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0379",
+    "identifier_value": "Project Gutenberg eBook No. 6456",
+    "linked_rec_ids": [
+      "REC-040"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0380",
+    "identifier_value": "Pub. L. 106-404",
+    "linked_rec_ids": [
+      "REC-011",
+      "REC-081"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0381",
+    "identifier_value": "Pub. L. 117-78 (UFLPA)",
+    "linked_rec_ids": [
+      "REC-358"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0382",
+    "identifier_value": "Pub. L. 119-154",
+    "linked_rec_ids": [
+      "REC-011"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0383",
+    "identifier_value": "Pub. L. 96-517",
+    "linked_rec_ids": [
+      "REC-081"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0384",
+    "identifier_value": "Pub. L. 96-517 (94 Stat. 3018)",
+    "linked_rec_ids": [
+      "REC-011"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0385",
+    "identifier_value": "QJE Vol. 87, No. 3, pp. 355–374 (1973)",
+    "linked_rec_ids": [
+      "REC-137"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0386",
+    "identifier_value": "Quarterly Journal of Economics 87(3): 355–374 (August 1973)",
+    "linked_rec_ids": [
+      "REC-044"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0387",
+    "identifier_value": "RePEc:eee:epplan:v:2:y:1979:i:1:p:67-90",
+    "linked_rec_ids": [
+      "REC-264"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0388",
+    "identifier_value": "Regulation (EC) No 726/2004 (EMA)",
+    "linked_rec_ids": [
+      "REC-209"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0389",
+    "identifier_value": "Regulation (EU) 2016/679 (GDPR)",
+    "linked_rec_ids": [
+      "REC-227"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0390",
+    "identifier_value": "Regulation (EU) 2022/1925 (DMA)",
+    "linked_rec_ids": [
+      "REC-227"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0391",
+    "identifier_value": "Regulation (EU) 2022/2065 (DSA)",
+    "linked_rec_ids": [
+      "REC-227"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0392",
+    "identifier_value": "Regulation (EU) 2024/1689",
+    "linked_rec_ids": [
+      "REC-304"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0393",
+    "identifier_value": "Regulation (EU) 2024/1689 (AI Act)",
+    "linked_rec_ids": [
+      "REC-227"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0394",
+    "identifier_value": "Regulation (EU) 2026/1744",
+    "linked_rec_ids": [
+      "REC-304"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0395",
+    "identifier_value": "Rome Statute of the ICC (1998)",
+    "linked_rec_ids": [
+      "REC-230"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0396",
+    "identifier_value": "SCOTUS No. 25-112",
+    "linked_rec_ids": [
+      "REC-302"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0397",
+    "identifier_value": "SCOTUS No. 25-332",
+    "linked_rec_ids": [
+      "REC-301"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0398",
+    "identifier_value": "SCOTUS No. 26-299",
+    "linked_rec_ids": [
+      "REC-292"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0399",
+    "identifier_value": "SEC NRSRO",
+    "linked_rec_ids": [
+      "REC-098"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0400",
+    "identifier_value": "SEC Release 2026-16",
+    "linked_rec_ids": [
+      "REC-099"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0401",
+    "identifier_value": "SEC(2009) 522",
+    "linked_rec_ids": [
+      "REC-002"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0402",
+    "identifier_value": "SEC(2009) 522 final",
+    "linked_rec_ids": [
+      "REC-072"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0403",
+    "identifier_value": "SHA:601919 (COSCO Shipping Holdings)",
+    "linked_rec_ids": [
+      "REC-199"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0404",
+    "identifier_value": "SIC: 6022",
+    "linked_rec_ids": [
+      "REC-019"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0405",
+    "identifier_value": "SIC: 6211",
+    "linked_rec_ids": [
+      "REC-017"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0406",
+    "identifier_value": "SWX:ABBN",
+    "linked_rec_ids": [
+      "REC-281",
+      "REC-312"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0407",
+    "identifier_value": "SWX:NESN (Nestlé)",
+    "linked_rec_ids": [
+      "REC-206"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0408",
+    "identifier_value": "SZSE:002475",
+    "linked_rec_ids": [
+      "REC-311"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0409",
+    "identifier_value": "SZSE:300750 (CATL)",
+    "linked_rec_ids": [
+      "REC-198"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0410",
+    "identifier_value": "Section 6.3.2 TLS Baseline Requirements",
+    "linked_rec_ids": [
+      "REC-220"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0411",
+    "identifier_value": "Security Service Act 1989 (UK)",
+    "linked_rec_ids": [
+      "REC-232"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0412",
+    "identifier_value": "Sherman Act (15 U.S.C. §§ 1–7)",
+    "linked_rec_ids": [
+      "REC-225"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0413",
+    "identifier_value": "Sherman Act § 1 (15 U.S.C. § 1)",
+    "linked_rec_ids": [
+      "REC-238"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0414",
+    "identifier_value": "Solvency II (Directive 2009/138/EC)",
+    "linked_rec_ids": [
+      "REC-193"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0415",
+    "identifier_value": "TFEU Art. 127–133 & Protocol No. 4 (ESCB/ECB Statute)",
+    "linked_rec_ids": [
+      "REC-180"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0416",
+    "identifier_value": "TRIPS Art. 31bis",
+    "linked_rec_ids": [
+      "REC-077"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0417",
+    "identifier_value": "TRIPS Article 31bis",
+    "linked_rec_ids": [
+      "REC-007"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0418",
+    "identifier_value": "TSCA (15 U.S.C. § 2601 et seq.)",
+    "linked_rec_ids": [
+      "REC-226"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0419",
+    "identifier_value": "TSE: 6758",
+    "linked_rec_ids": [
+      "REC-166"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0420",
+    "identifier_value": "TSX: TRI",
+    "linked_rec_ids": [
+      "REC-159"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0421",
+    "identifier_value": "TWSE:2317",
+    "linked_rec_ids": [
+      "REC-280",
+      "REC-311"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0422",
+    "identifier_value": "TWSE:2330",
+    "linked_rec_ids": [
+      "REC-118",
+      "REC-274"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0423",
+    "identifier_value": "TWSE:2454",
+    "linked_rec_ids": [
+      "REC-310"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0424",
+    "identifier_value": "TYO:6506",
+    "linked_rec_ids": [
+      "REC-312"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0425",
+    "identifier_value": "TYO:6701",
+    "linked_rec_ids": [
+      "REC-315"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0426",
+    "identifier_value": "TYO:6954",
+    "linked_rec_ids": [
+      "REC-312"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0427",
+    "identifier_value": "TYO:8035",
+    "linked_rec_ids": [
+      "REC-308"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0428",
+    "identifier_value": "Tadawul:2222 (Saudi Aramco)",
+    "linked_rec_ids": [
+      "REC-196"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0429",
+    "identifier_value": "Torrijos–Carter Treaties (1977)",
+    "linked_rec_ids": [
+      "REC-201"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0430",
+    "identifier_value": "Trade Act of 1974 § 122",
+    "linked_rec_ids": [
+      "REC-303"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0431",
+    "identifier_value": "U.S. GAAP",
+    "linked_rec_ids": [
+      "REC-094"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0432",
+    "identifier_value": "UFLPA (Pub. L. 117-78)",
+    "linked_rec_ids": [
+      "REC-305"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0433",
+    "identifier_value": "UK Registered Charity 208223 (Chatham House)",
+    "linked_rec_ids": [
+      "REC-233"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0434",
+    "identifier_value": "UK Registered Charity 210183 (Wellcome Trust)",
+    "linked_rec_ids": [
+      "REC-235"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0435",
+    "identifier_value": "UKUSA Agreement (1946)",
+    "linked_rec_ids": [
+      "REC-232"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0436",
+    "identifier_value": "UN Charter Chapter V & VII (Articles 23–51)",
+    "linked_rec_ids": [
+      "REC-229"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0437",
+    "identifier_value": "UNCITRAL Arbitration Rules",
+    "linked_rec_ids": [
+      "REC-248"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0438",
+    "identifier_value": "UNCLOS Part III (Straits Used for International Navigation)",
+    "linked_rec_ids": [
+      "REC-201"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0439",
+    "identifier_value": "VMD0055",
+    "linked_rec_ids": [
+      "REC-334"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0440",
+    "identifier_value": "WB_HCP_HCI",
+    "linked_rec_ids": [
+      "REC-003",
+      "REC-073"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0441",
+    "identifier_value": "WHO Constitution (1948)",
+    "linked_rec_ids": [
+      "REC-207"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0442",
+    "identifier_value": "WIPO PR/2026/951",
+    "linked_rec_ids": [
+      "REC-078"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0443",
+    "identifier_value": "WTO Agreement Annex 1C (TRIPS)",
+    "linked_rec_ids": [
+      "REC-007"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0444",
+    "identifier_value": "WTO SPS Agreement (references Codex standards)",
+    "linked_rec_ids": [
+      "REC-208"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0445",
+    "identifier_value": "WTO TRIPS Annex 1C",
+    "linked_rec_ids": [
+      "REC-066",
+      "REC-077"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0446",
+    "identifier_value": "X9 Financial PKI",
+    "linked_rec_ids": [
+      "REC-095"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0447",
+    "identifier_value": "XETR:ENR",
+    "linked_rec_ids": [
+      "REC-281",
+      "REC-313"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0448",
+    "identifier_value": "XETR:SIE",
+    "linked_rec_ids": [
+      "REC-281",
+      "REC-307",
+      "REC-312"
+    ],
+    "record_count": 3
+  },
+  {
+    "identifier_id": "ID-0449",
+    "identifier_value": "XETR:VOW3",
+    "linked_rec_ids": [
+      "REC-299"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0450",
+    "identifier_value": "arXiv:1606.06565",
+    "linked_rec_ids": [
+      "REC-383"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0451",
+    "identifier_value": "arXiv:2001.10488",
+    "linked_rec_ids": [
+      "REC-061",
+      "REC-154"
+    ],
+    "record_count": 2
+  },
+  {
+    "identifier_id": "ID-0452",
+    "identifier_value": "arXiv:2001.10488v4 [stat.OT]",
+    "linked_rec_ids": [
+      "REC-061"
+    ],
+    "record_count": 1
+  },
+  {
+    "identifier_id": "ID-0453",
+    "identifier_value": "doi:10.1371/journal.pmed.0020124",
+    "linked_rec_ids": [
+      "REC-068"
+    ],
+    "record_count": 1
+  }
+]

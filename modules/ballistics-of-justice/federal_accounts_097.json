@@ -1,0 +1,913 @@
+{
+  "count": 201,
+  "fy": "2026",
+  "hasNext": true,
+  "hasPrevious": false,
+  "keyword": null,
+  "limit": 100,
+  "next": 2,
+  "page": 1,
+  "previous": null,
+  "results": [
+    {
+      "account_id": 3405,
+      "account_name": "Advances, Foreign Military Sales, Funds Appropriated to the President",
+      "account_number": "011-8242",
+      "agency_identifier": "011",
+      "budgetary_resources": 388758356934.36,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6018,
+      "account_name": "Defense Working Capital Fund, Defense",
+      "account_number": "097-4930",
+      "agency_identifier": "097",
+      "budgetary_resources": 209773392019.14,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5963,
+      "account_name": "Payments to Military Retirement Fund, Defense",
+      "account_number": "097-0040",
+      "agency_identifier": "097",
+      "budgetary_resources": 161413000000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4175,
+      "account_name": "Operation and Maintenance, Navy",
+      "account_number": "017-1804",
+      "agency_identifier": "017",
+      "budgetary_resources": 90369820579.99,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6052,
+      "account_name": "Department of Defense Military Retirement Fund",
+      "account_number": "097-8097",
+      "agency_identifier": "097",
+      "budgetary_resources": 83166157492.69,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4501,
+      "account_name": "Operation and Maintenance, Army",
+      "account_number": "021-2020",
+      "agency_identifier": "021",
+      "budgetary_resources": 79611260977.2,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5965,
+      "account_name": "Operation and Maintenance, Defense-Wide, Defense",
+      "account_number": "097-0100",
+      "agency_identifier": "097",
+      "budgetary_resources": 75641529687.07,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4807,
+      "account_name": "Operation and Maintenance, Air Force",
+      "account_number": "057-3400",
+      "agency_identifier": "057",
+      "budgetary_resources": 75615455441.74,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4810,
+      "account_name": "Research, Development, Test, and Evaluation, Air Force",
+      "account_number": "057-3600",
+      "agency_identifier": "057",
+      "budgetary_resources": 74129296962.52,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5988,
+      "account_name": "Research, Development, Test, and Evaluation, Defense-Wide",
+      "account_number": "097-0400",
+      "agency_identifier": "097",
+      "budgetary_resources": 71419674709.04,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4500,
+      "account_name": "Military Personnel, Army",
+      "account_number": "021-2010",
+      "agency_identifier": "021",
+      "budgetary_resources": 61937350026.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4173,
+      "account_name": "Shipbuilding and Conversion, Navy",
+      "account_number": "017-1611",
+      "agency_identifier": "017",
+      "budgetary_resources": 58830282057.27,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5974,
+      "account_name": "Defense Health Program, Defense",
+      "account_number": "097-0130",
+      "agency_identifier": "097",
+      "budgetary_resources": 52767137433.6,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4799,
+      "account_name": "Aircraft Procurement, Air Force",
+      "account_number": "057-3010",
+      "agency_identifier": "057",
+      "budgetary_resources": 46990816612.09,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4169,
+      "account_name": "Military Personnel, Navy",
+      "account_number": "017-1453",
+      "agency_identifier": "017",
+      "budgetary_resources": 43126200617.51,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4809,
+      "account_name": "Military Personnel, Air Force",
+      "account_number": "057-3500",
+      "agency_identifier": "057",
+      "budgetary_resources": 42303771934.2,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4804,
+      "account_name": "Other Procurement, Air Force",
+      "account_number": "057-3080",
+      "agency_identifier": "057",
+      "budgetary_resources": 41109125102.75,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4166,
+      "account_name": "Research, Development, Test, and Evaluation, Navy",
+      "account_number": "017-1319",
+      "agency_identifier": "017",
+      "budgetary_resources": 41018698635.89,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4508,
+      "account_name": "Research, Development, Test and Evaluation, Army",
+      "account_number": "021-2040",
+      "agency_identifier": "021",
+      "budgetary_resources": 34933390297.52,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5964,
+      "account_name": "Concurrent Receipt Accrual Payments to the Military Retirement Fund, Defense",
+      "account_number": "097-0041",
+      "agency_identifier": "097",
+      "budgetary_resources": 26542565000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4179,
+      "account_name": "Other Procurement, Navy",
+      "account_number": "017-1810",
+      "agency_identifier": "017",
+      "budgetary_resources": 25750062968.11,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4170,
+      "account_name": "Aircraft Procurement, Navy",
+      "account_number": "017-1506",
+      "agency_identifier": "017",
+      "budgetary_resources": 25315480119.99,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6363,
+      "account_name": "Research, Development, Test, and Evaluation, Space Force, Air Force",
+      "account_number": "057-3620",
+      "agency_identifier": "057",
+      "budgetary_resources": 24504058078.79,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4510,
+      "account_name": "Military Construction, Army",
+      "account_number": "021-2050",
+      "agency_identifier": "021",
+      "budgetary_resources": 22272685629.3,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 7469,
+      "account_name": "Golden Dome for America Fund, Defense",
+      "account_number": "097-3007",
+      "agency_identifier": "097",
+      "budgetary_resources": 21083987118.64,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4162,
+      "account_name": "Military Construction, Navy and Marine Corps",
+      "account_number": "017-1205",
+      "agency_identifier": "017",
+      "budgetary_resources": 20396644347.74,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6011,
+      "account_name": "Payment to Department of Defense Medicare-Eligible Retiree Health Care Fund",
+      "account_number": "097-0850",
+      "agency_identifier": "097",
+      "budgetary_resources": 18554000000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4155,
+      "account_name": "Military Personnel, Marine Corps",
+      "account_number": "017-1105",
+      "agency_identifier": "017",
+      "budgetary_resources": 17879566428.72,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5983,
+      "account_name": "Procurement, Defense-Wide",
+      "account_number": "097-0300",
+      "agency_identifier": "097",
+      "budgetary_resources": 17870280560.67,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4504,
+      "account_name": "Missile Procurement, Army",
+      "account_number": "021-2032",
+      "agency_identifier": "021",
+      "budgetary_resources": 14353631945.48,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4506,
+      "account_name": "Procurement of Ammunition, Army",
+      "account_number": "021-2034",
+      "agency_identifier": "021",
+      "budgetary_resources": 14071304120.88,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4507,
+      "account_name": "Other Procurement, Army",
+      "account_number": "021-2035",
+      "agency_identifier": "021",
+      "budgetary_resources": 14001548599.35,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6029,
+      "account_name": "Department of Defense, Medicare-Eligible Retiree Health Care Fund",
+      "account_number": "097-5472",
+      "agency_identifier": "097",
+      "budgetary_resources": 13835511500.42,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4156,
+      "account_name": "Operation and Maintenance, Marine Corps",
+      "account_number": "017-1106",
+      "agency_identifier": "017",
+      "budgetary_resources": 13518755385.54,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4171,
+      "account_name": "Weapons Procurement, Navy",
+      "account_number": "017-1507",
+      "agency_identifier": "017",
+      "budgetary_resources": 13282949810.42,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4512,
+      "account_name": "National Guard Personnel, Army",
+      "account_number": "021-2060",
+      "agency_identifier": "021",
+      "budgetary_resources": 12275704930.17,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4805,
+      "account_name": "Military Construction, Air Force",
+      "account_number": "057-3300",
+      "agency_identifier": "057",
+      "budgetary_resources": 11954500571.13,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4513,
+      "account_name": "Operation and Maintenance, Army National Guard",
+      "account_number": "021-2065",
+      "agency_identifier": "021",
+      "budgetary_resources": 11390049298.04,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4174,
+      "account_name": "National Sea-Based Deterrence Fund, Navy",
+      "account_number": "017-1612",
+      "agency_identifier": "017",
+      "budgetary_resources": 11127242770.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5992,
+      "account_name": "Military Construction, Defense-Wide",
+      "account_number": "097-0500",
+      "agency_identifier": "097",
+      "budgetary_resources": 10924703592.05,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4818,
+      "account_name": "Operation and Maintenance, Air National Guard",
+      "account_number": "057-3840",
+      "agency_identifier": "057",
+      "budgetary_resources": 9786107664.71,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 3367,
+      "account_name": "Foreign Military Financing Program, Funds, Appropriated to the President",
+      "account_number": "011-1082",
+      "agency_identifier": "011",
+      "budgetary_resources": 9197541588.52,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4801,
+      "account_name": "Missile Procurement, Air Force",
+      "account_number": "057-3020",
+      "agency_identifier": "057",
+      "budgetary_resources": 8798871601.48,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4505,
+      "account_name": "Procurement of Weapons and Tracked Combat Vehicles, Army",
+      "account_number": "021-2033",
+      "agency_identifier": "021",
+      "budgetary_resources": 7427859847.7,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6304,
+      "account_name": "Operation and Maintenance, Space Force",
+      "account_number": "057-3410",
+      "agency_identifier": "057",
+      "budgetary_resources": 6760547203.83,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4503,
+      "account_name": "Aircraft Procurement, Army",
+      "account_number": "021-2031",
+      "agency_identifier": "021",
+      "budgetary_resources": 6684218796.98,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6362,
+      "account_name": "Procurement, Space Force, Air Force",
+      "account_number": "057-3022",
+      "agency_identifier": "057",
+      "budgetary_resources": 6369409803.24,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4515,
+      "account_name": "Reserve Personnel, Army",
+      "account_number": "021-2070",
+      "agency_identifier": "021",
+      "budgetary_resources": 6313715400.72,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4820,
+      "account_name": "National Guard Personnel, Air Force",
+      "account_number": "057-3850",
+      "agency_identifier": "057",
+      "budgetary_resources": 5987855954.56,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4159,
+      "account_name": "Procurement, Marine Corps",
+      "account_number": "017-1109",
+      "agency_identifier": "017",
+      "budgetary_resources": 5205746478.9,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4814,
+      "account_name": "Operation and Maintenance, Air Force Reserve",
+      "account_number": "057-3740",
+      "agency_identifier": "057",
+      "budgetary_resources": 5056654454.52,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 7566,
+      "account_name": "Maritime Industrial Base Fund, Navy",
+      "account_number": "017-1613",
+      "agency_identifier": "017",
+      "budgetary_resources": 4537000000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4516,
+      "account_name": "Operation and Maintenance, Army Reserve",
+      "account_number": "021-2080",
+      "agency_identifier": "021",
+      "budgetary_resources": 3950636124.96,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4495,
+      "account_name": "Medicare-Eligible Retiree Health Fund Contribution, Army",
+      "account_number": "021-1004",
+      "agency_identifier": "021",
+      "budgetary_resources": 3551322000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4800,
+      "account_name": "Procurement of Ammunition, Air Force",
+      "account_number": "057-3011",
+      "agency_identifier": "057",
+      "budgetary_resources": 3180577046.17,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4812,
+      "account_name": "Reserve Personnel, Air Force",
+      "account_number": "057-3700",
+      "agency_identifier": "057",
+      "budgetary_resources": 2857426533.02,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4168,
+      "account_name": "Reserve Personnel, Navy",
+      "account_number": "017-1405",
+      "agency_identifier": "017",
+      "budgetary_resources": 2819274554.38,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4151,
+      "account_name": "Medicare-Eligible Retiree Health Fund Contribution, Navy",
+      "account_number": "017-1000",
+      "agency_identifier": "017",
+      "budgetary_resources": 2680787000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6028,
+      "account_name": "Burden Sharing Contribution, Defense",
+      "account_number": "097-5441",
+      "agency_identifier": "097",
+      "budgetary_resources": 2614497409.83,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4796,
+      "account_name": "Medicare-Eligible Retiree Health Fund Contribution, Air Force",
+      "account_number": "057-1007",
+      "agency_identifier": "057",
+      "budgetary_resources": 2514944000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6017,
+      "account_name": "National Defense Stockpile Transaction Fund, Defense",
+      "account_number": "097-4555",
+      "agency_identifier": "097",
+      "budgetary_resources": 2337123878.75,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5984,
+      "account_name": "National Guard and Reserve Equipment Account, Defense",
+      "account_number": "097-0350",
+      "agency_identifier": "097",
+      "budgetary_resources": 2312204056.33,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6294,
+      "account_name": "Defense Counterintelligence and Security Agency Working Capital Fund, Defense",
+      "account_number": "097-4932",
+      "agency_identifier": "097",
+      "budgetary_resources": 2045227970.26,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4172,
+      "account_name": "Procurement of Ammunition, Navy and Marine Corps",
+      "account_number": "017-1508",
+      "agency_identifier": "017",
+      "budgetary_resources": 1965483872.92,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4518,
+      "account_name": "Military Construction, Army National Guard",
+      "account_number": "021-2085",
+      "agency_identifier": "021",
+      "budgetary_resources": 1799549948.53,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 7141,
+      "account_name": "Defense Strategic Capital Credit Program, Defense",
+      "account_number": "097-0362",
+      "agency_identifier": "097",
+      "budgetary_resources": 1764755710.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6497,
+      "account_name": "Military Personnel, Space Force, Air Force",
+      "account_number": "057-3510",
+      "agency_identifier": "057",
+      "budgetary_resources": 1658281878.83,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4177,
+      "account_name": "Operation and Maintenance, Navy Reserve",
+      "account_number": "017-1806",
+      "agency_identifier": "017",
+      "budgetary_resources": 1608758369.64,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6020,
+      "account_name": "Pentagon Reservation Maintenance Revolving Fund",
+      "account_number": "097-4950",
+      "agency_identifier": "097",
+      "budgetary_resources": 1577477837.31,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4152,
+      "account_name": "Medicare-Eligible Retiree Health Fund Contribution, Marine Corps",
+      "account_number": "017-1001",
+      "agency_identifier": "017",
+      "budgetary_resources": 1348044000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5996,
+      "account_name": "Department of Defense Base Closure Account, Defense",
+      "account_number": "097-0516",
+      "agency_identifier": "097",
+      "budgetary_resources": 1283757687.89,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4522,
+      "account_name": "Afghanistan Security Forces Fund, Army",
+      "account_number": "021-2091",
+      "agency_identifier": "021",
+      "budgetary_resources": 1249641556.5,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5985,
+      "account_name": "Defense Production Act Purchases, Defense",
+      "account_number": "097-0360",
+      "agency_identifier": "097",
+      "budgetary_resources": 1156833181.69,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4497,
+      "account_name": "Medicare-Eligible Retiree Health Fund Contribution, National Guard Personnel, Army",
+      "account_number": "021-1006",
+      "agency_identifier": "021",
+      "budgetary_resources": 1102336000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4158,
+      "account_name": "Reserve Personnel, Marine Corps",
+      "account_number": "017-1108",
+      "agency_identifier": "017",
+      "budgetary_resources": 1078569216.39,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4791,
+      "account_name": "Family Housing Construction, Air Force",
+      "account_number": "057-0740",
+      "agency_identifier": "057",
+      "budgetary_resources": 1057448872.35,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4816,
+      "account_name": "Military Construction, Air National Guard",
+      "account_number": "057-3830",
+      "agency_identifier": "057",
+      "budgetary_resources": 1056114087.36,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6005,
+      "account_name": "Overseas Humanitarian, Disaster, and Civic AID, Defense",
+      "account_number": "097-0819",
+      "agency_identifier": "097",
+      "budgetary_resources": 944815644.46,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4529,
+      "account_name": "Counter-ISIS Train and Equip Fund, Army",
+      "account_number": "021-2099",
+      "agency_identifier": "021",
+      "budgetary_resources": 769083074.41,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6061,
+      "account_name": "Support for U.S. Relocation to Guam Activities, Defense",
+      "account_number": "097-8358",
+      "agency_identifier": "097",
+      "budgetary_resources": 751664353.77,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6002,
+      "account_name": "North Atlantic Treaty Organization, Security Investment Program, Defense",
+      "account_number": "097-0804",
+      "agency_identifier": "097",
+      "budgetary_resources": 732085027.11,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4490,
+      "account_name": "Family Housing Construction, Army",
+      "account_number": "021-0720",
+      "agency_identifier": "021",
+      "budgetary_resources": 678987546.3,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6000,
+      "account_name": "Foreign Currency Fluctuations, Defense",
+      "account_number": "097-0801",
+      "agency_identifier": "097",
+      "budgetary_resources": 584547110.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5968,
+      "account_name": "Office of the Inspector General, Defense",
+      "account_number": "097-0107",
+      "agency_identifier": "097",
+      "budgetary_resources": 578208991.52,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4496,
+      "account_name": "Medicare-Eligible Retiree Health Fund Contribution, Reserve Personnel, Army",
+      "account_number": "021-1005",
+      "agency_identifier": "021",
+      "budgetary_resources": 577765000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4149,
+      "account_name": "Family Housing Operation and Maintenance, Navy and Marine Corps",
+      "account_number": "017-0735",
+      "agency_identifier": "017",
+      "budgetary_resources": 571398197.19,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5976,
+      "account_name": "Cooperative Threat Reduction Account, Defense",
+      "account_number": "097-0134",
+      "agency_identifier": "097",
+      "budgetary_resources": 564885456.51,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4519,
+      "account_name": "Military Construction, Army Reserve",
+      "account_number": "021-2086",
+      "agency_identifier": "021",
+      "budgetary_resources": 553880894.33,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6019,
+      "account_name": "Building Maintenance Fund, Defense",
+      "account_number": "097-4931",
+      "agency_identifier": "097",
+      "budgetary_resources": 532176062.02,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4793,
+      "account_name": "Family Housing Operation and Maintenance, Air Force",
+      "account_number": "057-0745",
+      "agency_identifier": "057",
+      "budgetary_resources": 530602668.73,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4492,
+      "account_name": "Family Housing Operation and Maintenance, Army",
+      "account_number": "021-0725",
+      "agency_identifier": "021",
+      "budgetary_resources": 511409672.01,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5995,
+      "account_name": "Department of Defense Base Closure Account 2005, Defense",
+      "account_number": "097-0512",
+      "agency_identifier": "097",
+      "budgetary_resources": 486668862.67,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5990,
+      "account_name": "Operational Test and Evaluation, Defense",
+      "account_number": "097-0460",
+      "agency_identifier": "097",
+      "budgetary_resources": 436038575.91,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4798,
+      "account_name": "Medicare-Eligible Retiree Health Fund Contribution, National Guard Personnel, Air Force",
+      "account_number": "057-1009",
+      "agency_identifier": "057",
+      "budgetary_resources": 430500000.0,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4157,
+      "account_name": "Operation and Maintenance, Marine Corps Reserve",
+      "account_number": "017-1107",
+      "agency_identifier": "017",
+      "budgetary_resources": 388529618.15,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 4148,
+      "account_name": "Family Housing Construction, Navy and Marine Corps",
+      "account_number": "017-0730",
+      "agency_identifier": "017",
+      "budgetary_resources": 380641677.24,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 5986,
+      "account_name": "Chemical Agents and Munitions Destruction, Defense",
+      "account_number": "097-0390",
+      "agency_identifier": "097",
+      "budgetary_resources": 373292417.2,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6055,
+      "account_name": "Commissary Stores Surcharge Program, Defense",
+      "account_number": "097-8164",
+      "agency_identifier": "097",
+      "budgetary_resources": 354946013.45,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 3387,
+      "account_name": "Special Defense Acquisition Fund, Funds Appropriated to the President",
+      "account_number": "011-4116",
+      "agency_identifier": "011",
+      "budgetary_resources": 352621666.31,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    },
+    {
+      "account_id": 6024,
+      "account_name": "Lease of Department of Defense Real Property, Defense",
+      "account_number": "097-5189",
+      "agency_identifier": "097",
+      "budgetary_resources": 337272185.46,
+      "managing_agency": "Department of Defense",
+      "managing_agency_acronym": "DOD"
+    }
+  ]
+}

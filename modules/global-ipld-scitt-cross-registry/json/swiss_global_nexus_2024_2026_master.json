@@ -1,0 +1,2594 @@
+{
+  "metadata": {
+    "title": "Swiss Primary Sources & Complete Global Nexus Archive (2024–2026 through 2026-11-29)",
+    "version": "2.0",
+    "compiled_at_utc": "2026-11-30T03:15:00Z",
+    "coverage_cutoff_date": "2026-11-29",
+    "policy_framework": "FLA-POL-2026-ZA01 / BDOA-SOIM v2.0 / Laplace Causal Engine",
+    "total_records": 306,
+    "tables_count": 13
+  },
+  "datasets": {
+    "01_swiss_legal_treaties_fedlex_cantonal": [
+      {
+        "citation_id": "Fedlex Linked Data",
+        "official_title": "Fedlex Data Portal (fedlex.data.admin.ch)",
+        "status_or_date": "Active",
+        "domain_category": "Federal Linked Data",
+        "key_provisions_scope": "RDF legislation metadata using JOLux (FRBR/ELI) and ELI ontologies; Akoma Ntoso XML since 2022.",
+        "source_url": "https://fedlex.data.admin.ch/"
+      },
+      {
+        "citation_id": "Fedlex SPARQL",
+        "official_title": "Fedlex SPARQL Endpoint & Retrieval Reference",
+        "status_or_date": "Active (PDF rev. 2026-03-20)",
+        "domain_category": "SPARQL / RDF",
+        "key_provisions_scope": "SPARQL endpoint https://fedlex.data.admin.ch/sparqlendpoint returning CSV/JSON/RDF and HTTP Accept content negotiation.",
+        "source_url": "https://fedlex.data.admin.ch/en-CH/home/references"
+      },
+      {
+        "citation_id": "Fedlex-JOLux",
+        "official_title": "Fedlex-JOLux Ontology Documentation",
+        "status_or_date": "Active (2026-03-20)",
+        "domain_category": "Semantic Web / JOLux",
+        "key_provisions_scope": "Documents jolux: RDF predicates, consolidation graphs, and citation queries.",
+        "source_url": "https://swiss.github.io/fedlex-jolux/"
+      },
+      {
+        "citation_id": "LexFind",
+        "official_title": "LexFind Federal & Cantonal Legal Portal",
+        "status_or_date": "Active",
+        "domain_category": "Cross-Cantonal Aggregator",
+        "key_provisions_scope": "Unified search across federal and all 26 cantonal legal collections with persistent versioned links.",
+        "source_url": "https://www.lexfind.ch/"
+      },
+      {
+        "citation_id": "GR-Lex / BR",
+        "official_title": "Bündner Rechtsbuch (BR) & Amtliche Gesetzessammlung (AGS)",
+        "status_or_date": "Active (AGS from 1803)",
+        "domain_category": "Cantonal Portal (GR)",
+        "key_provisions_scope": "Official Graubünden systematic (BR) and chronological (AGS) legal collection.",
+        "source_url": "https://www.gr.ch/DE/publikationen/gesetzgebung/Seiten/default.aspx"
+      },
+      {
+        "citation_id": "ZH-Lex",
+        "official_title": "Zürcher Gesetzessammlung (LS & OS)",
+        "status_or_date": "Active",
+        "domain_category": "Cantonal Portal (ZH)",
+        "key_provisions_scope": "Canton of Zurich Loseblattsammlung (LS, 14 binders) and Official Collection (OS).",
+        "source_url": "https://www.zh.ch/de/politik-staat/gesetze-beschluesse/gesetzessammlung.html"
+      },
+      {
+        "citation_id": "BE-Lex / BSG",
+        "official_title": "Bernische Systematische Gesetzessammlung (BSG 101.1 KV)",
+        "status_or_date": "Active",
+        "domain_category": "Cantonal Portal (BE)",
+        "key_provisions_scope": "Canton of Bern systematic law collection (BSG) and official collection (BAG), including Cantonal Constitution BSG 101.1.",
+        "source_url": "https://www.belex.sites.be.ch/app/de/texts_of_law/101.1"
+      },
+      {
+        "citation_id": "GE-Lex / rsGE",
+        "official_title": "Recueil systématique genevois (silgeneve.ch)",
+        "status_or_date": "Active (updated Nov 2026)",
+        "domain_category": "Cantonal Portal (GE)",
+        "key_provisions_scope": "Official Canton of Geneva systematic legal collection.",
+        "source_url": "https://silgeneve.ch/legis/data/rsg_i2_49.htm"
+      },
+      {
+        "citation_id": "AG-Lex / SAR",
+        "official_title": "Gesetzessammlung Kanton Aargau",
+        "status_or_date": "Active",
+        "domain_category": "Cantonal Portal (AG)",
+        "key_provisions_scope": "Official Canton of Aargau systematic legal collection.",
+        "source_url": "https://gesetzessammlungen.ag.ch/"
+      },
+      {
+        "citation_id": "SR 192.12",
+        "official_title": "Federal Act on Privileges, Immunities and Facilities (Host State Act, HSA / GSG)",
+        "status_or_date": "2007-06-22",
+        "domain_category": "Host-State Law",
+        "key_provisions_scope": "Governs diplomatic/institutional privileges, immunities, facilities, and financial subsidies for international organizations in Switzerland.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2007/860/en"
+      },
+      {
+        "citation_id": "SR 192.121",
+        "official_title": "Host State Ordinance (HSO)",
+        "status_or_date": "2007-12-07 (rev. 2019-01-01)",
+        "domain_category": "Host-State Law",
+        "key_provisions_scope": "Implementing rules for HSA: beneficiary categories, staff immunities, land acquisition, subsidies.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2007/861/en"
+      },
+      {
+        "citation_id": "SR 0.192.120.1",
+        "official_title": "UN Privileges and Immunities Agreement (Switzerland–UN)",
+        "status_or_date": "1946-07-01 (AS 1956 1092)",
+        "domain_category": "UN / Host-State",
+        "key_provisions_scope": "Establishes UN privileges, immunities, dispute resolution, and arbitration procedures in Switzerland.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1956/1092_1171_1183/de"
+      },
+      {
+        "citation_id": "SR 0.192.122.971.3",
+        "official_title": "BIS Headquarters Agreement (Federal Council–BIS)",
+        "status_or_date": "1987-02-10 (AS 1987 471)",
+        "domain_category": "BIS (Basel)",
+        "key_provisions_scope": "Recognizes BIS international legal personality, inviolability, tax exemptions (Art. 7), immunity from execution/attachment (Art. 4).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1987/471_471_471/de"
+      },
+      {
+        "citation_id": "SR 0.192.120.281",
+        "official_title": "WHO Headquarters Agreement",
+        "status_or_date": "1948-08-21",
+        "domain_category": "WHO",
+        "key_provisions_scope": "Defines legal status, privileges, and immunities of WHO in Geneva.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1956/1120_1198_1210/de"
+      },
+      {
+        "citation_id": "SR 0.192.122.632",
+        "official_title": "WTO Headquarters Agreement",
+        "status_or_date": "1995-06-02 (AS 1997 816)",
+        "domain_category": "WTO",
+        "key_provisions_scope": "Regulates legal status, privileges, and immunities of WTO in Geneva.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1997/816_816_816/de"
+      },
+      {
+        "citation_id": "RS 0.192.122.23",
+        "official_title": "WIPO Headquarters Agreement",
+        "status_or_date": "1970-12-09",
+        "domain_category": "WIPO",
+        "key_provisions_scope": "Establishes WIPO legal status, diplomatic-pouch privileges (Art. 6), social-security exemptions (Art. 19), arbitration (Art. 27).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1971/293_297_297/fr"
+      },
+      {
+        "citation_id": "SR 0.784.01",
+        "official_title": "Constitution of the International Telecommunication Union (ITU)",
+        "status_or_date": "1992-12-22 (AS 2006 4001)",
+        "domain_category": "ITU",
+        "key_provisions_scope": "Foundational treaty governing ITU headquartered in Geneva.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1996/1255_1255_1255/de"
+      },
+      {
+        "citation_id": "SR 0.192.122.42",
+        "official_title": "CERN Headquarters Agreement",
+        "status_or_date": "1955-06-11",
+        "domain_category": "CERN",
+        "key_provisions_scope": "Recognizes CERN international legal personality, immunities, freedom of assembly (Art. 5), censorship exemption (Art. 11).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1956/1078_1158_1170/de"
+      },
+      {
+        "citation_id": "SR 0.192.122.50",
+        "official_title": "ICRC Headquarters Agreement",
+        "status_or_date": "1993-03-19 (rev. 2021-01-01)",
+        "domain_category": "ICRC / Host-State",
+        "key_provisions_scope": "Recognizes ICRC international legal personality, staff immunities, Swiss non-liability (Art. 20).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1993/1504_1504_1504/de"
+      },
+      {
+        "citation_id": "SR 0.732.011",
+        "official_title": "Statute of the International Atomic Energy Agency (IAEA)",
+        "status_or_date": "1956-10-26 (AS 1958 505)",
+        "domain_category": "IAEA / Nuclear",
+        "key_provisions_scope": "Establishes IAEA and nuclear safeguards cooperation.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1958/505_527_527/de"
+      },
+      {
+        "citation_id": "SR 0.515.08",
+        "official_title": "Chemical Weapons Convention (CWÜ / OPCW)",
+        "status_or_date": "1993-01-13 (AS 1998 335)",
+        "domain_category": "OPCW / Non-Proliferation",
+        "key_provisions_scope": "Prohibits chemical weapons and establishes OPCW verification and inspection obligations.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1998/335_335_335/de"
+      },
+      {
+        "citation_id": "SR 0.312.1",
+        "official_title": "Rome Statute of the International Criminal Court (ICC)",
+        "status_or_date": "1998-07-17",
+        "domain_category": "ICC / Human Rights",
+        "key_provisions_scope": "Establishes ICC jurisdiction over genocide, crimes against humanity, and war crimes.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2002/586/de"
+      },
+      {
+        "citation_id": "SR 0.193.501",
+        "official_title": "Statute of the International Court of Justice (ICJ)",
+        "status_or_date": "1945-06-26 (upd. AS 2023 523)",
+        "domain_category": "ICJ / International Law",
+        "key_provisions_scope": "Governs ICJ composition, jurisdiction, and judicial immunities.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1948/1048_1037_1010/de"
+      },
+      {
+        "citation_id": "SR 0.193.212",
+        "official_title": "Hague Convention I of 1907 (Permanent Court of Arbitration)",
+        "status_or_date": "1907-10-18",
+        "domain_category": "Hague Conventions / PCA",
+        "key_provisions_scope": "Establishes Permanent Court of Arbitration and peaceful dispute settlement procedures.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/26/305_271_293/de"
+      },
+      {
+        "citation_id": "SR 0.172.030.4",
+        "official_title": "Hague Apostille Convention",
+        "status_or_date": "1961-10-05 (AS 1973 348)",
+        "domain_category": "Hague Conventions",
+        "key_provisions_scope": "Abolishes diplomatic legalization of foreign public documents via Apostille.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1973/348_347_349/de"
+      },
+      {
+        "citation_id": "SR 0.975.2",
+        "official_title": "ICSID Convention (Investment Disputes)",
+        "status_or_date": "1965-03-18 (AS 1968 982)",
+        "domain_category": "ICSID / ISDS",
+        "key_provisions_scope": "Establishes International Centre for Settlement of Investment Disputes and arbitral enforcement.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1968/982_1022_938/de"
+      },
+      {
+        "citation_id": "SR 0.277.12",
+        "official_title": "New York Convention on Foreign Arbitral Awards (UNCITRAL)",
+        "status_or_date": "1958-06-10 (upd. AS 2026 218)",
+        "domain_category": "UNCITRAL / Arbitration",
+        "key_provisions_scope": "Core multilateral treaty for recognition and enforcement of foreign arbitral awards.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1965/795_799_793/de"
+      },
+      {
+        "citation_id": "BBl 2024 2427",
+        "official_title": "Federal Decree on Federal Co-Financing of WEF Davos Security 2025–2027",
+        "status_or_date": "2024 (covers 2025–2027)",
+        "domain_category": "Davos / WEF Security",
+        "key_provisions_scope": "Federal cost-sharing and subsidiary armed-forces deployment for WEF Annual Meetings in Davos.",
+        "source_url": "https://www.fedlex.admin.ch/eli/fga/2024/2427/de"
+      },
+      {
+        "citation_id": "BR 613.000",
+        "official_title": "Polizeigesetz des Kantons Graubünden (PolG)",
+        "status_or_date": "Status 2026-05-01",
+        "domain_category": "GR-Lex / Davos Security",
+        "key_provisions_scope": "Cantonal statutory basis for Kantonspolizei Graubünden command and inter-cantonal security during major events (WEF Davos).",
+        "source_url": "https://www.lexfind.ch/tolv/257230/de"
+      },
+      {
+        "citation_id": "SR 101 Art. 129a",
+        "official_title": "Federal Constitution Art. 129a (AS 2023 482 — Global Minimum Tax)",
+        "status_or_date": "1999-04-18 / Decree 2022-12-16",
+        "domain_category": "OECD BEPS 2.0",
+        "key_provisions_scope": "Constitutional basis enabling OECD/G20 Pillar Two global minimum taxation in Switzerland.",
+        "source_url": "https://www.fedlex.admin.ch/eli/oc/2023/482/de"
+      },
+      {
+        "citation_id": "SR 642.161",
+        "official_title": "Minimum Taxation Ordinance (MindStV)",
+        "status_or_date": "2023-12-22 (rev. 2026-10-21, AS 2026 578)",
+        "domain_category": "OECD BEPS 2.0 / Pillar Two",
+        "key_provisions_scope": "Implements 15% OECD Pillar Two GloBE minimum tax (QDMTT/IIR) in Switzerland.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2023/841/de"
+      },
+      {
+        "citation_id": "SR 653.1",
+        "official_title": "Federal Act on International Automatic Exchange of Information in Tax Matters (AIAG)",
+        "status_or_date": "2015-12-18 (CARF in force 2026-01-01, AS 2026 48)",
+        "domain_category": "CRS / AEOI / CARF",
+        "key_provisions_scope": "Implements OECD Common Reporting Standard (CRS) and 2026 Crypto-Asset Reporting Framework (CARF).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2016/259/de"
+      },
+      {
+        "citation_id": "SR 672.933.6",
+        "official_title": "FATCA Act (Domestic Implementation) & SR 0.672.933.63 Treaty",
+        "status_or_date": "2013-09-27 / Treaty 2013-02-14",
+        "domain_category": "FATCA / Tax Transparency",
+        "key_provisions_scope": "Implements US–Switzerland FATCA Model 2 intergovernmental agreement.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2014/314/de"
+      },
+      {
+        "citation_id": "SR 955.0",
+        "official_title": "Anti-Money Laundering Act (GwG / AMLA)",
+        "status_or_date": "1997-10-10 (rev. 2026-10-01, AS 2026 322)",
+        "domain_category": "AMLA / FATF",
+        "key_provisions_scope": "Establishes KYC, beneficial-owner verification, PEP rules, and MROS suspicious-activity reporting aligned with FATF.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1998/892_892_892/de"
+      },
+      {
+        "citation_id": "SR 946.231",
+        "official_title": "Federal Act on Implementation of International Sanctions (Embargo Act, EmbA)",
+        "status_or_date": "2002-03-22 (Ukraine Ord. SR 946.231.176.72 rev. 2026-11-05)",
+        "domain_category": "Sanctions / SECO",
+        "key_provisions_scope": "Authorizes UN/OSCE/partner coercive sanctions administered by SECO.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2002/564/en"
+      },
+      {
+        "citation_id": "SR 946.202",
+        "official_title": "Goods Control Act (GCA / GKG) & Ordinance SR 946.202.1",
+        "status_or_date": "1996-12-13 (status 2023-07-01)",
+        "domain_category": "Dual-Use Export Controls",
+        "key_provisions_scope": "Implements Wassenaar Arrangement, Nuclear Suppliers Group (NSG), MTCR, and Australia Group.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1997/1697_1697_1697/en"
+      },
+      {
+        "citation_id": "SR 514.51",
+        "official_title": "War Material Act (KMG) & Ordinance SR 514.511",
+        "status_or_date": "1996-12-13 (status 2023-09-01)",
+        "domain_category": "Defense / Arms Control",
+        "key_provisions_scope": "Regulates manufacture, trade, brokerage, import, export, transit, and re-export of war materiel.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1998/794_794_794/de"
+      },
+      {
+        "citation_id": "SR 958.1",
+        "official_title": "Financial Market Infrastructure Act (FinfraG / FinMIA)",
+        "status_or_date": "2015-06-19",
+        "domain_category": "Market Infrastructure / DLT",
+        "key_provisions_scope": "Governs exchanges, CCPs, CSDs, DLT trading facilities (Art. 73a), derivatives trading, market abuse.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2015/853/de"
+      },
+      {
+        "citation_id": "SR 956.1",
+        "official_title": "Financial Market Supervision Act (FINMAG / FINMASA)",
+        "status_or_date": "2007-06-22 (status 2025-04-01)",
+        "domain_category": "Financial Supervision",
+        "key_provisions_scope": "Establishes FINMA mandate, enforcement powers, and international regulatory cooperation.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2008/736/de"
+      },
+      {
+        "citation_id": "SR 952.0",
+        "official_title": "Federal Act on Banks and Savings Banks (BankG / Banking Act)",
+        "status_or_date": "1934-11-08 (status 2026-10-01)",
+        "domain_category": "Banking / TBTF",
+        "key_provisions_scope": "Core banking statute covering licensing, Art. 47 secrecy, depositor protection, resolution, and TBTF rules.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/51/117_121_129/de"
+      },
+      {
+        "citation_id": "SR 952.03",
+        "official_title": "Capital Adequacy Ordinance (CAO / ERV)",
+        "status_or_date": "2012-06-01 (Basel III final in force 2025-01-01, AS 2024 13)",
+        "domain_category": "Basel III / Prudential Capital",
+        "key_provisions_scope": "Incorporates Basel Committee minimum standards (Art. 4a), RWA, leverage ratio, and TBTF buffers.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2012/629/en"
+      },
+      {
+        "citation_id": "AS 2021 400",
+        "official_title": "DLT Blanket Act & Ordinance (BBl 2020 7801 / AS 2021 400)",
+        "status_or_date": "In force 2021-08-01",
+        "domain_category": "DLT / Tokenization",
+        "key_provisions_scope": "Introduces ledger-based securities, crypto-asset insolvency segregation, and FinMIA DLT trading facilities.",
+        "source_url": "https://www.fedlex.admin.ch/eli/oc/2021/400/de"
+      },
+      {
+        "citation_id": "SR 235.1",
+        "official_title": "Federal Act on Data Protection (FADP / DSG) & DPO SR 235.11",
+        "status_or_date": "2020-09-25 (DPO 2022-08-31)",
+        "domain_category": "Privacy / Data Protection",
+        "key_provisions_scope": "Revised federal privacy law covering privacy-by-design, DPIAs, cross-border transfers, breach notification.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en"
+      },
+      {
+        "citation_id": "2000/518/EC",
+        "official_title": "EU Commission Adequacy Decision for Switzerland",
+        "status_or_date": "2000-07-26 (cons. 2016-12-17)",
+        "domain_category": "EU GDPR Adequacy",
+        "key_provisions_scope": "Recognizes Switzerland as providing adequate personal data protection for EEA–CH data transfers.",
+        "source_url": "https://eur-lex.europa.eu/eli/dec/2000/518/oj/eng"
+      },
+      {
+        "citation_id": "SR 0.311.43",
+        "official_title": "Budapest Convention on Cybercrime",
+        "status_or_date": "2001-11-23 (AS 2011 6297)",
+        "domain_category": "Cybercrime / MLAT",
+        "key_provisions_scope": "Harmonizes cybercrime offenses, e-evidence preservation, and 24/7 cross-border mutual legal assistance.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2011/888/de"
+      },
+      {
+        "citation_id": "SR 128",
+        "official_title": "Information Security Act (ISG / ISA)",
+        "status_or_date": "2020-12-18 (cyber reporting in force 2025-04-01, AS 2024 257)",
+        "domain_category": "Cybersecurity / Critical Infra",
+        "key_provisions_scope": "Federal information-security governance and mandatory cyberattack reporting for critical infrastructures.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2022/232/de"
+      },
+      {
+        "citation_id": "BBl 2025 20",
+        "official_title": "Federal Act on Electronic Identity (E-ID-Gesetz, BGEID)",
+        "status_or_date": "Referendum approved 2025-09-28",
+        "domain_category": "Digital Identity / SSI",
+        "key_provisions_scope": "State-operated trust infrastructure and Self-Sovereign Identity (SSI) decentralized e-ID ecosystem.",
+        "source_url": "https://www.fedlex.admin.ch/eli/fga/2025/20/de"
+      },
+      {
+        "citation_id": "SR 211.112.2",
+        "official_title": "Civil Status Ordinance (ZStV — Infostar Legal Basis)",
+        "status_or_date": "2004-04-28 (status 2025-06-01)",
+        "domain_category": "Civil Register / Infostar",
+        "key_provisions_scope": "Federal legal basis governing civil status registration and centralized electronic register Infostar / Infostar NG.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2004/362/de"
+      },
+      {
+        "citation_id": "SR 0.814.012",
+        "official_title": "Paris Agreement & Bilateral Article 6 ITMO Treaties",
+        "status_or_date": "2015-12-12 (AS 2017 5735)",
+        "domain_category": "Climate / Art. 6 ITMOs",
+        "key_provisions_scope": "Global climate treaty and basis for Swiss bilateral Article 6 ITMO agreements (e.g. SR 0.814.012.176.7).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2017/619/de"
+      },
+      {
+        "citation_id": "SR 641.71",
+        "official_title": "CO2 Act (CO2-Gesetz) & CO2 Ordinance SR 641.711",
+        "status_or_date": "2011-12-23 (rev. AS 2024 376, in force 2025)",
+        "domain_category": "Climate / Emissions Trading",
+        "key_provisions_scope": "Domestic GHG reduction targets, CO2 levy, Swiss ETS (linked to EU ETS), international certificates.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2012/855/de"
+      },
+      {
+        "citation_id": "SR 0.451.43",
+        "official_title": "Convention on Biological Diversity (CBD) & Nagoya Protocol SR 0.451.432",
+        "status_or_date": "1992-06-05 / Nagoya 2010-10-29",
+        "domain_category": "Biodiversity / ABS",
+        "key_provisions_scope": "Conservation of biodiversity and Access & Benefit-Sharing (ABS) for genetic resources (NagV).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2014/532/de"
+      },
+      {
+        "citation_id": "SR 0.814.07",
+        "official_title": "Aarhus Convention (Environmental Democracy)",
+        "status_or_date": "1998-06-25 (AS 2014 1027)",
+        "domain_category": "Environmental Governance",
+        "key_provisions_scope": "Public access to environmental information, participation in decision-making, access to justice.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2014/235/de"
+      },
+      {
+        "citation_id": "SR 0.814.06",
+        "official_title": "Espoo Convention (Transboundary EIA)",
+        "status_or_date": "1991-02-25 (AS 2003 610)",
+        "domain_category": "Transboundary EIA",
+        "key_provisions_scope": "Mandates transboundary Environmental Impact Assessments and cross-border consultations.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2003/610/de"
+      },
+      {
+        "citation_id": "SR 0.790",
+        "official_title": "Outer Space Treaty",
+        "status_or_date": "1967-01-27 (AS 1970 87)",
+        "domain_category": "Space Governance",
+        "key_provisions_scope": "Non-appropriation of outer space (Art. II), launching-state liability (Art. VII), jurisdiction over space objects (Art. VIII).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1970/87_90_90/de"
+      }
+    ],
+    "02_bfs_stattab_cantonal_statistics": [
+      {
+        "source_portal": "BFS (STATPOP)",
+        "table_or_indicator_id": "Bilanz ständige Wohnbevölkerung 2025",
+        "indicator_name": "Permanent resident population",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "9127125",
+        "unit_and_context": "persons (+0.8% YoY)",
+        "reference_year": "2025",
+        "domain": "Demographics",
+        "source_url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36680491/master"
+      },
+      {
+        "source_portal": "BFS (STAT-TAB)",
+        "table_or_indicator_id": "px-x-0102010000_101",
+        "indicator_name": "Population cube by canton, citizenship, sex & age",
+        "entity_or_canton": "Switzerland / 26 Cantons",
+        "value": "2010-2025",
+        "unit_and_context": "interactive STAT-TAB cube",
+        "reference_year": "2025",
+        "domain": "Demographics",
+        "source_url": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0102010000_101/"
+      },
+      {
+        "source_portal": "BFS (STAT-TAB)",
+        "table_or_indicator_id": "px-x-0103010000_123",
+        "indicator_name": "Resident population by canton & residence permit (B,C,F,L,N,S,Diplomat)",
+        "entity_or_canton": "Switzerland / 26 Cantons",
+        "value": "2023",
+        "unit_and_context": "interactive STAT-TAB cube",
+        "reference_year": "2023",
+        "domain": "Migration / Diplomatic",
+        "source_url": "https://www.pxweb.bfs.admin.ch/pxweb/en/px-x-0103010000_123/-/px-x-0103010000_123.px/"
+      },
+      {
+        "source_portal": "Statistique Vaud / BFS",
+        "table_or_indicator_id": "Annuaire Statistique Vaud 2026",
+        "indicator_name": "Foreign nationals share of permanent residents",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "27.4",
+        "unit_and_context": "% (of 9,051,029)",
+        "reference_year": "2024",
+        "domain": "Demographics",
+        "source_url": "https://www.vd.ch/fileadmin/user_upload/organisation/dfin/statvd/Publications/Annuaire/A2026_eannuaire.pdf"
+      },
+      {
+        "source_portal": "BFS / Kanton Zug",
+        "table_or_indicator_id": "ma-d-04.02.06.08",
+        "indicator_name": "GDP per capita (national benchmark)",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "95486",
+        "unit_and_context": "CHF / capita",
+        "reference_year": "2024",
+        "domain": "Macroeconomics",
+        "source_url": "https://www.bfs.admin.ch/bfs/en/home/services/interactive-visual-tools/interactive-diagrams.assetdetail.36760313.html"
+      },
+      {
+        "source_portal": "BFS",
+        "table_or_indicator_id": "gr-d-15.15-RDCH23-G1",
+        "indicator_name": "Gross domestic R&D expenditure (GERD)",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "25891",
+        "unit_and_context": "CHF million (3.2% of GDP; ~150,000 personnel)",
+        "reference_year": "2023",
+        "domain": "Science & R&D",
+        "source_url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/33948596/master"
+      },
+      {
+        "source_portal": "BFS (ES / JOBSTAT)",
+        "table_or_indicator_id": "px-x-0602000000_101",
+        "indicator_name": "Employed persons & foreign labour share",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "5400000",
+        "unit_and_context": "employed (35.8% foreign; 5.5M jobs Q4 2024)",
+        "reference_year": "2025",
+        "domain": "Labour Market",
+        "source_url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36683022/master"
+      },
+      {
+        "source_portal": "EFV",
+        "table_or_indicator_id": "Swiss public finances 2023–2024",
+        "indicator_name": "General government gross debt ratio (IMF)",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "40.5",
+        "unit_and_context": "% of GDP (net debt 15.9% in 2026 budget)",
+        "reference_year": "2024",
+        "domain": "Public Finance",
+        "source_url": "https://www.efv.admin.ch/dam/en/sd-web/eN3o9LnwCuBV/2025-hauptpublikation-e.pdf"
+      },
+      {
+        "source_portal": "Kanton Zürich",
+        "table_or_indicator_id": "Bestand und Struktur",
+        "indicator_name": "Resident population & foreign share",
+        "entity_or_canton": "Zürich (ZH)",
+        "value": "1628000",
+        "unit_and_context": "persons (29% foreign)",
+        "reference_year": "2025",
+        "domain": "Cantonal Portrait",
+        "source_url": "https://www.zh.ch/de/soziales/bevoelkerungszahlen/bestand-struktur.html"
+      },
+      {
+        "source_portal": "Finanzdirektion Bern",
+        "table_or_indicator_id": "Bevölkerungsstand / Kennzahlen BE",
+        "indicator_name": "Permanent resident population & GDP/capita",
+        "entity_or_canton": "Bern (BE)",
+        "value": "1076127",
+        "unit_and_context": "persons (18.6% foreign; GDP/cap CHF 88,100)",
+        "reference_year": "2025",
+        "domain": "Cantonal Portrait",
+        "source_url": "https://www.fin.be.ch/de/start/themen/OeffentlicheStatistik/bevoelkerungsstatistik/bevoelkerungsstand-und--struktur.html"
+      },
+      {
+        "source_portal": "OCSTAT Genève",
+        "table_or_indicator_id": "is_population_02_2025.pdf",
+        "indicator_name": "Resident population & foreign share",
+        "entity_or_canton": "Geneva (GE)",
+        "value": "530246",
+        "unit_and_context": "persons (41.5% foreign; 2026 budget CHF 11,328.7M exp.)",
+        "reference_year": "2024",
+        "domain": "Cantonal Portrait",
+        "source_url": "https://statistique.ge.ch/tel/publications/2025/informations_statistiques/autres_themes/is_population_02_2025.pdf"
+      },
+      {
+        "source_portal": "Statistique Vaud",
+        "table_or_indicator_id": "Perspectives démographiques 2026–2055",
+        "indicator_name": "Resident population",
+        "entity_or_canton": "Vaud (VD)",
+        "value": "864200",
+        "unit_and_context": "persons (+12.6% over 2015–2025)",
+        "reference_year": "2025",
+        "domain": "Cantonal Portrait",
+        "source_url": "https://www.vd.ch/fileadmin/user_upload/accueil/fichiers_pdf/2026_septembre_actus/Rapport_PerspPop_2026_2055.pdf"
+      },
+      {
+        "source_portal": "AWT Graubünden",
+        "table_or_indicator_id": "Bevölkerungsstatistik 2025",
+        "indicator_name": "Permanent resident population",
+        "entity_or_canton": "Graubünden (GR)",
+        "value": "207400",
+        "unit_and_context": "persons (2024: 206,138)",
+        "reference_year": "2025",
+        "domain": "Cantonal Portrait",
+        "source_url": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/awt/statistik/news/Seiten/Bev%C3%B6lkerungsstatistik_2025.aspx"
+      },
+      {
+        "source_portal": "Statistik Aargau",
+        "table_or_indicator_id": "Bevölkerungsbestand 2025/2026",
+        "indicator_name": "Permanent resident population & employment",
+        "entity_or_canton": "Aargau (AG)",
+        "value": "743643",
+        "unit_and_context": "persons end-2025 (28.1% foreign; 364,295 employed end-2024)",
+        "reference_year": "2025",
+        "domain": "Cantonal Portrait",
+        "source_url": "https://www.ag.ch/de/themen/staat-politik/statistik/themen/bevoelkerung/bevoelkerungsbestand-und-bevoelkerungsbewegung?jumpto=NzQ2ODY3Mg"
+      },
+      {
+        "source_portal": "Statistik Basel-Stadt",
+        "table_or_indicator_id": "Einwohner & Migration 2025",
+        "indicator_name": "Resident population & nationalities",
+        "entity_or_canton": "Basel-Stadt (BS)",
+        "value": "210529",
+        "unit_and_context": "persons (~40% foreign; 162 nationalities)",
+        "reference_year": "2025",
+        "domain": "Cantonal Portrait",
+        "source_url": "https://statistik.bs.ch/unterthema/einwohner"
+      },
+      {
+        "source_portal": "Statistik Zug",
+        "table_or_indicator_id": "Der Kanton Zug in Zahlen 2025",
+        "indicator_name": "GDP per capita & foreign nationals",
+        "entity_or_canton": "Zug (ZG)",
+        "value": "192958",
+        "unit_and_context": "CHF / capita (30.6% foreign; 41,347 foreign residents)",
+        "reference_year": "2025",
+        "domain": "Cantonal Portrait",
+        "source_url": "https://www.zg.ch/behoerden/gesundheitsdirektion/statistikfachstelle/themen/zug-in-zahlen/downloads/zug_in_zahlen_2025.pdf"
+      },
+      {
+        "source_portal": "FDFA (EDA)",
+        "table_or_indicator_id": "The Geneva ecosystem (Feb 2026)",
+        "indicator_name": "International organizations, missions & workforce",
+        "entity_or_canton": "Geneva (GE) / CH",
+        "value": "43",
+        "unit_and_context": "IOs in GE (46 in CH); 184 missions; 32,000 staff; 6,500 conf./yr",
+        "reference_year": "2026",
+        "domain": "International Geneva",
+        "source_url": "https://www.eda.admin.ch/en/the-geneva-ecosystem"
+      },
+      {
+        "source_portal": "FDFA (EDA)",
+        "table_or_indicator_id": "Added value of International Geneva",
+        "indicator_name": "Annual economic added value & federal support",
+        "entity_or_canton": "Geneva (GE) / CH",
+        "value": "4000",
+        "unit_and_context": "CHF million/yr (~1% GDP); CHF 269.1M federal package 2025–2029",
+        "reference_year": "2026",
+        "domain": "International Geneva",
+        "source_url": "https://www.eda.admin.ch/en/added-value-of-international-geneva-for-switzerland"
+      },
+      {
+        "source_portal": "OCSTAT Genève",
+        "table_or_indicator_id": "is_oi_13_2022.pdf",
+        "indicator_name": "IO total expenditure & NGOs (OINGs)",
+        "entity_or_canton": "Geneva (GE)",
+        "value": "6424",
+        "unit_and_context": "CHF million total IO spend (CHF 3,448M in CH); 432 OINGs",
+        "reference_year": "2022",
+        "domain": "International Geneva",
+        "source_url": "https://statistique.ge.ch/tel/publications/2022/informations_statistiques/autres_themes/is_oi_13_2022.pdf"
+      },
+      {
+        "source_portal": "FDFA / BFS",
+        "table_or_indicator_id": "ts-x-04.02.03.05",
+        "indicator_name": "Financial & insurance sector GVA and FTEs",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "73900",
+        "unit_and_context": "CHF million GVA (9.4% of GDP; ~243,000 FTEs / 4.5% employed 2025)",
+        "reference_year": "2023",
+        "domain": "Financial Sector",
+        "source_url": "https://www.eda.admin.ch/en/the-financial-centre-and-the-economy"
+      },
+      {
+        "source_portal": "BFS / SECO",
+        "table_or_indicator_id": "Commodity Trading Statistics 2026-0591",
+        "indicator_name": "Commodity trading GVA & enterprises",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "17100",
+        "unit_and_context": "CHF million GVA (2025); 1,024 enterprises & 11,264 jobs (2024)",
+        "reference_year": "2025",
+        "domain": "Commodity Trading",
+        "source_url": "https://www.bfs.admin.ch/en/newnsb/8RKbe5Xl07BK"
+      },
+      {
+        "source_portal": "BAZG (FOCBS)",
+        "table_or_indicator_id": "Foreign trade statistics 2025",
+        "indicator_name": "Goods exports, imports & trade surplus",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "287000",
+        "unit_and_context": "CHF million exports; CHF 232.7B imports; CHF 54.3B surplus",
+        "reference_year": "2025",
+        "domain": "Foreign Trade",
+        "source_url": "https://www.bazg.admin.ch/en/swiss-foreign-trade-statistics-press-releases"
+      },
+      {
+        "source_portal": "SNB",
+        "table_or_indicator_id": "pre_20260922 (BoP & IIP Q2 2026)",
+        "indicator_name": "Net International Investment Position (NIIP)",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "986000",
+        "unit_and_context": "CHF million NIIP (Assets CHF 5,564B; Liabilities CHF 4,578B)",
+        "reference_year": "2026-Q2",
+        "domain": "Monetary / BoP",
+        "source_url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260922"
+      },
+      {
+        "source_portal": "SNB",
+        "table_or_indicator_id": "pre_20260302 & pre_20261030",
+        "indicator_name": "Gold reserves, valuation & SNB profit",
+        "entity_or_canton": "Switzerland (SNB)",
+        "value": "1040",
+        "unit_and_context": "tonnes gold (~70% CH, ~20% BoE, ~10% BoC); 2025 profit CHF 26.1B (Q1–Q3 2026: CHF 44.2B)",
+        "reference_year": "2025–2026",
+        "domain": "Monetary / Gold",
+        "source_url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260302"
+      },
+      {
+        "source_portal": "BFS (Structural Survey)",
+        "table_or_indicator_id": "gr-e-01.08.01evo",
+        "indicator_name": "Main languages of Switzerland",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "0.5",
+        "unit_and_context": "% Romansh (DE 62.0%, FR 22.8%, IT 7.9%, Other 23.1%)",
+        "reference_year": "2021",
+        "domain": "Language Statistics",
+        "source_url": "https://www.bfs.admin.ch/asset/en/24285216"
+      },
+      {
+        "source_portal": "AWT Graubünden / BFS",
+        "table_or_indicator_id": "Strukturerhebung Hauptsprachen 2024",
+        "indicator_name": "Main languages in Canton Graubünden",
+        "entity_or_canton": "Graubünden (GR)",
+        "value": "12.3",
+        "unit_and_context": "% Romansh (DE 74.5%, IT 13.2%)",
+        "reference_year": "2024",
+        "domain": "Language Statistics",
+        "source_url": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/awt/statistik/Bevoelkerung/Seiten/Sprache,_Religion.aspx"
+      },
+      {
+        "source_portal": "FOEN (BAFU)",
+        "table_or_indicator_id": "GHG Inventory 1990–2024 (Apr 2026)",
+        "indicator_name": "Territorial greenhouse gas emissions",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "40.11",
+        "unit_and_context": "Mt CO2eq (-27% vs 1990; 4.5 t/cap; int'l aviation 5.53 Mt)",
+        "reference_year": "2024",
+        "domain": "Climate & Emissions",
+        "source_url": "https://www.bafu.admin.ch/en/greenhouse-gas-inventory-aviation"
+      },
+      {
+        "source_portal": "BFS",
+        "table_or_indicator_id": "Environment Pocket Statistics 2025/2026",
+        "indicator_name": "Gross energy, renewables, protected areas & Red List",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "27.0",
+        "unit_and_context": "% renewable energy (1,029,980 TJ); 7% protected area; 35% species Red List; CHF 12.3B env. taxes",
+        "reference_year": "2024–2025",
+        "domain": "Energy & Biodiversity",
+        "source_url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36768517/master"
+      },
+      {
+        "source_portal": "BFS",
+        "table_or_indicator_id": "2025-0279 (Health Care Costs)",
+        "indicator_name": "Total health care expenditure",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "94000",
+        "unit_and_context": "CHF million (+2.4% YoY; >60% households; 2026 KVPI +3.3%)",
+        "reference_year": "2023",
+        "domain": "Health",
+        "source_url": "https://www.bfs.admin.ch/news/en/2025-0279"
+      },
+      {
+        "source_portal": "BFS / SEM",
+        "table_or_indicator_id": "2026-0165 & SEM Asylstatistik",
+        "indicator_name": "Net migration & asylum applications",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "77300",
+        "unit_and_context": "net migration 2025 (204,600 imm., 127,300 em.); 2,210 asylum apps Oct 2026",
+        "reference_year": "2025–2026",
+        "domain": "Migration & Asylum",
+        "source_url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/36502324/master"
+      },
+      {
+        "source_portal": "BFS (Omnibus 2025)",
+        "table_or_indicator_id": "2025-0246 / DF_OMNTIC_SKILLS",
+        "indicator_name": "AI adoption in Swiss population",
+        "entity_or_canton": "Switzerland (CH)",
+        "value": "40",
+        "unit_and_context": "%+ overall population (>2 in 5); 80% (4 in 5) ages 15–24",
+        "reference_year": "2025",
+        "domain": "Digital / AI",
+        "source_url": "https://www.bfs.admin.ch/news/en/2025-0246"
+      }
+    ],
+    "03_swiss_opendata_geospatial_catalog": [
+      {
+        "portal_agency": "opendata.swiss (FSO)",
+        "dataset_title_id": "CKAN Action API (api/3/action/)",
+        "formats": "JSON / REST API",
+        "crs": "Metadata",
+        "domain_tag": "CORE-API",
+        "description": "Programmatic open government data catalog API (https://ckan.opendata.swiss/api/3/action/).",
+        "source_url": "https://handbook.opendata.swiss/en/content/nutzen/api-nutzen.html"
+      },
+      {
+        "portal_agency": "opendata.swiss (FSO)",
+        "dataset_title_id": "DCAT-AP CH Metadata Profile",
+        "formats": "RDF / XML / Turtle",
+        "crs": "Metadata",
+        "domain_tag": "CORE-API",
+        "description": "Swiss Linked Data catalog standard for dcat:Catalog and dcat:Dataset harvesting.",
+        "source_url": "https://handbook.opendata.swiss/fr/content/glossar/bibliothek/dcat-ap-ch.html"
+      },
+      {
+        "portal_agency": "geo.admin.ch / swisstopo",
+        "dataset_title_id": "FSDI STAC API v1 (/api/stac/v1/)",
+        "formats": "STAC JSON / GeoJSON",
+        "crs": "EPSG:4326 / EPSG:2056",
+        "domain_tag": "CORE-API",
+        "description": "Federal dataset download API and STAC Browser for Swiss geodata.",
+        "source_url": "https://data.geo.admin.ch/api/stac/static/spec/v1/api.html"
+      },
+      {
+        "portal_agency": "geo.admin.ch / swisstopo",
+        "dataset_title_id": "WMS-BGDI & WMTS-BGDI & REST MapServer",
+        "formats": "WMS 1.3.0 / WMTS 1.0.0 / REST",
+        "crs": "EPSG:2056 / EPSG:4326 / EPSG:3857",
+        "domain_tag": "CORE-API",
+        "description": "Federal web map, tile, and feature query services.",
+        "source_url": "https://docs.geo.admin.ch/get-started/overview.html"
+      },
+      {
+        "portal_agency": "geodienste.ch (KGK)",
+        "dataset_title_id": "National Official Surveying Aggregation (av)",
+        "formats": "WMS / WFS / INTERLIS",
+        "crs": "EPSG:2056",
+        "domain_tag": "CORE-API",
+        "description": "Intercantonal cadastral surveying portal across Swiss cantons (AG, BE, GE, GR, VD, ZH).",
+        "source_url": "https://www.geodienste.ch/services/av"
+      },
+      {
+        "portal_agency": "swisstopo",
+        "dataset_title_id": "swissBOUNDARIES3D (2026 edition)",
+        "formats": "SHP / GPKG / WMS / Linked Data",
+        "crs": "EPSG:2056 / EPSG:4326",
+        "domain_tag": "ADMIN-BOUNDARIES",
+        "description": "National, 26 cantonal, district, and municipal boundaries of Switzerland and Liechtenstein.",
+        "source_url": "https://www.swisstopo.admin.ch/en/landscape-model-swissboundaries3d"
+      },
+      {
+        "portal_agency": "swisstopo / geo.ld.admin.ch",
+        "dataset_title_id": "swissBOUNDARIES3D Linked Data (cantons/districts)",
+        "formats": "RDF / GeoJSON",
+        "crs": "EPSG:4326",
+        "domain_tag": "ADMIN-BOUNDARIES",
+        "description": "Semantic Linked Data endpoints for Swiss administrative boundaries.",
+        "source_url": "https://geo.ld.admin.ch/data/swissBOUNDARIES3D:cantons"
+      },
+      {
+        "portal_agency": "swisstopo",
+        "dataset_title_id": "swissNAMES3D (April 2026 edition)",
+        "formats": "GPKG / SHP / CSV / WMS",
+        "crs": "EPSG:2056",
+        "domain_tag": "ADMIN-BOUNDARIES",
+        "description": "Over 490,000 georeferenced Swiss geographic names.",
+        "source_url": "https://www.swisstopo.admin.ch/en/landscape-model-swissnames3d"
+      },
+      {
+        "portal_agency": "Canton ZH (GIS-ZH)",
+        "dataset_title_id": "ZH GIS-Browser (maps.zh.ch)",
+        "formats": "Web GIS / OGD / WMS / WFS",
+        "crs": "EPSG:2056",
+        "domain_tag": "CANTON-ZH",
+        "description": "Canton of Zurich interactive GIS-Browser and OGD geoinformation.",
+        "source_url": "https://maps.zh.ch/"
+      },
+      {
+        "portal_agency": "Canton GE (SITG)",
+        "dataset_title_id": "Système d'information du territoire genevois",
+        "formats": "SHP / GeoJSON / WMS",
+        "crs": "EPSG:2056",
+        "domain_tag": "CANTON-GE",
+        "description": "Geneva cantonal geodata catalog and interactive territory map.",
+        "source_url": "https://sitg.ge.ch/"
+      },
+      {
+        "portal_agency": "Canton VD (OIT/ASIT)",
+        "dataset_title_id": "Guichet cartographique cantonal (geo.vd.ch)",
+        "formats": "Web GIS / WMS / WMTS",
+        "crs": "EPSG:2056",
+        "domain_tag": "CANTON-VD",
+        "description": "Canton of Vaud cartographic viewer and public OGC WMS service.",
+        "source_url": "https://www.geo.vd.ch/"
+      },
+      {
+        "portal_agency": "Canton BE (AGI)",
+        "dataset_title_id": "Geoportal Kanton Bern (geo.be.ch)",
+        "formats": "SHP / GPKG / GeoParquet / STAC",
+        "crs": "EPSG:2056",
+        "domain_tag": "CANTON-BE",
+        "description": "Canton of Bern open geodata downloads and STAC collections.",
+        "source_url": "https://www.geo.be.ch/"
+      },
+      {
+        "portal_agency": "Canton AG (AGIS)",
+        "dataset_title_id": "Aargauisches GIS (AGIS)",
+        "formats": "Direct Download / WMS",
+        "crs": "EPSG:2056",
+        "domain_tag": "CANTON-AG",
+        "description": "Canton of Aargau AGIS geoportal and opendata.swiss catalog.",
+        "source_url": "https://www.ag.ch/de/themen/staat-politik/daten-und-zahlen/geoportal"
+      },
+      {
+        "portal_agency": "Canton GR (ALG / GeoGR)",
+        "dataset_title_id": "Geoportal Graubünden (geo.gr.ch) & Amtliche Vermessung 01-AV-GR",
+        "formats": "Web GIS / WMS / WFS / INTERLIS / ÖREB",
+        "crs": "EPSG:2056",
+        "domain_tag": "CANTON-GR",
+        "description": "Canton of Graubünden geodata portal, cadastral parcels, and GeoGR hub.",
+        "source_url": "https://geo.gr.ch/"
+      },
+      {
+        "portal_agency": "BFE / Swissgrid",
+        "dataset_title_id": "Electricity Transmission Lines SÜL (ch.bfe.sachplan-uebertragungsleitungen_kraft)",
+        "formats": "WMS / WMTS / REST",
+        "crs": "EPSG:2056",
+        "domain_tag": "ENERGY-GRID",
+        "description": "220/380 kV high-voltage transmission corridors (~6,760 km, 147 substations).",
+        "source_url": "https://www.bfe.admin.ch/en/sp-electricity-lines"
+      },
+      {
+        "portal_agency": "BFE / geo.admin.ch",
+        "dataset_title_id": "Hydropower Plants WASTA (ch.bfe.statistik-wasserkraftanlagen)",
+        "formats": "GPKG / CSV / INTERLIS / REST",
+        "crs": "EPSG:2056",
+        "domain_tag": "ENERGY-HYDRO",
+        "description": "704 Swiss hydropower plants >= 300 kW (as of Jan 1, 2025).",
+        "source_url": "https://data.geo.admin.ch/ch.bfe.statistik-wasserkraftanlagen/statistik-wasserkraftanlagen/statistik-wasserkraftanlagen_2056.gpkg"
+      },
+      {
+        "portal_agency": "BFE / geo.admin.ch",
+        "dataset_title_id": "Federally Supervised Dams (ch.bfe.stauanlagen-bundesaufsicht)",
+        "formats": "GPKG / CSV / INTERLIS / REST",
+        "crs": "EPSG:2056",
+        "domain_tag": "ENERGY-HYDRO",
+        "description": "Federally supervised dams and reservoirs with height and volume metadata.",
+        "source_url": "https://opendata.swiss/en/dataset/stauanlagen-unter-bundesaufsicht"
+      },
+      {
+        "portal_agency": "ENSI / BFE",
+        "dataset_title_id": "Nuclear Power Plants & Emergency Protection Zones (GeoIV 178)",
+        "formats": "ZIP (MGDM) / Web Portal",
+        "crs": "EPSG:2056",
+        "domain_tag": "ENERGY-NUCLEAR",
+        "description": "Zone 1 (3–5 km) and Zone 2 (~20 km) around Beznau, Leibstadt, Gösgen, Mühleberg, PSI, Zwilag.",
+        "source_url": "https://ensi.admin.ch/de/notfallschutzzonen/"
+      },
+      {
+        "portal_agency": "swisstopo",
+        "dataset_title_id": "Geothermal Potential & Deep Geothermal Projects",
+        "formats": "STAC / REST / WMS",
+        "crs": "EPSG:2056",
+        "domain_tag": "ENERGY-GEOTHERMAL",
+        "description": "Regional geothermal potential studies and deep geothermal projects in CH/LI.",
+        "source_url": "https://opendata.swiss/en/dataset/regionale-geothermische-potenzialstudien-in-der-schweiz-und-im-furstentum-liechtenstein"
+      },
+      {
+        "portal_agency": "BAKOM / geo.admin.ch",
+        "dataset_title_id": "5G NR Antennas & Broadband Atlas (ch.bakom.mobil-antennenstandorte-5g)",
+        "formats": "WMS / Download / 100m Grid",
+        "crs": "EPSG:2056",
+        "domain_tag": "TELECOM-5G",
+        "description": "Locations/power of 5G NR base stations and fixed fiber/gigabit broadband coverage.",
+        "source_url": "https://www.bakom.admin.ch/en/broadband-atlas"
+      },
+      {
+        "portal_agency": "swisstopo / SBB",
+        "dataset_title_id": "swissTLM3D Railway Network & SBB Open Data",
+        "formats": "SHP / GPKG / DXF / CKAN API",
+        "crs": "EPSG:2056 / EPSG:4326",
+        "domain_tag": "TRANSPORT-RAIL",
+        "description": "Full 3D standard- and narrow-gauge railway track geometry and SBB operational open data.",
+        "source_url": "https://data.sbb.ch/explore/dataset/ist-daten-sbb/"
+      },
+      {
+        "portal_agency": "GLAMOS (ETHZ/UZH/UniFR)",
+        "dataset_title_id": "Swiss Glacier Inventory 2023 (inventory_sgi2023_r2026)",
+        "formats": "SHP (ZIP)",
+        "crs": "EPSG:2056",
+        "domain_tag": "CLIMATE-GLACIER",
+        "description": "Glacier outlines, debris cover, ice divides (2021–2024 release 2026, CC BY 4.0).",
+        "source_url": "https://doi.glamos.ch/data/inventory/inventory_sgi2023_r2026.html"
+      },
+      {
+        "portal_agency": "FOEN (BAFU)",
+        "dataset_title_id": "Potential Permafrost Distribution (ch.bafu.permafrost)",
+        "formats": "ZIP / STAC / WMS",
+        "crs": "EPSG:2056",
+        "domain_tag": "CLIMATE-PERMAFROST",
+        "description": "Modeled permafrost distribution above ~2,400 m elevation across Switzerland.",
+        "source_url": "https://opendata.swiss/de/dataset/hinweiskarte-der-potenziellen-permafrostverbreitung"
+      },
+      {
+        "portal_agency": "FOEN (BAFU)",
+        "dataset_title_id": "Surface Runoff & Natural Hazard Maps",
+        "formats": "SHP / GPKG / STAC / WMS",
+        "crs": "EPSG:2056",
+        "domain_tag": "HAZARDS-FLOOD",
+        "description": "National surface runoff hazard map and cantonal flood/landslide/avalanche hazard layers.",
+        "source_url": "https://www.bafu.admin.ch/de/oberflaechenabfluss"
+      },
+      {
+        "portal_agency": "FOEN (BAFU)",
+        "dataset_title_id": "Protected Areas: BLN (162), Emerald (37), Ramsar (11), Swiss National Park (170.3 km²)",
+        "formats": "ZIP / STAC / WMS / REST",
+        "crs": "EPSG:2056",
+        "domain_tag": "BIODIVERSITY",
+        "description": "Federal landscapes/monuments, Council of Europe Emerald sites, Ramsar wetlands, and SNP (GR).",
+        "source_url": "https://opendata.swiss/en/dataset/smaragd-gebiete"
+      },
+      {
+        "portal_agency": "FOEN (BAFU) / Hydrodaten",
+        "dataset_title_id": "Surface Water Basic Monitoring Network (ch.bafu.hydrologie-hydromessstationen)",
+        "formats": "ZIP / STAC / WMS / Live Web",
+        "crs": "EPSG:2056",
+        "domain_tag": "WATER-HYDRO",
+        "description": "~260 gauging stations (200 river discharge + lake levels) with real-time flood telemetry.",
+        "source_url": "https://opendata.swiss/en/dataset/basismessnetz-oberflachengewasser"
+      }
+    ],
+    "04_swiss_institutional_coordinates": [
+      {
+        "institution": "UNOG — Palais des Nations",
+        "domain_tag": "INST-DIPLOMACY",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Avenue de la Paix 8–14, 1211 Geneva",
+        "latitude_wgs84": 46.226667,
+        "longitude_wgs84": 6.140556,
+        "crs_origin": "WGS84",
+        "source_url": "https://en.wikipedia.org/wiki/United_Nations_Office_at_Geneva"
+      },
+      {
+        "institution": "World Health Organization (WHO) HQ",
+        "domain_tag": "INST-HEALTH",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Avenue Appia 20, 1211 Geneva",
+        "latitude_wgs84": 46.233281,
+        "longitude_wgs84": 6.134636,
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q1188366"
+      },
+      {
+        "institution": "World Trade Organization (WTO) — Centre William Rappard",
+        "domain_tag": "INST-TRADE",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Rue de Lausanne 154, 1211 Geneva",
+        "latitude_wgs84": 46.224167,
+        "longitude_wgs84": 6.149444,
+        "crs_origin": "WGS84",
+        "source_url": "https://en.wikipedia.org/wiki/World_Trade_Organization"
+      },
+      {
+        "institution": "International Telecommunication Union (ITU) HQ",
+        "domain_tag": "INST-TELECOM",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Place des Nations, 1211 Geneva",
+        "latitude_wgs84": 46.221944,
+        "longitude_wgs84": 6.136944,
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q14621831"
+      },
+      {
+        "institution": "CERN — Meyrin Main Site",
+        "domain_tag": "INST-SCIENCE",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Esplanade des Particules 1, 1217 Meyrin",
+        "latitude_wgs84": 46.2344,
+        "longitude_wgs84": 6.045939,
+        "crs_origin": "WGS84",
+        "source_url": "https://wiki.openstreetmap.org/wiki/CERN"
+      },
+      {
+        "institution": "Bank for International Settlements (BIS) Tower",
+        "domain_tag": "INST-FINANCE",
+        "canton": "Basel-Stadt (BS)",
+        "address_and_grid": "Centralbahnplatz 2, 4051 Basel",
+        "latitude_wgs84": 47.548069,
+        "longitude_wgs84": 7.591769,
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q18202208"
+      },
+      {
+        "institution": "Swiss National Bank (SNB) — Bern HQ",
+        "domain_tag": "INST-FINANCE",
+        "canton": "Bern (BE)",
+        "address_and_grid": "Bundesplatz 1, 3011 Bern",
+        "latitude_wgs84": 46.947127,
+        "longitude_wgs84": 7.444481,
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q19362507"
+      },
+      {
+        "institution": "World Economic Forum (WEF) HQ",
+        "domain_tag": "INST-POLICY",
+        "canton": "Geneva (GE)",
+        "address_and_grid": "Route de la Capite 91–93, 1223 Cologny",
+        "latitude_wgs84": 46.225273,
+        "longitude_wgs84": 6.189497,
+        "crs_origin": "WGS84",
+        "source_url": "https://openei.org/wiki/World_Economic_Forum"
+      },
+      {
+        "institution": "Davos Congress Centre (WEF Annual Meeting)",
+        "domain_tag": "GR-DAVOS",
+        "canton": "Graubünden (GR)",
+        "address_and_grid": "Talstrasse 49A, 7270 Davos Platz",
+        "latitude_wgs84": 46.800833,
+        "longitude_wgs84": 9.831111,
+        "crs_origin": "WGS84",
+        "source_url": "https://www.wikidata.org/wiki/Q5242108"
+      },
+      {
+        "institution": "Swiss National Park (Parc Naziunal Svizzer)",
+        "domain_tag": "GR-SNP",
+        "canton": "Graubünden (GR)",
+        "address_and_grid": "Zernez / Engadine, Graubünden (170.3 km²)",
+        "latitude_wgs84": 46.667,
+        "longitude_wgs84": 10.2,
+        "crs_origin": "WGS84",
+        "source_url": "https://www.bafu.admin.ch/de/ch-nationalpark"
+      },
+      {
+        "institution": "Staatsarchiv Graubünden (KGS-Nr. 8782)",
+        "domain_tag": "GR-CHUR",
+        "canton": "Graubünden (GR)",
+        "address_and_grid": "Karlihofplatz / Reichsgasse 37, 7001 Chur (LV95: 2759800 / 1190890)",
+        "latitude_wgs84": 46.85111,
+        "longitude_wgs84": 9.53339,
+        "crs_origin": "LV95->WGS84",
+        "source_url": "https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/ueberuns/Seiten/StandortundAdresse.aspx"
+      },
+      {
+        "institution": "Cantonal Government Building Graubünden (KGS-Nr. 2926)",
+        "domain_tag": "GR-CHUR",
+        "canton": "Graubünden (GR)",
+        "address_and_grid": "Reichsgasse 35, 7001 Chur (LV95: 2759771 / 1190907)",
+        "latitude_wgs84": 46.85127,
+        "longitude_wgs84": 9.53301,
+        "crs_origin": "LV95->WGS84",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_von_nationaler_Bedeutung_im_Kanton_Graub%C3%BCnden"
+      },
+      {
+        "institution": "Swiss National Bank (SNB) — Zurich HQ (KGS-Nr. 7996)",
+        "domain_tag": "INST-FINANCE",
+        "canton": "Zürich (ZH)",
+        "address_and_grid": "Börsenstrasse 15/17, 8001 Zürich (LV95: 2683240 / 1246912)",
+        "latitude_wgs84": 47.36795,
+        "longitude_wgs84": 8.54032,
+        "crs_origin": "LV95->WGS84",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Z%C3%BCrich/Kreis_1_(West)"
+      }
+    ],
+    "05_hds_archives_bilderberg_chronology": [
+      {
+        "date_iso": "1209",
+        "source_institution": "Staatsarchiv Graubünden (StAGR)",
+        "entry_id": "ISIL CH-000077-3 / Fond A II",
+        "event_title": "Oldest Archival Document & Three Leagues (Drei Bünde)",
+        "verified_details": "Oldest held item: 1209 testament from Piuro. Houses ~7.5 linear km + ~5 TB, including Freistaatliches Archiv (13th–18th c.), 1524 Bundsbrief, and digitized Bundstags- und Beitagsprotokolle 1567–1797 (published online 8 Mar 2024).",
+        "source_url": "https://staatsarchiv-findsystem.gr.ch/"
+      },
+      {
+        "date_iso": "1815",
+        "source_institution": "HDS / HLS",
+        "entry_id": "HDS Art. 016572",
+        "event_title": "Swiss Permanent Armed Neutrality",
+        "verified_details": "Internationally recognized perpetual neutrality established at Congress of Vienna & Treaty of Paris (1815); constitutional anchor BV Art. 173 & 185.",
+        "source_url": "https://academic.oup.com/edited-volume/46846/chapter/430661728"
+      },
+      {
+        "date_iso": "1863-02",
+        "source_institution": "ICRC",
+        "entry_id": "1863 Geneva Resolutions / 1864 Convention",
+        "event_title": "Founding of International Committee of the Red Cross",
+        "verified_details": "Founded in Geneva by Henry Dunant, Gen. Guillaume Henri Dufour et al.; Geneva Conference 26–29 Oct 1863; First Geneva Convention Aug 1864.",
+        "source_url": "https://www.icrc.org/en/document/history-icrc"
+      },
+      {
+        "date_iso": "1865",
+        "source_institution": "ITU",
+        "entry_id": "ITU Convention",
+        "event_title": "Founding of International Telecommunication Union",
+        "verified_details": "Oldest UN specialized agency, headquartered in Geneva; governs global radio spectrum, satellite orbits, WSIS, and AI for Good.",
+        "source_url": "https://www.itu.int/net/wsis/geneva/index.html"
+      },
+      {
+        "date_iso": "1907",
+        "source_institution": "SNB / HDS",
+        "entry_id": "HDS Art. 013747 / SR 951.11",
+        "event_title": "Swiss National Bank Operational Launch",
+        "verified_details": "Central bank of Switzerland launched operations in 1907 with dual headquarters in Bern and Zurich.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/3039"
+      },
+      {
+        "date_iso": "1919-10-26",
+        "source_institution": "Lia Rumantscha",
+        "entry_id": "Public-Law Mandate",
+        "event_title": "Founding of Lia Rumantscha (Chur)",
+        "verified_details": "Umbrella organization of 11 Romansh associations; commissioned Prof. Heinrich Schmid in 1982 to create Rumantsch Grischun.",
+        "source_url": "https://www.liarumantscha.ch/de/institution/lia-rumantscha"
+      },
+      {
+        "date_iso": "1920",
+        "source_institution": "Swiss Parliament / HDS",
+        "entry_id": "HDS Art. 026468",
+        "event_title": "Swiss Accession to League of Nations (Geneva)",
+        "verified_details": "Approved via first popular referendum on an international treaty (1920) under differential neutrality; assets transferred to UN Geneva in 1946.",
+        "source_url": "https://www.parlament.ch/de/%C3%BCber-das-parlament/wie-funktioniert-das-parlament/parlamentsrecht/bundesverfassung/parlamentsdebatten-beitritt-schweiz-zum-voelkerbund-1920"
+      },
+      {
+        "date_iso": "1930-05-17",
+        "source_institution": "BIS",
+        "entry_id": "1930 Hague Agreements / BIS Statutes",
+        "event_title": "Opening of Bank for International Settlements (Basel)",
+        "verified_details": "World's oldest international financial institution established at Second Hague Conference; 63 shareholding central banks.",
+        "source_url": "https://www.bis.org/about/history/timelines"
+      },
+      {
+        "date_iso": "1934-11-08",
+        "source_institution": "Fedlex",
+        "entry_id": "SR 952.0 (BankG Art. 47)",
+        "event_title": "Enactment of Swiss Banking Act & Statutory Banking Secrecy",
+        "verified_details": "Codified Art. 47 banking secrecy; relaxed for cross-border tax cooperation in 2009; adapted for DLT in 2021 and TBTF in 2024–2026.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/51/117_121_129/de"
+      },
+      {
+        "date_iso": "1954-05-29",
+        "source_institution": "Bilderberg Archive",
+        "entry_id": "1954 Verification Correction",
+        "event_title": "Inaugural Bilderberg Meeting — Oosterbeek NL (NOT Bürgenstock)",
+        "verified_details": "Verified correction: inaugural Bilderberg meeting occurred 29–31 May 1954 at Hotel De Bilderberg, Oosterbeek, Netherlands; no 1954 meeting took place at Bürgenstock.",
+        "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/1950"
+      },
+      {
+        "date_iso": "1954-09-29",
+        "source_institution": "CERN",
+        "entry_id": "CERN Convention (1953)",
+        "event_title": "Formal Creation of CERN (Meyrin/Geneva)",
+        "verified_details": "Established under UNESCO auspices; now 25 Member States and 11 Associate Member States.",
+        "source_url": "https://home.cern/about/who-we-are/our-stakeholders/"
+      },
+      {
+        "date_iso": "1960-05-28",
+        "source_institution": "Bilderberg Archive",
+        "entry_id": "1960 Swiss Meeting",
+        "event_title": "Bilderberg Meeting at Bürgenstock (Switzerland #1)",
+        "verified_details": "Held 28–29 May 1960 at Bürgenstock, Switzerland.",
+        "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/1960"
+      },
+      {
+        "date_iso": "1966-08-01",
+        "source_institution": "WTO",
+        "entry_id": "GATT / Marrakesh Agreement",
+        "event_title": "Switzerland Accedes to GATT (and WTO 1995-07-01)",
+        "verified_details": "Switzerland joined GATT on 1 Aug 1966 and WTO on 1 Jul 1995 (WTO headquartered in Geneva).",
+        "source_url": "https://www.wto.org/english/thewto_e/countries_e/switzerland_e.htm"
+      },
+      {
+        "date_iso": "1971",
+        "source_institution": "WEF / HDS",
+        "entry_id": "HDS Art. 001571",
+        "event_title": "Founding of World Economic Forum in Davos",
+        "verified_details": "Founded by Klaus Schwab as European Management Symposium; Davos Manifesto 1973; renamed World Economic Forum in 1987.",
+        "source_url": "https://www.weforum.org/stories/forum-in-focus/davos-annual-meeting-everything-you-need-to-know"
+      },
+      {
+        "date_iso": "1981-05-15",
+        "source_institution": "Bilderberg Archive",
+        "entry_id": "1981 Swiss Meeting",
+        "event_title": "Bilderberg Meeting at Bürgenstock (Switzerland #2)",
+        "verified_details": "Held 15–17 May 1981 at Bürgenstock, Switzerland.",
+        "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/1980"
+      },
+      {
+        "date_iso": "1988",
+        "source_institution": "HLS / HDS",
+        "entry_id": "ISIL CH-001499-7",
+        "event_title": "Initiation of Historical Dictionary of Switzerland (HLS/DHS/DSS)",
+        "verified_details": "~36,200 articles each in DE, FR, IT (~108,600 total) + e-LIR/LIS Romansh; 13 print volumes completed 2014.",
+        "source_url": "https://www.isil.nb.admin.ch/fr/institutions/historisches-lexikon-der-schweiz-hls-zentralredaktion-ch-001499-7/"
+      },
+      {
+        "date_iso": "1992",
+        "source_institution": "SECO / FDFA",
+        "entry_id": "NSB ID 45812",
+        "event_title": "Swiss Accession to IMF & World Bank (Bretton Woods)",
+        "verified_details": "Approved by 56% Yes vote in 1992 referendum; SNB Chairman serves as IMF Governor, Head of EAER as World Bank Governor.",
+        "source_url": "https://www.seco-cooperation.admin.ch/en/25-years-switzerland-world-bank"
+      },
+      {
+        "date_iso": "1995-06-08",
+        "source_institution": "Bilderberg Archive",
+        "entry_id": "1995 Swiss Meeting",
+        "event_title": "Bilderberg Meeting at Bürgenstock (Switzerland #3)",
+        "verified_details": "Held 8–11 June 1995 at Bürgenstock; agenda included WTO, World Bank, and global governance.",
+        "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/1990"
+      },
+      {
+        "date_iso": "2002",
+        "source_institution": "UN / Switzerland",
+        "entry_id": "UN Accession",
+        "event_title": "Switzerland Becomes Full UN Member State",
+        "verified_details": "Following popular referendum, Switzerland joined the United Nations in 2002 while retaining permanent armed neutrality.",
+        "source_url": "https://www.eda.admin.ch/en/the-geneva-ecosystem"
+      },
+      {
+        "date_iso": "2011-06-09",
+        "source_institution": "Bilderberg Archive",
+        "entry_id": "2011 Swiss Meeting",
+        "event_title": "Bilderberg Meeting at St. Moritz, Graubünden (Switzerland #4)",
+        "verified_details": "Held 9–12 June 2011 in St. Moritz (Canton Graubünden).",
+        "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/2010"
+      },
+      {
+        "date_iso": "2013-10-31",
+        "source_institution": "SNB / ECB",
+        "entry_id": "Standing Swap Lines",
+        "event_title": "Permanent Central Bank Liquidity Swap Network",
+        "verified_details": "SNB, Fed, ECB, BoE, BoJ, and BoC converted bilateral swap lines into permanent standing arrangements.",
+        "source_url": "https://www.ecb.europa.eu/press/pr/date/2013/html/pr131031.en.html"
+      },
+      {
+        "date_iso": "2019-05-30",
+        "source_institution": "Bilderberg Archive",
+        "entry_id": "2019 Swiss Meeting (67th)",
+        "event_title": "Bilderberg Meeting at Montreux Palace, Vaud (Switzerland #5)",
+        "verified_details": "Held 30 May–2 June 2019 in Montreux; agenda covered AI ethics, climate change, and future of capitalism.",
+        "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/2010"
+      },
+      {
+        "date_iso": "2023-06-12",
+        "source_institution": "UBS / FINMA",
+        "entry_id": "Credit Suisse Merger",
+        "event_title": "Completion of UBS Acquisition of Credit Suisse",
+        "verified_details": "Merged 12 June 2023 (agreement 19 Mar 2023) for USD 3.7B; UBS remains FSB G-SIB Bucket 2 (1.5% CET1 surcharge).",
+        "source_url": "https://www.ubs.com/global/en/our-firm/governance/ubs-group-ag.html"
+      },
+      {
+        "date_iso": "2024-11-11",
+        "source_institution": "Federal Office of Justice (FOJ / BJ)",
+        "entry_id": "Infostar NG (SR 211.112.2)",
+        "event_title": "Go-Live of Infostar New Generation Electronic Civil Register",
+        "verified_details": "Replaced legacy Infostar (operational since 2004/2005) with modern electronic civil status register and digital document archive.",
+        "source_url": "https://www.admin.ch/de/nsb?id=103095"
+      },
+      {
+        "date_iso": "2025-03-27",
+        "source_institution": "FDFA / DETEC",
+        "entry_id": "Council of Europe AI Convention",
+        "event_title": "Switzerland Signs Council of Europe Convention on AI",
+        "verified_details": "Signed by Federal Councillor Albert Rösti in Strasbourg; sector-specific Swiss AI regulation consultation scheduled Jan 2027.",
+        "source_url": "https://www.bacs.admin.ch/en/csm26-s3-en"
+      },
+      {
+        "date_iso": "2025-04-01",
+        "source_institution": "NCSC / BACS",
+        "entry_id": "SR 128 (ISG)",
+        "event_title": "Mandatory Critical-Infrastructure Cyberattack Reporting Enters into Force",
+        "verified_details": "NCSC received 222 reports in first year; Cyber Security Hub connects >1,600 organizations and ~6,000 users.",
+        "source_url": "https://www.bacs.admin.ch/en/bericht-ncs-25-en"
+      },
+      {
+        "date_iso": "2025-09-28",
+        "source_institution": "Federal Chancellery / Fedlex",
+        "entry_id": "BBl 2025 20 (BGEID)",
+        "event_title": "Swiss Voters Approve State-Operated SSI e-ID Act",
+        "verified_details": "Referendum approved decentralized Self-Sovereign Identity (SSI) federal trust infrastructure.",
+        "source_url": "https://www.fedlex.admin.ch/eli/fga/2025/20/de"
+      }
+    ],
+    "06_termdat_rumantsch_lexicography": [
+      {
+        "source_institution": "TERMDAT (FCh / I14Y)",
+        "entry_id": "I14Y ff0c37eb-2f7c-4ff6-996e-d22b77bf52fc",
+        "concept_or_work": "TERMDAT Platform & Public REST API v2",
+        "multilingual_equivalents": "DE / FR / IT / RM / EN",
+        "verified_notes": "140 collections, 23 subject classifications, v3.6.5 (2026); API https://api.termdat.bk.admin.ch/v2/ (JSON:API, OpenAPI 3.0.4).",
+        "source_url": "https://www.i14y.admin.ch/en/catalog/dataservices/ff0c37eb-2f7c-4ff6-996e-d22b77bf52fc"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 3039",
+        "concept_or_work": "Swiss National Bank",
+        "multilingual_equivalents": "DE: Schweizerische Nationalbank | FR: Banque nationale suisse | IT: Banca nazionale svizzera | RM: Banca naziunala svizra | EN: Swiss National Bank",
+        "verified_notes": "SR 951.11; updated 2025-02-05.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/3039"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 520701",
+        "concept_or_work": "Agentic AI",
+        "multilingual_equivalents": "DE: agentische KI | FR: IA agentique | IT: IA agentica | EN: agentic AI",
+        "verified_notes": "Collection KI_AI_2022; modified 2025-05-13.",
+        "source_url": "https://www.termdat.bk.admin.ch/search/entry/520701"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 48994",
+        "concept_or_work": "Artificial Neuron",
+        "multilingual_equivalents": "DE: künstliches Neuron | FR: neurone artificiel | IT: neurone artificiale | RM: neuron artifizial | EN: artificial neuron",
+        "verified_notes": "GR Chanzlia chantunala RM entry (DOM: intelligenza artifiziala).",
+        "source_url": "https://www.termdat.bk.admin.ch/search/entry/48994"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 503147",
+        "concept_or_work": "Prompt / Textaufforderung",
+        "multilingual_equivalents": "DE: Textaufforderung | EN: prompt",
+        "verified_notes": "Domain: Artificial intelligence / generative AI (2024-11-17).",
+        "source_url": "https://www.termdat.bk.admin.ch/search/entry/503147"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 501889",
+        "concept_or_work": "Reduction of CO2 Emissions",
+        "multilingual_equivalents": "DE: Reduktion von CO2-Emissionen | FR: réduction des émissions de CO2 | IT: riduzione delle emissioni di CO2 | RM: reducziun da las emissiuns da CO2 | EN: reduction of CO2 emissions",
+        "verified_notes": "SR 641.71 CO2 Act; cites GR Umwelt-Info Davos.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/501889"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 52527",
+        "concept_or_work": "Data Processing",
+        "multilingual_equivalents": "DE: Datenbearbeitung | EN: data processing",
+        "verified_notes": "FADP SR 235.1 Art. 5 lit. d (status 2025-04).",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/52527"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 503149",
+        "concept_or_work": "Data Protection Policy",
+        "multilingual_equivalents": "DE: Datenschutzpolitik | FR: politique de protection des données | IT: politica di protezione dei dati | EN: data protection policy",
+        "verified_notes": "Created 2024-06-20.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/503149"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 503324",
+        "concept_or_work": "Data Policy",
+        "multilingual_equivalents": "DE: Datenpolitik | FR: politique des données | IT: politica dei dati | EN: data policy",
+        "verified_notes": "OFCOM/BAKOM reference; 2024-08-21.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/503324"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 108806",
+        "concept_or_work": "Execute a Sanction",
+        "multilingual_equivalents": "DE: eine Sanktion vollziehen | FR: exécuter une sanction | IT: eseguire una sanzione | RM: exequir ina sancziun | EN: execute a sanction",
+        "verified_notes": "Criminal/sanctions enforcement terminology.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/108806"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 78930",
+        "concept_or_work": "Archive Copy",
+        "multilingual_equivalents": "DE: Archivexemplar | FR: exemplaire d'archives | IT: esemplare d'archivio | RM: exemplar d'archiv | EN: archive copy",
+        "verified_notes": "SR 231.1 Art. 24 (2022-09-13).",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/78930"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 133603",
+        "concept_or_work": "National Language",
+        "multilingual_equivalents": "DE: Landessprache | FR: langue nationale | IT: lingua nazionale | RM: lingua naziunala | EN: national language",
+        "verified_notes": "Federal Constitution SR 101 Art. 4.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/133603"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 56982",
+        "concept_or_work": "Draft Act",
+        "multilingual_equivalents": "DE: Gesetzesentwurf | FR: projet de loi | IT: disegno di legge | RM: sboz da lescha | EN: draft act",
+        "verified_notes": "Parliament Act SR 171.10 Art. 77.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/56982"
+      },
+      {
+        "source_institution": "TERMDAT (FCh)",
+        "entry_id": "Entry 64371 & 503139",
+        "concept_or_work": "Data Catalogue & Dereference",
+        "multilingual_equivalents": "EN: data catalogue | EN: dereference / FR: déréférencer / IT: dereferenziare",
+        "verified_notes": "Open Data / Linked Data (opendata.swiss) terminology.",
+        "source_url": "https://www.termdat.bk.admin.ch/entry/64371"
+      },
+      {
+        "source_institution": "IDRG / DRG",
+        "entry_id": "DICTIONARYPORTAL.EU/84",
+        "concept_or_work": "Dicziunari Rumantsch Grischun (DRG)",
+        "multilingual_equivalents": "All 5 Romansh idioms + dialects",
+        "verified_notes": "Founded Dec 1904; 14 completed vols (a–mindramainta); Vol. 15 (2026–2027); online.drg.ch covers A–MÖBLAR; ~2M archive slips.",
+        "source_url": "https://online.drg.ch/"
+      },
+      {
+        "source_institution": "Lia Rumantscha",
+        "entry_id": "DICTIONARYPORTAL.EU/139",
+        "concept_or_work": "Pledari Grond (Bidirectional DE–RM)",
+        "multilingual_equivalents": "Rumantsch Grischun + Sursilvan, Sutsilvan, Surmiran, Puter, Vallader",
+        "verified_notes": "~250,000 entries; Rumantsch Grischun data released under Creative Commons.",
+        "source_url": "https://www.pledarigrond.ch/"
+      },
+      {
+        "source_institution": "Vocabulari Sursilvan",
+        "entry_id": "DICTIONARYPORTAL.EU/415",
+        "concept_or_work": "Niev Vocabulari Sursilvan",
+        "multilingual_equivalents": "Sursilvan (Vorderrhein / Surselva)",
+        "verified_notes": "Recognized educational Sursilvan dictionary feeding official Graubünden dictionary apps.",
+        "source_url": "https://www.pledarigrond.ch/sursilvan"
+      },
+      {
+        "source_institution": "Fedlex / Pledari Grond",
+        "entry_id": "SR 101 / SR 231.1",
+        "concept_or_work": "Core Legal/Governance Terms in Rumantsch",
+        "multilingual_equivalents": "RG: constituziun, lescha (Ladin: ledscha), contract internaziunal, banca, taglia, suveranitad, protecziun da datas, archiv, Confederaziun svizra, chantun Grischun",
+        "verified_notes": "Verified from official Romansh Federal Constitution (SR 101) and Pledari Grond.",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/1999/404/rm"
+      }
+    ],
+    "07_global_governance_finance_tech_nexus": [
+      {
+        "entity_name": "Bank for International Settlements (BIS)",
+        "swiss_domicile": "Basel (BS)",
+        "domain": "Global Finance",
+        "legal_basis_or_id": "1930 Hague Agreements / Swiss Charter",
+        "verified_scale_and_role": "63 shareholding central banks; SDR 482.2B total assets (31 Mar 2026); SDR 428B central bank deposits; 102t own gold.",
+        "source_url": "https://www.bis.org/publications/annual-report-2026.pdf"
+      },
+      {
+        "entity_name": "Financial Stability Board (FSB)",
+        "swiss_domicile": "Basel (BS)",
+        "domain": "Global Finance",
+        "legal_basis_or_id": "G20 Charter (25 Sep 2009; rev. 2012)",
+        "verified_scale_and_role": "Coordinates national financial authorities & SSBs; publishes annual G-SIB list (2025 list 27 Nov 2025).",
+        "source_url": "https://www.fsb.org/uploads/FSB-Charter-with-revised-Annex-FINAL.pdf"
+      },
+      {
+        "entity_name": "Basel Committee on Banking Supervision (BCBS)",
+        "swiss_domicile": "Basel (BS)",
+        "domain": "Global Finance",
+        "legal_basis_or_id": "Hosted at BIS (est. late 1974)",
+        "verified_scale_and_role": "45 member institutions across 28 jurisdictions; sets Basel III global prudential banking standards.",
+        "source_url": "https://www.bis.org/committees/bcbs/governance"
+      },
+      {
+        "entity_name": "International Association of Insurance Supervisors (IAIS)",
+        "swiss_domicile": "Basel (BS)",
+        "domain": "Global Finance / Insurance",
+        "legal_basis_or_id": "Voluntary non-profit (est. 1994)",
+        "verified_scale_and_role": "Supervisors from >200 jurisdictions representing 97% of global insurance premiums; ICPs & ComFrame updated Dec 2024.",
+        "source_url": "https://www.iais.org/about-the-iais/what-we-do/"
+      },
+      {
+        "entity_name": "BIS Innovation Hub — Swiss Centre",
+        "swiss_domicile": "Basel / Zurich",
+        "domain": "CBDC / DeFi / Tokenization",
+        "legal_basis_or_id": "BIS–SNB partnership (est. 2019)",
+        "verified_scale_and_role": "Projects Helvetia I–III (SNB wCBDC pilot May 2024), Jura (2021), Mariana (DeFi AMM FX 2023), Agorá (2024–May 2026), mBridge (MVP 2024).",
+        "source_url": "https://www.bis.org/about/innovation-hub/overview"
+      },
+      {
+        "entity_name": "Swiss National Bank (SNB)",
+        "swiss_domicile": "Bern / Zurich",
+        "domain": "Central Banking",
+        "legal_basis_or_id": "Art. 99 BV / NBA SR 951.11",
+        "verified_scale_and_role": "1,040t gold reserves; CHF 759B FX investments (2025); permanent swap lines with Fed, ECB, BoE, BoJ, BoC (since 31 Oct 2013).",
+        "source_url": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/annual-report/annrep_2025_komplett/publications0_en/annrep_2025_komplett.en.pdf"
+      },
+      {
+        "entity_name": "FINMA",
+        "swiss_domicile": "Bern (BE)",
+        "domain": "Financial Supervision",
+        "legal_basis_or_id": "FINMASA SR 956.1 (op. 1 Jan 2009)",
+        "verified_scale_and_role": "Operating costs CHF 154M (2024); gross income CHF 189M (2025); CEO Stefan Walter.",
+        "source_url": "https://www.finma.ch/en/finma/organisation/financing/"
+      },
+      {
+        "entity_name": "UBS Group AG / UBS AG",
+        "swiss_domicile": "Zurich (ZH)",
+        "domain": "G-SIB Banking",
+        "legal_basis_or_id": "CHE-395.345.924 / LEI 549300SZJ9VS8SGXAN81",
+        "verified_scale_and_role": "Acquired Credit Suisse 12 Jun 2023 (USD 3.7B); FSB G-SIB Bucket 2 (1.5% CET1 surcharge); 52 BIC entities across 24 countries.",
+        "source_url": "https://www.ubs.com/content/dam/assets/cc/investor-relations/annual-report/2025/annual-report-pillar3-2025.pdf"
+      },
+      {
+        "entity_name": "Swiss Re Ltd",
+        "swiss_domicile": "Zurich (ZH)",
+        "domain": "Global Reinsurance",
+        "legal_basis_or_id": "Founded 1863 in Zurich",
+        "verified_scale_and_role": "Global reinsurer operating ~70 offices worldwide; catastrophe risk & parametric insurance leader.",
+        "source_url": "https://www.swissre.com/about-us/history/established-1863.html"
+      },
+      {
+        "entity_name": "Zug Crypto Valley (Ethereum, Web3, Diem)",
+        "swiss_domicile": "Zug (ZG) / Geneva (GE)",
+        "domain": "DLT / Web3 / Stablecoins",
+        "legal_basis_or_id": "Stiftung Ethereum CHE-292.124.800; Web3 CHE-322.596.347; Diem CHE-329.081.073",
+        "verified_scale_and_role": "Swiss foundation/association legal wrappers anchoring Ethereum (2014), Polkadot/Web3, and historical Diem/Libra stablecoin consortium.",
+        "source_url": "https://ethereum.org/privacy-policy/"
+      },
+      {
+        "entity_name": "World Economic Forum (WEF)",
+        "swiss_domicile": "Cologny (GE) / Davos (GR)",
+        "domain": "Global Policy",
+        "legal_basis_or_id": "Swiss non-profit foundation (1971)",
+        "verified_scale_and_role": "Consolidated revenue CHF 461.3M (FY25/26; CHF 468.5M FY24/25); Davos Annual Meeting; Global Risks Report 2026 (14 Jan 2026).",
+        "source_url": "https://reports.weforum.org/docs/WEF_Annual_Report_2025_2026.pdf"
+      },
+      {
+        "entity_name": "UNOG (UN Office at Geneva)",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Multilateral Diplomacy",
+        "legal_basis_or_id": "UN Secretariat Office",
+        "verified_scale_and_role": "~1,850 UNOG staff (~3,500 inside Palais des Nations); services 8,000–8,800 meetings/year.",
+        "source_url": "https://www.ungeneva.org/en/about/who-we-are"
+      },
+      {
+        "entity_name": "World Health Organization (WHO)",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Global Health",
+        "legal_basis_or_id": "Constitution in force 7 Apr 1948",
+        "verified_scale_and_role": "194 Member States; GPW14 (2025–2028) indicative envelope USD 11.13B; IHR & pandemic governance.",
+        "source_url": "https://www.who.int/about/governance/constitution"
+      },
+      {
+        "entity_name": "Gavi, the Vaccine Alliance",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Global Health / Vaccines",
+        "legal_basis_or_id": "PPP founded 2000 (Global Health Campus)",
+        "verified_scale_and_role": "Immunised >1.1B children; co-led COVAX; staff 440 after Dec 2025 restructuring (from 643).",
+        "source_url": "https://www.gavi.org/about-us/gavi-secretariat"
+      },
+      {
+        "entity_name": "CEPI",
+        "swiss_domicile": "Geneva office (HQ Oslo)",
+        "domain": "Pandemic Preparedness",
+        "legal_basis_or_id": "Launched at Davos 2017",
+        "verified_scale_and_role": "Co-led COVAX; 100 Days Mission for epidemic vaccine R&D (Ebola, Lassa, MERS, Nipah, Disease X).",
+        "source_url": "https://static.cepi.net/downloads/2025-07/CEPI%202024%20APR%20Report%20FINAL%20-%20V3.pdf"
+      },
+      {
+        "entity_name": "The Global Fund",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Global Health Financing",
+        "legal_basis_or_id": "Est. 2002 (Global Health Campus)",
+        "verified_scale_and_role": "7th Replenishment USD 15.7B (2022); 8th Replenishment Summit 21 Nov 2025 (outcome Feb 2026).",
+        "source_url": "https://www.theglobalfund.org/en/news/2026/2026-02-18-global-fund-board-welcomes-final-eighth-replenishment-outcome/"
+      },
+      {
+        "entity_name": "World Trade Organization (WTO)",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Global Trade / Arbitration",
+        "legal_basis_or_id": "Marrakesh Agreement (1 Jan 1995)",
+        "verified_scale_and_role": "166 Members; ~610 regular-budget staff; governs ~74% of global merchandise trade on MFN terms & Dispute Settlement Body.",
+        "source_url": "https://www.wto.org/english/res_e/booksp_e/anrep_e/ar25_e.pdf"
+      },
+      {
+        "entity_name": "WIPO",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Intellectual Property",
+        "legal_basis_or_id": "Stockholm Convention (14 Jul 1967)",
+        "verified_scale_and_role": "194 Member States; administers PCT, Madrid, Hague IP systems & Global Innovation Index.",
+        "source_url": "https://www.wipo.int/en/web/about-wipo"
+      },
+      {
+        "entity_name": "ITU",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Telecom / Internet / AI",
+        "legal_basis_or_id": "Founded 1865 (UN specialized agency)",
+        "verified_scale_and_role": "FY24 revenue CHF 184.7M, assets CHF 322.7M; spectrum/orbit allocation, WSIS Forum 2026, AI for Good 2025 (>11,000 delegates).",
+        "source_url": "https://www.itu.int/net4/wsis/forum/2026/en"
+      },
+      {
+        "entity_name": "ILO / UNHCR / OCHA / UNDRR",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Labour / Refugees / Humanitarian / DRR",
+        "legal_basis_or_id": "ILO 1919; UNHCR 1950; OCHA 1991; UNDRR 1999",
+        "verified_scale_and_role": "ILO 187 tripartite members; UNHCR 1951 Refugee Convention; OCHA IASC coordination; UNDRR Sendai Framework 2015–2030.",
+        "source_url": "https://www.undrr.org/implementing-sendai-framework/what-sendai-framework"
+      },
+      {
+        "entity_name": "WMO / IPCC / IUCN",
+        "swiss_domicile": "Geneva (GE) / Gland (VD)",
+        "domain": "Climate & Biodiversity",
+        "legal_basis_or_id": "IPCC 1988 (at WMO); IUCN 1948 (Gland)",
+        "verified_scale_and_role": "IPCC scientific climate baseline for UNFCCC; IUCN >1,400 members & 16,000–17,000 experts, custodian of Red List.",
+        "source_url": "https://www.ipcc.ch/site/assets/uploads/2024/04/IPCCFactSheet_WhatisIPCC.pdf"
+      },
+      {
+        "entity_name": "ISO & IEC",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Global Technical Standards",
+        "legal_basis_or_id": "ISO 1947; IEC 1906",
+        "verified_scale_and_role": "ISO >26,116 international standards; IEC global electrotechnical, smart-grid, and industrial cybersecurity (ISA/IEC 62443) standards.",
+        "source_url": "https://iec.ch/about-us"
+      },
+      {
+        "entity_name": "ICRC",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Humanitarian Law",
+        "legal_basis_or_id": "Founded Feb 1863",
+        "verified_scale_and_role": "Guardian of Geneva Conventions & IHL; 2026 budget CHF 1.8B (2024 appeal CHF 2.1B).",
+        "source_url": "https://www.icrc.org/en/report/icrc-annual-report-2025"
+      },
+      {
+        "entity_name": "Spiez Laboratory (Labor Spiez)",
+        "swiss_domicile": "Spiez (BE)",
+        "domain": "Biosecurity / CBRN / BSL-4",
+        "legal_basis_or_id": "FOCP / DDPS Federal Institute",
+        "verified_scale_and_role": "OPCW Designated Lab (1998); BSL-4 (2010); IAEA Collaborating Centre (2017); world's first WHO BioHub Facility (MoU 2021, expanded 13 Jun 2024).",
+        "source_url": "https://www.spiezlab.admin.ch/en/who-biohub-en"
+      },
+      {
+        "entity_name": "Glencore International AG / plc",
+        "swiss_domicile": "Baar (ZG)",
+        "domain": "Commodity Trading / Mining",
+        "legal_basis_or_id": "CHE-106.909.694 / CHE-404.297.634",
+        "verified_scale_and_role": ">150,000 employees & contractors; H1 2025 Marketing Adjusted EBIT USD 1.4B; global metals, minerals & energy.",
+        "source_url": "https://www.uid.admin.ch/Detail.aspx?uid_id=CHE-106.909.694&lang=en"
+      },
+      {
+        "entity_name": "Trafigura Holding Sàrl / Trading Europe",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Commodity Trading",
+        "legal_basis_or_id": "CHE-341.359.919 / LEI 54930042J0Q8P57CPW57",
+        "verified_scale_and_role": "Major European/global oil, petroleum, and metals trading hub; FY 2025 net profit USD 2.7B.",
+        "source_url": "https://www.lei-lookup.com/record/54930042J0Q8P57CPW57/"
+      },
+      {
+        "entity_name": "Vitol SA",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Commodity Trading / Energy",
+        "legal_basis_or_id": "CHE-107.746.845 / LEI LRTJ90BDKWYUKQ3QY816",
+        "verified_scale_and_role": "World's largest independent energy trader; reported FY 2025 net profit ~USD 4.5B.",
+        "source_url": "https://www.lei-lookup.com/record/LRTJ90BDKWYUKQ3QY816/"
+      },
+      {
+        "entity_name": "Cargill / ADM / Bunge (Swiss Agri-Hubs)",
+        "swiss_domicile": "Geneva (GE) / Rolle (VD)",
+        "domain": "Agri-Commodity Trading",
+        "legal_basis_or_id": "Cargill CHE-105.550.610; ADM CHE-113.903.886; Bunge Global CHE-318.451.510",
+        "verified_scale_and_role": "Global grain & oilseed trading hubs (Cargill Grand-Lancy, ADM Rolle, Bunge Global redomiciled Geneva); SECO/SIF oversight (~3.9% Swiss GDP merchanting).",
+        "source_url": "https://www.seco.admin.ch/en/commodities"
+      },
+      {
+        "entity_name": "MSC (Mediterranean Shipping Company SA)",
+        "swiss_domicile": "Geneva (GE)",
+        "domain": "Global Maritime Logistics",
+        "legal_basis_or_id": "CHE-111.954.803 / LEI 529900YG6KSURDN8CJ29",
+        "verified_scale_and_role": "Global container shipping & maritime logistics leader headquartered at Chemin Rieu 12, Geneva.",
+        "source_url": "https://www.mscgroup.com/en/our-companies/msc-mediterranean-shipping-company"
+      },
+      {
+        "entity_name": "CERN",
+        "swiss_domicile": "Meyrin (GE)",
+        "domain": "Big Science / Physics",
+        "legal_basis_or_id": "1953 Convention (in force 29 Sep 1954)",
+        "verified_scale_and_role": "25 Member States + 11 Associate Members; 27 km LHC; 111 spin-off investment deals (2008–2025).",
+        "source_url": "https://home.cern/about/who-we-are/our-stakeholders/"
+      },
+      {
+        "entity_name": "CSCS 'Alps' Supercomputer (ETH Zurich)",
+        "swiss_domicile": "Lugano (TI) / Zurich",
+        "domain": "HPC / Sovereign AI",
+        "legal_basis_or_id": "ETH Domain / HPE Cray EX",
+        "verified_scale_and_role": "Grace Hopper GH200 infrastructure supporting Swiss AI Initiative and Trusted Research Environments (TREs) with Slingshot VNI & eBPF isolation.",
+        "source_url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/c16f8204-fc52-4dc1-bcde-af8844558f79/content"
+      },
+      {
+        "entity_name": "NCSC / BACS (Federal Office for Cyber Security)",
+        "swiss_domicile": "Bern (BE)",
+        "domain": "Cyber Defense / AI Governance",
+        "legal_basis_or_id": "ISG SR 128 / National Cyberstrategy",
+        "verified_scale_and_role": "222 critical-infra cyberattack reports since 1 Apr 2025; Cyber Security Hub (>1,600 orgs, ~6,000 users); transposing CoE AI Convention (Jan 2027 consultation).",
+        "source_url": "https://www.bacs.admin.ch/en/bericht-ncs-25-en"
+      }
+    ],
+    "08_domain_taxonomy_coverage_matrix": [
+      {
+        "domain_cluster": "Global Governance & Policy Forums",
+        "user_prompt_topics_mapped": "Bilderberg Group, WEF/Davos, UN Security Council/UNOG, OECD, Munich/Davos Summits, G7/G20",
+        "swiss_primary_sources": "Fedlex (SR 192.12, BBl 2024 2427), GR-Lex (BR 613.000), HDS, Bilderberg Official Archive, FDFA, WEF Annual Reports",
+        "verified_key_findings": "Verified Swiss host-state treaties, 5 Swiss Bilderberg meetings (+1954 Oosterbeek correction), WEF Davos CHF 461.3M & 43 Geneva IOs.",
+        "primary_url": "https://www.eda.admin.ch/en/the-geneva-ecosystem"
+      },
+      {
+        "domain_cluster": "Central Banking, Monetary, CBDC & Prudential Finance",
+        "user_prompt_topics_mapped": "BIS, FSB, Basel Committee, IAIS, SNB, IMF, World Bank, Swap Lines, Gold Reserves, CBDC, TBTF, G-SIBs, Reinsurance",
+        "swiss_primary_sources": "Fedlex (SR 0.192.122.971.3, SR 952.0, SR 952.03, SR 956.1), BIS Annual Report 2025/26, SNB Annual Report 2025, FINMA, Swiss Re, UBS Pillar 3",
+        "verified_key_findings": "BIS SDR 482.2B, SNB 1,040t gold & permanent swap lines, BISIH Projects Helvetia/Jura/Mariana/Agorá/mBridge, Basel III 2025.",
+        "primary_url": "https://www.bis.org/about/innovation-hub/overview"
+      },
+      {
+        "domain_cluster": "Global Tax, Sanctions, AML & Export Controls",
+        "user_prompt_topics_mapped": "OECD BEPS 2.0 / Pillar Two, CRS/AEOI, CARF, FATCA, FATF/AMLA, SECO Sanctions, Wassenaar, NSG, MTCR, Australia Group, OPCW, IAEA",
+        "swiss_primary_sources": "Fedlex (SR 642.161, SR 653.1, SR 672.933.6, SR 955.0, SR 946.231, SR 946.202, SR 514.51, SR 0.515.08, SR 0.732.011)",
+        "verified_key_findings": "Complete Swiss statutory transposition of Pillar Two 15% tax, 2026 CARF crypto reporting, FATF AMLA, and multilateral dual-use controls.",
+        "primary_url": "https://www.fedlex.admin.ch/eli/cc/2023/841/de"
+      },
+      {
+        "domain_cluster": "Commodity Trading, Trade Arbitration & Maritime Logistics",
+        "user_prompt_topics_mapped": "Glencore, Trafigura, Vitol, Cargill, ADM, Bunge, MSC, WTO, ICSID, UNCITRAL, Hague Conventions",
+        "swiss_primary_sources": "BFS/SECO Commodity Trading Statistics, Swiss UID/LEI Registries, Fedlex (SR 0.192.122.632, SR 0.975.2, SR 0.277.12, SR 0.193.212)",
+        "verified_key_findings": "CHF 17.1B commodity GVA (2025), 1,024 firms, verified Swiss UIDs/LEIs for 7 global trading/shipping majors.",
+        "primary_url": "https://www.bfs.admin.ch/en/newnsb/8RKbe5Xl07BK"
+      },
+      {
+        "domain_cluster": "Global Health, Biosecurity & Humanitarian Governance",
+        "user_prompt_topics_mapped": "WHO, GAVI, CEPI, Global Fund, COVAX, BSL-4, Pathogen Sharing, ICRC, UNHCR, OCHA, UNDRR/Sendai",
+        "swiss_primary_sources": "Fedlex (SR 0.192.120.281, SR 0.192.122.50), WHO, Gavi, CEPI, Global Fund, Spiez Laboratory, BFS Health Costs",
+        "verified_key_findings": "WHO GPW14 USD 11.13B, Spiez Lab BSL-4 & world's first WHO BioHub, BFS CHF 94B Swiss health spend.",
+        "primary_url": "https://www.spiezlab.admin.ch/en/who-biohub-en"
+      },
+      {
+        "domain_cluster": "Climate, Biodiversity, Energy & Water Infrastructure",
+        "user_prompt_topics_mapped": "Paris Agreement Art. 6 ITMOs, CO2/ETS, IPCC, WMO, CBD, Nagoya Protocol, Aarhus, Espoo, Hydropower, Dams, Nuclear, Glaciers, Permafrost",
+        "swiss_primary_sources": "Fedlex (SR 0.814.012, SR 641.71, SR 0.451.432, SR 0.814.07, SR 0.814.06), FOEN/BAFU, BFS Environment, BFE WASTA, ENSI, GLAMOS",
+        "verified_key_findings": "40.11 Mt CO2eq (2024), 27.0% renewables, 704 hydro plants, SGI2023 glaciers, 162 BLN / 37 Emerald / 11 Ramsar sites, Swiss National Park.",
+        "primary_url": "https://www.bafu.admin.ch/en/greenhouse-gas-inventory-aviation"
+      },
+      {
+        "domain_cluster": "Digital Sovereignty, Privacy, Cyber, e-ID, DLT & Open Data",
+        "user_prompt_topics_mapped": "FADP/GDPR Adequacy, Budapest Convention, NCSC/BACS, Critical Infra, e-ID/SSI, Infostar NG, DLT/Crypto Valley, SPARQL/RDF/Linked Data, CKAN/STAC",
+        "swiss_primary_sources": "Fedlex (SR 235.1, SR 0.311.43, SR 128, BBl 2025 20, AS 2021 400, SR 211.112.2), data.fedlex.ch, opendata.swiss, geo.admin.ch, TERMDAT",
+        "verified_key_findings": "222 NCSC cyber reports, e-ID SSI referendum 2025, Infostar NG 11 Nov 2024, Fedlex JOLux SPARQL & opendata.swiss DCAT-AP CH.",
+        "primary_url": "https://www.bacs.admin.ch/en/bericht-ncs-25-en"
+      },
+      {
+        "domain_cluster": "AI Governance, HPC, Standards, Space & Scientific Computation",
+        "user_prompt_topics_mapped": "AI Governance, CoE AI Convention, CSCS Alps GH200, ETH/EPFL, CERN, ISO, IEC, ITU/WSIS/AI4G, Outer Space Treaty",
+        "swiss_primary_sources": "BACS/FDJP, CSCS/ETH Research Collection, CERN, ISO/IEC, ITU, Fedlex (SR 0.790), BFS Omnibus 2025 AI Survey",
+        "verified_key_findings": "CoE AI Convention signed 27 Mar 2025, Geneva 2027 AI Summit, CSCS Alps TRE/eBPF HPC, BFS >40% AI adoption (80% ages 15–24).",
+        "primary_url": "https://www.bacs.admin.ch/en/csm26-s3-en"
+      },
+      {
+        "domain_cluster": "Graubünden, Rumantsch Heritage & Cantonal Registries",
+        "user_prompt_topics_mapped": "GR-Lex, Staatsarchiv Graubünden, geo.gr.ch, Lia Rumantscha, DRG, Pledari Grond, Vocabulari Sursilvan, BFS Language Stats, ZH/BE/GE/VD/AG/BS/ZG Portraits",
+        "swiss_primary_sources": "gr.ch, staatsarchiv-findsystem.gr.ch, geo.gr.ch, online.drg.ch, pledarigrond.ch, liarumantscha.ch, TERMDAT, cantonal stat portals",
+        "verified_key_findings": "GR pop 207,400 (12.3% Romansh), DRG 14+ vols, Pledari Grond ~250k entries across 5 idioms + RG, 1209–1797 Three Leagues archives.",
+        "primary_url": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/awt/statistik/Bevoelkerung/Seiten/Sprache,_Religion.aspx"
+      }
+    ],
+    "09_events_2024_2026_swiss_federal_cantonal": [
+      {
+        "date_iso": "2024-01-01",
+        "institution": "Swiss Federal Council / FTA",
+        "named_actors": "Federal Council",
+        "event_title": "OECD BEPS 2.0 MindStV (SR 642.161) entry into force",
+        "verified_outcome": "15% domestic top-up tax (QDMTT) for MNE groups >= EUR 750M; IIR activated 2025-01-01 (AS 2024 692).",
+        "source_url": "https://www.efd.admin.ch/en/implementation-oecd-minimum-tax-rate-switzerland"
+      },
+      {
+        "date_iso": "2024-03-08",
+        "institution": "Staatsarchiv Graubünden",
+        "named_actors": "Reto Weiss (State Archivist); Sandro Decurtins (Deputy)",
+        "event_title": "Online release of Bundstagsprotokolle 1567–1797",
+        "verified_outcome": "Complete digitized protocols of the Free State of the Three Leagues published online; 500th anniversary of 1524 Bundsbrief commemorated May–Sep 2024.",
+        "source_url": "https://www.gr.ch/DE/Medien/Mitteilungen/MMStaka/2024/Seiten/2024030801.aspx"
+      },
+      {
+        "date_iso": "2024-04-15",
+        "institution": "Swiss Federal Council / NASA",
+        "named_actors": "Guy Parmelin (Head of EAER); Bill Nelson (NASA)",
+        "event_title": "Switzerland signs Artemis Accords",
+        "verified_outcome": "Switzerland became 37th signatory state to the civil space exploration framework in Washington, D.C.",
+        "source_url": "https://www.admin.ch/en/nsb?id=100719"
+      },
+      {
+        "date_iso": "2024-09-18",
+        "institution": "Swiss Federal Assembly",
+        "named_actors": "Affair 24.023 / Dispatch BBl 2024 529",
+        "event_title": "WEF Davos 2025–2027 Security & Armed Forces Decrees",
+        "verified_outcome": "Authorized up to 5,000 armed forces personnel/yr (DDPS ceiling CHF 32M/yr) and CHF 7.65M 3-yr federal credit (CHF 2.55M/yr).",
+        "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240023"
+      },
+      {
+        "date_iso": "2024-11-11",
+        "institution": "Federal Office of Justice (FOJ / BJ)",
+        "named_actors": "FOJ / Civil Registries",
+        "event_title": "Launch of Infostar New Generation (Infostar NG)",
+        "verified_outcome": "Replaced 2005 electronic civil status register nationwide (SR 211.112.2) with electronic document archive (WS 10.24.11.02).",
+        "source_url": "https://www.bj.admin.ch/de/einfuehrung-infostar-new-generation"
+      },
+      {
+        "date_iso": "2024-12-11",
+        "institution": "United Federal Assembly",
+        "named_actors": "Karin Keller-Sutter (2025 President); Guy Parmelin (Vice President)",
+        "event_title": "Election of 2025 Swiss Presidency",
+        "verified_outcome": "Karin Keller-Sutter (FDP/SG, FDF) elected 2025 President of the Confederation; Guy Parmelin Vice President.",
+        "source_url": "https://www.efd.admin.ch/en/presidential-year-2025"
+      },
+      {
+        "date_iso": "2025-03-12",
+        "institution": "United Federal Assembly",
+        "named_actors": "Martin Pfister (The Centre/ZG) succeeding Viola Amherd",
+        "event_title": "Federal Council replacement election",
+        "verified_outcome": "Martin Pfister elected 123rd Federal Councillor (134 votes, 2nd ballot); assumed Head of DDPS on 2025-04-01.",
+        "source_url": "https://www.admin.ch/en/federal-councillor-martin-pfister"
+      },
+      {
+        "date_iso": "2025-03-27",
+        "institution": "Swiss Federal Council / Council of Europe",
+        "named_actors": "Albert Rösti (Federal Councillor, DETEC)",
+        "event_title": "Signature of Council of Europe AI Framework Convention",
+        "verified_outcome": "Signed in Strasbourg; Federal Council roadmap (2025-02-12 & 2026-10-28) sets sector-specific AI bill consultation for end-2026/Jan 2027.",
+        "source_url": "https://www.admin.ch/en/nsb?id=104646"
+      },
+      {
+        "date_iso": "2025-04-01",
+        "institution": "NCSC / BACS",
+        "named_actors": "Florian Schütz (Director, NCSC/BACS)",
+        "event_title": "Mandatory 24-hour critical-infrastructure cyber reporting (ISG SR 128)",
+        "verified_outcome": "222 mandatory reports filed Apr–Dec 2025; fines up to CHF 100k effective 2025-10-01; H1 2026 logged 200 mandatory & 27,128 voluntary reports.",
+        "source_url": "https://www.bacs.admin.ch/en/26-jb-en"
+      },
+      {
+        "date_iso": "2025-09-28",
+        "institution": "Swiss Electorate",
+        "named_actors": "Federal Chancellery / FOJ",
+        "event_title": "Referendum approval of Federal e-ID Act (BGEID)",
+        "verified_outcome": "Approved 50.39% Yes (49.55% turnout); on 2026-06-30 Federal Council deferred e-ID issuance to H1 2027 (swiyu trust infra) for AI/deepfake hardening.",
+        "source_url": "https://www.eid.admin.ch/en/20260625-neuer-zeitplan-fuer-die-einfuehrung-der-e-id-und-der-vertrauensinfrastruktur-en"
+      },
+      {
+        "date_iso": "2025-11-10",
+        "institution": "Switzerland / European Union",
+        "named_actors": "Guy Parmelin (EAER); Ekaterina Zaharieva (EU Commissioner)",
+        "event_title": "Signature of EU Programmes Agreement (EUPA, SR 0.420.518.0)",
+        "verified_outcome": "Retroactive to 2025-01-01: associates Switzerland to Horizon Europe, Euratom, Digital Europe, and ITER (from 2026-01-01).",
+        "source_url": "https://www.fedlex.admin.ch/eli/cc/2025/873/en"
+      },
+      {
+        "date_iso": "2025-11-26",
+        "institution": "Swiss Federal Council / SIF",
+        "named_actors": "Federal Council / SIF",
+        "event_title": "Enactment of revised AEOIA (AS 2026 48) & 2026 CARF deferral",
+        "verified_outcome": "Revised CRS active 2026-01-01; operational application of OECD CARF crypto reporting deferred to earliest 2027-01-01.",
+        "source_url": "https://www.sif.admin.ch/en/newnsb/oAaJyRFS1lqJ7PN3sLJTP"
+      },
+      {
+        "date_iso": "2025-12-10",
+        "institution": "United Federal Assembly",
+        "named_actors": "Guy Parmelin (2026 President); Ignazio Cassis (Vice President)",
+        "event_title": "Election of 2026 Swiss Presidency",
+        "verified_outcome": "Guy Parmelin (SVP/VD) elected 2026 President with record 203 votes; announced resignation 2026-10-02 effective 2026-12-31 (replacement vote 2026-12-09).",
+        "source_url": "https://www.admin.ch/en/federal-council-elections-9-december-2026"
+      },
+      {
+        "date_iso": "2026-03-02",
+        "institution": "Switzerland / European Commission",
+        "named_actors": "Guy Parmelin (2026 President); Ursula von der Leyen (EC President)",
+        "event_title": "Signature of Switzerland–EU Bilaterals III package",
+        "verified_outcome": "Signed in Brussels; Parliamentary Dispatch adopted 2026-03-13 following May 2025 initialling.",
+        "source_url": "https://www.europa.eda.admin.ch/en/dispatch-swiss-eu-package"
+      },
+      {
+        "date_iso": "2026-03-08",
+        "institution": "Swiss Electorate",
+        "named_actors": "BFS / Federal Chancellery",
+        "event_title": "March 2026 Federal Popular Vote (5 proposals)",
+        "verified_outcome": "Approved: Cash Counter-Proposal (73.4%), Individual Taxation (54.3%). Rejected: Cash Initiative (45.6%), SBC 200-franc (38.1%), Climate Fund (29.3%).",
+        "source_url": "https://www.bfs.admin.ch/bfs/en/home/statistics/politics/popular-votes/year-2026.html"
+      },
+      {
+        "date_iso": "2026-06-14",
+        "institution": "Swiss Electorate & Canton Graubünden",
+        "named_actors": "Marcus Caduff, Martin Bühler, Peter Peyer, Carmelia Maissen, Valérie Favre Accola",
+        "event_title": "June 2026 Federal Vote & Graubünden Cantonal Elections",
+        "verified_outcome": "Federal: 'No 10M Switzerland' rejected (45.2% Yes); Civilian Service Act approved (52.5%). GR: Favre Accola (SVP) won open executive seat; SVP +10 seats in 120-seat Grand Council.",
+        "source_url": "https://www.gr.ch/DE/Medien/Mitteilungen/MMStaka/2026/Seiten/2026061404.aspx"
+      },
+      {
+        "date_iso": "2026-06-30",
+        "institution": "IDRG / Societad Retorumantscha (Chur)",
+        "named_actors": "Stefano Negrinelli & Daniel Telli (Editors, elected Feb 2026)",
+        "event_title": "DRG Vol. 15 Double Fascicles 201/202 & 203/204",
+        "verified_outcome": "Fascicle 201/202 (mogul–mor I, Oct 2025) and 203/204 (mor–mort I, 2026) issued; Vol. 15 completion scheduled 2027.",
+        "source_url": "https://idrg.ch/de/idrg-ch/"
+      },
+      {
+        "date_iso": "2026-10-01",
+        "institution": "Swiss Federal Council / SIF / FOJ",
+        "named_actors": "Federal Council / SIF",
+        "event_title": "Entry into force of revised AMLA (SR 955.0) & LETA (transpareg.admin.ch)",
+        "verified_outcome": "Launched centralized federal beneficial ownership transparency register ahead of 2027–2028 FATF mutual evaluation.",
+        "source_url": "https://www.admin.ch/en/newnsb/x3sKLxCJ6S3dQJtfvy0Tb"
+      },
+      {
+        "date_iso": "2026-10-21",
+        "institution": "Swiss Federal Council / FTA",
+        "named_actors": "Federal Council",
+        "event_title": "MindStV Amendment (AS 2026 578, in force 2026-11-15)",
+        "verified_outcome": "Deferred Jan 2025 OECD Guidance on pre-transition deferred tax assets to fiscal years starting 2025-01-01.",
+        "source_url": "https://www.admin.ch/de/newnsb/n4O7kFJHdGCY"
+      },
+      {
+        "date_iso": "2026-11-29",
+        "institution": "Swiss Electorate & Canton Aargau",
+        "named_actors": "Federal Chancellery / Staatskanzlei AG",
+        "event_title": "November 29, 2026 Federal Popular Vote & Aargau Tax Ballot",
+        "verified_outcome": "Provisional vote-day results: Fireworks Restriction approved (59.8% Yes), War Materiel Act approved (54.3% Yes); AHV VAT rejected (55.2% No), Married Couples Tax rejected (58.9% No).",
+        "source_url": "https://www.admin.ch/en/popular-vote-on-29-november-2026"
+      }
+    ],
+    "10_events_2024_2026_finance_geneva_wef_commodities": [
+      {
+        "date_iso": "2024-04-03",
+        "institution": "BIS Innovation Hub / SNB / 6 CBs",
+        "named_actors": "Cecilia Skingsley (Head, BISIH)",
+        "event_title": "Launch of Project Agorá; Prototype Report 2026-05-27",
+        "verified_outcome": "7 central banks + IIF; atomic multi-currency settlement demonstrated May 2026; Real-Value Testing July 2026 with 28 financial institutions.",
+        "source_url": "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments"
+      },
+      {
+        "date_iso": "2024-05-31",
+        "institution": "UBS Group AG (Zurich)",
+        "named_actors": "Sergio P. Ermotti (CEO); Colm Kelleher (Chair)",
+        "event_title": "UBS AG + Credit Suisse AG parent & Swiss entity mergers (May/Jul 2024)",
+        "verified_outcome": "Credit Suisse AG ceased legal existence 2024-05-31; domestic Swiss merger 2024-07-01; FY24 net profit USD 5.1B, USD 7.5B gross cost saves.",
+        "source_url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20240531-pbm.html"
+      },
+      {
+        "date_iso": "2024-06-11",
+        "institution": "BCBS (Basel)",
+        "named_actors": "Erik Thedéen (BCBS Chair, Governor Riksbank)",
+        "event_title": "Erik Thedéen succeeds Pablo Hernández de Cos as BCBS Chair",
+        "verified_outcome": "3-year term; Swiss Basel III Final (CAO SR 952.03) entered into force 2025-01-01.",
+        "source_url": "https://www.bis.org/media-releases/20240513-erik-thedeen-appointed-chair-basel-committee-banking-supervision"
+      },
+      {
+        "date_iso": "2024-07-01",
+        "institution": "Swiss Re (Zurich)",
+        "named_actors": "Andreas Berger (Group CEO); Jacques de Vaucleroy (Chair, Apr 2024)",
+        "event_title": "Swiss Re CEO & Chair leadership transition",
+        "verified_outcome": "Andreas Berger succeeded Christian Mumenthaler as Group CEO; de Vaucleroy elected Chair at April 2024 AGM.",
+        "source_url": "https://www.swissre.com/media/press-release/pr-20240403-group-ceo-transition.html"
+      },
+      {
+        "date_iso": "2024-07-11",
+        "institution": "Glencore (Baar/Zug)",
+        "named_actors": "Gary Nagle (CEO); Kalidas Madhavpeddi (Chair)",
+        "event_title": "Completion of 77% EVR coal acquisition & H1 2026 surge",
+        "verified_outcome": "USD 6.93B EVR deal closed; Board retained coal (2024-08-07); FY25 Adj. EBITDA USD 13.5B; H1 2026 Adj. EBITDA USD 10.1B (+86%), Net Income USD 4.4B.",
+        "source_url": "https://www.glencore.com/media-and-insights/news/2026-half-year-report"
+      },
+      {
+        "date_iso": "2024-09-14",
+        "institution": "CSCS 'Alps' / Swiss AI Initiative (Lugano/ETH/EPFL)",
+        "named_actors": "Thomas Schulthess (CSCS); Imanol Schlag (ETH); Martin Jaggi & Antoine Bosselut (EPFL)",
+        "event_title": "Alps GH200 inauguration & Apertus 1.0 / 1.5 LLM releases",
+        "verified_outcome": "10,752 NVIDIA GH200 (434.9 PFlop/s Rmax; #10 TOP500 Nov 2026); open-source Apertus 1.0 (8B/70B, 2025-09-02) & Apertus 1.5/Mini (2026-07-24).",
+        "source_url": "https://actu.epfl.ch/news/apertus-15-building-the-next-generation-of-open--2/"
+      },
+      {
+        "date_iso": "2024-10-01",
+        "institution": "Swiss National Bank (SNB)",
+        "named_actors": "Martin Schlegel (Chair); Antoine Martin (Vice Chair); Petra Tschudin (Member)",
+        "event_title": "SNB Governing Board transition, 0.00% policy rate & CHF 44.2B 9M 2026 profit",
+        "verified_outcome": "Cut rate 6 times from 1.75% (Mar 2024) to 0.00% (Jun 2025), held at 0.00% through 2026-09-24; FY24 profit CHF 80.7B, FY25 CHF 26.1B, 9M 2026 CHF 44.2B.",
+        "source_url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261030"
+      },
+      {
+        "date_iso": "2024-10-31",
+        "institution": "BIS (Basel)",
+        "named_actors": "Agustín Carstens (outgoing GM); Pablo Hernández de Cos (GM from 2025-07-01)",
+        "event_title": "BIS hands over Project mBridge; Hernández de Cos takes office & nominated ECB President",
+        "verified_outcome": "BIS exited mBridge (~$55.5B volume by early 2026); Hernández de Cos assumed BIS GM 2025-07-01 and was nominated ECB President on 2026-11-26; Fabio Panetta became BIS Board Chair 2026-06-03.",
+        "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+      },
+      {
+        "date_iso": "2025-01-01",
+        "institution": "Trafigura (Geneva)",
+        "named_actors": "Richard Holtum (CEO); Jeremy Weir (Chair); Stephan Jansma (CFO)",
+        "event_title": "Trafigura CEO handover & H1 2026 USD 4.1B net profit",
+        "verified_outcome": "Holtum succeeded Weir after USD 1.1B Mongolia oil fraud loss (FY24); FY25 net profit USD 2.666B; H1 2026 net profit USD 4.1B, record liquidity USD 19.4B.",
+        "source_url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-half-year-results/"
+      },
+      {
+        "date_iso": "2025-02-01",
+        "institution": "MSC (Geneva)",
+        "named_actors": "Soren Toft (CEO); Diego Aponte (Group President)",
+        "event_title": "End of 2M Alliance, standalone East-West network & >7.2M TEU fleet",
+        "verified_outcome": "Launched 34 standalone East-West loops Feb 2025; surpassed 7.2M TEU capacity (~21.4% global market share) by Feb 2026.",
+        "source_url": "https://gcaptain.com/msc-extends-dominance-as-container-fleet-surpasses-7-2-million-teu/"
+      },
+      {
+        "date_iso": "2025-03-01",
+        "institution": "Ethereum Foundation (Zug)",
+        "named_actors": "Aya Miyaguchi (President); Hsiao-Wei Wang & Tomasz Stańczak (Co-EDs)",
+        "event_title": "EF dual-executive restructuring in Zug",
+        "verified_outcome": "Miyaguchi moved to President; Wang and Stańczak appointed Co-Executive Directors effective 2025-03-17.",
+        "source_url": "https://blog.ethereum.org/2025/03/01/leadership-announcement"
+      },
+      {
+        "date_iso": "2025-04-20",
+        "institution": "World Economic Forum (Cologny/Davos)",
+        "named_actors": "Klaus Schwab (exited); Larry Fink & André Hoffmann (Co-Chairs); Børge Brende (resigned); Alois Zwinggi (President & CEO)",
+        "event_title": "Complete WEF Board & CEO overhaul (2025–2026)",
+        "verified_outcome": "Schwab resigned Apr 2025; Fink & Hoffmann became Co-Chairs (Aug 2025); Brende resigned 2026-02-26; Alois Zwinggi became President & CEO; Davos 2026 held Jan 19–23.",
+        "source_url": "https://www.weforum.org/about/leadership-and-governance"
+      },
+      {
+        "date_iso": "2025-05-06",
+        "institution": "ID Quantique (Geneva) / IonQ",
+        "named_actors": "Grégoire Ribordy (CEO, IDQ); Jordan Shapiro (IonQ)",
+        "event_title": "IonQ completes acquisition of controlling stake in ID Quantique",
+        "verified_outcome": "Integrated IDQ's QKD, QRNG, single-photon detectors, and ~300 patents into IonQ.",
+        "source_url": "https://www.ionq.com/news/ionq-completes-acquisition-of-id-quantique-cementing-leadership-in-quantum"
+      },
+      {
+        "date_iso": "2025-05-20",
+        "institution": "WHO (Geneva — WHA78)",
+        "named_actors": "Tedros Adhanom Ghebreyesus (WHO DG)",
+        "event_title": "Adoption of WHO Pandemic Agreement & US withdrawal budget cut",
+        "verified_outcome": "Adopted WHA78.1 by consensus; cut 2026–2027 base budget from $5.3B to $4.2B (revised $4.26B) after Jan 2025 US withdrawal EO; expanded Spiez WHO BioHub (Jun 2024).",
+        "source_url": "https://www.who.int/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics"
+      },
+      {
+        "date_iso": "2025-06-30",
+        "institution": "SNB (Project Helvetia)",
+        "named_actors": "Martin Schlegel (SNB Chairman)",
+        "event_title": "Extension of Project Helvetia wCBDC pilot to June 2028",
+        "verified_outcome": "Extended SIX SDX pilot and added SIC RTGS-link track to FINMA-licensed SeturionX (public Ethereum settlement).",
+        "source_url": "https://www.snb.ch/en/the-snb/mandates-goals/payment-transactions/projekt_helvetia"
+      },
+      {
+        "date_iso": "2025-07-01",
+        "institution": "Financial Stability Board (FSB, Basel)",
+        "named_actors": "Andrew Bailey (FSB Chair, Governor BoE) succeeding Klaas Knot",
+        "event_title": "FSB Chair handover & 2026 G-SIB List (2026-11-25)",
+        "verified_outcome": "Bailey assumed 3-yr Chair term; 2026 G-SIB list (29 banks) keeps UBS in Bucket 2 (1.5%), moves BNP Paribas up to Bucket 3, MUFG down to Bucket 1.",
+        "source_url": "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/"
+      },
+      {
+        "date_iso": "2025-07-02",
+        "institution": "Bunge Global SA (Geneva)",
+        "named_actors": "Greg Heckman (CEO); David Mattiske & Julio Garros (Co-COOs)",
+        "event_title": "Closing of USD 8.2B Bunge–Viterra merger",
+        "verified_outcome": "Created ~37,000-employee global agribusiness giant with registered office in Geneva; 9M 2026 net income USD 721M.",
+        "source_url": "https://www.bunge.com/press-releases/Bunge-and-Viterra-Complete-Merger-to-Create-Premier-Global-Agribusiness-Solutions-Company"
+      },
+      {
+        "date_iso": "2025-09-01",
+        "institution": "WTO (Geneva)",
+        "named_actors": "Ngozi Okonjo-Iweala (Director-General)",
+        "event_title": "Start of 2nd 4-year DG term (2025–2029)",
+        "verified_outcome": "Reappointed by consensus Nov 2024; MC13 extended e-commerce moratorium (Mar 2024).",
+        "source_url": "https://www.wto.org/english/news_e/news24_e/gc_29nov24_e.htm"
+      },
+      {
+        "date_iso": "2025-12-05",
+        "institution": "Gavi, the Vaccine Alliance (Geneva)",
+        "named_actors": "Sania Nishtar (CEO); Helen Clark (Board Chair from 2026-01-01)",
+        "event_title": "Gavi 6.0 $9B+ replenishment & 33% staff restructuring",
+        "verified_outcome": "Helen Clark succeeded José Manuel Barroso as Chair; Secretariat headcount cut 33% (643 to 440) under Gavi Leap reform.",
+        "source_url": "https://www.gavi.org/news/media-room/helen-clark-new-chair-gavi-board"
+      },
+      {
+        "date_iso": "2026-01-01",
+        "institution": "CERN (Meyrin/GE)",
+        "named_actors": "Mark Thomson (DG) succeeding Fabiola Gianotti",
+        "event_title": "CERN DG handover, FCC Feasibility Report & LHC LS3",
+        "verified_outcome": "FCC 91 km feasibility report issued Mar 2025; 2026 ESPP updated May 2026; LHC concluded Run 3 and entered Long Shutdown 3 on 2026-06-29.",
+        "source_url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+      },
+      {
+        "date_iso": "2026-01-01",
+        "institution": "UNHCR (Geneva)",
+        "named_actors": "Barham Salih (12th High Commissioner) succeeding Filippo Grandi",
+        "event_title": "UNHCR High Commissioner handover",
+        "verified_outcome": "Former Iraqi President Barham Salih assumed office Jan 1, 2026 leading 14,600+ staff across 128 countries.",
+        "source_url": "https://www.unhcr.org/news/press-releases/grandi-welcomes-election-barham-salih-un-high-commissioner-refugees"
+      },
+      {
+        "date_iso": "2026-04-09",
+        "institution": "Bilderberg Meetings (Washington, D.C.)",
+        "named_actors": "Swiss (CHE): Helene Budliger, André Hoffmann, André Kudelski",
+        "event_title": "72nd Bilderberg Meeting (following Madrid 2024 & Stockholm 2025)",
+        "verified_outcome": "~128 participants from 23 countries; 14 agenda themes incl. AI, Arctic security, digital finance, global trade, transatlantic defense.",
+        "source_url": "https://www.bilderbergmeetings.org/meetings/meeting-2026/participants-2026"
+      },
+      {
+        "date_iso": "2026-06-10",
+        "institution": "Vitol (Geneva)",
+        "named_actors": "Russell Hardy (CEO)",
+        "event_title": "FY 2025 Volumes (USD 343B turnover, 605 mTOE) & 20-yr LNG deals",
+        "verified_outcome": "FY25 net profit ~USD 4.2B–4.5B, USD 5.9B buybacks, USD 29.1B equity; closed Saras stake (2024) & Delfin FLNG 1 / 20-yr IRH LNG deals (Jun 2026).",
+        "source_url": "https://www.vitol.com/vitol-2025-volumes-and-review/"
+      },
+      {
+        "date_iso": "2026-06-15",
+        "institution": "IAIS (Basel)",
+        "named_actors": "Toshiyuki Miyoshi (ExCo Chair); Gerry Cross (SG from 2026-06-15)",
+        "event_title": "IAIS leadership transition",
+        "verified_outcome": "Gerry Cross succeeded Jonathan Dixon as Secretary General; Toshiyuki Miyoshi elected Chair Nov 2025.",
+        "source_url": "https://www.iais.org/2026/04/gerry-cross-appointed-as-next-secretary-general-of-the-international-association-of-insurance-supervisors/"
+      },
+      {
+        "date_iso": "2026-07-25",
+        "institution": "OPCW (The Hague / Swiss Leadership)",
+        "named_actors": "Sabrina Dallafior (Switzerland, Director-General)",
+        "event_title": "First female OPCW Director-General takes office",
+        "verified_outcome": "Swiss diplomat Sabrina Dallafior unanimously elected Nov 2025 (193 states), succeeding Fernando Arias for a 4-yr term.",
+        "source_url": "https://www.armscontrol.org/act/2026-01/news-briefs/opcw-names-new-director-general"
+      }
+    ],
+    "11_events_2024_2026_global_forums_blocs_foundations": [
+      {
+        "date_iso": "2026-06-15",
+        "organization": "G7",
+        "named_leaders": "Italy (2024); Canada / Mark Carney (2025); France / Emmanuel Macron (2026)",
+        "event_title": "2024 Apulia, 2025 Kananaskis (148 commitments) & 2026 Évian-les-Bains Summits",
+        "verified_outcome": "Évian-les-Bains Summit (June 15–17, 2026) reaffirmed Ukraine support and French G7 Presidency agenda.",
+        "source_url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/06/15-17/"
+      },
+      {
+        "date_iso": "2026-12-14",
+        "organization": "G20",
+        "named_leaders": "Brazil (2024); South Africa (2025); United States / Donald Trump (2026)",
+        "event_title": "Rio (2024), Johannesburg (2025) & Miami Leaders' Summit (Dec 14–15, 2026)",
+        "verified_outcome": "US assumed Presidency Dec 2025, hosted Foreign Ministers Oct 30–31, 2026, scheduled Miami Summit without inviting South Africa.",
+        "source_url": "https://g20.org/events"
+      },
+      {
+        "date_iso": "2026-06-03",
+        "organization": "UN Security Council",
+        "named_leaders": "P5 + rotating E10 (Latvia Presidency Nov 2026)",
+        "event_title": "2025 & 2026 E10 Elections",
+        "verified_outcome": "2026–2027 E10: Bahrain, Colombia, DRC, Latvia, Liberia; 2027–2028 E10 elected Jun 3, 2026: Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, Zimbabwe.",
+        "source_url": "https://news.un.org/en/story/2026/06/1167636"
+      },
+      {
+        "date_iso": "2024-10-01",
+        "organization": "IMF",
+        "named_leaders": "Kristalina Georgieva (Managing Director, 2nd term)",
+        "event_title": "2nd 5-yr term, 16th Quota Review & Oct 2026 Bangkok Annual Meetings",
+        "verified_outcome": "Re-selected Apr 12, 2024 for 2nd term; convened Oct 2026 IMF–WBG Annual Meetings in Bangkok.",
+        "source_url": "https://www.imf.org/annual-report/2026/"
+      },
+      {
+        "date_iso": "2024-12-05",
+        "organization": "World Bank Group",
+        "named_leaders": "Ajay Banga (President)",
+        "event_title": "Record $100B IDA21 Replenishment & Mission 300 Africa Energy",
+        "verified_outcome": "Secured $100B IDA21; co-led Mission 300 with 17 African countries committing concrete electricity-access plans by Sep 2025.",
+        "source_url": "https://www.worldbank.org/en/news/press-release/2024/12/05/donors-and-world-bank-group-boost-ida-development"
+      },
+      {
+        "date_iso": "2026-01-05",
+        "organization": "OECD",
+        "named_leaders": "Mathias Cormann (SG, extended to 2031)",
+        "event_title": "BEPS 2.0 Pillar Two Global Minimum Tax Package & STTR",
+        "verified_outcome": "Mandate extended Jul 2025 to 2031; 147 Inclusive Framework members agreed Safe Harbours & incentive alignment package Jan 5, 2026.",
+        "source_url": "https://www.oecd.org/en/about/news/press-releases/2025/12/international-community-agrees-way-forward-on-global-minimum-tax-package.html"
+      },
+      {
+        "date_iso": "2026-09-12",
+        "organization": "BRICS+ & New Development Bank (NDB)",
+        "named_leaders": "Narendra Modi (2026 BRICS Chair); Dilma Rousseff (NDB President to 2030)",
+        "event_title": "Kazan (2024), Rio (Jul 2025) & 18th New Delhi Summit (Sep 12–13, 2026)",
+        "verified_outcome": "Dilma Rousseff unanimously re-elected NDB President Mar 19, 2025 through Jul 2030; 18th Summit held at Bharat Mandapam.",
+        "source_url": "https://www.ndb.int/news/board-of-governors-re-elects-h-e-mrs-dilma-rousseff-as-ndb-president/"
+      },
+      {
+        "date_iso": "2026-05-14",
+        "organization": "Trilateral Commission",
+        "named_leaders": "Takeshi Niinami (APAC), Axel Weber (Europe), Meghan O'Sullivan (NA)",
+        "event_title": "2025 DC Global Meeting & 2026 Tokyo Plenary",
+        "verified_outcome": "Tokyo Plenary (May 14–17, 2026) covered military AI, critical minerals, semiconductors, and Middle East security.",
+        "source_url": "https://trilateraltokyo.org/schedule"
+      },
+      {
+        "date_iso": "2026-02-13",
+        "organization": "Munich Security Conference (MSC)",
+        "named_leaders": "Wolfgang Ischinger (Chair, Feb 2025–2026); Jens Stoltenberg (Chair-designate)",
+        "event_title": "61st (2025) & 62nd MSC (Feb 13–15, 2026)",
+        "verified_outcome": "Ischinger assumed Chairmanship after Stoltenberg became Norway's Finance Minister in Feb 2025.",
+        "source_url": "https://securityconference.org/en/msc-2026/agenda/"
+      },
+      {
+        "date_iso": "2026-05-19",
+        "organization": "Think Tanks & Industry Forums (CFR, Atlantic Council, Club of Rome, WGS, Aspen, Chatham House, Brookings, ERT, G30, PIIE, WSF, Bohemian Grove)",
+        "named_leaders": "M. Froman (CFR); F. Kempe (AC, $80M); P. Shrivastava & S. Zimmermann (CoR); M. Al Gergawi (WGS); Á. Cabrera (Aspen, Jun 2026); B. Maddox (CH); C. Rouse (Brookings); J. Symonds (ERT, May 2026); R. Rajan & Tharman (G30); A. Posen (PIIE)",
+        "event_title": "2024–2026 leadership successions & global convenings",
+        "verified_outcome": "ERT elected Jonathan Symonds (May 2026); Aspen named Ángel Cabrera (Jun 2026); G30 named Raghuram Rajan Chair (Apr 2025); WSF 17th edition in Cotonou banned Aug 2026; Bohemian Grove July 2026 encampment confirmed.",
+        "source_url": "https://ert.eu/documents/jonathan-symonds-succeeds-jean-francois-van-boxmeer-as-chair-of-ert/"
+      },
+      {
+        "date_iso": "2026-05-01",
+        "organization": "MERCOSUR & EU",
+        "named_leaders": "Mercosur Pro Tempore Presidencies & European Commission",
+        "event_title": "EU–Mercosur Interim Trade Agreement Provisional Application",
+        "verified_outcome": "Political deal Dec 2024; signed Jan 17, 2026; entered provisional application May 1, 2026 creating a 700M-person trading zone.",
+        "source_url": "https://policy.trade.ec.europa.eu/news/eu-mercosur-interim-trade-agreement-starts-provisionally-apply-2026-04-30_en"
+      },
+      {
+        "date_iso": "2026-11-15",
+        "organization": "ASEAN, RCEP, APEC, CPTPP, SCO, AU, AfCFTA",
+        "named_leaders": "Kao Kim Hourn (ASEAN); Eduardo Pedrosa (APEC); Nurlan Yermekbayev (SCO); Mahamoud Ali Youssouf (AU, Feb 2025); Wamkele Mene (AfCFTA)",
+        "event_title": "2024–2026 Regional Bloc Expansions & Summits",
+        "verified_outcome": "Timor-Leste became 11th ASEAN member (Oct 2025); UK became 12th CPTPP member (Dec 2024, 11th Commission Hanoi Nov 27, 2026); Belarus 10th SCO member (Jul 2024; Bishkek Summit Sep 2026); APEC Shenzhen (Nov 2026); AfCFTA GTI reached 35–39 states.",
+        "source_url": "https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026/joint-ministerial-statement-for-the-11th-commission-meeting-of-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-cptpp-27-no"
+      },
+      {
+        "date_iso": "2026-01-16",
+        "organization": "AIIB, ESM, Paris Club & London Club",
+        "named_leaders": "Zou Jiayi (AIIB President, Jan 2026); Pierre Gramegna (ESM MD); Bertrand Dumont (Paris Club Chair)",
+        "event_title": "AIIB handover, Bulgaria ESM entry & sovereign debt restructurings",
+        "verified_outcome": "Zou Jiayi succeeded Jin Liqun at AIIB (Jan 16, 2026); Bulgaria ESM membership approved Dec 2025; Paris Club 70th Anniversary Jun 2026; Zambia $1.36B Eurobond buyback Jun 2026.",
+        "source_url": "https://www.aiib.org/en/news-events/news/2026/zou-jiayi-assumes-presidency-asian-infrastructure-investment-bank.html"
+      },
+      {
+        "date_iso": "2026-01-14",
+        "organization": "Major Foundations (Gates, Ford, Rockefeller, OSF)",
+        "named_leaders": "Mark Suzman & Bill Gates (Gates); Heather Gerken (Ford, Nov 2025); Rajiv Shah (Rockefeller); Binaifer Nowrojee (OSF, Mar 2024)",
+        "event_title": "$200B Gates sunset pledge, Ford handover & $300M OSF initiative",
+        "verified_outcome": "Gates pledged $200B spend & 2045 sunset ($9B 2026 budget); Heather Gerken succeeded Darren Walker at Ford ($16–17B); Rockefeller $350M+ grants; OSF $300M US initiative (May 2026).",
+        "source_url": "https://www.gatesfoundation.org/about/newsroom/press-releases/2026/01/historic-annual-budget-to-accelerate-mission"
+      }
+    ],
+    "12_events_2024_2026_assets_intel_ai_pqc_rails": [
+      {
+        "date_iso": "2026-10-14",
+        "organization_cluster": "BlackRock, Vanguard & State Street",
+        "named_leaders": "Larry Fink (BlackRock); Salim Ramji (Vanguard, Jul 2024); Ron O'Hanley (State Street)",
+        "milestone_title": "Record 2026 AUM/AUC & private-market consolidation",
+        "verified_outcome": "BlackRock hit $15.5T AUM (Q3 2026) after acquiring GIP ($12.5B), Preqin ($3.2B), HPS ($12B); Vanguard hit $13.4T ($600M fee cuts, 0.06% avg ER); State Street hit $53.8T AUC/A & $5.7T AUM + Digital Asset Platform (Jan 2026).",
+        "source_url": "https://s24.q4cdn.com/856567660/files/doc_financials/2026/Q3/BLK-3Q26-Earnings-Release.pdf"
+      },
+      {
+        "date_iso": "2026-11-17",
+        "organization_cluster": "S&P Global, Moody's & Fitch Group",
+        "named_leaders": "Martina Cheung (S&P CEO, Nov 2024); Rob Fauber (Moody's); Paul Taylor -> Ian Linnell (Fitch CEO Apr 2027)",
+        "milestone_title": "Rating agency leadership transitions & AI/private-data M&A",
+        "verified_outcome": "S&P acquired With Intelligence ($1.8B); Moody's FY25 rev $7.7B (Q3 2026 $2.0B, 52.6% margin); Fitch agreed to acquire Trepp (Apr 2026) & announced Linnell succession.",
+        "source_url": "https://www.hearst.com/news/press-releases"
+      },
+      {
+        "date_iso": "2026-07-01",
+        "organization_cluster": "FATF, ISSB, TNFD, SBTi, Verra/Gold Standard, EU CBAM & EITI",
+        "named_leaders": "Giles Thomson (FATF Pres, Jul 2026); Emmanuel Faber (ISSB); David Craig & Tony Goldner (TNFD); David Kennedy (SBTi); Maria van der Hoeven (EITI Chair, Oct 2026)",
+        "milestone_title": "2026 global AML, ESG, nature disclosure & carbon border milestones",
+        "verified_outcome": "FATF UK Presidency launched Jul 2026; ISSB Nature Practice Statement Oct 2026 (36 jurisdictions); TNFD 836 adopters ($26.6T AUM); SBTi Net-Zero v2.0 Jun 2026; EU CBAM definitive regime Jan 1, 2026 (50t threshold); EITI Global Conf. Brussels Oct 2026.",
+        "source_url": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/uk-takes-over-fatf-presidency.html"
+      },
+      {
+        "date_iso": "2026-08-13",
+        "organization_cluster": "Maersk, CMA CGM, Starlink, Amazon Leo, ICANN, IETF, W3C, IEEE, 3GPP & IGF",
+        "named_leaders": "Vincent Clerc (Maersk); Rodolphe Saadé (CMA CGM); Elon Musk (SpaceX); Rajeev Badyal (Amazon Leo); Kurtis Lindqvist (ICANN, Dec 2024); Mary Ellen Randall (2026 IEEE)",
+        "milestone_title": "Global maritime, LEO constellations & internet standards 2024–2026",
+        "verified_outcome": "Maersk Gemini >90% reliability; CMA CGM acquired Bolloré & FedEx Supply Chain; Starlink 10,296 sats & ~13.6M users (Q3 2026); Amazon Leo >200 sats; 3GPP Rel-19 frozen Mar 2026 (Rel-20 6G studies); IGF made permanent UN forum Dec 2025 (21st IGF Nairobi Dec 2026).",
+        "source_url": "https://publicadministration.desa.un.org/capacity-development/igf"
+      },
+      {
+        "date_iso": "2026-11-19",
+        "organization_cluster": "Five Eyes/13-Country Coalition, INTERPOL, Europol, IAEA, Export Controls, ICJ & ICC",
+        "named_leaders": "Valdecy Urquiza (INTERPOL SG, Nov 2024); Catherine De Bolle (Europol); Rafael Grossi (IAEA); Yuji Iwasawa (ICJ Pres, Mar 2025)",
+        "milestone_title": "Salt Typhoon 13-country advisory, Op Alice, ICJ Climate & Rohingya rulings",
+        "verified_outcome": "13-country Salt Typhoon attribution (Aug 2025); Europol Op Alice shut 373,000+ dark web sites (Mar 2026); San Francisco Declaration on tech export controls (Nov 15, 2026); ICJ Climate Advisory Opinion (Jul 2025) & Rohingya judgment (Nov 19, 2026).",
+        "source_url": "https://www.europol.europa.eu/media-press/newsroom/news/global-cybercrime-crackdown-over-373-000-dark-web-sites-shut-down"
+      },
+      {
+        "date_iso": "2026-07-27",
+        "organization_cluster": "AI Summits (Seoul/Paris/India), EU AI Act, UK AISI, US CAISI, EU AI Office, FHI/CSER/FLI/MIRI & ITER",
+        "named_leaders": "Adam Beaumont (UK AISI); Arvind Raman (Acting US CAISI); Lucilla Sioli (EU AI Office); S.M. Amadae (CSER); Max Tegmark (FLI); Nate Soares (MIRI); Pietro Barabaschi (ITER)",
+        "milestone_title": "India AI Impact Summit (92 signatories) & EU AI Act Digital Omnibus",
+        "verified_outcome": "Paris AI Action Summit (Feb 2025); India AI Impact Summit New Delhi Declaration (Feb 2026, 92 nations); EU Reg. 2026/1744 (Jul 27, 2026) postponed Annex III high-risk AI to Dec 2027; FHI closed Apr 2024; ITER Baseline 2024 endorsed Nov 2024.",
+        "source_url": "https://www.mea.gov.in/bilateral-documents?dtl/40809"
+      },
+      {
+        "date_iso": "2026-10-19",
+        "organization_cluster": "NIST PQC, Google Quantum AI, Microsoft Quantum, IBM Quantum & Quantinuum",
+        "named_leaders": "Dustin Moody (NIST); Hartmut Neven (Google); Chetan Nayak (Microsoft); Jay Gambetta (IBM); Raj Hazra (Quantinuum)",
+        "milestone_title": "NIST FIPS 203/204/205 + HQC & 2024–2026 Quantum Error-Correction Breakthroughs",
+        "verified_outcome": "NIST published FIPS 203 (ML-KEM), 204 (ML-DSA), 205 (SLH-DSA) Aug 2024 & selected HQC Mar 2025; Google Willow (Dec 2024) & Quantum Echoes (Oct 2025); Microsoft Majorana 1 (Feb 2025) & Majorana 2 (Jun 2026); IBM Nighthawk (Nov 2025); Quantinuum $1.68B IPO (Jun 2026) & 99.9995% logical fidelity (Oct 19, 2026).",
+        "source_url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+      },
+      {
+        "date_iso": "2026-11-14",
+        "organization_cluster": "EU eIDAS 2.0, EDPB, Linux/Apache/Mozilla/Wikimedia, ICIJ/OCCRP, SWIFT, CIPS, SPFS, MiCA & US GENIUS Act",
+        "named_leaders": "Anu Talus (EDPB); Jim Zemlin (LF); Ruth Suehle (ASF); Anthony Enzor-DeMeo (Mozilla, Dec 2025); Bernadette Meehan (Wikimedia, Jan 2026); Gerard Ryle (ICIJ); Javier Pérez-Tasso (SWIFT)",
+        "milestone_title": "EUDI Wallet, AAIF, ISO 20022 cutover, CIPS RMB 180T & US GENIUS Act",
+        "verified_outcome": "EU eIDAS 2.0 EUDI Wallet mandate Dec 24, 2026; LF Agentic AI Foundation (Dec 2025); ICIJ Coin Laundry (Nov 2025) & China Capital (Sep 2026); SWIFT ISO 20022 CBPR+ cutover Nov 2025 & structured addresses Nov 14, 2026; CIPS RMB 180.15T (2025); EU MiCA Dec 2024; US GENIUS Act signed Jul 18, 2025 (OCC rule Oct 21, 2026).",
+        "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html"
+      }
+    ],
+    "13_leadership_registry_2026": [
+      {
+        "person_name": "Guy Parmelin",
+        "role_title": "2026 President of the Swiss Confederation & Head of EAER (resigning 2026-12-31)",
+        "organization": "Swiss Federal Council",
+        "tenure_or_effective_date": "2026-01-01 to 2026-12-31",
+        "source_url": "https://www.admin.ch/en/federal-council-elections-9-december-2026"
+      },
+      {
+        "person_name": "Martin Pfister",
+        "role_title": "Federal Councillor & Head of DDPS (123rd Federal Councillor)",
+        "organization": "Swiss Federal Council",
+        "tenure_or_effective_date": "2025-04-01 – present",
+        "source_url": "https://www.admin.ch/en/federal-councillor-martin-pfister"
+      },
+      {
+        "person_name": "Martin Schlegel",
+        "role_title": "Chairman of the Governing Board",
+        "organization": "Swiss National Bank (SNB)",
+        "tenure_or_effective_date": "2024-10-01 – present",
+        "source_url": "https://www.snb.ch/en/the-snb/organisation/supervisory-management-boards"
+      },
+      {
+        "person_name": "Stefan Walter",
+        "role_title": "Chief Executive Officer",
+        "organization": "FINMA",
+        "tenure_or_effective_date": "2024-04-01 – present",
+        "source_url": "https://www.finma.ch/en/news/2024/01/20240124-mm-direktor-finma/"
+      },
+      {
+        "person_name": "Pablo Hernández de Cos",
+        "role_title": "General Manager (nominated ECB President 2026-11-26)",
+        "organization": "Bank for International Settlements (BIS)",
+        "tenure_or_effective_date": "2025-07-01 – present",
+        "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+      },
+      {
+        "person_name": "Fabio Panetta",
+        "role_title": "Chair of the BIS Board of Directors",
+        "organization": "Bank for International Settlements (BIS)",
+        "tenure_or_effective_date": "2026-06-03 – present",
+        "source_url": "https://www.bis.org/media-releases/20260512-central-bank-governors-appointed-lead-bis-board-and-key-groups"
+      },
+      {
+        "person_name": "Andrew Bailey",
+        "role_title": "Chair",
+        "organization": "Financial Stability Board (FSB)",
+        "tenure_or_effective_date": "2025-07-01 – present",
+        "source_url": "https://www.fsb.org/2025/06/fsb-plenary-meets-in-madrid/"
+      },
+      {
+        "person_name": "Erik Thedéen",
+        "role_title": "Chair",
+        "organization": "Basel Committee on Banking Supervision (BCBS)",
+        "tenure_or_effective_date": "2024-06-11 – present",
+        "source_url": "https://www.bis.org/media-releases/20240513-erik-thedeen-appointed-chair-basel-committee-banking-supervision"
+      },
+      {
+        "person_name": "Gerry Cross",
+        "role_title": "Secretary General (under Chair Toshiyuki Miyoshi)",
+        "organization": "IAIS (Basel)",
+        "tenure_or_effective_date": "2026-06-15 – present",
+        "source_url": "https://www.iais.org/2026/04/gerry-cross-appointed-as-next-secretary-general-of-the-international-association-of-insurance-supervisors/"
+      },
+      {
+        "person_name": "Larry Fink & André Hoffmann",
+        "role_title": "Co-Chairs of the Board of Trustees (with President & CEO Alois Zwinggi)",
+        "organization": "World Economic Forum (WEF)",
+        "tenure_or_effective_date": "2025-08-15 / 2026-02-26 – present",
+        "source_url": "https://www.weforum.org/about/leadership-and-governance"
+      },
+      {
+        "person_name": "Sergio P. Ermotti",
+        "role_title": "Group CEO (with Chair Colm Kelleher)",
+        "organization": "UBS Group AG (Zurich)",
+        "tenure_or_effective_date": "2023 – present",
+        "source_url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20240531-pbm.html"
+      },
+      {
+        "person_name": "Andreas Berger",
+        "role_title": "Group CEO (with Chair Jacques de Vaucleroy)",
+        "organization": "Swiss Re (Zurich)",
+        "tenure_or_effective_date": "2024-07-01 – present",
+        "source_url": "https://www.swissre.com/media/press-release/pr-20240403-group-ceo-transition.html"
+      },
+      {
+        "person_name": "Hsiao-Wei Wang & Tomasz Stańczak",
+        "role_title": "Co-Executive Directors (with President Aya Miyaguchi)",
+        "organization": "Ethereum Foundation (Zug)",
+        "tenure_or_effective_date": "2025-03-17 – present",
+        "source_url": "https://blog.ethereum.org/2025/03/01/leadership-announcement"
+      },
+      {
+        "person_name": "Mark Thomson",
+        "role_title": "Director-General",
+        "organization": "CERN (Meyrin/Geneva)",
+        "tenure_or_effective_date": "2026-01-01 – present",
+        "source_url": "https://home.cern/cern-council-selects-mark-thomson-next-director-general-starting-2026/"
+      },
+      {
+        "person_name": "Florian Schütz",
+        "role_title": "Director",
+        "organization": "NCSC / BACS (Bern)",
+        "tenure_or_effective_date": "2024-01-01 – present",
+        "source_url": "https://www.bacs.admin.ch/en/tasks-ncsc"
+      },
+      {
+        "person_name": "Sabrina Dallafior",
+        "role_title": "Director-General (first female DG; Swiss diplomat)",
+        "organization": "OPCW",
+        "tenure_or_effective_date": "2026-07-25 – present",
+        "source_url": "https://www.armscontrol.org/act/2026-01/news-briefs/opcw-names-new-director-general"
+      },
+      {
+        "person_name": "Barham Salih",
+        "role_title": "12th UN High Commissioner for Refugees",
+        "organization": "UNHCR (Geneva)",
+        "tenure_or_effective_date": "2026-01-01 – present",
+        "source_url": "https://www.unhcr.org/news/press-releases/grandi-welcomes-election-barham-salih-un-high-commissioner-refugees"
+      },
+      {
+        "person_name": "Sania Nishtar & Helen Clark",
+        "role_title": "CEO (Mar 2024) & Board Chair (Jan 2026)",
+        "organization": "Gavi, the Vaccine Alliance (Geneva)",
+        "tenure_or_effective_date": "2024–2026 – present",
+        "source_url": "https://www.gavi.org/news/media-room/helen-clark-new-chair-gavi-board"
+      },
+      {
+        "person_name": "Ngozi Okonjo-Iweala",
+        "role_title": "Director-General (2nd term 2025–2029)",
+        "organization": "World Trade Organization (WTO, Geneva)",
+        "tenure_or_effective_date": "2025-09-01 – present",
+        "source_url": "https://www.wto.org/english/news_e/news24_e/gc_29nov24_e.htm"
+      },
+      {
+        "person_name": "Richard Holtum",
+        "role_title": "Chief Executive Officer (with Chair Jeremy Weir)",
+        "organization": "Trafigura (Geneva)",
+        "tenure_or_effective_date": "2025-01-01 – present",
+        "source_url": "https://www.trafigura.com/news-and-insights/press-releases/2024/richard-holtum-to-become-chief-executive-officer-from-1-january-2025/"
+      },
+      {
+        "person_name": "Gary Nagle",
+        "role_title": "Chief Executive Officer (with Chair Kalidas Madhavpeddi)",
+        "organization": "Glencore (Baar/Zug)",
+        "tenure_or_effective_date": "2021 – present",
+        "source_url": "https://www.glencore.com/media-and-insights/news/2026-half-year-report"
+      },
+      {
+        "person_name": "Zou Jiayi",
+        "role_title": "President & Chair of Board",
+        "organization": "AIIB",
+        "tenure_or_effective_date": "2026-01-16 – present",
+        "source_url": "https://www.aiib.org/en/news-events/news/2026/zou-jiayi-assumes-presidency-asian-infrastructure-investment-bank.html"
+      },
+      {
+        "person_name": "Giles Thomson",
+        "role_title": "President (UK Presidency 2026–2028)",
+        "organization": "FATF",
+        "tenure_or_effective_date": "2026-07-01 – present",
+        "source_url": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/uk-takes-over-fatf-presidency.html"
+      },
+      {
+        "person_name": "Salim Ramji",
+        "role_title": "Chairman & CEO",
+        "organization": "The Vanguard Group",
+        "tenure_or_effective_date": "2024-07 – present",
+        "source_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/salim-letter-to-investors-2026.html"
+      },
+      {
+        "person_name": "Valdecy Urquiza",
+        "role_title": "Secretary General",
+        "organization": "INTERPOL",
+        "tenure_or_effective_date": "2024-11-07 – present",
+        "source_url": "https://www.interpol.int/News-and-Events/News/2024/Valdecy-Urquiza-of-Brazil-elected-new-INTERPOL-Secretary-General"
+      },
+      {
+        "person_name": "Yuji Iwasawa",
+        "role_title": "President",
+        "organization": "International Court of Justice (ICJ)",
+        "tenure_or_effective_date": "2025-03 – present",
+        "source_url": "https://www.opensocietyfoundations.org/newsroom"
+      },
+      {
+        "person_name": "Heather Gerken",
+        "role_title": "11th President",
+        "organization": "Ford Foundation",
+        "tenure_or_effective_date": "2025-11 – present",
+        "source_url": "https://www.fordfoundation.org/news-and-stories/news-and-press/news/ford-foundation-announces-heather-gerken-as-new-president/"
+      },
+      {
+        "person_name": "Bernadette Meehan",
+        "role_title": "6th Chief Executive Officer",
+        "organization": "Wikimedia Foundation",
+        "tenure_or_effective_date": "2026-01 – present",
+        "source_url": "https://wikimediafoundation.org/news/2025/12/09/wikimedia-foundation-appoints-bernadette-meehan-as-chief-executive-officer/"
+      },
+      {
+        "person_name": "Anthony Enzor-DeMeo",
+        "role_title": "Chief Executive Officer",
+        "organization": "Mozilla Corporation",
+        "tenure_or_effective_date": "2025-12-16 – present",
+        "source_url": "https://www.mozilla.org/en-US/about/leadership/"
+      }
+    ]
+  }
+}

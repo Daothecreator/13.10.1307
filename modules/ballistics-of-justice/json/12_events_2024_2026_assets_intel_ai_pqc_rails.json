@@ -1,0 +1,71 @@
+{
+  "dataset": "12_events_2024_2026_assets_intel_ai_pqc_rails",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 8,
+  "records": [
+    {
+      "date_iso": "2026-10-14",
+      "organization_cluster": "BlackRock, Vanguard & State Street",
+      "named_leaders": "Larry Fink (BlackRock); Salim Ramji (Vanguard, Jul 2024); Ron O'Hanley (State Street)",
+      "milestone_title": "Record 2026 AUM/AUC & private-market consolidation",
+      "verified_outcome": "BlackRock hit $15.5T AUM (Q3 2026) after acquiring GIP ($12.5B), Preqin ($3.2B), HPS ($12B); Vanguard hit $13.4T ($600M fee cuts, 0.06% avg ER); State Street hit $53.8T AUC/A & $5.7T AUM + Digital Asset Platform (Jan 2026).",
+      "source_url": "https://s24.q4cdn.com/856567660/files/doc_financials/2026/Q3/BLK-3Q26-Earnings-Release.pdf"
+    },
+    {
+      "date_iso": "2026-11-17",
+      "organization_cluster": "S&P Global, Moody's & Fitch Group",
+      "named_leaders": "Martina Cheung (S&P CEO, Nov 2024); Rob Fauber (Moody's); Paul Taylor -> Ian Linnell (Fitch CEO Apr 2027)",
+      "milestone_title": "Rating agency leadership transitions & AI/private-data M&A",
+      "verified_outcome": "S&P acquired With Intelligence ($1.8B); Moody's FY25 rev $7.7B (Q3 2026 $2.0B, 52.6% margin); Fitch agreed to acquire Trepp (Apr 2026) & announced Linnell succession.",
+      "source_url": "https://www.hearst.com/news/press-releases"
+    },
+    {
+      "date_iso": "2026-07-01",
+      "organization_cluster": "FATF, ISSB, TNFD, SBTi, Verra/Gold Standard, EU CBAM & EITI",
+      "named_leaders": "Giles Thomson (FATF Pres, Jul 2026); Emmanuel Faber (ISSB); David Craig & Tony Goldner (TNFD); David Kennedy (SBTi); Maria van der Hoeven (EITI Chair, Oct 2026)",
+      "milestone_title": "2026 global AML, ESG, nature disclosure & carbon border milestones",
+      "verified_outcome": "FATF UK Presidency launched Jul 2026; ISSB Nature Practice Statement Oct 2026 (36 jurisdictions); TNFD 836 adopters ($26.6T AUM); SBTi Net-Zero v2.0 Jun 2026; EU CBAM definitive regime Jan 1, 2026 (50t threshold); EITI Global Conf. Brussels Oct 2026.",
+      "source_url": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/uk-takes-over-fatf-presidency.html"
+    },
+    {
+      "date_iso": "2026-08-13",
+      "organization_cluster": "Maersk, CMA CGM, Starlink, Amazon Leo, ICANN, IETF, W3C, IEEE, 3GPP & IGF",
+      "named_leaders": "Vincent Clerc (Maersk); Rodolphe Saadé (CMA CGM); Elon Musk (SpaceX); Rajeev Badyal (Amazon Leo); Kurtis Lindqvist (ICANN, Dec 2024); Mary Ellen Randall (2026 IEEE)",
+      "milestone_title": "Global maritime, LEO constellations & internet standards 2024–2026",
+      "verified_outcome": "Maersk Gemini >90% reliability; CMA CGM acquired Bolloré & FedEx Supply Chain; Starlink 10,296 sats & ~13.6M users (Q3 2026); Amazon Leo >200 sats; 3GPP Rel-19 frozen Mar 2026 (Rel-20 6G studies); IGF made permanent UN forum Dec 2025 (21st IGF Nairobi Dec 2026).",
+      "source_url": "https://publicadministration.desa.un.org/capacity-development/igf"
+    },
+    {
+      "date_iso": "2026-11-19",
+      "organization_cluster": "Five Eyes/13-Country Coalition, INTERPOL, Europol, IAEA, Export Controls, ICJ & ICC",
+      "named_leaders": "Valdecy Urquiza (INTERPOL SG, Nov 2024); Catherine De Bolle (Europol); Rafael Grossi (IAEA); Yuji Iwasawa (ICJ Pres, Mar 2025)",
+      "milestone_title": "Salt Typhoon 13-country advisory, Op Alice, ICJ Climate & Rohingya rulings",
+      "verified_outcome": "13-country Salt Typhoon attribution (Aug 2025); Europol Op Alice shut 373,000+ dark web sites (Mar 2026); San Francisco Declaration on tech export controls (Nov 15, 2026); ICJ Climate Advisory Opinion (Jul 2025) & Rohingya judgment (Nov 19, 2026).",
+      "source_url": "https://www.europol.europa.eu/media-press/newsroom/news/global-cybercrime-crackdown-over-373-000-dark-web-sites-shut-down"
+    },
+    {
+      "date_iso": "2026-07-27",
+      "organization_cluster": "AI Summits (Seoul/Paris/India), EU AI Act, UK AISI, US CAISI, EU AI Office, FHI/CSER/FLI/MIRI & ITER",
+      "named_leaders": "Adam Beaumont (UK AISI); Arvind Raman (Acting US CAISI); Lucilla Sioli (EU AI Office); S.M. Amadae (CSER); Max Tegmark (FLI); Nate Soares (MIRI); Pietro Barabaschi (ITER)",
+      "milestone_title": "India AI Impact Summit (92 signatories) & EU AI Act Digital Omnibus",
+      "verified_outcome": "Paris AI Action Summit (Feb 2025); India AI Impact Summit New Delhi Declaration (Feb 2026, 92 nations); EU Reg. 2026/1744 (Jul 27, 2026) postponed Annex III high-risk AI to Dec 2027; FHI closed Apr 2024; ITER Baseline 2024 endorsed Nov 2024.",
+      "source_url": "https://www.mea.gov.in/bilateral-documents?dtl/40809"
+    },
+    {
+      "date_iso": "2026-10-19",
+      "organization_cluster": "NIST PQC, Google Quantum AI, Microsoft Quantum, IBM Quantum & Quantinuum",
+      "named_leaders": "Dustin Moody (NIST); Hartmut Neven (Google); Chetan Nayak (Microsoft); Jay Gambetta (IBM); Raj Hazra (Quantinuum)",
+      "milestone_title": "NIST FIPS 203/204/205 + HQC & 2024–2026 Quantum Error-Correction Breakthroughs",
+      "verified_outcome": "NIST published FIPS 203 (ML-KEM), 204 (ML-DSA), 205 (SLH-DSA) Aug 2024 & selected HQC Mar 2025; Google Willow (Dec 2024) & Quantum Echoes (Oct 2025); Microsoft Majorana 1 (Feb 2025) & Majorana 2 (Jun 2026); IBM Nighthawk (Nov 2025); Quantinuum $1.68B IPO (Jun 2026) & 99.9995% logical fidelity (Oct 19, 2026).",
+      "source_url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+    },
+    {
+      "date_iso": "2026-11-14",
+      "organization_cluster": "EU eIDAS 2.0, EDPB, Linux/Apache/Mozilla/Wikimedia, ICIJ/OCCRP, SWIFT, CIPS, SPFS, MiCA & US GENIUS Act",
+      "named_leaders": "Anu Talus (EDPB); Jim Zemlin (LF); Ruth Suehle (ASF); Anthony Enzor-DeMeo (Mozilla, Dec 2025); Bernadette Meehan (Wikimedia, Jan 2026); Gerard Ryle (ICIJ); Javier Pérez-Tasso (SWIFT)",
+      "milestone_title": "EUDI Wallet, AAIF, ISO 20022 cutover, CIPS RMB 180T & US GENIUS Act",
+      "verified_outcome": "EU eIDAS 2.0 EUDI Wallet mandate Dec 24, 2026; LF Agentic AI Foundation (Dec 2025); ICIJ Coin Laundry (Nov 2025) & China Capital (Sep 2026); SWIFT ISO 20022 CBPR+ cutover Nov 2025 & structured addresses Nov 14, 2026; CIPS RMB 180.15T (2025); EU MiCA Dec 2024; US GENIUS Act signed Jul 18, 2025 (OCC rule Oct 21, 2026).",
+      "source_url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html"
+    }
+  ]
+}

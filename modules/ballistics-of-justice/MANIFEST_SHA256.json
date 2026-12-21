@@ -1,0 +1,31 @@
+{
+  "built_at": "2026-12-18T21:26:00-08:00",
+  "files": {
+    "data/entities_1504_complete_2026.csv": {
+      "sha256": "290f13dfdb3b5d29222831d12a58eb5869f9b463c8f3ad31320aca3eaf3ee3f1",
+      "size_bytes": 1711450
+    },
+    "data/entities_1504_complete_2026.json": {
+      "sha256": "d8be6770e422170bef128aa992c7a21d165098d1b1e4cc5400a471b589ba2b48",
+      "size_bytes": 2227516
+    },
+    "database/causal_dossier_1504_worm.sqlite3": {
+      "sha256": "b3b71ba7a1aadf8e4010a068ea5c610a24f47f8f926366519f1d6420391fbe34",
+      "size_bytes": 2379776
+    },
+    "database/schema.sql": {
+      "sha256": "3acf58e5f95959753354bef957ed4962c9f611fbfb1abb0833f3ad7a56a639b2",
+      "size_bytes": 1843
+    },
+    "reports/sovereign_full_causal_dossier_1504_entities_2026.md": {
+      "sha256": "dfa5876ce7e6bde1ac2057b08575398efce2fc3e3971149f4c67cdf3de4166f6",
+      "size_bytes": 1537030
+    },
+    "scripts/verify_1504_dossier.py": {
+      "sha256": "2917b11ef90bf75d697526cb5eaaec96d7f71617e5fef64ec2f3bcf6fc8524cb",
+      "size_bytes": 2968
+    }
+  },
+  "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+  "policy_id": "FLA-POL-2026-ZA01"
+}

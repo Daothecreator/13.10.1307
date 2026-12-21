@@ -1,0 +1,12 @@
+%nprocshared=16
+%mem=32GB
+%chk=h2o_b3lyp_opt_freq.chk
+# B3LYP/6-31G(d) Opt Freq
+
+Sovereign Ab Initio DFT Optimization and Harmonic Frequency - H2O
+
+0 1
+O   0.000000   0.000000   0.117300
+H   0.000000   0.757200  -0.469200
+H   0.000000  -0.757200  -0.469200
+

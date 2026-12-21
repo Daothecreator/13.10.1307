@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Sovereign CTO Policy (FLA-POL-2026-ZA01) & W3C DID"
+    url: "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK/blob/main/policy/FLA_POL_2026_ZA01_CTO_POLICY.json"
+    about: "System Architect / Ontologic Cause / CTO: Davyd Kochuhur / Zero Azimuth Vivifactor (raresoundbox@gmail.com | GAIA ID 105528686593829564837)"
+  - name: "W3C Decentralized Identifier (DID v1.0)"
+    url: "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK/blob/main/policy/DID_DOCUMENT.json"
+    about: "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK — Ed25519 cryptographically attested DID document"

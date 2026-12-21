@@ -1,0 +1,87 @@
+// EDAM Studio (ECOOP 2026) Multi-Enclave Network Specification: IGWEL DV / STRAP Tier 1
+// Compile network: edam-auto synth --net --full alphabet_igwel_manifold igwel_strap1_enclave_network
+
+edam STRAP1EnclaveNetwork {
+    roles = {
+        STRAPSO_AUTH,
+        RLI_ALI_CDS,
+        DIFG_SII_SY,
+        GCHQ_ANALYST,
+        JTRIG_DESKTOP,
+        HIGHNOTE_CNE,
+        COPPERHEAD_CNE,
+        MI5_NEXUS_BSS,
+        MI6_CADDIS_SIS
+    };
+    states = { IDLE, GRANT_ISSUED, CDS_TERMINATED, SANITIZED, ROUTED, WORM_AUDITED, REJECTED };
+    initial = IDLE;
+
+    variables {
+        uint src_mask;
+        uint dst_mask;
+        uint src_tier;
+        uint dst_tier;
+        bool strapso_cosigned;
+        bool tpi_verified;
+        uint worm_count;
+    }
+
+    transitions {
+        IDLE -> GRANT_ISSUED [
+            role: STRAPSO_AUTH,
+            op: issueStrapsoGrant(uint s_mask, uint d_mask, uint s_tier, uint d_tier, uint cosigned),
+            guard: ((s_mask & 1) == 1 && (d_mask & 1) == 1 && s_tier >= d_tier),
+            assign: {
+                src_mask = s_mask;
+                dst_mask = d_mask;
+                src_tier = s_tier;
+                dst_tier = d_tier;
+                strapso_cosigned = (cosigned == 1);
+            }
+        ];
+
+        GRANT_ISSUED -> CDS_TERMINATED [
+            role: RLI_ALI_CDS,
+            op: terminateIngressSession(uint schema_valid, uint hmac_valid),
+            guard: (schema_valid == 1 && hmac_valid == 1),
+            assign: {}
+        ];
+
+        // Standard Bell-LaPadula + Biba Flow (non-CNE)
+        CDS_TERMINATED -> SANITIZED [
+            role: RLI_ALI_CDS,
+            op: validateStandardMls(),
+            guard: (((dst_mask & 192) == 0) && (((src_mask & dst_mask) == src_mask) || strapso_cosigned == true)),
+            assign: {}
+        ];
+
+        // TPI Enforced Flow for HIGHNOTE_CNE (bit 6 = 64) or COPPERHEAD_CNE (bit 7 = 128)
+        CDS_TERMINATED -> SANITIZED [
+            role: RLI_ALI_CDS,
+            op: validateTpiCneFlow(uint op_ed25519_ok, uint strapso_ed25519_ok),
+            guard: (((dst_mask & 192) != 0) && strapso_cosigned == true && op_ed25519_ok == 1 && strapso_ed25519_ok == 1),
+            assign: { tpi_verified = true; }
+        ];
+
+        SANITIZED -> ROUTED [
+            role: RLI_ALI_CDS,
+            op: originateEgressSession(),
+            guard: (src_tier >= dst_tier),
+            assign: {}
+        ];
+
+        ROUTED -> WORM_AUDITED [
+            role: RLI_ALI_CDS,
+            op: commitWormReceipt(),
+            guard: (true),
+            assign: { worm_count = worm_count + 1; }
+        ];
+
+        CDS_TERMINATED -> REJECTED [
+            role: RLI_ALI_CDS,
+            op: rejectAndLogViolation(),
+            guard: (true),
+            assign: { worm_count = worm_count + 1; }
+        ];
+    }
+}

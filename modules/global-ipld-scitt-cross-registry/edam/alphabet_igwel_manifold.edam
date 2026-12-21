@@ -1,0 +1,89 @@
+// EDAM Studio (ECOOP 2026) Formal Specification: Alphabet Control Manifold x IGWEL DV/STRAP1
+// Compile standalone: edam-auto synth ./alphabet_igwel_manifold.edam (--mode 4)
+
+edam AlphabetIGWELManifold {
+    roles = { STRAPSO_AUTH, RLI_ALI_CDS, DIFG_SII_SY, GCHQ_ANALYST, HIGHNOTE_CNE, COPPERHEAD_CNE };
+    states = { INIT, HOST_ATTESTED, ALTS_BOUND, KAJ_APPROVED, ZDR_ISOLATED, TPI_CLEARED, WORM_SEALED };
+    initial = INIT;
+
+    variables {
+        bool    dv_vetted;
+        uint    compartment_mask;
+        uint    integrity_tier;
+        uint    tcb_version;
+        uint    min_tcb_version;
+        uint    alts_highest_seq;
+        uint    moe_allocated;
+        uint    moe_capacity;
+        bool    kaj_ekm_approved;
+        bool    zdr_enforced;
+        bool    strapso_cosigned;
+        uint    worm_seq_id;
+    }
+
+    transitions {
+        // T1: Hardware Root-of-Trust & TPM 2.0 Quote Attestation
+        INIT -> HOST_ATTESTED [
+            role: GCHQ_ANALYST,
+            op: attestHost(uint pcr_match, uint nonce_match, uint tcb_ver, uint min_ver),
+            guard: (pcr_match == 1 && nonce_match == 1 && tcb_ver >= min_ver && dv_vetted == true),
+            assign: { tcb_version = tcb_ver; min_tcb_version = min_ver; }
+        ];
+
+        // T2: ALTS Sliding-Window Replay Protection & LOAS Certificate Binding
+        HOST_ATTESTED -> ALTS_BOUND [
+            role: RLI_ALI_CDS,
+            op: bindAltsFrame(uint frame_seq, uint loas_valid),
+            guard: (loas_valid == 1 && frame_seq > alts_highest_seq),
+            assign: { alts_highest_seq = frame_seq; }
+        ];
+
+        // T3: Sovereign Key Access Justification (KAJ) & External Key Manager (EKM)
+        ALTS_BOUND -> KAJ_APPROVED [
+            role: STRAPSO_AUTH,
+            op: approveKajBoundary(uint policy_ok, uint ekm_ok, uint code_valid),
+            guard: (policy_ok == 1 && ekm_ok == 1 && code_valid == 1),
+            assign: { kaj_ekm_approved = true; }
+        ];
+
+        // T4: Enterprise AI Zero-Data-Retention (ZDR) Telemetry Isolation
+        KAJ_APPROVED -> ZDR_ISOLATED [
+            role: DIFG_SII_SY,
+            op: enforceTelemetryIsolation(uint is_unpaid, uint store_false, uint grounding_off, uint abuse_ok),
+            guard: (is_unpaid == 0 && store_false == 1 && grounding_off == 1 && abuse_ok == 1),
+            assign: { zdr_enforced = true; }
+        ];
+
+        // T5: Two-Person Integrity (TPI) Clearance for HIGHNOTE_CNE / COPPERHEAD_CNE
+        ZDR_ISOLATED -> TPI_CLEARED [
+            role: STRAPSO_AUTH,
+            op: authorizeTpiSandbox(uint op_sig_valid, uint strapso_sig_valid, uint distinct_keys),
+            guard: (op_sig_valid == 1 && strapso_sig_valid == 1 && distinct_keys == 1),
+            assign: { strapso_cosigned = true; }
+        ];
+
+        // T6: Atomic MoE Token Dispatch within Capacity Bound
+        ZDR_ISOLATED -> ZDR_ISOLATED [
+            role: GCHQ_ANALYST,
+            op: dispatchMoeToken(),
+            guard: (moe_allocated < moe_capacity),
+            assign: { moe_allocated = moe_allocated + 1; }
+        ];
+
+        // T7: Immutable WORM Merkle Ledger Seal (Standard Path)
+        ZDR_ISOLATED -> WORM_SEALED [
+            role: RLI_ALI_CDS,
+            op: sealWormRecord(uint payload_hash_nonzero),
+            guard: (zdr_enforced == true && kaj_ekm_approved == true && payload_hash_nonzero == 1),
+            assign: { worm_seq_id = worm_seq_id + 1; }
+        ];
+
+        // T8: Immutable WORM Merkle Ledger Seal (TPI CNE Path)
+        TPI_CLEARED -> WORM_SEALED [
+            role: RLI_ALI_CDS,
+            op: sealTpiWormRecord(uint payload_hash_nonzero),
+            guard: (strapso_cosigned == true && zdr_enforced == true && payload_hash_nonzero == 1),
+            assign: { worm_seq_id = worm_seq_id + 1; }
+        ];
+    }
+}

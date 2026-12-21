@@ -1,0 +1,70 @@
+{
+  "dataset": "08_domain_taxonomy_coverage_matrix",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 9,
+  "records": [
+    {
+      "domain_cluster": "Global Governance & Policy Forums",
+      "user_prompt_topics_mapped": "Bilderberg Group, WEF/Davos, UN Security Council/UNOG, OECD, Munich/Davos Summits, G7/G20",
+      "swiss_primary_sources": "Fedlex (SR 192.12, BBl 2024 2427), GR-Lex (BR 613.000), HDS, Bilderberg Official Archive, FDFA, WEF Annual Reports",
+      "verified_key_findings": "Verified Swiss host-state treaties, 5 Swiss Bilderberg meetings (+1954 Oosterbeek correction), WEF Davos CHF 461.3M & 43 Geneva IOs.",
+      "primary_url": "https://www.eda.admin.ch/en/the-geneva-ecosystem"
+    },
+    {
+      "domain_cluster": "Central Banking, Monetary, CBDC & Prudential Finance",
+      "user_prompt_topics_mapped": "BIS, FSB, Basel Committee, IAIS, SNB, IMF, World Bank, Swap Lines, Gold Reserves, CBDC, TBTF, G-SIBs, Reinsurance",
+      "swiss_primary_sources": "Fedlex (SR 0.192.122.971.3, SR 952.0, SR 952.03, SR 956.1), BIS Annual Report 2025/26, SNB Annual Report 2025, FINMA, Swiss Re, UBS Pillar 3",
+      "verified_key_findings": "BIS SDR 482.2B, SNB 1,040t gold & permanent swap lines, BISIH Projects Helvetia/Jura/Mariana/Agorá/mBridge, Basel III 2025.",
+      "primary_url": "https://www.bis.org/about/innovation-hub/overview"
+    },
+    {
+      "domain_cluster": "Global Tax, Sanctions, AML & Export Controls",
+      "user_prompt_topics_mapped": "OECD BEPS 2.0 / Pillar Two, CRS/AEOI, CARF, FATCA, FATF/AMLA, SECO Sanctions, Wassenaar, NSG, MTCR, Australia Group, OPCW, IAEA",
+      "swiss_primary_sources": "Fedlex (SR 642.161, SR 653.1, SR 672.933.6, SR 955.0, SR 946.231, SR 946.202, SR 514.51, SR 0.515.08, SR 0.732.011)",
+      "verified_key_findings": "Complete Swiss statutory transposition of Pillar Two 15% tax, 2026 CARF crypto reporting, FATF AMLA, and multilateral dual-use controls.",
+      "primary_url": "https://www.fedlex.admin.ch/eli/cc/2023/841/de"
+    },
+    {
+      "domain_cluster": "Commodity Trading, Trade Arbitration & Maritime Logistics",
+      "user_prompt_topics_mapped": "Glencore, Trafigura, Vitol, Cargill, ADM, Bunge, MSC, WTO, ICSID, UNCITRAL, Hague Conventions",
+      "swiss_primary_sources": "BFS/SECO Commodity Trading Statistics, Swiss UID/LEI Registries, Fedlex (SR 0.192.122.632, SR 0.975.2, SR 0.277.12, SR 0.193.212)",
+      "verified_key_findings": "CHF 17.1B commodity GVA (2025), 1,024 firms, verified Swiss UIDs/LEIs for 7 global trading/shipping majors.",
+      "primary_url": "https://www.bfs.admin.ch/en/newnsb/8RKbe5Xl07BK"
+    },
+    {
+      "domain_cluster": "Global Health, Biosecurity & Humanitarian Governance",
+      "user_prompt_topics_mapped": "WHO, GAVI, CEPI, Global Fund, COVAX, BSL-4, Pathogen Sharing, ICRC, UNHCR, OCHA, UNDRR/Sendai",
+      "swiss_primary_sources": "Fedlex (SR 0.192.120.281, SR 0.192.122.50), WHO, Gavi, CEPI, Global Fund, Spiez Laboratory, BFS Health Costs",
+      "verified_key_findings": "WHO GPW14 USD 11.13B, Spiez Lab BSL-4 & world's first WHO BioHub, BFS CHF 94B Swiss health spend.",
+      "primary_url": "https://www.spiezlab.admin.ch/en/who-biohub-en"
+    },
+    {
+      "domain_cluster": "Climate, Biodiversity, Energy & Water Infrastructure",
+      "user_prompt_topics_mapped": "Paris Agreement Art. 6 ITMOs, CO2/ETS, IPCC, WMO, CBD, Nagoya Protocol, Aarhus, Espoo, Hydropower, Dams, Nuclear, Glaciers, Permafrost",
+      "swiss_primary_sources": "Fedlex (SR 0.814.012, SR 641.71, SR 0.451.432, SR 0.814.07, SR 0.814.06), FOEN/BAFU, BFS Environment, BFE WASTA, ENSI, GLAMOS",
+      "verified_key_findings": "40.11 Mt CO2eq (2024), 27.0% renewables, 704 hydro plants, SGI2023 glaciers, 162 BLN / 37 Emerald / 11 Ramsar sites, Swiss National Park.",
+      "primary_url": "https://www.bafu.admin.ch/en/greenhouse-gas-inventory-aviation"
+    },
+    {
+      "domain_cluster": "Digital Sovereignty, Privacy, Cyber, e-ID, DLT & Open Data",
+      "user_prompt_topics_mapped": "FADP/GDPR Adequacy, Budapest Convention, NCSC/BACS, Critical Infra, e-ID/SSI, Infostar NG, DLT/Crypto Valley, SPARQL/RDF/Linked Data, CKAN/STAC",
+      "swiss_primary_sources": "Fedlex (SR 235.1, SR 0.311.43, SR 128, BBl 2025 20, AS 2021 400, SR 211.112.2), data.fedlex.ch, opendata.swiss, geo.admin.ch, TERMDAT",
+      "verified_key_findings": "222 NCSC cyber reports, e-ID SSI referendum 2025, Infostar NG 11 Nov 2024, Fedlex JOLux SPARQL & opendata.swiss DCAT-AP CH.",
+      "primary_url": "https://www.bacs.admin.ch/en/bericht-ncs-25-en"
+    },
+    {
+      "domain_cluster": "AI Governance, HPC, Standards, Space & Scientific Computation",
+      "user_prompt_topics_mapped": "AI Governance, CoE AI Convention, CSCS Alps GH200, ETH/EPFL, CERN, ISO, IEC, ITU/WSIS/AI4G, Outer Space Treaty",
+      "swiss_primary_sources": "BACS/FDJP, CSCS/ETH Research Collection, CERN, ISO/IEC, ITU, Fedlex (SR 0.790), BFS Omnibus 2025 AI Survey",
+      "verified_key_findings": "CoE AI Convention signed 27 Mar 2025, Geneva 2027 AI Summit, CSCS Alps TRE/eBPF HPC, BFS >40% AI adoption (80% ages 15–24).",
+      "primary_url": "https://www.bacs.admin.ch/en/csm26-s3-en"
+    },
+    {
+      "domain_cluster": "Graubünden, Rumantsch Heritage & Cantonal Registries",
+      "user_prompt_topics_mapped": "GR-Lex, Staatsarchiv Graubünden, geo.gr.ch, Lia Rumantscha, DRG, Pledari Grond, Vocabulari Sursilvan, BFS Language Stats, ZH/BE/GE/VD/AG/BS/ZG Portraits",
+      "swiss_primary_sources": "gr.ch, staatsarchiv-findsystem.gr.ch, geo.gr.ch, online.drg.ch, pledarigrond.ch, liarumantscha.ch, TERMDAT, cantonal stat portals",
+      "verified_key_findings": "GR pop 207,400 (12.3% Romansh), DRG 14+ vols, Pledari Grond ~250k entries across 5 idioms + RG, 1209–1797 Three Leagues archives.",
+      "primary_url": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/awt/statistik/Bevoelkerung/Seiten/Sprache,_Religion.aspx"
+    }
+  ]
+}

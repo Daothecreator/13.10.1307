@@ -1,0 +1,1227 @@
+{
+  "schema": "vaknainstarverthalok-content-addressed-index-v1",
+  "repository": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK",
+  "snapshot_id": "be95d3b1b0c8b9fc36bdc0b8324bbb48ba910551ba37f3105c5d4c02d1a962bb",
+  "indexed_at_utc": "2026-12-04T23:59:00Z",
+  "license": "Unlicense",
+  "total_files": 243,
+  "total_bytes": 6412843,
+  "merkle_root_sha256": "e0918fe2dc92aa203620f2a71500c5198e3a0f237a2d4221d8bfe097c7ced741",
+  "files": [
+    {
+      "path": ".github/CODEOWNERS",
+      "bytes": 631,
+      "sha256": "631232e85da3c61d7b6b0d5549b89024697e5d991ebad9b2f577259fbbe4d971"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/01_exascale_hpc_dispatch.yml",
+      "bytes": 2113,
+      "sha256": "a2b2b219c68c74fc99bc9a4ef11d9efcb51d55f8dee254de137af3eb82eb8368"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/02_formal_verification_proof.yml",
+      "bytes": 1149,
+      "sha256": "b449459a6ab42917ca383e3282efb837456cf21175a6577c556b207152f00290"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/03_wora_scientific_ai.yml",
+      "bytes": 819,
+      "sha256": "26d831327d121adbac44363bf6c1dddc207b0c23472709b5f2693c9a42e5afe4"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/04_ontologic_policy_did.yml",
+      "bytes": 885,
+      "sha256": "5e1b140a52a564e289bcf9afa03a6cf642df4e2be25d33592e56b0792f00fd43"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 645,
+      "sha256": "9b1d8e201f49331ac7ebdc310f8e1eb864ca40a09c71041eed4f0efed4ee0de5"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 499,
+      "sha256": "01dadd2c8047bfd0c38b49bdd1627b3985b7971d36efd1a3e2908b3b7f0c93f2"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "bytes": 2138,
+      "sha256": "185390cb468308f008c883e393b84d5ebb5a0ce1167b31881942764f608546b4"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1211,
+      "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e"
+    },
+    {
+      "path": "Makefile",
+      "bytes": 2225,
+      "sha256": "d29a7305eab4cfa52b72a3bdd4006cc234fbb7005c02d50546257a39d6da55ac"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4846,
+      "sha256": "ea65296fcc22133d92de0f0920b5bcb9acb09da9cf6e71677501fd585b9f03be"
+    },
+    {
+      "path": "__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "attestation/zafla_attestation_engine.c",
+      "bytes": 15122,
+      "sha256": "0ec4bae2278b2348c6ceb6a8a5d1f2292a27684738af0efdfe682c0b19035cf0"
+    },
+    {
+      "path": "attestation/zafla_ringbuf_bridge.c",
+      "bytes": 12901,
+      "sha256": "f21932bb72e263112bc03a05d07d8ab8bc3e2d5f6aa6907060d616c96cd33919"
+    },
+    {
+      "path": "bdoa/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bdoa/bdoa_soim_v2.py",
+      "bytes": 5474,
+      "sha256": "09328e9ac2cc89df72ee34973f7b3d8924dc86feb55a989334082ab053968f55"
+    },
+    {
+      "path": "bridge/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bridge/edam_sovereign_server.py",
+      "bytes": 7584,
+      "sha256": "c2670c3c6ed7c4070568ab39fefcaff0521aa6f36e88302dc7da8e199c431b38"
+    },
+    {
+      "path": "contracts/AlphabetIGWELManifold.sol",
+      "bytes": 3053,
+      "sha256": "a85ab364b5c5dc3626c426734c3cf0b685660adc749f657dda8a08f80f874261"
+    },
+    {
+      "path": "contracts/STRAP1EnclaveNetwork.sol",
+      "bytes": 2428,
+      "sha256": "b2531a1bd9ac56e839bc520c0b2481275c37f8566f36266e061d307a57286117"
+    },
+    {
+      "path": "contracts/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "contracts/evm_gate_verifier.py",
+      "bytes": 7378,
+      "sha256": "813c87c66946e7deb2250344e49253b6552878a1ac7715e883e4ada8bd2693d5"
+    },
+    {
+      "path": "contracts/self_contained_evm.py",
+      "bytes": 6242,
+      "sha256": "cdd5a9d66d74acc1b22c54983edf4e055882f03a21dae471521b985a40c2c766"
+    },
+    {
+      "path": "core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "core/logos_interpreted_logic.cpp",
+      "bytes": 9300,
+      "sha256": "a6a2ee2df083156c0c55619155b3e147a3c86101af4765beda295a2630a9708d"
+    },
+    {
+      "path": "core/sovereign_truetime_casl_engine.cpp",
+      "bytes": 12459,
+      "sha256": "e9f1376201c79b546a03f276294ea68ee9a5451efe2ee9e943afc6b74599d4a3"
+    },
+    {
+      "path": "core/truetime_orcon_core.py",
+      "bytes": 12985,
+      "sha256": "23a9dc628aa6aa48b9538883afb435c8c18decca8c55cd701b6bc36a8e452864"
+    },
+    {
+      "path": "docs/SOVEREIGN_ORCHESTRATOR_VERIFICATION_REPORT.md",
+      "bytes": 24005,
+      "sha256": "f45a0d6093a53398d79c7d146844872c2d235b5497b20ed4e5f5215a52ddf31b"
+    },
+    {
+      "path": "engines/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "engines/ab_initio_hf_solver.py",
+      "bytes": 6758,
+      "sha256": "ce56a1a0397cc55bc6a89d1ba1519b50f52830e1a42f4a5719202ad7e5ec00d5"
+    },
+    {
+      "path": "engines/dft_decks/h2o_b3lyp_opt_freq.gjf",
+      "bytes": 258,
+      "sha256": "a42ea6348323dc38f94a34b287d5e45b2976c768f8c14a2502a87a2a624b886c"
+    },
+    {
+      "path": "engines/dft_decks/si_scf.in",
+      "bytes": 463,
+      "sha256": "31631c7f77629ecbb736fa7fd244ebb54f75b0fe33940c98ca3506188fe730d5"
+    },
+    {
+      "path": "engines/knowledge_graph_ibor.py",
+      "bytes": 5771,
+      "sha256": "aad645522762733ced60e6afd735591461c14c77f61b2176105105eb70cae8c6"
+    },
+    {
+      "path": "engines/neuro_symbolic_pinn.py",
+      "bytes": 6270,
+      "sha256": "41b6761e866f4a28a51d6b62b01c803e3671394983f78178f7615ce673189944"
+    },
+    {
+      "path": "engines/plane_wave_dft_si.py",
+      "bytes": 4517,
+      "sha256": "c26c090af8943b17b246764f64e3391d9557f33b44b7cb931ce3b790648e1673"
+    },
+    {
+      "path": "engines/quantum_dft_engines.py",
+      "bytes": 4467,
+      "sha256": "83202edff9f011732f14d55734c5c9944d2b30ad362859a1cee1b5a5ad5abd1a"
+    },
+    {
+      "path": "engines/vision_cnn_diffusion.py",
+      "bytes": 5056,
+      "sha256": "348f1f9480ccff5ec0163c075847c970b893b6a891272b37c70d716ab09cbdf3"
+    },
+    {
+      "path": "engines/wora_wasm_clr_onnx.py",
+      "bytes": 14947,
+      "sha256": "8a69cf98c096410f1d0f063bcfbb2dd0e13b35cdaf774b938b03c3a7385baba8"
+    },
+    {
+      "path": "formal/AlphabetIGWELManifold.lean",
+      "bytes": 2442,
+      "sha256": "8b2ec507903ad8ca85f39ccec017bf7bee49a6faac1b50fa76f196ef11371e8a"
+    },
+    {
+      "path": "formal/Strap1MlsNonInterference.thy",
+      "bytes": 1133,
+      "sha256": "b0c7a17ce2ade9ab1d2fadf73bab71ef72b9cac6e2e514d02511fb0fec7ddb0e"
+    },
+    {
+      "path": "formal/Strap1MlsNonInterference.v",
+      "bytes": 1680,
+      "sha256": "a0976a93d341e404646dff306db6cc797f02570bddf84cf79da51ddf5d4b68dc"
+    },
+    {
+      "path": "formal/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "formal/kernel_proof_checker.py",
+      "bytes": 6383,
+      "sha256": "a0a2fc0a45735220b9d388dc56aa4498930a2639bc2b991b1da475c172d98b82"
+    },
+    {
+      "path": "formal/smt_cdcl_solver.py",
+      "bytes": 8017,
+      "sha256": "8032fcfaf14d51e263858f8b1f0f6d04c46613e73f76ae2c0c2102616b18da71"
+    },
+    {
+      "path": "gateway/igwel_edam_gateway.cpp",
+      "bytes": 20312,
+      "sha256": "86f37b2728b6bb05f240b3dbab27f4d6bf1ccf1c1f8d57cf710da349b68e6d1c"
+    },
+    {
+      "path": "governance/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "governance/issue_tracker.py",
+      "bytes": 15151,
+      "sha256": "151885939e772c285e6e649478c6f07d70fa94e84ef1d26ab4377ad5fa16ba12"
+    },
+    {
+      "path": "hpc/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hpc/cpp_hpc_runtime.cpp",
+      "bytes": 2836,
+      "sha256": "4aba5f0d154be8dd079c747b54eba86e89d222891bfcbeb9199d4f041b2fafe1"
+    },
+    {
+      "path": "hpc/dispatch_scripts.py",
+      "bytes": 3202,
+      "sha256": "77bf0917f811ff2ba15f68ba877f8becb20a28b311fa187dd7e8efd64268d512"
+    },
+    {
+      "path": "hpc/jobs/aurora_pvc_pbs_daos.sh",
+      "bytes": 342,
+      "sha256": "a408f0899857593e6326de65cbd9f86448fdbd7f8d4b0038b121b1e0b558d6c7"
+    },
+    {
+      "path": "hpc/jobs/el_capitan_mi300a_flux.sh",
+      "bytes": 350,
+      "sha256": "1ce603d4d26fb46c9e412d8581159159721880cca32d5ac1be2c35f44d9c89b4"
+    },
+    {
+      "path": "hpc/jobs/frontier_mi250x_slurm.sh",
+      "bytes": 525,
+      "sha256": "be9ad56db748f903f464c6509eca357c33af5e7ad69871f5fd0e8ae8b2b4f346"
+    },
+    {
+      "path": "hpc/jobs/fugaku_a64fx_pjm.sh",
+      "bytes": 367,
+      "sha256": "2d7d1f85812f628f1cb8b8a51ee91fec60413e2e37056972ccd2c0b335828624"
+    },
+    {
+      "path": "hpc/jobs/jupiter_gh200_psslurm.sh",
+      "bytes": 333,
+      "sha256": "0e0f8bc42d275ff8189f883f46f8f54d091ec9c74f5d72df50aba76d5908579b"
+    },
+    {
+      "path": "hpc/jobs/lumi_mi250x_slurm.sh",
+      "bytes": 428,
+      "sha256": "ff4771ceee9b428c9c9f1b6e3e927d18616776b79fb0f0a70ed6abbf14e6aaf9"
+    },
+    {
+      "path": "plugins/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plugins/auto_plugin_loader.py",
+      "bytes": 6500,
+      "sha256": "af85c05e71cee060af8021ba7d84821b8496ace9dcb9161c6d660dacdb03fa29"
+    },
+    {
+      "path": "plugins/installed/edam_studio_plugin.py",
+      "bytes": 2344,
+      "sha256": "1b6a4d69d76662bee3469871598508ec565e44b091e833730348c6f6e0644220"
+    },
+    {
+      "path": "plugins/installed/realworld_apis_plugin.py",
+      "bytes": 2717,
+      "sha256": "1415293e8b2790d3231d9eff33f799aa04ad8a0d9ca0d2ff721249e414432b2d"
+    },
+    {
+      "path": "plugins/installed/wora_hpc_orchestrator_plugin.py",
+      "bytes": 1667,
+      "sha256": "11a2fc9e232d110ab48bee367f689f32dfd476d4453c7779f3517d9e07c74b79"
+    },
+    {
+      "path": "plugins/installed/zafla_subsea_plugin.py",
+      "bytes": 2293,
+      "sha256": "8c77ba689a78c361bf09f9efb7d0ebb31bc1a0991530a2fd7dccc560f69c59b2"
+    },
+    {
+      "path": "policy/DID_DOCUMENT.json",
+      "bytes": 3875,
+      "sha256": "04cfc7baee925a93ac1169aebaed28fb33fbd293e258589712aeab75643e9e7d"
+    },
+    {
+      "path": "policy/FLA_POL_2026_ZA01_CTO_POLICY.json",
+      "bytes": 4508,
+      "sha256": "f0daa7adac37616e00a9620878e1ff48c81b7bef080f06e012dac2d6879bbe52"
+    },
+    {
+      "path": "policy/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "policy/pol_did_engine.py",
+      "bytes": 15178,
+      "sha256": "bee59a3b59397cc4a4cf4c1a2fc481f605a2517c8de9449f9d19637e3dca3cf8"
+    },
+    {
+      "path": "reality-verification-engine/Dockerfile",
+      "bytes": 531,
+      "sha256": "8caaad347fbd15a54656831e988059e8ab4892cb0b7dec1d3e96827042ba4d2a"
+    },
+    {
+      "path": "reality-verification-engine/Makefile",
+      "bytes": 591,
+      "sha256": "0c60244a2d6accd765a070844c9b9e026c0cf9f4a472589e68b0702874863e00"
+    },
+    {
+      "path": "reality-verification-engine/README.md",
+      "bytes": 2341,
+      "sha256": "f0445f4d4dd610bc25fab236e3dead41cae105d5b984f6b8acd4076673d8db5a"
+    },
+    {
+      "path": "reality-verification-engine/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/audit/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/audit/symmetric_access.py",
+      "bytes": 4626,
+      "sha256": "9eed5199210aa2e3e8dc32b0cc40acc071cfc04f244c9da20881b5c9e4cc2f76"
+    },
+    {
+      "path": "reality-verification-engine/bundles/VAKNAINSTARVERTHALOK-1.0.zip",
+      "bytes": 400202,
+      "sha256": "930471b95bab428c08653b3ac5cda5069f2f6a7e890947b64b1eaaa4cd7c4e3c"
+    },
+    {
+      "path": "reality-verification-engine/core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/core/crypto/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/core/crypto/absolute_vault_bridge.py",
+      "bytes": 15436,
+      "sha256": "6c409b8176b0d765c0971f50429888c546786047c5c9267f90c4b5dd70741897"
+    },
+    {
+      "path": "reality-verification-engine/core/crypto/bica_seal.py",
+      "bytes": 28682,
+      "sha256": "2c92770595b1c45634d91988e89066e4b97c5e733cd356b34be46f71808ccd18"
+    },
+    {
+      "path": "reality-verification-engine/core/dsp/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/core/dsp/precision_spectral.py",
+      "bytes": 10476,
+      "sha256": "8e55a306376434a5299233e9f5021ea1e96c55bd53d33350dcbfeb568262fb75"
+    },
+    {
+      "path": "reality-verification-engine/core/spatiotemporal/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/core/spatiotemporal/_dggs_compat.py",
+      "bytes": 11112,
+      "sha256": "e87eaac94dfd6aef811338dd01266f6e6cd3f3a46b454877533bedc9873ad581"
+    },
+    {
+      "path": "reality-verification-engine/core/spatiotemporal/chronometry.py",
+      "bytes": 12802,
+      "sha256": "16690c6b33967a75ba1798e18d45dccaa36311abb573dfb9aec73c3138f020ce"
+    },
+    {
+      "path": "reality-verification-engine/core/spatiotemporal/cylinder_engine.py",
+      "bytes": 10487,
+      "sha256": "8c21885140159293428ebb92609c1a91b878fb4c2b80772dbb442484205cb713"
+    },
+    {
+      "path": "reality-verification-engine/core/spatiotemporal/dggs_index.py",
+      "bytes": 17590,
+      "sha256": "96a82a37006fafee558323ab47e95c33d4f7069cea145244a4d81318fea110e0"
+    },
+    {
+      "path": "reality-verification-engine/data/13101307/CAUSAL_GRAPH.json",
+      "bytes": 1323008,
+      "sha256": "a9ffa372ea6919ace4c6a9f69a054a420ca22e5268b2c2fb4d208d536937d07d"
+    },
+    {
+      "path": "reality-verification-engine/data/13101307/entity_network.json",
+      "bytes": 23520,
+      "sha256": "26e32e4e4787d364cb82e34bdc3dc371043d000e8004b5330a2f2fd348145c01"
+    },
+    {
+      "path": "reality-verification-engine/data/13101307/forensic_audit_dimensions.md",
+      "bytes": 9930,
+      "sha256": "44b23c8796b867185c979a2975c579927c8532854d60c820678d4f9a5779394d"
+    },
+    {
+      "path": "reality-verification-engine/data/global_archive_catalog.json",
+      "bytes": 228892,
+      "sha256": "782b1e716ae3c70e2a06381a834e4bec33cbb76686eb3ed149ed75a54241e1ab"
+    },
+    {
+      "path": "reality-verification-engine/docker-compose.yml",
+      "bytes": 1346,
+      "sha256": "ed16e8865fff89e71b63ff7a3fff939fc9de3b8e35989a380e4410846b39bb8e"
+    },
+    {
+      "path": "reality-verification-engine/edge/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/edge/biometric_vector.py",
+      "bytes": 5515,
+      "sha256": "eb598c0857fdac93cf195288e56aa13f97753e69020982a70137c43ad1da96b2"
+    },
+    {
+      "path": "reality-verification-engine/edge/bpf/audit_cred_prepare.bpf.c",
+      "bytes": 3169,
+      "sha256": "19a26d904c7b33aa4cb7597bfc5b20a08a878df6b60dd1e6a6036c5f1b27d674"
+    },
+    {
+      "path": "reality-verification-engine/edge/bpf/xdp_cns_mirror.bpf.c",
+      "bytes": 3064,
+      "sha256": "db2e6dad2f766084598787e98c2df7afa3d17a5eca32089066cadae8733bf25e"
+    },
+    {
+      "path": "reality-verification-engine/edge/ebpf_lsm_bridge.py",
+      "bytes": 7066,
+      "sha256": "ce16f21e20faa48b32cca23ac316e59c50449f57cd7badb12eb8692ff45836af"
+    },
+    {
+      "path": "reality-verification-engine/edge/enclave_ringbuf.py",
+      "bytes": 3749,
+      "sha256": "26132f803769cb55823954bd28ef0fefcc247083daa9683d6b2fb2ebd8e433b4"
+    },
+    {
+      "path": "reality-verification-engine/edge/zk_predicate.py",
+      "bytes": 10063,
+      "sha256": "742e42a9ff5b7d14dd5e7251c50668e6626c53d908f24f01c03a0c0fcdc3cece"
+    },
+    {
+      "path": "reality-verification-engine/engine/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/engine/corpus_13101307_bridge.py",
+      "bytes": 7711,
+      "sha256": "6e7e44b80683f436861b6ef0c7e88d53133f8edbf48f12fbafdaa2c1a8b75249"
+    },
+    {
+      "path": "reality-verification-engine/engine/entity_resolution.py",
+      "bytes": 16052,
+      "sha256": "52833f48783d89a4bc5fb5b0c143f5416940d6f523a1287fff17f14e797fc13b"
+    },
+    {
+      "path": "reality-verification-engine/engine/gap_detector.py",
+      "bytes": 8019,
+      "sha256": "22d08edfd6944015978c116c404b4a353cd9e3894590aa02846bb0e37ad170d4"
+    },
+    {
+      "path": "reality-verification-engine/engine/scm_do_calculus.py",
+      "bytes": 7755,
+      "sha256": "e0cce1e1dccbfcb862fd523c34d37eedb489e233d73d7fabd0aa483eae1ee9d9"
+    },
+    {
+      "path": "reality-verification-engine/hpc/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/hpc/generated/foundry_aip/foundry_osv2_ontology.json",
+      "bytes": 2366,
+      "sha256": "8403212e2bc75d9559ca05ce36e8ccd4715e6ae3e3a091d4de4a9dda10b6abc4"
+    },
+    {
+      "path": "reality-verification-engine/hpc/generated/jobs/aurora_pvc_pbs_daos.pbs",
+      "bytes": 508,
+      "sha256": "197cb7095273e6d139e8fd15aa020f19559a94628144b44350615605d957341c"
+    },
+    {
+      "path": "reality-verification-engine/hpc/generated/jobs/el_capitan_mi300a.flux",
+      "bytes": 506,
+      "sha256": "5c9f2323acb11c8832cdffdbddea6567091e17eca7113be1a8ac8d34c717bb6d"
+    },
+    {
+      "path": "reality-verification-engine/hpc/generated/jobs/frontier_mi250x.slurm",
+      "bytes": 657,
+      "sha256": "ba1d83f6d04465d44fec974a2292277ab0c4b4d82689274b6ef107fd19471d00"
+    },
+    {
+      "path": "reality-verification-engine/hpc/generated/jobs/isambard_ai_gh200.slurm",
+      "bytes": 594,
+      "sha256": "8b3098c3344271bef6c3233c7b3caee2921f7ac942553580c1eb0a03a5e76eb5"
+    },
+    {
+      "path": "reality-verification-engine/hpc/generated/jobs/jupiter_gh200_psslurm.slurm",
+      "bytes": 608,
+      "sha256": "2dd89b0439c55fe8dc6c4e4a5aa84992f181f24c9342d89e1e7f04cca4627dc1"
+    },
+    {
+      "path": "reality-verification-engine/hpc/generated/jobs/lumi_mi250x.slurm",
+      "bytes": 633,
+      "sha256": "276deef99ce4fd473a5653d6cc2b748d4f1895a2230e747ae31b1f7bfd787648"
+    },
+    {
+      "path": "reality-verification-engine/hpc/generated/jobs/sferical_one_dgx_gb300.slurm",
+      "bytes": 845,
+      "sha256": "ce4902582fc8a03e58aa2f14cfcde1424e0c470b853ee36477775d2d98796670"
+    },
+    {
+      "path": "reality-verification-engine/hpc/sovereign_hpc_aip_bridge.py",
+      "bytes": 9312,
+      "sha256": "95ad197870fe793a22055c9d5eb780457c351b33c23de759570b385c9cde937a"
+    },
+    {
+      "path": "reality-verification-engine/hpc/zafla_liability_gate.py",
+      "bytes": 12972,
+      "sha256": "b2f74b7524e44a0d90dd41671a6037b321dcca5ebc83978b1aa8a7896d840dd8"
+    },
+    {
+      "path": "reality-verification-engine/ingest/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/ingest/base_connector.py",
+      "bytes": 11437,
+      "sha256": "060e8a3c5e5c9daebf7f7470305c999950c098c32cabd682e8d57164d9d61f1d"
+    },
+    {
+      "path": "reality-verification-engine/ingest/registries/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/ingest/registries/corporate_ubo.py",
+      "bytes": 12261,
+      "sha256": "9c63d53d1f4e260485912b917d057210c8f2f5420577bf9b69c17450141f3f8a"
+    },
+    {
+      "path": "reality-verification-engine/ingest/registries/geo_cadastre.py",
+      "bytes": 6870,
+      "sha256": "1de256c19d01066b7e0cd9a9bb34d9960bc1edca0e69f049c27f833a4bba4fc6"
+    },
+    {
+      "path": "reality-verification-engine/ingest/registries/global_archives_connector.py",
+      "bytes": 23301,
+      "sha256": "c00420b78b8e21ded78b943f66f176a3d160b0409825dc1345f154d10636e469"
+    },
+    {
+      "path": "reality-verification-engine/ingest/registries/network_identity.py",
+      "bytes": 10146,
+      "sha256": "348e661a0797677aab46ccb1a1b817e82ea7f4a5f7298ef260261926940ed462"
+    },
+    {
+      "path": "reality-verification-engine/ingest/remote_sensing/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/ingest/remote_sensing/nasa_firms_viirs.py",
+      "bytes": 10554,
+      "sha256": "84bb36828de57f48f5f4cc83de29a2fd643c9403adbbf0db36c43da2e9768297"
+    },
+    {
+      "path": "reality-verification-engine/ingest/remote_sensing/seismic_acoustic.py",
+      "bytes": 8571,
+      "sha256": "73fade5207fe23ce53e74287d4ad361a2e914d1ebc074f2d08c50e35ffb14b38"
+    },
+    {
+      "path": "reality-verification-engine/ingest/remote_sensing/stac_sar_eo.py",
+      "bytes": 7454,
+      "sha256": "20bdc5d6d50e79b49a7f69e84de79dc428ac9285e342a965f015d92b0b440efe"
+    },
+    {
+      "path": "reality-verification-engine/ingest/remote_sensing/subsea_bgp_optics.py",
+      "bytes": 9221,
+      "sha256": "3ef5576eebc79f0d90cca1868f97167c80bbb578b4dc59095d7a688e2cc1ce31"
+    },
+    {
+      "path": "reality-verification-engine/ingest/remote_sensing/transponders_rf.py",
+      "bytes": 8287,
+      "sha256": "0a342ad7c406c2429b00f3a33d5055ee9924467f2107d3428ec809f4e5fb2e7b"
+    },
+    {
+      "path": "reality-verification-engine/modules/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/modules/vaknain_bridge.py",
+      "bytes": 6748,
+      "sha256": "49e23b54129469a2260bdc7d0ea00ead99129fb84c15e710d539fefe2b6b3930"
+    },
+    {
+      "path": "reality-verification-engine/orchestrator/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/orchestrator/archive_builder.py",
+      "bytes": 9986,
+      "sha256": "6333a9305ea52690f2b34ea25ab758b302e5e9b2ddeb28974701671de2c14888"
+    },
+    {
+      "path": "reality-verification-engine/orchestrator/query_pipeline.py",
+      "bytes": 26866,
+      "sha256": "5c2e343bb029df3aef3863a7643a7904783bb37b614474c089339d2461a10604"
+    },
+    {
+      "path": "reality-verification-engine/orchestrator/verifier_bundle.py",
+      "bytes": 14653,
+      "sha256": "667f3db2e70a683edddc28b20a5834fcb57ed4c353ed6cc894430da35398e193"
+    },
+    {
+      "path": "reality-verification-engine/reality_terminal.py",
+      "bytes": 10939,
+      "sha256": "981d5df0d4fffb1516a52f4fa2fd3b8411f6d9239a06271480083e155cd57ad9"
+    },
+    {
+      "path": "reality-verification-engine/requirements.txt",
+      "bytes": 223,
+      "sha256": "30caffc0d13bdff3a572ed750760d715ac10dd466771433fd2cbfde6525e1068"
+    },
+    {
+      "path": "reality-verification-engine/scripts/build_global_archive_catalog.py",
+      "bytes": 29705,
+      "sha256": "db93cb3b86a4ba0730e27a0b072c54f578ec0991053dacee7e69bc3b74cd8b36"
+    },
+    {
+      "path": "reality-verification-engine/storage/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/storage/bitemporal_worm.sql",
+      "bytes": 2567,
+      "sha256": "43be11fa7803dabca7d1f1001ef86977a9b32a18c119b3acd4de698730433e02"
+    },
+    {
+      "path": "reality-verification-engine/storage/clickhouse_telemetry.sql",
+      "bytes": 1731,
+      "sha256": "528112c67287612082b33732eef26af2db7eed779d7f53a281d2a2f84ae50ae8"
+    },
+    {
+      "path": "reality-verification-engine/storage/lakehouse_duckdb.py",
+      "bytes": 14346,
+      "sha256": "a280aa9e4886b70b70a58f40093dad0dc1a2b3a7f9d5d0e1d7cd4645be647a9b"
+    },
+    {
+      "path": "reality-verification-engine/storage/worm_ledger.py",
+      "bytes": 12585,
+      "sha256": "7fdb5ec5e3bddf13520a569aab74094fb79a83de59816df5799a1e606980b202"
+    },
+    {
+      "path": "reality-verification-engine/tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/tests/test_suite.py",
+      "bytes": 34316,
+      "sha256": "d2c2bfbefa25815d4d293a84bf051388e39ce0128df6f7fb5d68154b3b64557b"
+    },
+    {
+      "path": "reality-verification-engine/ui/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality-verification-engine/ui/terminal_assets.py",
+      "bytes": 39716,
+      "sha256": "fd1060eb273ac6fd3bbeadb378d50fcfd7b857376ced41f2d964dfd93380ac90"
+    },
+    {
+      "path": "reality_core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reality_core/m1_self_attestation.py",
+      "bytes": 11686,
+      "sha256": "118663e30e385768093db78639a456c9bbeee7a1a689c34cb7d4bf39dd781c48"
+    },
+    {
+      "path": "reality_core/m2_subsea_routing.py",
+      "bytes": 18805,
+      "sha256": "75c814307906a49f5ee2a49c2e37f2ce7af256cd1e6a971bf3cc3d892e3962f2"
+    },
+    {
+      "path": "reality_core/m3_spatiotemporal_physics.py",
+      "bytes": 29768,
+      "sha256": "ac39479bea6b61372b44d02b642e090721212da2b1090efab3f81c3957fe61ca"
+    },
+    {
+      "path": "reality_core/m4_digital_twin_biometrics.py",
+      "bytes": 14358,
+      "sha256": "ca64048981dee238ce40636beb144ddca01294bda3a0a51573e769d40d65ee70"
+    },
+    {
+      "path": "reality_core/m5_entity_negative_space.py",
+      "bytes": 28283,
+      "sha256": "9ad99ed155fed617849c2a055531550aa6946714731f8b6be1a891f114ed54d9"
+    },
+    {
+      "path": "reality_core/m6_bitemporal_worm.py",
+      "bytes": 30949,
+      "sha256": "3bf8d32dc7605478a33d9dd91bd96e0b92b870024fbc36c15a77b024f7d6396e"
+    },
+    {
+      "path": "reality_core/m7_unified_repos.py",
+      "bytes": 13633,
+      "sha256": "3c8ae92c8431ca665880aa0b43bd5d35990c8b08badf4272ff778faca463c686"
+    },
+    {
+      "path": "reality_core/pipeline_orchestrator.py",
+      "bytes": 9174,
+      "sha256": "c4180f931120dead64ea754a2d960b7b93504bf12f251307576cbcad2b9fee8d"
+    },
+    {
+      "path": "reality_terminal.py",
+      "bytes": 34676,
+      "sha256": "e74a5b3ee88ce1db99bbde401a9c6bf7f53ac702fc49c68de16e7d91cb4e2eda"
+    },
+    {
+      "path": "rtl/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rtl/rli_ali_cds_guard.sv",
+      "bytes": 4302,
+      "sha256": "634f43bcfcdb2904215176eb213d2bbf52937e09ad4a1fd3b5ad22182300fa5a"
+    },
+    {
+      "path": "rtl/sva_bmc_verifier.py",
+      "bytes": 4587,
+      "sha256": "12a6ca66feb834f6c1c9eed90950fa0baf22b5b08c6ef25bc585edfb8ebada4e"
+    },
+    {
+      "path": "run_full_stack_verification.py",
+      "bytes": 23347,
+      "sha256": "8965ce0a871ecdaa894c794ff985808b98901e5aa73982349ff69e818895c6d6"
+    },
+    {
+      "path": "scripts/edam-apps-script.js",
+      "bytes": 2056,
+      "sha256": "f0cfb85d6011deda9f713f5af8e66db8038774d259d364f08b9d74f7addfcc6c"
+    },
+    {
+      "path": "scripts/edam-auto.sh",
+      "bytes": 3552,
+      "sha256": "6e3bb113428b2a357fd56357196faf3a081c7ddb754fd3e22eec87e5c40e8ba7"
+    },
+    {
+      "path": "scripts/install-edam-studio.sh",
+      "bytes": 1375,
+      "sha256": "d662edf289bd7799f4649bb3ff0790abab0a19750f3b840a0eb5653952e95564"
+    },
+    {
+      "path": "sdk/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "sdk/api_server.py",
+      "bytes": 3921,
+      "sha256": "bbff4aa9516086166cc7ccadb35c5b002a4f7d93b9dd1ea53568b6c745829ddd"
+    },
+    {
+      "path": "sdk/cpp/cds_guard_bridge.cpp",
+      "bytes": 1967,
+      "sha256": "e717981fd6b567c48eff0b7b45340d05ea0260c3a16c838f971278383b01f9a3"
+    },
+    {
+      "path": "sdk/sovereign_orchestrator.proto",
+      "bytes": 979,
+      "sha256": "3e0f130470bb9481c2739bc6ee4ae393988837a6dfa6da065048846b2dd8b88c"
+    },
+    {
+      "path": "sql/worm_ledger_postgres.sql",
+      "bytes": 2903,
+      "sha256": "40f63f7a31308e2202ac9f53e32cf823a38626c7da0151123a324ffd8bf6a6e7"
+    },
+    {
+      "path": "substrates/Info_Layer_SmartContract_MCP_Executable_Payload.json",
+      "bytes": 1312187,
+      "sha256": "fcfa3aa3b1019c1b68534c42decdad2b8cb65593b61ce1e68e33d5b26a998bb4"
+    },
+    {
+      "path": "substrates/ZK_WITNESS_INPUTS.json",
+      "bytes": 552,
+      "sha256": "a6a739a8d630a55867e7f30a28734c45856f9b07af42855ee72937e530bbefc8"
+    },
+    {
+      "path": "substrates/casl_genesis_execution_receipt.json",
+      "bytes": 11876,
+      "sha256": "835924ea3d7252c808b04298205f0aac37d676082155c15d9fa2da56a4684078"
+    },
+    {
+      "path": "substrates/corpora/INDEX.json",
+      "bytes": 25467,
+      "sha256": "57982762a46b2c8dd25d38c0fca8cbeb574a56d933f04f435c3bc269b410fd92"
+    },
+    {
+      "path": "substrates/corpora/atlas_web.db",
+      "bytes": 102400,
+      "sha256": "5920ee8f03ddf5e2eebefae4d1ab12e24ed371487c83f122194ec45783862bef"
+    },
+    {
+      "path": "substrates/corpora/build_zafla_272_corpus.py",
+      "bytes": 21287,
+      "sha256": "c91fd65f0fa526b5b9d764c1b423a9ff55960d51e3e03312100d684bcbb83ca5"
+    },
+    {
+      "path": "substrates/corpora/corpus_triplets.jsonl",
+      "bytes": 165418,
+      "sha256": "8d940cd00992a7304976644ceeb6e65b042151980979a9b2c02062938a487f23"
+    },
+    {
+      "path": "substrates/corpora/followthemoney_entities.jsonl",
+      "bytes": 82436,
+      "sha256": "6740f0f5e36039c31eca872158234876941ea47a117bc71ee507602d5b128f46"
+    },
+    {
+      "path": "substrates/corpora/zafla_wp_2026_1130_rev1_272.json",
+      "bytes": 358620,
+      "sha256": "a2f6b3762ef974396b3f78b3132483720057755154af28abf6c3fb6175d91256"
+    },
+    {
+      "path": "substrates/vivifactor_kemar_aes69_hrir.sofa.json",
+      "bytes": 115554,
+      "sha256": "1c5124dac5ac89d631e3e3c90e5558e3dbcf083f10151b190acfa8d4b5f01770"
+    },
+    {
+      "path": "substrates/x402_qua\u0443ntum_crypto.png",
+      "bytes": 197655,
+      "sha256": "0b170ee8d25218b4b8a09e059c32d61923f150a382ce8734495ca115a6992b4a"
+    },
+    {
+      "path": "tests/run_full_verification.py",
+      "bytes": 8866,
+      "sha256": "8aa55d4a560e5d7b6c21684e9aba10916289b414b238ce30b6941947ebe50cc5"
+    },
+    {
+      "path": "tests/run_reality_organism_verification.py",
+      "bytes": 11296,
+      "sha256": "a3868889e9d616d2e7073331bd9ccfc7c3408d6f054ad1419348608c5c83cbb7"
+    },
+    {
+      "path": "vendor_repos/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/guide/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/guide/absolute_runtime.py",
+      "bytes": 14668,
+      "sha256": "b913041048a94cbe29158d6f695f702506a1420557a52994d6a9ed03e8e76882"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/guide/audit-record.example.json",
+      "bytes": 175,
+      "sha256": "82d5f1dc0537e54c13e0fda8e461cfe4bd56b1b92edb8b80da2f0c1f6da71836"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/guide/event.example.json",
+      "bytes": 802,
+      "sha256": "f570c977d948bc6839b9e1bee96f630e93cfed711c36c044da8253b26b0c22ee"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/guide/policies.example.json",
+      "bytes": 300,
+      "sha256": "995bfb2efbda7a8b283cf96a5e5cd540d74f397815706cabe40cff0e89fda957"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/guide/search-index.example.json",
+      "bytes": 1332,
+      "sha256": "05a6b72aab3c50420d2d80eaa3de8a49c781fe1c86339b793467a86cd1e29b5b"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/guide/test_runtime.py",
+      "bytes": 2442,
+      "sha256": "8a0d7f96d12d594039669a37e98092c4d2c60a0ad714c138e3b293da3ce4f704"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/apps/terminal/terminal.wit",
+      "bytes": 864,
+      "sha256": "3071c0583d65e434c649b25df84f453b6b77a37f23577e23d89b610f6ab1b441"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/core/event-bus/absolute-event.schema.json",
+      "bytes": 3959,
+      "sha256": "cc8e6ec409929331985fc701a41b670b64650d2ab215c5ff4c065763ba508ffb"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/core/policy-engine/capabilities.json",
+      "bytes": 1525,
+      "sha256": "24b2832d8d2e3ed77113c5c4d091028db30afa78cded484a53e673231d0aa0fa"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/core/vault/vault-format.md",
+      "bytes": 861,
+      "sha256": "ba7af7a36b959e6216e7836b19e4a374c8ef152e6085d58f8d5cddb79f558eb4"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/update/rekor/rekor-entry-template.json",
+      "bytes": 322,
+      "sha256": "44b18af19f12135ec0db677879401ba1bf392a234c682fe83b01cc8df4c0e8d1"
+    },
+    {
+      "path": "vendor_repos/absolute/absolute/update/tuf/roles.json",
+      "bytes": 776,
+      "sha256": "9964f81bedb949e976fa141bf3b52c66fd336cbb4d731092c80928deb4f061d4"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/core/stlc_policy_engine.c",
+      "bytes": 15647,
+      "sha256": "8ad289391908b5c524e9d129e427839d0580af1c22d0c36722cc08bc3a4724c7"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/core/stlc_policy_engine.h",
+      "bytes": 8289,
+      "sha256": "5d97fe2f00c3a3b8b1014923a4da02484b446b53d976fe572a6e01edca55860c"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/test_core.c",
+      "bytes": 9967,
+      "sha256": "b127503fb94d15b0b6bc0d1bf5b1ca713ec106f706fc240842350e32a1cf8d31"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/utils/crypto_utils.c",
+      "bytes": 7777,
+      "sha256": "149b0b290c7349db0e7b4635dccf1edf08de4f9a035bafe2670a2dcc981ba81a"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/utils/crypto_utils.h",
+      "bytes": 2862,
+      "sha256": "db27647d917ac768ed7918f3166b9416a8f6189da01ac8a4c9211be3809e3bdb"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/utils/hash_table.c",
+      "bytes": 9891,
+      "sha256": "db5e3451670aee6b8aae190c378c1ffa9d0d0c8a96e7c346b1d59fffba671b8d"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/utils/hash_table.h",
+      "bytes": 2120,
+      "sha256": "c174c5e21a3dbba087a49eff21579913383eeda1a53b55970620ff172ab02320"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/utils/ring_buffer.c",
+      "bytes": 6941,
+      "sha256": "7cf1a6538a1813ed0f203ee5c3c4e4037a60f94ae79b91f6efd4c9d01e74b32a"
+    },
+    {
+      "path": "vendor_repos/absolute/c_core/utils/ring_buffer.h",
+      "bytes": 1669,
+      "sha256": "59f6bae21569a07c6a813075113595536d3e57393976fba23106f2981dbc90fc"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/data_enrichment_engine.py",
+      "bytes": 28874,
+      "sha256": "5a8935c03514907d0442de8d46c58c8f88a58e9db29b379818fc3bc9a47f6737"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/doh_dns_discovery.py",
+      "bytes": 26124,
+      "sha256": "76ce03eae2a08db3250f339c2359695a0bb5d58dc74c032650a98e0f7ce1999a"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/gematria_primuss.py",
+      "bytes": 9890,
+      "sha256": "7b40e72e815bb1b6548e6fb0d82b3d58ad816507abf6d192cdeddd0808219ae2"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/government_data_integration.py",
+      "bytes": 24583,
+      "sha256": "7bfe1f3fdfd7db46e1616251c0173375c502b2b2c8066358fc441cc5ccb981ab"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/liber_primuss_rsa.py",
+      "bytes": 11048,
+      "sha256": "546aabc46779304c6104f5f332574757d956ad5d90c0b24a579a1263b8c54407"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/osint_automation.py",
+      "bytes": 19881,
+      "sha256": "411cf91a7c76801c9aae76110f0a187eda9adb74bd422fbb4af6dceeb950cf19"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/privacy_toolkit.py",
+      "bytes": 19928,
+      "sha256": "f32fb6b6b700a127fa12e08e9651514d4f6049aa6a483ab7eb292713a01dc83d"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/realtime_acquisition.py",
+      "bytes": 24399,
+      "sha256": "fe733f3a89bacbd9e2d80f4dfa483c5228cbeb9874da116663db07a02f38f5c4"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/regenerative_finance.py",
+      "bytes": 28640,
+      "sha256": "fe582c061f6ec8a2ea2a517d653cb3aa36ce6d4384d6a0b05cde4e0cd18b91e7"
+    },
+    {
+      "path": "vendor_repos/absolute/py_modules/techdoc_parser.py",
+      "bytes": 23988,
+      "sha256": "c36ac0e364d4858bc3a21e05ca5ab9ed17aee2136ae0f3afcffec334cbface0a"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_core/__init__.py",
+      "bytes": 422,
+      "sha256": "666bd9e54d5c2984376e3bc82fd0db626248e3e3838483f86896f3f68c38c6c5"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_core/axioms_and_observer.py",
+      "bytes": 5856,
+      "sha256": "7c044b4946675a750487a6c958cbad27d9056ea70078c4acd5468a789fd71a21"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_core/f2t2ea_geoint_edge_synthesis.py",
+      "bytes": 4043,
+      "sha256": "1d2db0d8024710130aa4960d9660de602cc2022523c2c3bff9866709ca8f33d3"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_core/formal_verification_engine.py",
+      "bytes": 6787,
+      "sha256": "7bd50fb48f9872310f8365438943666be32d0b13163cbfe3f2f57aea6f699bb3"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_core/merkle_dag_cas.py",
+      "bytes": 5090,
+      "sha256": "5979b95e1db7da9065dfe65ee67a0b6a10692050961931517d902dc1a64b4ee1"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_core/vector_semantic_manifold.py",
+      "bytes": 9110,
+      "sha256": "0dbcfe5788a69e53ad8dbae4917b8fd61052fa357af5915e0370ea779a393dff"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/alphabet_control_manifold.ts",
+      "bytes": 33978,
+      "sha256": "c34614d500f3f3e73cb3177db951aa2a159b3929ecd886f37cc4f8f025ee0eca"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/causal_ir_compiler.ts",
+      "bytes": 76490,
+      "sha256": "2cd6e1f2bf27d0535822e387f988721ec7e12f3cbbf43e66c08081c95f401a95"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/components_catalog.json",
+      "bytes": 71604,
+      "sha256": "1e4d70b92a95db38d892a8dc00e2d75649e9251efa39dd4197e29a6b11827019"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/engine.test.ts",
+      "bytes": 28250,
+      "sha256": "4cd08ac533e2ff954d19e274e9883259a33dc205470c6ea75e82f692c8d89ad6"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/engine.ts",
+      "bytes": 29933,
+      "sha256": "6cdf11489222114fa2cd7d6121a559e12fca21b1dbfc4b8a0655c57d515f411e"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/exascale_system.ts",
+      "bytes": 66534,
+      "sha256": "31ed655fb201573734ff583128a1d21d16b034fa6cc3c4d19a44cd15423bd445"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/laplace_causal_contract.ts",
+      "bytes": 94731,
+      "sha256": "79d0a6be139787ebf574c45f315d925d31d641512f837a1ccf730b5151a1b956"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/search_grounding.ts",
+      "bytes": 4827,
+      "sha256": "99366960afae2069907fff853d73816190a9b479103f675f3af7118cbf05b0f0"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/sha3.ts",
+      "bytes": 4526,
+      "sha256": "ecebeca2ac6349e9dcc2e991636f084250e04b1d6cc4240d7a7586294e6ee027"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/casl_ts/specs.ts",
+      "bytes": 10663,
+      "sha256": "2c62081441be862845f3591552efab5a6bece8643eba2e60a6d7b5bd24a23103"
+    },
+    {
+      "path": "vendor_repos/unfailing_precision/ontologies/components_catalog.json",
+      "bytes": 71604,
+      "sha256": "1e4d70b92a95db38d892a8dc00e2d75649e9251efa39dd4197e29a6b11827019"
+    },
+    {
+      "path": "vendor_repos/zafla_bica/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor_repos/zafla_bica/bica_engine.py",
+      "bytes": 56316,
+      "sha256": "fbf73403d9f3fd29fc24e6e161addc388ef795329157c03a086fb4238e5471a5"
+    },
+    {
+      "path": "vendor_repos/zafla_bica/zafla_attest.py",
+      "bytes": 3534,
+      "sha256": "f397ff804f4e398d94a3b9d010a839bb9ea8934f897d5f4af8487047dc6e5cfc"
+    },
+    {
+      "path": "wora/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wora/clr/SovereignClrGate/Program.cs",
+      "bytes": 5875,
+      "sha256": "c05bfe90019abdf351f195206333789ca3e762d388a6fe01424eb2ccf714d696"
+    },
+    {
+      "path": "wora/clr/SovereignClrGate/SovereignClrGate.csproj",
+      "bytes": 516,
+      "sha256": "6a7442f314010ff4f445b277c2a725bbe6a629256ea89aa07e0d3863c0b1150c"
+    },
+    {
+      "path": "wora/onnx/sovereign_cnn_pinn.onnx",
+      "bytes": 1994,
+      "sha256": "9948390aeb1936480279e9e595167a178ed32d202e56a711203549a9d35bc145"
+    },
+    {
+      "path": "wora/wasm/mls_flow_gate.wasm",
+      "bytes": 109,
+      "sha256": "e3a17961d956866aa22939c3cab557cfa5514665bc67b6a74b644ef7ca30f450"
+    },
+    {
+      "path": "worm/expanded_issue_tracker.db",
+      "bytes": 28672,
+      "sha256": "2af132e698ec73c39cf7e59ac356945d7495d9c97fd680f05deb3fc7a0e0e448"
+    },
+    {
+      "path": "worm/strap1_enclave_worm.db",
+      "bytes": 12288,
+      "sha256": "2f9c69005aa7982907aebe1929f4b0e9b21c012d6fa792c96eee20fa99d12b08"
+    },
+    {
+      "path": "worm/verification_receipt.json",
+      "bytes": 12211,
+      "sha256": "4f14103cd9cb0262d6b018be4a6a400887eab3b6e1315688b5829834ab99eaf6"
+    }
+  ]
+}

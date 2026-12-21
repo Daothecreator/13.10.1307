@@ -1,0 +1,72 @@
+{
+  "built_at": "2026-12-18T20:25:00-08:00",
+  "file_count": 16,
+  "files": {
+    "README.md": {
+      "sha256": "6d3fc4fa6760c755fc6ec060943c8a29090525d61644cd6ab7d8c8eb04d4cb65",
+      "size_bytes": 2205
+    },
+    "data/causal_knowledge_graph.graphml": {
+      "sha256": "3252d6f1b7781c46ac8f8c528dcb276f79854b1ad3f308d7bbadfd336fb094ee",
+      "size_bytes": 143545
+    },
+    "data/causal_knowledge_graph.json": {
+      "sha256": "c0a5c2053f42760b2900b0d324e7ebb788ae4ea57b7c108a0ce8781bf6745ac9",
+      "size_bytes": 233662
+    },
+    "data/discrepancies_2026_complete.csv": {
+      "sha256": "5196113431863ccb2efe2037afc7206d507b04b367792742d8a2db2ef3a1ff3f",
+      "size_bytes": 147806
+    },
+    "data/discrepancies_2026_complete.json": {
+      "sha256": "be5814b82d9ebaa5b973e4c797df3837652e4b77b63c9067863a3fb355c625d6",
+      "size_bytes": 195174
+    },
+    "data/identifiers_registry_complete.csv": {
+      "sha256": "2ac0d2acda3b25bee7a4f42161a30556047a87452b2a9e1b2885458edbabd0f4",
+      "size_bytes": 19474
+    },
+    "data/identifiers_registry_complete.json": {
+      "sha256": "a2713e53cfccd7de60e1c07c4e28a42d063cd64d65e9b9a43bf45768650842d0",
+      "size_bytes": 73266
+    },
+    "data/raw_extracted_406.json": {
+      "sha256": "f316885c76213e726e6e5079222c463e4268412d987ac5ee552b4bacd0f8106a",
+      "size_bytes": 358318
+    },
+    "data/urls_registry_complete.csv": {
+      "sha256": "94daaa2660b3d60a8c2c33f9fa9fa35058fab4df57ebb84d794c09a109988589",
+      "size_bytes": 192672
+    },
+    "data/urls_registry_complete.json": {
+      "sha256": "ecb6de5727008e51bb67fe3f02dbc76d7388fdd0d6147185ca0cbf58dd379e55",
+      "size_bytes": 474567
+    },
+    "data/verified_english_complete_383.csv": {
+      "sha256": "cba4fd8eda39109f48620d8acb2c614929a28efd28169d209cf5954fecb5fbb2",
+      "size_bytes": 483776
+    },
+    "data/verified_english_complete_383.json": {
+      "sha256": "b8df5ec58beccc8ff596bbbdef2d12819a0f0eaaf60a2be40e5bcadb3c973ddf",
+      "size_bytes": 813363
+    },
+    "database/archive_worm.sqlite3": {
+      "sha256": "153f0cfc5734e031ed7d97095a0c9c95c95c6e39ec83e4c29bd151b9637c485e",
+      "size_bytes": 1748992
+    },
+    "database/schema.sql": {
+      "sha256": "4ae324361bb62874fb0dba53b98cdcabc10be663332681df02594ea5d9428ccb",
+      "size_bytes": 4225
+    },
+    "reports/master_complete_english_dossier_2026.md": {
+      "sha256": "affb7fa04628da93f913632035a6e6f81362b412fa7fd307316a9b01bac8b0c6",
+      "size_bytes": 559081
+    },
+    "scripts/verify_archive.py": {
+      "sha256": "dc0e4112fbb878bcd601ca9de1a0b89d5753660008d771ca2fa3e25866cf7fed",
+      "size_bytes": 6467
+    }
+  },
+  "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+  "policy_id": "FLA-POL-2026-ZA01"
+}

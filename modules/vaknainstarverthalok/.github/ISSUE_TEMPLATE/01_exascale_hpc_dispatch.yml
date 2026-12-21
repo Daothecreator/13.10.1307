@@ -1,0 +1,51 @@
+name: "1. Exascale HPC & Scientific Compute Dispatch (424242-HPC)"
+description: "Submit an authorized cross-domain compute dispatch request across Frontier, Fugaku A64FX, LUMI, El Capitan, Aurora, or JUPITER"
+title: "[HPC-424242]: "
+labels: ["activation:424242-HPC", "layer:exascale-hpc", "role:system-architect"]
+assignees: ["Daothecreator"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **System Architect / Ontologic Cause / CTO**: Davyd Kochuhur / Zero Azimuth Vivifactor (`raresoundbox@gmail.com` | GAIA ID `105528686593829564837`)
+        **Liability Gate**: `STRAP1EnclaveNetwork.sol` (`Sovereign-WORM` SHA-256 Receipt)
+  - type: dropdown
+    id: target_fabric
+    attributes:
+      label: "Target Exascale Compute Fabric"
+      options:
+        - "Frontier (AMD MI250X / Slingshot-11 / Slurm)"
+        - "Fugaku (ARM A64FX / Tofu-D / PJM — 442 Petaflops)"
+        - "LUMI (AMD MI250X / Slurm)"
+        - "El Capitan (AMD MI300A / Flux)"
+        - "Aurora (Intel PVC / PBS + DAOS)"
+        - "JUPITER (NVIDIA GH200 / ParaStation Slurm)"
+    validations:
+      required: true
+  - type: dropdown
+    id: scientific_engine
+    attributes:
+      label: "Scientific / AI Engine"
+      options:
+        - "Ab Initio RHF / Gaussian GTO (B3LYP/6-31G(d) / STO-3G)"
+        - "Plane-Wave DFT (Quantum ESPRESSO / VASP)"
+        - "Conditional Protein Reverse Diffusion (AlphaFold / 3D Backbone)"
+        - "Neuro-Symbolic FOL + Physics-Informed Neural Network (L-BFGS / Adam)"
+        - "OpenQASM 3.0 Clifford+T Quantum Circuit"
+        - "WORA Portable Execution (Wasm / .NET CoreCLR / ONNX Runtime)"
+    validations:
+      required: true
+  - type: input
+    id: payload_hash
+    attributes:
+      label: "Payload SHA-256 Digest (bytes32)"
+      placeholder: "0x..."
+    validations:
+      required: true
+  - type: textarea
+    id: mls_justification
+    attributes:
+      label: "MLS Enclave Labels & STRAPSO Co-Signature Justification"
+      description: "Specify Subject Label (DV, Mask, Tier), Target Label, and whether STRAPSO co-signature is attached."
+    validations:
+      required: true

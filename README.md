@@ -144,3 +144,17 @@ Research_Report_DoD_Cloud_eBPF_Security.md summarizes analysis across these topi
 Repository owner: @Daothecreator/Zero Azimuth Vivifactor
 
 nd open a PR.
+
+---
+
+## Unified modules
+
+The repository includes three integrated source systems as first-class modules:
+
+| Module | Source repository | Local path |
+| --- | --- | --- |
+| Cross-registry graph indexer and discrepancy solver | [Global-IPLD-SCITT-Cross-Registry-Graph-Indexer-Automated-Cross-Modal-Discrepancy-Solver](https://github.com/Daothecreator/Global-IPLD-SCITT-Cross-Registry-Graph-Indexer-Automated-Cross-Modal-Discrepancy-Solver) | [`modules/global-ipld-scitt-cross-registry`](modules/global-ipld-scitt-cross-registry) |
+| Institutional ballistics and justice archive | [300-30-3-The-Ballistics-of-Justice-Against-the-Destroyers-of-Meaning](https://github.com/Daothecreator/300-30-3-The-Ballistics-of-Justice-Against-the-Destroyers-of-Meaning) | [`modules/ballistics-of-justice`](modules/ballistics-of-justice) |
+| VAKNAINSTARVERTHALOK sovereign orchestration system | [VAKNAINSTARVERTHALOK](https://github.com/Daothecreator/VAKNAINSTARVERTHALOK) | [`modules/vaknainstarverthalok`](modules/vaknainstarverthalok) |
+
+Each module retains its original layout and documentation. The machine-readable registry is [`modules/modules.json`](modules/modules.json). Treat module directories as parts of the same repository-wide evidence and verification corpus.

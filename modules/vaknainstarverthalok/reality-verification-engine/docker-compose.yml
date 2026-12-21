@@ -1,0 +1,44 @@
+services:
+  reality-terminal:
+    build: .
+    container_name: bica-reality-verification-engine
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      - POLICY_ANCHOR=FLA-POL-2026-ZA01
+      - PROTOCOL_ID=a8f3c9d2e1b40571
+      - POSTGRES_DSN=postgresql://worm_writer:worm_secret@postgres-worm:5432/bica_worm
+      - CLICKHOUSE_HTTP_URL=http://clickhouse-telemetry:8123
+    volumes:
+      - ./runtime:/opt/reality-verification-engine/runtime
+    depends_on:
+      - postgres-worm
+      - clickhouse-telemetry
+    restart: unless-stopped
+
+  postgres-worm:
+    image: postgres:16-alpine
+    container_name: bica-postgres-worm
+    environment:
+      - POSTGRES_DB=bica_worm
+      - POSTGRES_USER=worm_writer
+      - POSTGRES_PASSWORD=worm_secret
+    volumes:
+      - pg_worm_data:/var/lib/postgresql/data
+      - ./storage/bitemporal_worm.sql:/docker-entrypoint-initdb.d/01_bitemporal_worm.sql:ro
+    ports:
+      - "127.0.0.1:5432:5432"
+
+  clickhouse-telemetry:
+    image: clickhouse/clickhouse-server:24.8-alpine
+    container_name: bica-clickhouse-telemetry
+    volumes:
+      - ch_telemetry_data:/var/lib/clickhouse
+      - ./storage/clickhouse_telemetry.sql:/docker-entrypoint-initdb.d/01_clickhouse_telemetry.sql:ro
+    ports:
+      - "127.0.0.1:8123:8123"
+      - "127.0.0.1:9000:9000"
+
+volumes:
+  pg_worm_data:
+  ch_telemetry_data:

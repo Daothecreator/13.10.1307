@@ -1,0 +1,28 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Native C/C++ & .NET build outputs
+build/
+sdk/cpp/cds_guard_bridge
+hpc/cpp_hpc_runtime
+wora/clr/**/bin/
+wora/clr/**/obj/
+.dotnet/
+
+# SQLite WAL / SHM runtime journals & live terminal lakehouse scratch
+*.db-wal
+*.db-shm
+*.sqlite3-wal
+*.sqlite3-shm
+worm/reality_bitemporal_worm.db
+worm/lakehouse/
+reality-verification-engine/runtime/
+vendor_repos/zafla_bica/*.attractor
+
+# Temporary scratch
+/tmp/

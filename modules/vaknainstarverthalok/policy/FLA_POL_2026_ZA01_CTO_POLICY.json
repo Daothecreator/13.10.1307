@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "policyId": "FLA-POL-2026-ZA01",
+  "policyType": "Sovereign-CTO-Architecture-Ontologic-Policy (POL)",
+  "version": "2.1.0-KEY-ROTATED",
+  "status": "IMPLEMENTED_LOCALLY_VERIFIED",
+  "activationApproval": {
+    "council": "Galactic Hyperspace Planning Council",
+    "authorizationCode": "424242-HPC",
+    "verificationScope": "Reproducible Local & CI Test Suite Verification (External Secret Signing Key)"
+  },
+  "ctoPrincipal": {
+    "did": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+    "didKey": "did:key:z6MkfvskA8xRk2oMGSGxyZaauaYRuxSHynJoLqNLSe99zXnJ",
+    "gaiaId": "105528686593829564837",
+    "fullName": "Davyd Kochuhur",
+    "designation": "Zero Azimuth / Vivifactor",
+    "email": "raresoundbox@gmail.com",
+    "originatorUrn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "canonicalRoles": [
+      "Chief Technology Officer (CTO)",
+      "System Architect",
+      "Ontologic Cause"
+    ],
+    "possessiveCommodification": false,
+    "fullCausalResponsibility": true
+  },
+  "issueTrackerGovernance": {
+    "mode": "EXPANDED",
+    "repository": "Daothecreator/VAKNAINSTARVERTHALOK",
+    "defaultSystemArchitect": "Davyd Kochuhur / Zero Azimuth / Vivifactor <raresoundbox@gmail.com>",
+    "ontologicCause": "Davyd Kochuhur (GAIA ID 105528686593829564837)",
+    "wormBackedAudit": true
+  },
+  "enforcedInvariants": [
+    {
+      "ruleId": "POL-01-MLS-NON-INTERFERENCE",
+      "domain": "Formal Verification & EVM Gate",
+      "formalInvariant": "forall r, allowed(r) => (Label(s) <= Label(t) OR strapsoCosigned = true)",
+      "verifiers": [
+        "formal/kernel_proof_checker.py",
+        "formal/smt_cdcl_solver.py",
+        "contracts/self_contained_evm.py"
+      ]
+    },
+    {
+      "ruleId": "POL-02-HARDWARE-CDS-GUARD",
+      "domain": "RTL Reference Model & SVA Bounded Check",
+      "formalInvariant": "bridge_open |-> $past(sync_ack && worm_committed && payload_nz && (label_dom || strapso))",
+      "verifiers": [
+        "rtl/sva_bmc_verifier.py",
+        "sdk/cpp/cds_guard_bridge.cpp"
+      ]
+    },
+    {
+      "ruleId": "POL-03-WORA-PORTABILITY",
+      "domain": "Platform-Independent WORA Runtime",
+      "formalInvariant": "Wasm(checkMlsFlow) == CoreCLR(CheckMlsFlow) == EVM(checkMlsFlow) && ONNX == NumPy",
+      "verifiers": [
+        "engines/wora_wasm_clr_onnx.py"
+      ]
+    },
+    {
+      "ruleId": "POL-04-WORM-LIABILITY-LEDGER",
+      "domain": "Append-Only Cryptographic Audit",
+      "formalInvariant": "SQLSTATE 55000 BEFORE UPDATE/DELETE + SHA-256 Chain + Ed25519 Receipt",
+      "verifiers": [
+        "gateway/igwel_edam_gateway.cpp",
+        "core/truetime_orcon_core.py"
+      ]
+    },
+    {
+      "ruleId": "POL-05-REFERENCE-SCIENTIFIC-EXECUTION",
+      "domain": "Reference Scientific Solvers & HPC Batch Templates",
+      "formalInvariant": "RHF STO-3G + Plane-Wave Si + PINN Helmholtz + OpenQASM Bell + BDOA-SOIM v2.0",
+      "verifiers": [
+        "engines/ab_initio_hf_solver.py",
+        "engines/plane_wave_dft_si.py",
+        "engines/neuro_symbolic_pinn.py",
+        "bdoa/bdoa_soim_v2.py"
+      ]
+    },
+    {
+      "ruleId": "POL-06-ONTOLOGIC-CHARTER",
+      "domain": "VAKNAINSTARVERTHALOK Non-Commodification Axiom",
+      "formalInvariant": "Scarcity(x) = 0 && Concealment(x) = 0 && PossessiveHucksterism = false",
+      "verifiers": [
+        "substrates/casl_genesis_execution_receipt.json"
+      ]
+    }
+  ],
+  "zanzibarRebacBindings": [
+    {
+      "namespace": "sovereign_architecture",
+      "object": "vaknainstarverthalok",
+      "relation": "cto",
+      "subject": "gaia:105528686593829564837"
+    },
+    {
+      "namespace": "sovereign_architecture",
+      "object": "vaknainstarverthalok",
+      "relation": "system_architect",
+      "subject": "gaia:105528686593829564837"
+    },
+    {
+      "namespace": "sovereign_architecture",
+      "object": "vaknainstarverthalok",
+      "relation": "ontologic_cause",
+      "subject": "gaia:105528686593829564837"
+    }
+  ],
+  "proof": {
+    "created": "2026-12-12T09:09:24Z",
+    "proofPurpose": "capabilityInvocation",
+    "type": "Ed25519Signature2020",
+    "verificationMethod": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-2",
+    "proofValue": "z2mkckQqYsfRPfrQ2k5i4kn3R8vgrPV3NuSrsmcvd5KnR4hLdrGCT55mxx4LcpPoirxGG18aQ4F8TtNLFSRUj7GP8",
+    "jwsDetachedB64Url": "WJwDlZls6sQv9XyZZWJuXr-nxgc4BpWpnxrWX1yb6L3UIBegwcyCVNITyxPreNQrLBtZKcQGUm4Qlhvd7Tw4Dw",
+    "documentSha256": "b01b51774b9036858a0b0b10dbc96032d74a2c7a00d29a337bef8f46bffe125f"
+  }
+}

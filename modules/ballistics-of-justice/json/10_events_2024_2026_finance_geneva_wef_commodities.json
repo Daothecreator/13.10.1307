@@ -1,0 +1,207 @@
+{
+  "dataset": "10_events_2024_2026_finance_geneva_wef_commodities",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 25,
+  "records": [
+    {
+      "date_iso": "2024-04-03",
+      "institution": "BIS Innovation Hub / SNB / 6 CBs",
+      "named_actors": "Cecilia Skingsley (Head, BISIH)",
+      "event_title": "Launch of Project Agorá; Prototype Report 2026-05-27",
+      "verified_outcome": "7 central banks + IIF; atomic multi-currency settlement demonstrated May 2026; Real-Value Testing July 2026 with 28 financial institutions.",
+      "source_url": "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments"
+    },
+    {
+      "date_iso": "2024-05-31",
+      "institution": "UBS Group AG (Zurich)",
+      "named_actors": "Sergio P. Ermotti (CEO); Colm Kelleher (Chair)",
+      "event_title": "UBS AG + Credit Suisse AG parent & Swiss entity mergers (May/Jul 2024)",
+      "verified_outcome": "Credit Suisse AG ceased legal existence 2024-05-31; domestic Swiss merger 2024-07-01; FY24 net profit USD 5.1B, USD 7.5B gross cost saves.",
+      "source_url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20240531-pbm.html"
+    },
+    {
+      "date_iso": "2024-06-11",
+      "institution": "BCBS (Basel)",
+      "named_actors": "Erik Thedéen (BCBS Chair, Governor Riksbank)",
+      "event_title": "Erik Thedéen succeeds Pablo Hernández de Cos as BCBS Chair",
+      "verified_outcome": "3-year term; Swiss Basel III Final (CAO SR 952.03) entered into force 2025-01-01.",
+      "source_url": "https://www.bis.org/media-releases/20240513-erik-thedeen-appointed-chair-basel-committee-banking-supervision"
+    },
+    {
+      "date_iso": "2024-07-01",
+      "institution": "Swiss Re (Zurich)",
+      "named_actors": "Andreas Berger (Group CEO); Jacques de Vaucleroy (Chair, Apr 2024)",
+      "event_title": "Swiss Re CEO & Chair leadership transition",
+      "verified_outcome": "Andreas Berger succeeded Christian Mumenthaler as Group CEO; de Vaucleroy elected Chair at April 2024 AGM.",
+      "source_url": "https://www.swissre.com/media/press-release/pr-20240403-group-ceo-transition.html"
+    },
+    {
+      "date_iso": "2024-07-11",
+      "institution": "Glencore (Baar/Zug)",
+      "named_actors": "Gary Nagle (CEO); Kalidas Madhavpeddi (Chair)",
+      "event_title": "Completion of 77% EVR coal acquisition & H1 2026 surge",
+      "verified_outcome": "USD 6.93B EVR deal closed; Board retained coal (2024-08-07); FY25 Adj. EBITDA USD 13.5B; H1 2026 Adj. EBITDA USD 10.1B (+86%), Net Income USD 4.4B.",
+      "source_url": "https://www.glencore.com/media-and-insights/news/2026-half-year-report"
+    },
+    {
+      "date_iso": "2024-09-14",
+      "institution": "CSCS 'Alps' / Swiss AI Initiative (Lugano/ETH/EPFL)",
+      "named_actors": "Thomas Schulthess (CSCS); Imanol Schlag (ETH); Martin Jaggi & Antoine Bosselut (EPFL)",
+      "event_title": "Alps GH200 inauguration & Apertus 1.0 / 1.5 LLM releases",
+      "verified_outcome": "10,752 NVIDIA GH200 (434.9 PFlop/s Rmax; #10 TOP500 Nov 2026); open-source Apertus 1.0 (8B/70B, 2025-09-02) & Apertus 1.5/Mini (2026-07-24).",
+      "source_url": "https://actu.epfl.ch/news/apertus-15-building-the-next-generation-of-open--2/"
+    },
+    {
+      "date_iso": "2024-10-01",
+      "institution": "Swiss National Bank (SNB)",
+      "named_actors": "Martin Schlegel (Chair); Antoine Martin (Vice Chair); Petra Tschudin (Member)",
+      "event_title": "SNB Governing Board transition, 0.00% policy rate & CHF 44.2B 9M 2026 profit",
+      "verified_outcome": "Cut rate 6 times from 1.75% (Mar 2024) to 0.00% (Jun 2025), held at 0.00% through 2026-09-24; FY24 profit CHF 80.7B, FY25 CHF 26.1B, 9M 2026 CHF 44.2B.",
+      "source_url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261030"
+    },
+    {
+      "date_iso": "2024-10-31",
+      "institution": "BIS (Basel)",
+      "named_actors": "Agustín Carstens (outgoing GM); Pablo Hernández de Cos (GM from 2025-07-01)",
+      "event_title": "BIS hands over Project mBridge; Hernández de Cos takes office & nominated ECB President",
+      "verified_outcome": "BIS exited mBridge (~$55.5B volume by early 2026); Hernández de Cos assumed BIS GM 2025-07-01 and was nominated ECB President on 2026-11-26; Fabio Panetta became BIS Board Chair 2026-06-03.",
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+    },
+    {
+      "date_iso": "2025-01-01",
+      "institution": "Trafigura (Geneva)",
+      "named_actors": "Richard Holtum (CEO); Jeremy Weir (Chair); Stephan Jansma (CFO)",
+      "event_title": "Trafigura CEO handover & H1 2026 USD 4.1B net profit",
+      "verified_outcome": "Holtum succeeded Weir after USD 1.1B Mongolia oil fraud loss (FY24); FY25 net profit USD 2.666B; H1 2026 net profit USD 4.1B, record liquidity USD 19.4B.",
+      "source_url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-publishes-2026-half-year-results/"
+    },
+    {
+      "date_iso": "2025-02-01",
+      "institution": "MSC (Geneva)",
+      "named_actors": "Soren Toft (CEO); Diego Aponte (Group President)",
+      "event_title": "End of 2M Alliance, standalone East-West network & >7.2M TEU fleet",
+      "verified_outcome": "Launched 34 standalone East-West loops Feb 2025; surpassed 7.2M TEU capacity (~21.4% global market share) by Feb 2026.",
+      "source_url": "https://gcaptain.com/msc-extends-dominance-as-container-fleet-surpasses-7-2-million-teu/"
+    },
+    {
+      "date_iso": "2025-03-01",
+      "institution": "Ethereum Foundation (Zug)",
+      "named_actors": "Aya Miyaguchi (President); Hsiao-Wei Wang & Tomasz Stańczak (Co-EDs)",
+      "event_title": "EF dual-executive restructuring in Zug",
+      "verified_outcome": "Miyaguchi moved to President; Wang and Stańczak appointed Co-Executive Directors effective 2025-03-17.",
+      "source_url": "https://blog.ethereum.org/2025/03/01/leadership-announcement"
+    },
+    {
+      "date_iso": "2025-04-20",
+      "institution": "World Economic Forum (Cologny/Davos)",
+      "named_actors": "Klaus Schwab (exited); Larry Fink & André Hoffmann (Co-Chairs); Børge Brende (resigned); Alois Zwinggi (President & CEO)",
+      "event_title": "Complete WEF Board & CEO overhaul (2025–2026)",
+      "verified_outcome": "Schwab resigned Apr 2025; Fink & Hoffmann became Co-Chairs (Aug 2025); Brende resigned 2026-02-26; Alois Zwinggi became President & CEO; Davos 2026 held Jan 19–23.",
+      "source_url": "https://www.weforum.org/about/leadership-and-governance"
+    },
+    {
+      "date_iso": "2025-05-06",
+      "institution": "ID Quantique (Geneva) / IonQ",
+      "named_actors": "Grégoire Ribordy (CEO, IDQ); Jordan Shapiro (IonQ)",
+      "event_title": "IonQ completes acquisition of controlling stake in ID Quantique",
+      "verified_outcome": "Integrated IDQ's QKD, QRNG, single-photon detectors, and ~300 patents into IonQ.",
+      "source_url": "https://www.ionq.com/news/ionq-completes-acquisition-of-id-quantique-cementing-leadership-in-quantum"
+    },
+    {
+      "date_iso": "2025-05-20",
+      "institution": "WHO (Geneva — WHA78)",
+      "named_actors": "Tedros Adhanom Ghebreyesus (WHO DG)",
+      "event_title": "Adoption of WHO Pandemic Agreement & US withdrawal budget cut",
+      "verified_outcome": "Adopted WHA78.1 by consensus; cut 2026–2027 base budget from $5.3B to $4.2B (revised $4.26B) after Jan 2025 US withdrawal EO; expanded Spiez WHO BioHub (Jun 2024).",
+      "source_url": "https://www.who.int/news/item/20-05-2025-world-health-assembly-adopts-historic-pandemic-agreement-to-make-the-world-more-equitable-and-safer-from-future-pandemics"
+    },
+    {
+      "date_iso": "2025-06-30",
+      "institution": "SNB (Project Helvetia)",
+      "named_actors": "Martin Schlegel (SNB Chairman)",
+      "event_title": "Extension of Project Helvetia wCBDC pilot to June 2028",
+      "verified_outcome": "Extended SIX SDX pilot and added SIC RTGS-link track to FINMA-licensed SeturionX (public Ethereum settlement).",
+      "source_url": "https://www.snb.ch/en/the-snb/mandates-goals/payment-transactions/projekt_helvetia"
+    },
+    {
+      "date_iso": "2025-07-01",
+      "institution": "Financial Stability Board (FSB, Basel)",
+      "named_actors": "Andrew Bailey (FSB Chair, Governor BoE) succeeding Klaas Knot",
+      "event_title": "FSB Chair handover & 2026 G-SIB List (2026-11-25)",
+      "verified_outcome": "Bailey assumed 3-yr Chair term; 2026 G-SIB list (29 banks) keeps UBS in Bucket 2 (1.5%), moves BNP Paribas up to Bucket 3, MUFG down to Bucket 1.",
+      "source_url": "https://www.fsb.org/2026/11/fsb-publishes-2026-g-sib-list/"
+    },
+    {
+      "date_iso": "2025-07-02",
+      "institution": "Bunge Global SA (Geneva)",
+      "named_actors": "Greg Heckman (CEO); David Mattiske & Julio Garros (Co-COOs)",
+      "event_title": "Closing of USD 8.2B Bunge–Viterra merger",
+      "verified_outcome": "Created ~37,000-employee global agribusiness giant with registered office in Geneva; 9M 2026 net income USD 721M.",
+      "source_url": "https://www.bunge.com/press-releases/Bunge-and-Viterra-Complete-Merger-to-Create-Premier-Global-Agribusiness-Solutions-Company"
+    },
+    {
+      "date_iso": "2025-09-01",
+      "institution": "WTO (Geneva)",
+      "named_actors": "Ngozi Okonjo-Iweala (Director-General)",
+      "event_title": "Start of 2nd 4-year DG term (2025–2029)",
+      "verified_outcome": "Reappointed by consensus Nov 2024; MC13 extended e-commerce moratorium (Mar 2024).",
+      "source_url": "https://www.wto.org/english/news_e/news24_e/gc_29nov24_e.htm"
+    },
+    {
+      "date_iso": "2025-12-05",
+      "institution": "Gavi, the Vaccine Alliance (Geneva)",
+      "named_actors": "Sania Nishtar (CEO); Helen Clark (Board Chair from 2026-01-01)",
+      "event_title": "Gavi 6.0 $9B+ replenishment & 33% staff restructuring",
+      "verified_outcome": "Helen Clark succeeded José Manuel Barroso as Chair; Secretariat headcount cut 33% (643 to 440) under Gavi Leap reform.",
+      "source_url": "https://www.gavi.org/news/media-room/helen-clark-new-chair-gavi-board"
+    },
+    {
+      "date_iso": "2026-01-01",
+      "institution": "CERN (Meyrin/GE)",
+      "named_actors": "Mark Thomson (DG) succeeding Fabiola Gianotti",
+      "event_title": "CERN DG handover, FCC Feasibility Report & LHC LS3",
+      "verified_outcome": "FCC 91 km feasibility report issued Mar 2025; 2026 ESPP updated May 2026; LHC concluded Run 3 and entered Long Shutdown 3 on 2026-06-29.",
+      "source_url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+    },
+    {
+      "date_iso": "2026-01-01",
+      "institution": "UNHCR (Geneva)",
+      "named_actors": "Barham Salih (12th High Commissioner) succeeding Filippo Grandi",
+      "event_title": "UNHCR High Commissioner handover",
+      "verified_outcome": "Former Iraqi President Barham Salih assumed office Jan 1, 2026 leading 14,600+ staff across 128 countries.",
+      "source_url": "https://www.unhcr.org/news/press-releases/grandi-welcomes-election-barham-salih-un-high-commissioner-refugees"
+    },
+    {
+      "date_iso": "2026-04-09",
+      "institution": "Bilderberg Meetings (Washington, D.C.)",
+      "named_actors": "Swiss (CHE): Helene Budliger, André Hoffmann, André Kudelski",
+      "event_title": "72nd Bilderberg Meeting (following Madrid 2024 & Stockholm 2025)",
+      "verified_outcome": "~128 participants from 23 countries; 14 agenda themes incl. AI, Arctic security, digital finance, global trade, transatlantic defense.",
+      "source_url": "https://www.bilderbergmeetings.org/meetings/meeting-2026/participants-2026"
+    },
+    {
+      "date_iso": "2026-06-10",
+      "institution": "Vitol (Geneva)",
+      "named_actors": "Russell Hardy (CEO)",
+      "event_title": "FY 2025 Volumes (USD 343B turnover, 605 mTOE) & 20-yr LNG deals",
+      "verified_outcome": "FY25 net profit ~USD 4.2B–4.5B, USD 5.9B buybacks, USD 29.1B equity; closed Saras stake (2024) & Delfin FLNG 1 / 20-yr IRH LNG deals (Jun 2026).",
+      "source_url": "https://www.vitol.com/vitol-2025-volumes-and-review/"
+    },
+    {
+      "date_iso": "2026-06-15",
+      "institution": "IAIS (Basel)",
+      "named_actors": "Toshiyuki Miyoshi (ExCo Chair); Gerry Cross (SG from 2026-06-15)",
+      "event_title": "IAIS leadership transition",
+      "verified_outcome": "Gerry Cross succeeded Jonathan Dixon as Secretary General; Toshiyuki Miyoshi elected Chair Nov 2025.",
+      "source_url": "https://www.iais.org/2026/04/gerry-cross-appointed-as-next-secretary-general-of-the-international-association-of-insurance-supervisors/"
+    },
+    {
+      "date_iso": "2026-07-25",
+      "institution": "OPCW (The Hague / Swiss Leadership)",
+      "named_actors": "Sabrina Dallafior (Switzerland, Director-General)",
+      "event_title": "First female OPCW Director-General takes office",
+      "verified_outcome": "Swiss diplomat Sabrina Dallafior unanimously elected Nov 2025 (193 states), succeeding Fernando Arias for a 4-yr term.",
+      "source_url": "https://www.armscontrol.org/act/2026-01/news-briefs/opcw-names-new-director-general"
+    }
+  ]
+}

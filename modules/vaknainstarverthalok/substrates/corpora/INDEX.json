@@ -1,0 +1,672 @@
+{
+  "protocol_id": "ZAFLA-DEEP-BLACK-OMNI-INDEX-2026",
+  "policy_envelope": "FLA-POL-2026-ZA01",
+  "generated_at": "2026-11-28T00:00:00Z",
+  "repository": "https://github.com/daothecreator/deep-black",
+  "commit": "7c57ed44c88e009a36a5727bb60efac0231c1671",
+  "author": {
+    "name": "Davyd Kochuhur",
+    "given": "Davyd",
+    "family": "Kochuhur",
+    "ru": "Кочугур Давид Владимирович",
+    "uk": "Кочугур Давид Володимирович",
+    "aliases": [
+      "Zero Azimuth",
+      "Zero Azimuth Vivifactor",
+      "Daothecreator",
+      "Onto-architect (Онтоархитектор)",
+      "Full Liability Authority (ZAFLA⦽)"
+    ],
+    "orcid": "https://orcid.org/0009-0001-2102-3821",
+    "orcid_id": "0009-0001-2102-3821",
+    "email": "raresoundbox@gmail.com",
+    "website": "https://www.zeroisthe.one",
+    "gdev": "https://g.dev/zeroazimuth",
+    "linkedin": "https://www.linkedin.com/in/zeroazimuthvivifactor",
+    "x": "https://x.com/Zeroisthe1",
+    "zenodo_dois": [
+      "10.5281/zenodo.23047989",
+      "10.5281/zenodo.22521582",
+      "10.5281/zenodo.22163685",
+      "10.5281/zenodo.22172493",
+      "10.5281/zenodo.23669859",
+      "10.5281/zenodo.24053313"
+    ]
+  },
+  "corpus_summary": {
+    "total_inventory_files": 31,
+    "fully_parsed_files": 30,
+    "unverified_external_gaps": [
+      "README.md (360 B — offline VM / GitHub raw access blocked)"
+    ],
+    "parsed_bytes": 49469876,
+    "expected_total_bytes": 49470236,
+    "total_pages": 1487,
+    "total_words": 539353
+  },
+  "files": [
+    {
+      "index": 1,
+      "filename": "2026_Sovereign_Governance_Causal_Data_Room.pdf",
+      "bytes": 1769698,
+      "pages": 44,
+      "words": 13355,
+      "sha256": "8993e227a4ce64f95a07aef4d139817aae65daf6b60d4d5f05a91a8427a5f7bc",
+      "sha3_256": "d05b5f453e8337b3093d252b6a4f204ed44733c882de83ebc9572cd997d7608b",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Corporate Governance & Wholesale Monetary Infrastructure",
+      "dossier_path": "dossiers/01_sovereign_governance_causal_data_room.md",
+      "full_text_mirror_path": "full_text_mirrors/01_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "ICIJ Datashare",
+        "SEC/FinCEN Compliance Feeds",
+        "Wikidata",
+        "Google Dataset Search (Croissant)",
+        "DocumentCloud"
+      ]
+    },
+    {
+      "index": 2,
+      "filename": "Alphabet_Global_Ecosystem_Governance_Antitrust_Causal_Dossier_2026 (2).pdf",
+      "bytes": 1272431,
+      "pages": 22,
+      "words": 9379,
+      "sha256": "ecfe3e4e81ca877e99027916ff13c6f239462327b6bc438be695a20ec1ad8efc",
+      "sha3_256": "846e3af1ae1f5779c52b6f2ab2548ab868881acb313566d6762bd0b4b8fdac00",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Antitrust Litigation & Hyperscaler Governance",
+      "dossier_path": "dossiers/02_alphabet_global_ecosystem_antitrust.md",
+      "full_text_mirror_path": "full_text_mirrors/02_full.md",
+      "target_ecosystems": [
+        "SSRN / LawArXiv",
+        "CourtListener / RECAP",
+        "OCCRP Aleph (FtM)",
+        "Wikidata",
+        "Hugging Face Datasets",
+        "OpenAlex"
+      ]
+    },
+    {
+      "index": 3,
+      "filename": "Cross-Border Payment Systems Audit.pdf",
+      "bytes": 453668,
+      "pages": 26,
+      "words": 7508,
+      "sha256": "e66c39da929f630b5d3c7e7bc32a6d070c6ae43f82ea17cfa763f6027ffc63be",
+      "sha3_256": "e61f7cac2118e3aad820052031b37531d003242d98a38bb28fd66bcfb3a60331",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Cross-Border Payments & Monetary Plumbing",
+      "dossier_path": "dossiers/03_cross_border_payment_systems_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/03_full.md",
+      "target_ecosystems": [
+        "BIS / Central Bank Research Indexes",
+        "SSRN",
+        "OCCRP Aleph (FtM)",
+        "Kaggle",
+        "Google Dataset Search (Croissant)"
+      ]
+    },
+    {
+      "index": 4,
+      "filename": "DOGE Infrastructure, Telemetry, and Regulatory Forensic Audit (2025–2026)-1.pdf",
+      "bytes": 968247,
+      "pages": 72,
+      "words": 15319,
+      "sha256": "6fc3066cd1e1f3ab48f702117e06a07f7732c5b558c3cd6150fb7f70ba170a1f",
+      "sha3_256": "2ffa564df23a7cf05807d9d87e53ec30eb7de02315950fd86b15a82724143126",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Federal IT Telemetry & Administrative Law",
+      "dossier_path": "dossiers/04_doge_infrastructure_telemetry_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/04_full.md",
+      "target_ecosystems": [
+        "DocumentCloud / MuckRock",
+        "SSRN / LawArXiv",
+        "CourtListener",
+        "OCCRP Aleph (FtM)",
+        "OSF"
+      ]
+    },
+    {
+      "index": 5,
+      "filename": "Davos_Within_Davos_Wallenberg_Causal_Dossier_2026.pdf",
+      "bytes": 1372776,
+      "pages": 19,
+      "words": 10730,
+      "sha256": "d8fb8072fd9ff2b0f686c8e37014669318ebe3b0f19839fe5a789e2646b306af",
+      "sha3_256": "c3a5be48100ec031fe7e098d62b433daa4e7b155d989f0bc349e2a466cb13000",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Dynastic Industrial Governance & Nordic Capital Interlocks",
+      "dossier_path": "dossiers/05_davos_within_davos_wallenberg.md",
+      "full_text_mirror_path": "full_text_mirrors/05_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "OpenCorporates / GLEIF Crosswalks",
+        "Wikidata",
+        "Zenodo / OpenAlex",
+        "ICIJ Datashare"
+      ]
+    },
+    {
+      "index": 6,
+      "filename": "ENEWETAK_43_NUCLEAR_DETONATIONS_DETERMINISTIC_FORENSIC_DOSSIER.pdf",
+      "bytes": 936839,
+      "pages": 33,
+      "words": 6880,
+      "sha256": "698b79b649a6fcc89cd0b7fb0d425eb850b89894476422675f7fdfd4d6d17388",
+      "sha3_256": "95f592ab91347c3701a0aa1a8e579940719da6b531c35af46af749dfe8f9ff46",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Radiological Forensics & Nuclear Legacy Remediation",
+      "dossier_path": "dossiers/06_enewetak_43_nuclear_detonations.md",
+      "full_text_mirror_path": "full_text_mirrors/06_full.md",
+      "target_ecosystems": [
+        "DOE/OSTI & IAEA Reference Indexes",
+        "Zenodo / OpenAlex",
+        "OSF",
+        "Wikidata",
+        "Google Dataset Search (Croissant)"
+      ]
+    },
+    {
+      "index": 7,
+      "filename": "Forensic Audit and Architectural Analysis of the US Constitution-1.pdf",
+      "bytes": 657904,
+      "pages": 33,
+      "words": 8698,
+      "sha256": "34fc04fd5db7c71b067e1e3ffa03dc1e53c7f4d5efe2e939f2a642deb70ba114",
+      "sha3_256": "394fbde3191dc26212de6aa391264148bc2546b719447db0e16697d9c35aa16f",
+      "epistemic_status": "HISTORICAL_VERIFIED",
+      "decision_domain": "Constitutional Architecture & Legal History",
+      "dossier_path": "dossiers/07_us_constitution_forensic_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/07_full.md",
+      "target_ecosystems": [
+        "SSRN / LawArXiv",
+        "Zenodo / OpenAlex",
+        "Wikidata",
+        "OSF",
+        "Internet Archive"
+      ]
+    },
+    {
+      "index": 8,
+      "filename": "Forensic Infrastructure and Corporate Audit.pdf",
+      "bytes": 488366,
+      "pages": 29,
+      "words": 7050,
+      "sha256": "76055de290dbf4c30c6b8d35560f49c4a677692f74f7b94c3b2e673c17acd863",
+      "sha3_256": "6bb00163fd7ba0367afcc39ac90251e8b056236465ef4451fe57b999b305f755",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Corporate Formation, Routing Fabrics & Monetary Settlement",
+      "dossier_path": "dossiers/08_forensic_infrastructure_corporate_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/08_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "ICIJ Datashare",
+        "RIPE/CAIDA Network Policy Indexes",
+        "Google Dataset Search (Croissant)",
+        "DocumentCloud"
+      ]
+    },
+    {
+      "index": 9,
+      "filename": "Gang_of_Eight_2026_and_G7_Systemic_Statutory_Dossier.pdf",
+      "bytes": 1002074,
+      "pages": 25,
+      "words": 10584,
+      "sha256": "d2c60ba8708eb9648165eafc0df575b534d5ca1602acb8203ec0b305f1ca0af5",
+      "sha3_256": "3b1993e97ec9a58d59653dbd23b76b4b8f5d88ab7f975665c23534760be71b4e",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Intelligence Oversight Statutes & G7 Governance",
+      "dossier_path": "dossiers/09_gang_of_eight_and_g7_statutory_dossier.md",
+      "full_text_mirror_path": "full_text_mirrors/09_full.md",
+      "target_ecosystems": [
+        "SSRN / LawArXiv",
+        "Congressional Oversight / CRS Crosswalks",
+        "Wikidata",
+        "Zenodo / OpenAlex",
+        "DocumentCloud"
+      ]
+    },
+    {
+      "index": 10,
+      "filename": "Genocide.pdf",
+      "bytes": 650987,
+      "pages": 39,
+      "words": 12835,
+      "sha256": "135100b790c055daf83e50c63336fdb1a12f1cc5b0bdbec8695edadcc58d0ebc",
+      "sha3_256": "da4d51a896e7f28504b56ceabb7925bd2bbf4cdb49f5769dc01b275695a2ce22",
+      "epistemic_status": "HISTORICAL_VERIFIED",
+      "decision_domain": "International Humanitarian Law & Historical Atrocity Forensics",
+      "dossier_path": "dossiers/10_genocide_historical_dynamics.md",
+      "full_text_mirror_path": "full_text_mirrors/10_full.md",
+      "target_ecosystems": [
+        "OSF",
+        "Zenodo / OpenAlex",
+        "SSRN / LawArXiv",
+        "Wikidata",
+        "Internet Archive"
+      ]
+    },
+    {
+      "index": 11,
+      "filename": "Global Adult Digital Infrastructure.pdf",
+      "bytes": 693878,
+      "pages": 48,
+      "words": 12129,
+      "sha256": "c7eaeeaa9f5eb990bd297debbf38fd64e3745e24f746daeb7bf025447892457f",
+      "sha3_256": "6b18ab1d31c5211b18bdb2a0a14020305001e4548c268db2423f030d88712526",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Digital Payment Chokepoints & Platform Liability",
+      "dossier_path": "dossiers/11_global_adult_digital_infrastructure.md",
+      "full_text_mirror_path": "full_text_mirrors/11_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "CourtListener / RECAP",
+        "SSRN / LawArXiv",
+        "DocumentCloud",
+        "Wikidata"
+      ]
+    },
+    {
+      "index": 12,
+      "filename": "Global Finance.pdf",
+      "bytes": 1343884,
+      "pages": 25,
+      "words": 7667,
+      "sha256": "61ada61d1bf5e400b3086c8974a82b1241f23c325a7c816b3a978de6728c7fdb",
+      "sha3_256": "917ad07b08256fafc95d8fd28f6d61af9197e934e925220cffec15a007b9762c",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Macroprudential Finance & Monetary Architecture",
+      "dossier_path": "dossiers/12_global_finance_forensic_architecture.md",
+      "full_text_mirror_path": "full_text_mirrors/12_full.md",
+      "target_ecosystems": [
+        "SSRN",
+        "Zenodo / OpenAlex",
+        "Kaggle",
+        "Google Dataset Search (Croissant)",
+        "Wikidata"
+      ]
+    },
+    {
+      "index": 13,
+      "filename": "Global Nc3 Early Warning And Strategic Deterrence Master Dossier.pdf",
+      "bytes": 8365831,
+      "pages": 153,
+      "words": 109424,
+      "sha256": "bd28556a4693d7519fe5868617450d10d8daa0beb58ac6a42fc2663e8007a659",
+      "sha3_256": "a3447995584c83bd860984bb9473905a2963aad876e4dd9484e5d4567972e43a",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Nuclear Command Control (NC3) & Strategic Deterrence",
+      "dossier_path": "dossiers/13_global_nc3_early_warning_master_dossier.md",
+      "full_text_mirror_path": "full_text_mirrors/13_full.md",
+      "target_ecosystems": [
+        "Zenodo / OpenAlex",
+        "OSF",
+        "Wikidata",
+        "Google Dataset Search (Croissant)",
+        "Hugging Face Datasets"
+      ]
+    },
+    {
+      "index": 14,
+      "filename": "Global Think Tanks Causal Dossier (1).pdf",
+      "bytes": 3181376,
+      "pages": 51,
+      "words": 37114,
+      "sha256": "d17c8a0e7c8226a243af235bc45e26d2a1ff1dbd0569adf3caa8edc2b0acb4e2",
+      "sha3_256": "29a54856029a0beaa26868c10b3569cb3bee4e1ea9f4cbac68cbbf48de9a1199",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Policy Think Tanks & Institutional Funding Interlocks",
+      "dossier_path": "dossiers/14_global_think_tanks_causal_dossier.md",
+      "full_text_mirror_path": "full_text_mirrors/14_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "ICIJ Datashare",
+        "Wikidata",
+        "DocumentCloud",
+        "Kaggle"
+      ]
+    },
+    {
+      "index": 15,
+      "filename": "Global_Subterranean_Infrastructure_Technical_Audit.pdf",
+      "bytes": 2012409,
+      "pages": 33,
+      "words": 27026,
+      "sha256": "66e1047810321c1f4ab7f4323b1dc5c9e2e63982f59d06394e4d853f5b52503b",
+      "sha3_256": "b3586e274ac4115d39be2ef6d20c7c0e1c789696eb607a39871bb36ba183eac5",
+      "epistemic_status": "PARTIALLY_CORROBORATED",
+      "decision_domain": "Hardened Subterranean & Continuity-of-Government Infrastructure",
+      "dossier_path": "dossiers/15_global_subterranean_infrastructure_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/15_full.md",
+      "target_ecosystems": [
+        "Zenodo / OpenAlex",
+        "OSF",
+        "Wikidata",
+        "Google Dataset Search (Croissant)"
+      ]
+    },
+    {
+      "index": 16,
+      "filename": "Inexhaustible Energy Sources.pdf",
+      "bytes": 406655,
+      "pages": 15,
+      "words": 4472,
+      "sha256": "8f026ec40343335a24e37d8988c1c8fe015514ae71612d4c3401e7debc36164d",
+      "sha3_256": "392592969e4a59a7e7845af743c2a9a05841bfce441172842c6a5bfe65c468ee",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Planetary Energy Physics & Post-Scarcity Engineering",
+      "dossier_path": "dossiers/16_inexhaustible_energy_sources.md",
+      "full_text_mirror_path": "full_text_mirrors/16_full.md",
+      "target_ecosystems": [
+        "Zenodo / OpenAlex",
+        "OSF",
+        "Kaggle",
+        "Google Dataset Search (Croissant)",
+        "Wikidata"
+      ]
+    },
+    {
+      "index": 17,
+      "filename": "LICENSE",
+      "bytes": 35149,
+      "pages": 1,
+      "words": 5644,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "sha3_256": "edb0016d9f8bafb54540da34f05a8d510de8114488f23916276bdead05509a53",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Open-Source Licensing & Public Verifiability",
+      "dossier_path": "dossiers/17_license_gplv3.md",
+      "full_text_mirror_path": "full_text_mirrors/17_full.md",
+      "target_ecosystems": [
+        "SPDX / Software Heritage",
+        "Zenodo / DataCite",
+        "Croissant Metadata",
+        "GitHub"
+      ]
+    },
+    {
+      "index": 18,
+      "filename": "OPM_Evidence_Capture_Architecture (3).pdf",
+      "bytes": 842403,
+      "pages": 18,
+      "words": 3498,
+      "sha256": "fbd86fbd066437dab66788701f0b1e4d52df3d814c5f77e293f4c5d886dac3dd",
+      "sha3_256": "06948136bce0f6161ea62e21d2b459cb5eef01b2d4615ab378a74f79f3ad08df",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Forensic E-Discovery & Federal Personnel Telemetry",
+      "dossier_path": "dossiers/18_opm_evidence_capture_architecture.md",
+      "full_text_mirror_path": "full_text_mirrors/18_full.md",
+      "target_ecosystems": [
+        "DocumentCloud / MuckRock",
+        "OSF",
+        "SSRN / LawArXiv",
+        "Software Heritage",
+        "GitHub"
+      ]
+    },
+    {
+      "index": 19,
+      "filename": "Offshore Network Forensic Audit-1.pdf",
+      "bytes": 1214423,
+      "pages": 60,
+      "words": 15533,
+      "sha256": "3cedac3c44d45a581c15db7c80ff4ce24b1b5f3bd0acea1c4580caba0d4538f1",
+      "sha3_256": "ab790f025864b9f78101368fad3bb6b5a6b78efbb22930e6a42a8f8153d0a738",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Offshore Financial Conduits & Maritime Registries",
+      "dossier_path": "dossiers/19_offshore_network_forensic_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/19_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "ICIJ Datashare",
+        "OpenSanctions",
+        "Wikidata",
+        "Google Dataset Search (Croissant)"
+      ]
+    },
+    {
+      "index": 20,
+      "filename": "README.md",
+      "bytes": 360,
+      "pages": 1,
+      "words": 0,
+      "sha256": "UNVERIFIED_EXTERNAL_GAP_OFFLINE_VM",
+      "sha3_256": "UNVERIFIED_EXTERNAL_GAP_OFFLINE_VM",
+      "epistemic_status": "UNVERIFIED_EXTERNAL_GAP",
+      "decision_domain": "Repository Entry-Point & Documentation",
+      "dossier_path": "dossiers/20_readme_repository_entrypoint.md",
+      "full_text_mirror_path": "full_text_mirrors/20_full.md",
+      "target_ecosystems": [
+        "GitHub",
+        "Software Heritage",
+        "Internet Archive",
+        "IndexNow"
+      ]
+    },
+    {
+      "index": 21,
+      "filename": "Scottish Rite Global Infrastructure Audit-4.pdf",
+      "bytes": 1626133,
+      "pages": 76,
+      "words": 20405,
+      "sha256": "286815c16e84fb617571ee66d55d88e4cd7a4f663fa544657a4d61d044ae6454",
+      "sha3_256": "54d77136eb782367054689c16754ae216a0c45cfb28050a30d5808d84dc05a39",
+      "epistemic_status": "PARTIALLY_CORROBORATED",
+      "decision_domain": "Fraternal Nonprofit Infrastructure & Endowment Audits",
+      "dossier_path": "dossiers/21_scottish_rite_global_infrastructure_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/21_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "ProPublica Nonprofit Explorer Crosswalks",
+        "Wikidata",
+        "OSF",
+        "Internet Archive"
+      ]
+    },
+    {
+      "index": 22,
+      "filename": "Securities Clearing And SIFMU Audit (Complete Merged Master Edition)-3.pdf",
+      "bytes": 1692870,
+      "pages": 84,
+      "words": 30358,
+      "sha256": "226c67296260ddc2bd27d99a739cf7a1cadbef3f9a56f485f5dc3fa137887c5c",
+      "sha3_256": "cf4353527d32d959a275fb635a4b033d360801dd0df81913849c13753f5ea233",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Securities Clearing & SIFMU Systemic Risk",
+      "dossier_path": "dossiers/22_securities_clearing_sifmu_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/22_full.md",
+      "target_ecosystems": [
+        "SEC / FSOC / OFR Research Feeds",
+        "SSRN",
+        "OCCRP Aleph (FtM)",
+        "Google Dataset Search (Croissant)",
+        "Kaggle",
+        "Zenodo / OpenAlex"
+      ]
+    },
+    {
+      "index": 23,
+      "filename": "Sovereign_Audit_STRAP_SAP_China_Major_Projects.pdf",
+      "bytes": 6236450,
+      "pages": 71,
+      "words": 34920,
+      "sha256": "d86b995705adf12daee3371950119b085e83365a83c6603f96192eb840a8548f",
+      "sha3_256": "6c11d2107949ff58557bd917f71f09de4ccd13998fe8add977fc9beaf032f1aa",
+      "epistemic_status": "PARTIALLY_CORROBORATED",
+      "decision_domain": "Comparative Compartmented Security & State Mega-Projects",
+      "dossier_path": "dossiers/23_sovereign_audit_strap_sap_china.md",
+      "full_text_mirror_path": "full_text_mirrors/23_full.md",
+      "target_ecosystems": [
+        "SSRN / LawArXiv",
+        "Zenodo / OpenAlex",
+        "Wikidata",
+        "OSF",
+        "DocumentCloud"
+      ]
+    },
+    {
+      "index": 24,
+      "filename": "State_Corporate_Crime_Economy_Dossier_2026-10-10-2.pdf",
+      "bytes": 4195694,
+      "pages": 241,
+      "words": 49758,
+      "sha256": "81650b008ab494044ec7ba4dd2ac704f37126a1ded7045a1fc980a4af7d68d36",
+      "sha3_256": "772e2598447dec4c072ca11f0881ef1b43629b21f1495398f392227804148575",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "State-Corporate Enforcement Economy & Illicit Finance",
+      "dossier_path": "dossiers/24_state_corporate_crime_economy_dossier.md",
+      "full_text_mirror_path": "full_text_mirrors/24_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "ICIJ Datashare",
+        "OpenSanctions",
+        "DocumentCloud",
+        "SSRN / LawArXiv",
+        "Hugging Face Datasets"
+      ]
+    },
+    {
+      "index": 25,
+      "filename": "Swiss Quantum Blockchain Vault Analysis.pdf",
+      "bytes": 2905471,
+      "pages": 35,
+      "words": 7930,
+      "sha256": "b527587b698a680bb0f5986f17cc91112fd45de9a19289f1bb15633374c09301",
+      "sha3_256": "176c207bb917a63eb344827c91bf19fec585c918b58a99666e3c10fce6397bce",
+      "epistemic_status": "PARTIALLY_CORROBORATED",
+      "decision_domain": "Post-Quantum Custody & Sovereign Vault Engineering",
+      "dossier_path": "dossiers/25_swiss_quantum_blockchain_vault_analysis.md",
+      "full_text_mirror_path": "full_text_mirrors/25_full.md",
+      "target_ecosystems": [
+        "Zenodo / OpenAlex",
+        "OSF",
+        "Software Heritage",
+        "Wikidata",
+        "Google Dataset Search (Croissant)"
+      ]
+    },
+    {
+      "index": 26,
+      "filename": "Synthetic deficite and resource management.pdf",
+      "bytes": 372009,
+      "pages": 19,
+      "words": 7772,
+      "sha256": "a5ec3ccf88602f0de39c6789f8486d684fcd103bb20ce465275a2dc8a95df470",
+      "sha3_256": "82b56ea45d3af98f589a8bcd4d873442e07b20dd5cab5a796224066ca259b828",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "Resource Economics & Artificial Scarcity Analysis",
+      "dossier_path": "dossiers/26_synthetic_deficit_resource_management.md",
+      "full_text_mirror_path": "full_text_mirrors/26_full.md",
+      "target_ecosystems": [
+        "Zenodo / OpenAlex",
+        "OSF",
+        "SSRN",
+        "Wikidata",
+        "Google Dataset Search (Croissant)"
+      ]
+    },
+    {
+      "index": 27,
+      "filename": "Three-Chokepoint Sovereign & Corporate Nexus.pdf",
+      "bytes": 1746089,
+      "pages": 119,
+      "words": 20534,
+      "sha256": "f36427b0f58b63c27551e165965ec0c5b9522f219320ebe0f03f766d675dd8e6",
+      "sha3_256": "56bbae8f87e1720db41da8a43433b8f24cd6f20dd399ec9fcdd9e50edcac3cb2",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Three-Chokepoint Sovereign & Corporate Nexus",
+      "dossier_path": "dossiers/27_three_chokepoint_sovereign_corporate_nexus.md",
+      "full_text_mirror_path": "full_text_mirrors/27_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "ICIJ Datashare",
+        "SSRN / LawArXiv",
+        "Google Dataset Search (Croissant)",
+        "Kaggle",
+        "Wikidata"
+      ]
+    },
+    {
+      "index": 28,
+      "filename": "US_National_Security_Enclave_SAP_SCIF_Engineering_and_Causal_Audit (1).pdf",
+      "bytes": 1182175,
+      "pages": 21,
+      "words": 11149,
+      "sha256": "d7e86ce995453071f7b169ab0b8e2f34b42e1006941ce07f5f17b908fb8f5e08",
+      "sha3_256": "41eaa3aa610001ea6854b65c3115a4f1fca6a8cc7f926a536818feee0a248fec",
+      "epistemic_status": "CONFIRMED_ACTIVE",
+      "decision_domain": "National Security Enclaves, SAP & SCIF/TEMPEST Engineering",
+      "dossier_path": "dossiers/28_us_national_security_enclave_sap_scif.md",
+      "full_text_mirror_path": "full_text_mirrors/28_full.md",
+      "target_ecosystems": [
+        "Zenodo / OpenAlex",
+        "OSF",
+        "SSRN / LawArXiv",
+        "Wikidata",
+        "DocumentCloud"
+      ]
+    },
+    {
+      "index": 29,
+      "filename": "Virological and Patogen.pdf",
+      "bytes": 671775,
+      "pages": 45,
+      "words": 11229,
+      "sha256": "46c191fbbd2f0ff7112805263aa57197345b284d82928b1df2d2873c6e7b1efe",
+      "sha3_256": "aff6b6a525f75150d3bae059ade75d8b3b91d5fb53552fb3be954b4e29a4a927",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "High-Containment Biosecurity & Pathogen Governance",
+      "dossier_path": "dossiers/29_virological_and_pathogen_biosecurity_audit.md",
+      "full_text_mirror_path": "full_text_mirrors/29_full.md",
+      "target_ecosystems": [
+        "PubMed / EuropePMC Crosswalks",
+        "OSF",
+        "Zenodo / OpenAlex",
+        "DocumentCloud",
+        "Wikidata"
+      ]
+    },
+    {
+      "index": 30,
+      "filename": "WEF_Davos_Governance_Causal_Dossier_2026.pdf",
+      "bytes": 1130161,
+      "pages": 29,
+      "words": 11386,
+      "sha256": "ef1cb5d88ad1cfd7e76f09a5c4e5a4048d3c12d38be8ef9f748d9b7f65b96987",
+      "sha3_256": "9483412c6583c6ab654d1630b683cd644a6d0eb7f5ce64d052afd7cbd72f9baa",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Transnational Public-Private Governance (WEF / IBC)",
+      "dossier_path": "dossiers/30_wef_davos_governance_causal_dossier.md",
+      "full_text_mirror_path": "full_text_mirrors/30_full.md",
+      "target_ecosystems": [
+        "OCCRP Aleph (FtM)",
+        "ICIJ Datashare",
+        "Wikidata",
+        "DocumentCloud",
+        "Zenodo / OpenAlex"
+      ]
+    },
+    {
+      "index": 31,
+      "filename": "biodefense-revision-report.docx",
+      "bytes": 42051,
+      "pages": 1,
+      "words": 9067,
+      "sha256": "782df26ac748e35c8a05afacc62f379880d77655ede49fd740d171dca5686912",
+      "sha3_256": "522764b7629abbcf11b546ddcbc6dd0394e6618a69948e669fccd892789c5584",
+      "epistemic_status": "CONFIRMED_EVOLVED",
+      "decision_domain": "Biodefence Facility Registry & Accountability Audit",
+      "dossier_path": "dossiers/31_biodefense_revision_report.md",
+      "full_text_mirror_path": "full_text_mirrors/31_full.md",
+      "target_ecosystems": [
+        "Google Dataset Search (Croissant)",
+        "Kaggle",
+        "OCCRP Aleph (FtM)",
+        "OSF",
+        "Zenodo / OpenAlex",
+        "Wikidata"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "dataset": "11_events_2024_2026_global_forums_blocs_foundations",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 14,
+  "records": [
+    {
+      "date_iso": "2026-06-15",
+      "organization": "G7",
+      "named_leaders": "Italy (2024); Canada / Mark Carney (2025); France / Emmanuel Macron (2026)",
+      "event_title": "2024 Apulia, 2025 Kananaskis (148 commitments) & 2026 Évian-les-Bains Summits",
+      "verified_outcome": "Évian-les-Bains Summit (June 15–17, 2026) reaffirmed Ukraine support and French G7 Presidency agenda.",
+      "source_url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/06/15-17/"
+    },
+    {
+      "date_iso": "2026-12-14",
+      "organization": "G20",
+      "named_leaders": "Brazil (2024); South Africa (2025); United States / Donald Trump (2026)",
+      "event_title": "Rio (2024), Johannesburg (2025) & Miami Leaders' Summit (Dec 14–15, 2026)",
+      "verified_outcome": "US assumed Presidency Dec 2025, hosted Foreign Ministers Oct 30–31, 2026, scheduled Miami Summit without inviting South Africa.",
+      "source_url": "https://g20.org/events"
+    },
+    {
+      "date_iso": "2026-06-03",
+      "organization": "UN Security Council",
+      "named_leaders": "P5 + rotating E10 (Latvia Presidency Nov 2026)",
+      "event_title": "2025 & 2026 E10 Elections",
+      "verified_outcome": "2026–2027 E10: Bahrain, Colombia, DRC, Latvia, Liberia; 2027–2028 E10 elected Jun 3, 2026: Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, Zimbabwe.",
+      "source_url": "https://news.un.org/en/story/2026/06/1167636"
+    },
+    {
+      "date_iso": "2024-10-01",
+      "organization": "IMF",
+      "named_leaders": "Kristalina Georgieva (Managing Director, 2nd term)",
+      "event_title": "2nd 5-yr term, 16th Quota Review & Oct 2026 Bangkok Annual Meetings",
+      "verified_outcome": "Re-selected Apr 12, 2024 for 2nd term; convened Oct 2026 IMF–WBG Annual Meetings in Bangkok.",
+      "source_url": "https://www.imf.org/annual-report/2026/"
+    },
+    {
+      "date_iso": "2024-12-05",
+      "organization": "World Bank Group",
+      "named_leaders": "Ajay Banga (President)",
+      "event_title": "Record $100B IDA21 Replenishment & Mission 300 Africa Energy",
+      "verified_outcome": "Secured $100B IDA21; co-led Mission 300 with 17 African countries committing concrete electricity-access plans by Sep 2025.",
+      "source_url": "https://www.worldbank.org/en/news/press-release/2024/12/05/donors-and-world-bank-group-boost-ida-development"
+    },
+    {
+      "date_iso": "2026-01-05",
+      "organization": "OECD",
+      "named_leaders": "Mathias Cormann (SG, extended to 2031)",
+      "event_title": "BEPS 2.0 Pillar Two Global Minimum Tax Package & STTR",
+      "verified_outcome": "Mandate extended Jul 2025 to 2031; 147 Inclusive Framework members agreed Safe Harbours & incentive alignment package Jan 5, 2026.",
+      "source_url": "https://www.oecd.org/en/about/news/press-releases/2025/12/international-community-agrees-way-forward-on-global-minimum-tax-package.html"
+    },
+    {
+      "date_iso": "2026-09-12",
+      "organization": "BRICS+ & New Development Bank (NDB)",
+      "named_leaders": "Narendra Modi (2026 BRICS Chair); Dilma Rousseff (NDB President to 2030)",
+      "event_title": "Kazan (2024), Rio (Jul 2025) & 18th New Delhi Summit (Sep 12–13, 2026)",
+      "verified_outcome": "Dilma Rousseff unanimously re-elected NDB President Mar 19, 2025 through Jul 2030; 18th Summit held at Bharat Mandapam.",
+      "source_url": "https://www.ndb.int/news/board-of-governors-re-elects-h-e-mrs-dilma-rousseff-as-ndb-president/"
+    },
+    {
+      "date_iso": "2026-05-14",
+      "organization": "Trilateral Commission",
+      "named_leaders": "Takeshi Niinami (APAC), Axel Weber (Europe), Meghan O'Sullivan (NA)",
+      "event_title": "2025 DC Global Meeting & 2026 Tokyo Plenary",
+      "verified_outcome": "Tokyo Plenary (May 14–17, 2026) covered military AI, critical minerals, semiconductors, and Middle East security.",
+      "source_url": "https://trilateraltokyo.org/schedule"
+    },
+    {
+      "date_iso": "2026-02-13",
+      "organization": "Munich Security Conference (MSC)",
+      "named_leaders": "Wolfgang Ischinger (Chair, Feb 2025–2026); Jens Stoltenberg (Chair-designate)",
+      "event_title": "61st (2025) & 62nd MSC (Feb 13–15, 2026)",
+      "verified_outcome": "Ischinger assumed Chairmanship after Stoltenberg became Norway's Finance Minister in Feb 2025.",
+      "source_url": "https://securityconference.org/en/msc-2026/agenda/"
+    },
+    {
+      "date_iso": "2026-05-19",
+      "organization": "Think Tanks & Industry Forums (CFR, Atlantic Council, Club of Rome, WGS, Aspen, Chatham House, Brookings, ERT, G30, PIIE, WSF, Bohemian Grove)",
+      "named_leaders": "M. Froman (CFR); F. Kempe (AC, $80M); P. Shrivastava & S. Zimmermann (CoR); M. Al Gergawi (WGS); Á. Cabrera (Aspen, Jun 2026); B. Maddox (CH); C. Rouse (Brookings); J. Symonds (ERT, May 2026); R. Rajan & Tharman (G30); A. Posen (PIIE)",
+      "event_title": "2024–2026 leadership successions & global convenings",
+      "verified_outcome": "ERT elected Jonathan Symonds (May 2026); Aspen named Ángel Cabrera (Jun 2026); G30 named Raghuram Rajan Chair (Apr 2025); WSF 17th edition in Cotonou banned Aug 2026; Bohemian Grove July 2026 encampment confirmed.",
+      "source_url": "https://ert.eu/documents/jonathan-symonds-succeeds-jean-francois-van-boxmeer-as-chair-of-ert/"
+    },
+    {
+      "date_iso": "2026-05-01",
+      "organization": "MERCOSUR & EU",
+      "named_leaders": "Mercosur Pro Tempore Presidencies & European Commission",
+      "event_title": "EU–Mercosur Interim Trade Agreement Provisional Application",
+      "verified_outcome": "Political deal Dec 2024; signed Jan 17, 2026; entered provisional application May 1, 2026 creating a 700M-person trading zone.",
+      "source_url": "https://policy.trade.ec.europa.eu/news/eu-mercosur-interim-trade-agreement-starts-provisionally-apply-2026-04-30_en"
+    },
+    {
+      "date_iso": "2026-11-15",
+      "organization": "ASEAN, RCEP, APEC, CPTPP, SCO, AU, AfCFTA",
+      "named_leaders": "Kao Kim Hourn (ASEAN); Eduardo Pedrosa (APEC); Nurlan Yermekbayev (SCO); Mahamoud Ali Youssouf (AU, Feb 2025); Wamkele Mene (AfCFTA)",
+      "event_title": "2024–2026 Regional Bloc Expansions & Summits",
+      "verified_outcome": "Timor-Leste became 11th ASEAN member (Oct 2025); UK became 12th CPTPP member (Dec 2024, 11th Commission Hanoi Nov 27, 2026); Belarus 10th SCO member (Jul 2024; Bishkek Summit Sep 2026); APEC Shenzhen (Nov 2026); AfCFTA GTI reached 35–39 states.",
+      "source_url": "https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026/joint-ministerial-statement-for-the-11th-commission-meeting-of-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-cptpp-27-no"
+    },
+    {
+      "date_iso": "2026-01-16",
+      "organization": "AIIB, ESM, Paris Club & London Club",
+      "named_leaders": "Zou Jiayi (AIIB President, Jan 2026); Pierre Gramegna (ESM MD); Bertrand Dumont (Paris Club Chair)",
+      "event_title": "AIIB handover, Bulgaria ESM entry & sovereign debt restructurings",
+      "verified_outcome": "Zou Jiayi succeeded Jin Liqun at AIIB (Jan 16, 2026); Bulgaria ESM membership approved Dec 2025; Paris Club 70th Anniversary Jun 2026; Zambia $1.36B Eurobond buyback Jun 2026.",
+      "source_url": "https://www.aiib.org/en/news-events/news/2026/zou-jiayi-assumes-presidency-asian-infrastructure-investment-bank.html"
+    },
+    {
+      "date_iso": "2026-01-14",
+      "organization": "Major Foundations (Gates, Ford, Rockefeller, OSF)",
+      "named_leaders": "Mark Suzman & Bill Gates (Gates); Heather Gerken (Ford, Nov 2025); Rajiv Shah (Rockefeller); Binaifer Nowrojee (OSF, Mar 2024)",
+      "event_title": "$200B Gates sunset pledge, Ford handover & $300M OSF initiative",
+      "verified_outcome": "Gates pledged $200B spend & 2045 sunset ($9B 2026 budget); Heather Gerken succeeded Darren Walker at Ford ($16–17B); Rockefeller $350M+ grants; OSF $300M US initiative (May 2026).",
+      "source_url": "https://www.gatesfoundation.org/about/newsroom/press-releases/2026/01/historic-annual-budget-to-accelerate-mission"
+    }
+  ]
+}

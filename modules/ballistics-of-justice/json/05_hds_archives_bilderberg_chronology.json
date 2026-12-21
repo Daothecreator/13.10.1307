@@ -1,0 +1,223 @@
+{
+  "dataset": "05_hds_archives_bilderberg_chronology",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 27,
+  "records": [
+    {
+      "date_iso": "1209",
+      "source_institution": "Staatsarchiv Graubünden (StAGR)",
+      "entry_id": "ISIL CH-000077-3 / Fond A II",
+      "event_title": "Oldest Archival Document & Three Leagues (Drei Bünde)",
+      "verified_details": "Oldest held item: 1209 testament from Piuro. Houses ~7.5 linear km + ~5 TB, including Freistaatliches Archiv (13th–18th c.), 1524 Bundsbrief, and digitized Bundstags- und Beitagsprotokolle 1567–1797 (published online 8 Mar 2024).",
+      "source_url": "https://staatsarchiv-findsystem.gr.ch/"
+    },
+    {
+      "date_iso": "1815",
+      "source_institution": "HDS / HLS",
+      "entry_id": "HDS Art. 016572",
+      "event_title": "Swiss Permanent Armed Neutrality",
+      "verified_details": "Internationally recognized perpetual neutrality established at Congress of Vienna & Treaty of Paris (1815); constitutional anchor BV Art. 173 & 185.",
+      "source_url": "https://academic.oup.com/edited-volume/46846/chapter/430661728"
+    },
+    {
+      "date_iso": "1863-02",
+      "source_institution": "ICRC",
+      "entry_id": "1863 Geneva Resolutions / 1864 Convention",
+      "event_title": "Founding of International Committee of the Red Cross",
+      "verified_details": "Founded in Geneva by Henry Dunant, Gen. Guillaume Henri Dufour et al.; Geneva Conference 26–29 Oct 1863; First Geneva Convention Aug 1864.",
+      "source_url": "https://www.icrc.org/en/document/history-icrc"
+    },
+    {
+      "date_iso": "1865",
+      "source_institution": "ITU",
+      "entry_id": "ITU Convention",
+      "event_title": "Founding of International Telecommunication Union",
+      "verified_details": "Oldest UN specialized agency, headquartered in Geneva; governs global radio spectrum, satellite orbits, WSIS, and AI for Good.",
+      "source_url": "https://www.itu.int/net/wsis/geneva/index.html"
+    },
+    {
+      "date_iso": "1907",
+      "source_institution": "SNB / HDS",
+      "entry_id": "HDS Art. 013747 / SR 951.11",
+      "event_title": "Swiss National Bank Operational Launch",
+      "verified_details": "Central bank of Switzerland launched operations in 1907 with dual headquarters in Bern and Zurich.",
+      "source_url": "https://www.termdat.bk.admin.ch/entry/3039"
+    },
+    {
+      "date_iso": "1919-10-26",
+      "source_institution": "Lia Rumantscha",
+      "entry_id": "Public-Law Mandate",
+      "event_title": "Founding of Lia Rumantscha (Chur)",
+      "verified_details": "Umbrella organization of 11 Romansh associations; commissioned Prof. Heinrich Schmid in 1982 to create Rumantsch Grischun.",
+      "source_url": "https://www.liarumantscha.ch/de/institution/lia-rumantscha"
+    },
+    {
+      "date_iso": "1920",
+      "source_institution": "Swiss Parliament / HDS",
+      "entry_id": "HDS Art. 026468",
+      "event_title": "Swiss Accession to League of Nations (Geneva)",
+      "verified_details": "Approved via first popular referendum on an international treaty (1920) under differential neutrality; assets transferred to UN Geneva in 1946.",
+      "source_url": "https://www.parlament.ch/de/%C3%BCber-das-parlament/wie-funktioniert-das-parlament/parlamentsrecht/bundesverfassung/parlamentsdebatten-beitritt-schweiz-zum-voelkerbund-1920"
+    },
+    {
+      "date_iso": "1930-05-17",
+      "source_institution": "BIS",
+      "entry_id": "1930 Hague Agreements / BIS Statutes",
+      "event_title": "Opening of Bank for International Settlements (Basel)",
+      "verified_details": "World's oldest international financial institution established at Second Hague Conference; 63 shareholding central banks.",
+      "source_url": "https://www.bis.org/about/history/timelines"
+    },
+    {
+      "date_iso": "1934-11-08",
+      "source_institution": "Fedlex",
+      "entry_id": "SR 952.0 (BankG Art. 47)",
+      "event_title": "Enactment of Swiss Banking Act & Statutory Banking Secrecy",
+      "verified_details": "Codified Art. 47 banking secrecy; relaxed for cross-border tax cooperation in 2009; adapted for DLT in 2021 and TBTF in 2024–2026.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/51/117_121_129/de"
+    },
+    {
+      "date_iso": "1954-05-29",
+      "source_institution": "Bilderberg Archive",
+      "entry_id": "1954 Verification Correction",
+      "event_title": "Inaugural Bilderberg Meeting — Oosterbeek NL (NOT Bürgenstock)",
+      "verified_details": "Verified correction: inaugural Bilderberg meeting occurred 29–31 May 1954 at Hotel De Bilderberg, Oosterbeek, Netherlands; no 1954 meeting took place at Bürgenstock.",
+      "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/1950"
+    },
+    {
+      "date_iso": "1954-09-29",
+      "source_institution": "CERN",
+      "entry_id": "CERN Convention (1953)",
+      "event_title": "Formal Creation of CERN (Meyrin/Geneva)",
+      "verified_details": "Established under UNESCO auspices; now 25 Member States and 11 Associate Member States.",
+      "source_url": "https://home.cern/about/who-we-are/our-stakeholders/"
+    },
+    {
+      "date_iso": "1960-05-28",
+      "source_institution": "Bilderberg Archive",
+      "entry_id": "1960 Swiss Meeting",
+      "event_title": "Bilderberg Meeting at Bürgenstock (Switzerland #1)",
+      "verified_details": "Held 28–29 May 1960 at Bürgenstock, Switzerland.",
+      "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/1960"
+    },
+    {
+      "date_iso": "1966-08-01",
+      "source_institution": "WTO",
+      "entry_id": "GATT / Marrakesh Agreement",
+      "event_title": "Switzerland Accedes to GATT (and WTO 1995-07-01)",
+      "verified_details": "Switzerland joined GATT on 1 Aug 1966 and WTO on 1 Jul 1995 (WTO headquartered in Geneva).",
+      "source_url": "https://www.wto.org/english/thewto_e/countries_e/switzerland_e.htm"
+    },
+    {
+      "date_iso": "1971",
+      "source_institution": "WEF / HDS",
+      "entry_id": "HDS Art. 001571",
+      "event_title": "Founding of World Economic Forum in Davos",
+      "verified_details": "Founded by Klaus Schwab as European Management Symposium; Davos Manifesto 1973; renamed World Economic Forum in 1987.",
+      "source_url": "https://www.weforum.org/stories/forum-in-focus/davos-annual-meeting-everything-you-need-to-know"
+    },
+    {
+      "date_iso": "1981-05-15",
+      "source_institution": "Bilderberg Archive",
+      "entry_id": "1981 Swiss Meeting",
+      "event_title": "Bilderberg Meeting at Bürgenstock (Switzerland #2)",
+      "verified_details": "Held 15–17 May 1981 at Bürgenstock, Switzerland.",
+      "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/1980"
+    },
+    {
+      "date_iso": "1988",
+      "source_institution": "HLS / HDS",
+      "entry_id": "ISIL CH-001499-7",
+      "event_title": "Initiation of Historical Dictionary of Switzerland (HLS/DHS/DSS)",
+      "verified_details": "~36,200 articles each in DE, FR, IT (~108,600 total) + e-LIR/LIS Romansh; 13 print volumes completed 2014.",
+      "source_url": "https://www.isil.nb.admin.ch/fr/institutions/historisches-lexikon-der-schweiz-hls-zentralredaktion-ch-001499-7/"
+    },
+    {
+      "date_iso": "1992",
+      "source_institution": "SECO / FDFA",
+      "entry_id": "NSB ID 45812",
+      "event_title": "Swiss Accession to IMF & World Bank (Bretton Woods)",
+      "verified_details": "Approved by 56% Yes vote in 1992 referendum; SNB Chairman serves as IMF Governor, Head of EAER as World Bank Governor.",
+      "source_url": "https://www.seco-cooperation.admin.ch/en/25-years-switzerland-world-bank"
+    },
+    {
+      "date_iso": "1995-06-08",
+      "source_institution": "Bilderberg Archive",
+      "entry_id": "1995 Swiss Meeting",
+      "event_title": "Bilderberg Meeting at Bürgenstock (Switzerland #3)",
+      "verified_details": "Held 8–11 June 1995 at Bürgenstock; agenda included WTO, World Bank, and global governance.",
+      "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/1990"
+    },
+    {
+      "date_iso": "2002",
+      "source_institution": "UN / Switzerland",
+      "entry_id": "UN Accession",
+      "event_title": "Switzerland Becomes Full UN Member State",
+      "verified_details": "Following popular referendum, Switzerland joined the United Nations in 2002 while retaining permanent armed neutrality.",
+      "source_url": "https://www.eda.admin.ch/en/the-geneva-ecosystem"
+    },
+    {
+      "date_iso": "2011-06-09",
+      "source_institution": "Bilderberg Archive",
+      "entry_id": "2011 Swiss Meeting",
+      "event_title": "Bilderberg Meeting at St. Moritz, Graubünden (Switzerland #4)",
+      "verified_details": "Held 9–12 June 2011 in St. Moritz (Canton Graubünden).",
+      "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/2010"
+    },
+    {
+      "date_iso": "2013-10-31",
+      "source_institution": "SNB / ECB",
+      "entry_id": "Standing Swap Lines",
+      "event_title": "Permanent Central Bank Liquidity Swap Network",
+      "verified_details": "SNB, Fed, ECB, BoE, BoJ, and BoC converted bilateral swap lines into permanent standing arrangements.",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2013/html/pr131031.en.html"
+    },
+    {
+      "date_iso": "2019-05-30",
+      "source_institution": "Bilderberg Archive",
+      "entry_id": "2019 Swiss Meeting (67th)",
+      "event_title": "Bilderberg Meeting at Montreux Palace, Vaud (Switzerland #5)",
+      "verified_details": "Held 30 May–2 June 2019 in Montreux; agenda covered AI ethics, climate change, and future of capitalism.",
+      "source_url": "https://www.bilderbergmeetings.org/meetings/meetings-overview/2010"
+    },
+    {
+      "date_iso": "2023-06-12",
+      "source_institution": "UBS / FINMA",
+      "entry_id": "Credit Suisse Merger",
+      "event_title": "Completion of UBS Acquisition of Credit Suisse",
+      "verified_details": "Merged 12 June 2023 (agreement 19 Mar 2023) for USD 3.7B; UBS remains FSB G-SIB Bucket 2 (1.5% CET1 surcharge).",
+      "source_url": "https://www.ubs.com/global/en/our-firm/governance/ubs-group-ag.html"
+    },
+    {
+      "date_iso": "2024-11-11",
+      "source_institution": "Federal Office of Justice (FOJ / BJ)",
+      "entry_id": "Infostar NG (SR 211.112.2)",
+      "event_title": "Go-Live of Infostar New Generation Electronic Civil Register",
+      "verified_details": "Replaced legacy Infostar (operational since 2004/2005) with modern electronic civil status register and digital document archive.",
+      "source_url": "https://www.admin.ch/de/nsb?id=103095"
+    },
+    {
+      "date_iso": "2025-03-27",
+      "source_institution": "FDFA / DETEC",
+      "entry_id": "Council of Europe AI Convention",
+      "event_title": "Switzerland Signs Council of Europe Convention on AI",
+      "verified_details": "Signed by Federal Councillor Albert Rösti in Strasbourg; sector-specific Swiss AI regulation consultation scheduled Jan 2027.",
+      "source_url": "https://www.bacs.admin.ch/en/csm26-s3-en"
+    },
+    {
+      "date_iso": "2025-04-01",
+      "source_institution": "NCSC / BACS",
+      "entry_id": "SR 128 (ISG)",
+      "event_title": "Mandatory Critical-Infrastructure Cyberattack Reporting Enters into Force",
+      "verified_details": "NCSC received 222 reports in first year; Cyber Security Hub connects >1,600 organizations and ~6,000 users.",
+      "source_url": "https://www.bacs.admin.ch/en/bericht-ncs-25-en"
+    },
+    {
+      "date_iso": "2025-09-28",
+      "source_institution": "Federal Chancellery / Fedlex",
+      "entry_id": "BBl 2025 20 (BGEID)",
+      "event_title": "Swiss Voters Approve State-Operated SSI e-ID Act",
+      "verified_details": "Referendum approved decentralized Self-Sovereign Identity (SSI) federal trust infrastructure.",
+      "source_url": "https://www.fedlex.admin.ch/eli/fga/2025/20/de"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "unified_repository": "13.10.1307",
+  "integration_version": 1,
+  "modules": [
+    {
+      "id": "global-ipld-scitt-cross-registry",
+      "name": "Global IPLD/SCITT Cross-Registry Graph Indexer and Automated Cross-Modal Discrepancy Solver",
+      "path": "modules/global-ipld-scitt-cross-registry",
+      "source": "https://github.com/Daothecreator/Global-IPLD-SCITT-Cross-Registry-Graph-Indexer-Automated-Cross-Modal-Discrepancy-Solver",
+      "source_commit": "3614e3e5ec10ca3e3e0c65ee6fe5cf1f3e49f267",
+      "role": "Cross-registry indexing, graph analysis, attestation, and discrepancy verification"
+    },
+    {
+      "id": "ballistics-of-justice",
+      "name": "300-30-3: The Ballistics of Justice Against the Destroyers of Meaning",
+      "path": "modules/ballistics-of-justice",
+      "source": "https://github.com/Daothecreator/300-30-3-The-Ballistics-of-Justice-Against-the-Destroyers-of-Meaning",
+      "source_commit": "838f7f77466c5d06a4635a9a185aede94f0d6918",
+      "role": "Institutional evidence, forensic data, and causal justice archive"
+    },
+    {
+      "id": "vaknainstarverthalok",
+      "name": "VAKNAINSTARVERTHALOK",
+      "path": "modules/vaknainstarverthalok",
+      "source": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK",
+      "source_commit": "0e0a3d191bc9d7a5c759e1ef9044693837b2048df3bb73298c9c911548870221",
+      "role": "Sovereign orchestration, reality reconstruction, and cross-module execution"
+    }
+  ]
+}

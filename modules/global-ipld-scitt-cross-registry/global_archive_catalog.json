@@ -1,0 +1,2469 @@
+{
+  "schema": "BiCA-ABSOLUTE-v3.2-GlobalArchiveCatalog",
+  "policy_anchor": "FLA-POL-2026-ZA01",
+  "protocol_id": "a8f3c9d2e1b40571",
+  "total_categories": 7,
+  "total_entries": 136,
+  "geolocated_facility_count": 19,
+  "boundary_summary": {
+    "AIR_GAPPED_OFFLINE_ONLY": 34,
+    "AUTH_REQUIRED_API": 7,
+    "PHYSICAL_VAULT_ONLY": 1,
+    "PUBLIC_API": 30,
+    "PUBLIC_BULK_DOWNLOAD": 7,
+    "PUBLIC_WEB_CATALOG": 57
+  },
+  "entries": [
+    {
+      "entry_id": "GAC-01-001",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "XKeyscore (NSA)",
+      "physical_facility": "Distributed intercept sites globally; central HQ: 9800 Savage Rd, Fort Meade, MD 20755, USA",
+      "network_fabric_or_path": "Internal fabric: NSANet / JWICS (distributed Linux web-query nodes); FOIA docs: https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/",
+      "technical_architecture": "Distributed rolling-buffer Linux clusters (MySQL/flat-file packet & session indexes)",
+      "public_urls": [
+        "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "3a8724207973dd71cfa84e6df3885a5aac3dfcd21e4130f3bcc580bf09c6caf1",
+      "cid_blake2b": "bafk2bzacebz5ox3qgjasuh7jmgfpdbwpruiwewn5dujjdwghgoqc4k6a2pkr2"
+    },
+    {
+      "entry_id": "GAC-01-002",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "PRISM (NSA/FBI)",
+      "physical_facility": "FBI Data Intercept Technology Unit (DITU), Quantico, VA & NSA Fort Meade, MD",
+      "network_fabric_or_path": "Private encrypted dedicated provider-to-DITU trunks routed to NSANet (US-984XN ingestion bus)",
+      "technical_architecture": "Structured provider-delivered content/metadata queues feeding NSA SIGINT stores",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "8fbf4df2a1e2861fa8737daee7814bfb742d18ef9170be0683e6ef0e5a0bca11",
+      "cid_blake2b": "bafk2bzacebv6t2z2sjjmn3qeufwiqwvogavtaeoyijzuixjndalrio4xxtzsw"
+    },
+    {
+      "entry_id": "GAC-01-003",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "MARINA (NSA)",
+      "physical_facility": "9800 Savage Rd, Fort Meade, MD 20755 & Utah Data Center, Bluffdale, UT",
+      "network_fabric_or_path": "Internal fabric: NSANet (internal DNI metadata query interface)",
+      "technical_architecture": "Internet/DNI metadata relational & indexed repository",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "434a0e5b68d387045e8ff41d62006f37a578a803b230cf866a2fe47e126bc37e",
+      "cid_blake2b": "bafk2bzacebonl2b4jqihkphadkau5gol2l4shquwn2vdonhjjkm7y3wc7tla2"
+    },
+    {
+      "entry_id": "GAC-01-004",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "MAINWAY (NSA)",
+      "physical_facility": "9800 Savage Rd, Fort Meade, MD 20755, USA",
+      "network_fabric_or_path": "Internal fabric: NSANet (telephony call-detail record graph query engine)",
+      "technical_architecture": "Columnar/relational CDR contact-chaining database (historically Sybase IQ / distributed store)",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "a142e85bfa714a82ca9b27a907a60d53407b51ba21beae5bad5d90a3802694ab",
+      "cid_blake2b": "bafk2bzacebhicnkayidczyzult42ijxw7z4heaprurjs4ax52s4lt6d3kmrjo"
+    },
+    {
+      "entry_id": "GAC-01-005",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Pinwale (NSA)",
+      "physical_facility": "9800 Savage Rd, Fort Meade, MD 20755, USA",
+      "network_fabric_or_path": "Internal fabric: NSANet (DNI content retrieval interface)",
+      "technical_architecture": "Indexed Digital Network Intelligence (DNI) content database",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "c5d270c653b6a7e7a52afe9e0b0e0eb2a9374f8fa326f7b688fc432948445638",
+      "cid_blake2b": "bafk2bzaceayojldnsmb3yhi5dnrww25q44jqd4ebepznf2or2cjfcwwmk5yyq"
+    },
+    {
+      "entry_id": "GAC-01-006",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Boundless Informant (NSA)",
+      "physical_facility": "9800 Savage Rd, Fort Meade, MD 20755, USA",
+      "network_fabric_or_path": "Internal fabric: NSANet (internal analytics overlay)",
+      "technical_architecture": "Hadoop Distributed File System (HDFS) / MapReduce metadata aggregation layer",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "0149b22ff86eebeb3a04806c47cc19c5902da7d41a5a27dded99a9edd012b6f3",
+      "cid_blake2b": "bafk2bzacede6h5srabyb6fmkexdx7zaqkkcyjq2bels376adkgxqwe22wmkw6"
+    },
+    {
+      "entry_id": "GAC-01-007",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Tempora & GCHQ Cheltenham Storage",
+      "physical_facility": "GCHQ HQ (The Doughnut), Hubble Rd, Benhall, Cheltenham GL51 0EX, UK",
+      "network_fabric_or_path": "UK Top Secret / STRAP internal fabric fed via passive optical fiber splitters",
+      "technical_architecture": "High-throughput rolling packet/metadata fiber-buffer clusters",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "97c30478c86f5a802bfc870e9c443dea3d6076cd030a62acbd4566caa302832a",
+      "cid_blake2b": "bafk2bzacea54wgih4j3tkcf6wnmdx7kdjfpyvpmcls6vyrjkxvh3hn44hyjdo"
+    },
+    {
+      "entry_id": "GAC-01-008",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "GCHQ Bude",
+      "physical_facility": "GCHQ CSO Morwenstow, Cleave Camp, Bude, Cornwall EX23 9JH, UK (50°53'13\"N 04°33'07\"W)",
+      "network_fabric_or_path": "Subsea transatlantic fiber & satellite RF feeds backhauled over private dark fiber to Cheltenham",
+      "technical_architecture": "Optical signal intercept & RF satellite downlink vault",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "50°53'13\"N 04°33'07\"W",
+          "lat": 50.8869444,
+          "lon": -4.5519444,
+          "h3_res15_hex": "8f642faf5f30d60",
+          "h3_res9_hex": "8900642f801f30d",
+          "h3_res9_u64": 617000033648243469,
+          "s2_level14_token": "486c74f7",
+          "mgrs_1m": "30U UB 90838 38400",
+          "olc_plus_code": "9C2QVCPX+Q6F"
+        }
+      ],
+      "sha256": "9f69c7aeb882aead8bf4e7e01f549ee7b768531ecc91c0a8e0b3dbd4fc5a0f71",
+      "cid_blake2b": "bafk2bzacea5dhbnthdjr2bszlqddxwndk5nu74jbzxvxgonws37iskbm2uvr4"
+    },
+    {
+      "entry_id": "GAC-01-009",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "MUSCULAR (NSA/GCHQ)",
+      "physical_facility": "Overseas fiber-switch intercept points (UK/external transit nodes)",
+      "network_fabric_or_path": "Joint NSANet / GCHQ DS-200B private encrypted trunks feeding TURMOIL / BUFFERZONE",
+      "technical_architecture": "Passive optical tap & bulk protobuf/wire-stream ingestion",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "a3d62a67c9c030b3b2640e3d9b688d07be4170978fba2e99ebc930e9ee48cc4a",
+      "cid_blake2b": "bafk2bzacede3w3hkoc33743iyr5u5alnbfecsuhcf7ujgmxvyscmetwb2fpik"
+    },
+    {
+      "entry_id": "GAC-01-010",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "DISHFIRE & Prefer (NSA)",
+      "physical_facility": "9800 Savage Rd, Fort Meade, MD 20755, USA",
+      "network_fabric_or_path": "Internal fabric: NSANet (DISHFIRE SMS database; Prefer automated parser)",
+      "technical_architecture": "Bulk SMS text archive with structured field extraction (geocoordinates, roaming, financial alerts)",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "f66958a05c97fe2242d7ce1e3c992191339b8ffa61cd2055f96531b8cb0ebfd2",
+      "cid_blake2b": "bafk2bzacecnebe5dlbotwo6fytyodqafcr7wzjqsqtafbs6wbrv2xfvsp46nk"
+    },
+    {
+      "entry_id": "GAC-01-011",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "NSA Utah Data Center (Bumblehive)",
+      "physical_facility": "11600 S 1400 W (Camp Williams), Bluffdale, UT 84065, USA (40°25'45\"N 111°55'54\"W)",
+      "network_fabric_or_path": "NSANet / Intelligence Community GovCloud (C2S / C2E) dark-fiber backbone",
+      "technical_architecture": "65 MW high-density air-gapped storage and HPC hall",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "40°25'45\"N 111°55'54\"W",
+          "lat": 40.4291667,
+          "lon": -111.9316667,
+          "h3_res15_hex": "8f5cbfe78c19dd9",
+          "h3_res9_hex": "89005cbfc00c19d",
+          "h3_res9_u64": 616999522614165917,
+          "s2_level14_token": "9607d5ed",
+          "mgrs_1m": "12T VK 20972 75808",
+          "olc_plus_code": "85GCC3H9+M88"
+        }
+      ],
+      "sha256": "74aa3297f93eb7ac291e44f752a470111ce610393e99cac96879609357c23b36",
+      "cid_blake2b": "bafk2bzaceb7p2aj6rr7ntlhzdflph2kfmaaxly2tdsklci2tcw7cytsi4easi"
+    },
+    {
+      "entry_id": "GAC-01-012",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "NSA Fort Meade HPC (ORNL Titan XK7 Note)",
+      "physical_facility": "9800 Savage Rd, Fort Meade, MD 20755, USA (ORNL Titan: 1 Bethel Valley Rd, Oak Ridge, TN 37830)",
+      "network_fabric_or_path": "NSANet / NSA High Performance Computing Center",
+      "technical_architecture": "Air-gapped cryptographic/analytics supercomputing clusters",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "ed386af3250094d98500048397545e07b7a31a02c32e11ac99c0d745f67c46b8",
+      "cid_blake2b": "bafk2bzacecnub5yqoehg5jbqmwk622utegqhjgprlql6rb5lskdr7yppdndga"
+    },
+    {
+      "entry_id": "GAC-01-013",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "ASD Shoal Bay",
+      "physical_facility": "Shoal Bay Receiving Station, Gunn Point Rd, Shoal Bay, NT 0822, Australia (12°21'33\"S 130°58'54\"E)",
+      "network_fabric_or_path": "Australian Top Secret SIGINT network / Five Eyes StoneGhost",
+      "technical_architecture": "HF/satellite signals intercept & backhaul facility",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "12°21'33\"S 130°58'54\"E",
+          "lat": -12.3591667,
+          "lon": 130.9816667,
+          "h3_res15_hex": "8f37361537491f0",
+          "h3_res9_hex": "890037360037491",
+          "h3_res9_u64": 616996943016719505,
+          "s2_level14_token": "3895eaeb",
+          "mgrs_1m": "52L GM 15471 32932",
+          "olc_plus_code": "5QVGJXRJ+8MM"
+        }
+      ],
+      "sha256": "ab41b0915dafce52ceee2c0f37b2ad6fad2d8e7e1be47caa0eb3277614534252",
+      "cid_blake2b": "bafk2bzaceaajosd5bgulpnrucecaleatuwecj7tnc4b7cexqbopde7hkznz5c"
+    },
+    {
+      "entry_id": "GAC-01-014",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "CSE / CSEC Data Center",
+      "physical_facility": "Edward Drake Building, 1929 Ogilvie Rd, Ottawa, ON K1J 8V7, Canada",
+      "network_fabric_or_path": "Canadian Top Secret SIGINT fabric / Five Eyes StoneGhost",
+      "technical_architecture": "National signals intelligence processing & storage center",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "4c975d1fc43d480388dd25c469e477fbea9e06584d2a128d425d5b52b084b6c8",
+      "cid_blake2b": "bafk2bzacecgegs43hiubhvwemkv6rzcml77gp6pfljvh6ut2mloh5khiejfyi"
+    },
+    {
+      "entry_id": "GAC-01-015",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "GCSB Waihopai Station",
+      "physical_facility": "469 Waihopai Valley Rd, Blenheim 7276, New Zealand (41°34'36\"S 173°44'21\"E)",
+      "network_fabric_or_path": "NZ Top Secret SIGINT fabric linked to Pipitea House, Wellington",
+      "technical_architecture": "Signals collection ground station (satellite radomes removed 2022)",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "41°34'36\"S 173°44'21\"E",
+          "lat": -41.5766667,
+          "lon": 173.7391667,
+          "h3_res15_hex": "8f226f32fee3100",
+          "h3_res9_hex": "8900226f003ee31",
+          "h3_res9_u64": 616995515208560177,
+          "s2_level14_token": "683c706d",
+          "mgrs_1m": "59G QP 28359 93600",
+          "olc_plus_code": "4VCMCPFQ+8MM"
+        }
+      ],
+      "sha256": "70bdc98c5dbc652d1e5a46a130cd77ae7c0cc32d8da567ee1131f4a96943c220",
+      "cid_blake2b": "bafk2bzaceaxx6uef2kokxl6lblgzgocu7rf3vkdnqc2ufnsmeqst7ad2uq424"
+    },
+    {
+      "entry_id": "GAC-01-016",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "BND Bad Aibling & Pullach / Berlin",
+      "physical_facility": "Mangfall-Kaserne, Bad Aibling, Bavaria; Heilmannstraße 30, Pullach; Chausseestraße 96-99, 10115 Berlin, Germany",
+      "network_fabric_or_path": "BND SINA-encrypted government backbone; historical transfers: https://invenio.bundesarchiv.de/",
+      "technical_architecture": "Foreign SIGINT interception & German Federal Archive (BArch) transfer files",
+      "public_urls": [
+        "https://invenio.bundesarchiv.de/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "dcf5afb7309392baf700d763a49eb49f7b18493f847556ab9a73301b05426dbe",
+      "cid_blake2b": "bafk2bzacebsz74etwnwlr5brwag3ayksmijq5vcddl5rn2nh45qcsgaz7ddyo"
+    },
+    {
+      "entry_id": "GAC-01-017",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "FRA Data Center",
+      "physical_facility": "Lovön, 178 93 Ekerö, Sweden (59°19'51\"N 17°49'10\"E)",
+      "network_fabric_or_path": "Swedish isolated defense fiber network (Titan / cable signal intelligence)",
+      "technical_architecture": "Submarine cable & RF signals processing cluster",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "59°19'51\"N 17°49'10\"E",
+          "lat": 59.3308333,
+          "lon": 17.8194444,
+          "h3_res15_hex": "8f6a30d9232afb9",
+          "h3_res9_hex": "89006a30c0232af",
+          "h3_res9_u64": 617000446300664495,
+          "s2_level14_token": "465f7517",
+          "mgrs_1m": "33V XF 60395 80286",
+          "olc_plus_code": "9FFV8RJ9+8QP"
+        }
+      ],
+      "sha256": "54ba1b7ad966fb6e0bbd0b8d7f12b54cc6729b4f64040a828e8aeec60ec26431",
+      "cid_blake2b": "bafk2bzaceatrgnmnyajsjgrcbto65zb4a2ddi7eewnpcbc6xguvedoptany7g"
+    },
+    {
+      "entry_id": "GAC-01-018",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Pine Gap",
+      "physical_facility": "Joint Defence Facility Pine Gap, ~18 km SW of Alice Springs, NT 0872, Australia (23°47'56\"S 133°44'13\"E)",
+      "network_fabric_or_path": "Dedicated US-Australia satellite/fiber NSANet / JWICS trunks",
+      "technical_architecture": "Geosynchronous SIGINT satellite ground control & data processing complex",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "23°47'56\"S 133°44'13\"E",
+          "lat": -23.7988889,
+          "lon": 133.7369444,
+          "h3_res15_hex": "8f2f138b77c6845",
+          "h3_res9_hex": "89002f138037c68",
+          "h3_res9_u64": 616996383999884392,
+          "s2_level14_token": "3f64a65f",
+          "mgrs_1m": "53K LP 71327 67466",
+          "olc_plus_code": "5Q8M6P2P+CQW"
+        }
+      ],
+      "sha256": "970f6b091504f39f8a7114b90e9565e7342115bc42d10a76ceb31db2d5952f79",
+      "cid_blake2b": "bafk2bzacedk4r5mhy2xdsvjpzcti54rj66eyhd56bfsnnhddzo4643fk7gizo"
+    },
+    {
+      "entry_id": "GAC-01-019",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "RAF Menwith Hill",
+      "physical_facility": "Menwith Hill Rd, Harrogate, North Yorkshire HG3 2RF, UK (54°00'32\"N 01°41'27\"W)",
+      "network_fabric_or_path": "Joint US-UK NSANet / FORNSAT / JWICS trunks",
+      "technical_architecture": "Satellite downlink & missile-warning/SIGINT ground station",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "54°00'32\"N 01°41'27\"W",
+          "lat": 54.0088889,
+          "lon": -1.6908333,
+          "h3_res15_hex": "8f6668049fb30c5",
+          "h3_res9_hex": "89006668001fb30",
+          "h3_res9_u64": 617000186253802288,
+          "s2_level14_token": "487bfe3f",
+          "mgrs_1m": "30U WE 85794 85303",
+          "olc_plus_code": "9C6W2855+HM3"
+        }
+      ],
+      "sha256": "6474ea25e407f65e922ec4887344670f16e1400f1a767ac21eea73a8e8b31995",
+      "cid_blake2b": "bafk2bzaceb6u2i3iclbv2dbsbkneso5bmcgcwlsw3y4efakawrinuk2e2nbzq"
+    },
+    {
+      "entry_id": "GAC-01-020",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Sugar Grove Station",
+      "physical_facility": "1630 Navy Rd, Sugar Grove, WV 26815, USA (38°30'55\"N 79°16'46\"W)",
+      "network_fabric_or_path": "Dedicated fiber backhaul to Fort Meade (NSANet)",
+      "technical_architecture": "Satellite communications intercept site (adjacent to former Navy NIOC)",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "38°30'55\"N 79°16'46\"W",
+          "lat": 38.5152778,
+          "lon": -79.2794444,
+          "h3_res15_hex": "8f5b637e11e7e78",
+          "h3_res9_hex": "89005b634011e7e",
+          "h3_res9_u64": 616999429064433278,
+          "s2_level14_token": "98f58ca3",
+          "mgrs_1m": "17S PC 50002 64391",
+          "olc_plus_code": "87C2GP8C+467"
+        }
+      ],
+      "sha256": "d548a86b51e1a3c3422eba2ca87a0cb3eeec77be81c49a2bf19d9b2691783455",
+      "cid_blake2b": "bafk2bzaceapocer5uiu7lxavdfyyua2zvuvl3oi7oymvhge42zdohnor2ajdg"
+    },
+    {
+      "entry_id": "GAC-01-021",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "NSA TAO Toolkit, Equation Group & Shadow Brokers",
+      "physical_facility": "Operational: Fort Meade, MD (NSANet / TAO). Public technical catalogs: NIST NVD / CISA",
+      "network_fabric_or_path": "https://services.nvd.nist.gov/rest/json/cves/2.0 ; https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "technical_architecture": "Exploit frameworks (Fuzzbunch, DanderSpritz, EternalBlue) cataloged by CVE & SHA-256 hashes",
+      "public_urls": [
+        "https://services.nvd.nist.gov/rest/json/cves/2.0",
+        "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "c1b15a69f84e379f37859e04834d8ba2d9336f70540336893330d2b27cbdd8ce",
+      "cid_blake2b": "bafk2bzacedc6u3olmvcfulrbmabkasbtvksagkdkenjqmz45ty7v7wrtojcf6"
+    },
+    {
+      "entry_id": "GAC-01-022",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Fancy Bear / APT28 Repository",
+      "physical_facility": "GRU Unit 26165, Komsomolsky Prospekt 20, Moscow, Russia",
+      "network_fabric_or_path": "MITRE ATT&CK STIX JSON: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json (ID G0007)",
+      "technical_architecture": "Structured STIX 2.1 malware, C2, and TTP graph",
+      "public_urls": [
+        "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "e86e3bc44d23dddfd96ee7683cfdbad83ca4adf15db3413c707d911d03b3c8f6",
+      "cid_blake2b": "bafk2bzacec6e3bk6oswgvnzfsz5xql54p4d26uav7day67lafj3cgw2oxdxv6"
+    },
+    {
+      "entry_id": "GAC-01-023",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Unit 8200",
+      "physical_facility": "Glilot Camp (Herzliya) & Beer Sheva IDF ICT Park, Israel",
+      "network_fabric_or_path": "Air-gapped IDF Military Intelligence (Aman) network",
+      "technical_architecture": "National SIGINT & cyber operations infrastructure",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "68e1ab0e2c67295e7a6deda25d3622896658ea7498baa5f56d354fefceac2575",
+      "cid_blake2b": "bafk2bzaceawa7hkqmvakdphciiofxjll4betk747wnvwhcm4v25fhmcqgmrgc"
+    },
+    {
+      "entry_id": "GAC-01-024",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Unit 61398",
+      "physical_facility": "208 Datong Rd, Gaoqiao Town, Pudong, Shanghai, China (31°22'06\"N 121°35'10\"E)",
+      "network_fabric_or_path": "PLA internal defense network; public STIX dataset: MITRE ATT&CK G0006; public indictments: https://www.justice.gov/opa/pr/",
+      "technical_architecture": "Cyber operations unit & public DOJ indictments",
+      "public_urls": [
+        "https://www.justice.gov/opa/pr/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [
+        {
+          "dms_raw": "31°22'06\"N 121°35'10\"E",
+          "lat": 31.3683333,
+          "lon": 121.5861111,
+          "h3_res15_hex": "8f564e6e759d84d",
+          "h3_res9_hex": "8900564e40359d8",
+          "h3_res9_u64": 616999079830051288,
+          "s2_level14_token": "34f75fb5",
+          "mgrs_1m": "51R UQ 65536 71287",
+          "olc_plus_code": "8Q339H9P+8CQ"
+        }
+      ],
+      "sha256": "16521072d62c60bf10efa2a1443a032cb1bf3b89564596f5516c31ec2234190a",
+      "cid_blake2b": "bafk2bzacebwe22hqwxdr4fipgpa7wypdtkeyf3ltffhuh432afk7t4hwej6gg"
+    },
+    {
+      "entry_id": "GAC-01-025",
+      "category_id": 1,
+      "category_name": "SIGINT Collection Systems, Intercept Stations & Cyber Tool Repositories",
+      "source_name": "Room 39",
+      "physical_facility": "Central District, Pyongyang, DPRK",
+      "network_fabric_or_path": "Offline DPRK state apparatus; public sanctions XML: https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML and https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+      "technical_architecture": "Sanctions entity records, vessel IMO numbers, and front-company ledgers",
+      "public_urls": [
+        "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML",
+        "https://scsanctions.un.org/resources/xml/en/consolidated.xml"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "62cce47ecc8481c96827bb54c8fa689ea7e12bd565748727812b4be4b5fd3a17",
+      "cid_blake2b": "bafk2bzacecgk4upc7xvfxfeotm4jvopkqalfwge4qwpip6upjucn5phc3sbwo"
+    },
+    {
+      "entry_id": "GAC-02-026",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "CIA CREST Database & Historical Collections",
+      "physical_facility": "CIA HQ, McLean, VA & NARA College Park, MD",
+      "network_fabric_or_path": "https://www.cia.gov/readingroom/search/site ; https://www.cia.gov/readingroom/collection/crest-25-year-program-archive",
+      "technical_architecture": "OCR-indexed PDF repository (over 12M pages, downloadable per DOC_...pdf)",
+      "public_urls": [
+        "https://www.cia.gov/readingroom/search/site",
+        "https://www.cia.gov/readingroom/collection/crest-25-year-program-archive"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "d65e1ce532199651ed8e21956aaa142d8dcfa7e3e49706f14e6998bf96800eeb",
+      "cid_blake2b": "bafk2bzacebsjciyh576v6ndpvpmz3dlyh5rv4liu3lmi6xfaesuah52qom2so"
+    },
+    {
+      "entry_id": "GAC-02-027",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Family Jewels (CIA)",
+      "physical_facility": "CIA Electronic Reading Room / NARA RG 263",
+      "network_fabric_or_path": "https://www.cia.gov/readingroom/collection/family-jewels",
+      "technical_architecture": "Digitized 1973 internal memorandum PDFs",
+      "public_urls": [
+        "https://www.cia.gov/readingroom/collection/family-jewels"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "8de74eec67902ed8990c719d9643d8be757775e8785fcae5945cfd04b99f64d3",
+      "cid_blake2b": "bafk2bzaceaj5at2pd6iklg5z6ynd5mfdpisck7ycp3thwiv2eu6ubt5xfkgpk"
+    },
+    {
+      "entry_id": "GAC-02-028",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "JFK Assassination Records Collection",
+      "physical_facility": "NARA College Park, 8601 Adelphi Rd, College Park, MD 20740",
+      "network_fabric_or_path": "https://www.archives.gov/research/jfk/release-2023 ; https://www.archives.gov/research/jfk/release-2025 ; API: https://catalog.archives.gov/api/v2/records/search?q=jfk",
+      "technical_architecture": "NARA Record Group metadata XLSX/CSV indexes & TIFF/PDF document bundles",
+      "public_urls": [
+        "https://www.archives.gov/research/jfk/release-2023",
+        "https://www.archives.gov/research/jfk/release-2025",
+        "https://catalog.archives.gov/api/v2/records/search?q=jfk"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "15c065d601855bf3740db84602919f3fb651f513c6230de0c88d46b790eea471",
+      "cid_blake2b": "bafk2bzacebmker6jjpxmllh65k2dphp6iyhr37gfddgplx27sfs2du6dvllxc"
+    },
+    {
+      "entry_id": "GAC-02-029",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Nazi War Crimes Disclosure Act Archives",
+      "physical_facility": "NARA College Park (RG 226, RG 263, RG 319)",
+      "network_fabric_or_path": "https://www.archives.gov/iwg/declassified-records ; API: https://catalog.archives.gov/api/v2/records/search?q=Nazi+War+Crimes+Disclosure+Act",
+      "technical_architecture": "Microfilm, paper boxes, and NARA Catalog JSON/PDF records",
+      "public_urls": [
+        "https://www.archives.gov/iwg/declassified-records",
+        "https://catalog.archives.gov/api/v2/records/search?q=Nazi+War+Crimes+Disclosure+Act"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "d455c658412c4fb9a87e3bec74302c9d13702c1269aa6ceccc5b38b36c600770",
+      "cid_blake2b": "bafk2bzaceavpeuuyvccued6bfyd7asn3p62mlbg6nrqvwvdfiw3e3fb575b2q"
+    },
+    {
+      "entry_id": "GAC-02-030",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Havana Syndrome (AHI) Database",
+      "physical_facility": "U.S. Dept. of State (2201 C St NW, Washington, DC); NIH Clinical Center (10 Center Dr, Bethesda, MD)",
+      "network_fabric_or_path": "Internal: DoS/IC JWICS & NIH HIPAA clinical vaults; published clinical data: https://pubmed.ncbi.nlm.nih.gov/?term=Anomalous+Health+Incidents+NIH",
+      "technical_architecture": "Clinical neuroimaging (MRI) cohort records & IC reporting databases",
+      "public_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/?term=Anomalous+Health+Incidents+NIH"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "158232697e1b785312cbca7aee6a1e3628758cf1420122f6ee2a395698bab25e",
+      "cid_blake2b": "bafk2bzaceamvsxbhhesj7ttdrjsqofvznjdaimdbzowwspsdeqqwzfdy4cnea"
+    },
+    {
+      "entry_id": "GAC-02-031",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Guantanamo Bay Detainee Database",
+      "physical_facility": "DoD Periodic Review Secretariat / Office of Military Commissions (Arlington, VA)",
+      "network_fabric_or_path": "Official: https://www.prs.mil/Review-Information/ & https://www.mc.mil/CASES.aspx ; JTF-GTMO DAB archive: https://wikileaks.org/gitmo/",
+      "technical_architecture": "Docket PDFs, hearing transcripts, and Detainee Assessment Brief (DAB) text files",
+      "public_urls": [
+        "https://www.prs.mil/Review-Information/",
+        "https://www.mc.mil/CASES.aspx",
+        "https://wikileaks.org/gitmo/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "d2064f12286b0f697f9cf9cc5ca5634784ad51dff3a04f5a2497272cbfb0777f",
+      "cid_blake2b": "bafk2bzacedzr725r6pfccdxyoz7zzbozdxlnupjpx434ib5iwx4q5vh263qek"
+    },
+    {
+      "entry_id": "GAC-02-032",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Abu Ghraib Photos",
+      "physical_facility": "U.S. Army CID (Quantico, VA) / DoD OGC (The Pentagon)",
+      "network_fabric_or_path": "Public FOIA litigation sets: https://www.aclu.org/documents/torture-foia-database & https://nsarchive.gwu.edu/",
+      "technical_architecture": "Digital photographic evidence & Taguba/Fay-Jones investigative files",
+      "public_urls": [
+        "https://www.aclu.org/documents/torture-foia-database",
+        "https://nsarchive.gwu.edu/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "0edf0a9a13d23b314721b1723a3d2a7aba52392d57c3b5456d38cbf251e4f83e",
+      "cid_blake2b": "bafk2bzaceaxfacauenycgrrs46zd5smafce5s26jpb35npg5xmcadgpvf4grs"
+    },
+    {
+      "entry_id": "GAC-02-033",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "NSA SCS",
+      "physical_facility": "11600 Springfield Rd, Beltsville, MD 20705, USA",
+      "network_fabric_or_path": "NSANet / JWICS",
+      "technical_architecture": "Joint CIA/NSA clandestine technical collection hardware & archive",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "96ca55667a78fa2805594987bce6099195169ebc7fbd3272c0ffa26d4cb01661",
+      "cid_blake2b": "bafk2bzacea4t7yfdxco2fb4jhsxer5li6f26kbvlwvl5n5ympgspjcr2337ga"
+    },
+    {
+      "entry_id": "GAC-02-034",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "CIA Directorate of Science & Technology Vault",
+      "physical_facility": "George Bush Center for Intelligence, 1000 Colonial Farm Rd, McLean, VA 22101",
+      "network_fabric_or_path": "CIA C2S / JWICS internal enclave",
+      "technical_architecture": "Air-gapped technical intelligence & hardware R&D archive",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "de4722cb6adafdab76b9ef9e5351f3baf8f8addfbcb29b0cbdf17600aaaf1d9a",
+      "cid_blake2b": "bafk2bzaceaiqbvzo5szl6zazgp4munxpd3t66ihs732thnhlqergysro2mh5o"
+    },
+    {
+      "entry_id": "GAC-02-035",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "MI6 (SIS) Vauxhall Cross",
+      "physical_facility": "85 Albert Embankment, Vauxhall, London SE1 7TP, UK",
+      "network_fabric_or_path": "UK STRAP / CADDIS internal SIS enclave",
+      "technical_architecture": "Deep-storage physical & electronic intelligence registry",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "c30aed6ea75a3b4924d791f23be46452da77a04d22316e144dbd0eccdffb7359",
+      "cid_blake2b": "bafk2bzacebizs7e5whnvtvgtdv4vsnjnyefijrrxksktsvphb4p5dho34ltqm"
+    },
+    {
+      "entry_id": "GAC-02-036",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "MI5 Thames House",
+      "physical_facility": "11-12 Millbank, Westminster, London SW1P 1AE, UK",
+      "network_fabric_or_path": "UK STRAP / NEXUS internal BSS enclave; transferred historical KV series: https://discovery.nationalarchives.gov.uk/details/r/C10186",
+      "technical_architecture": "Internal security files & UK National Archives KV catalog records",
+      "public_urls": [
+        "https://discovery.nationalarchives.gov.uk/details/r/C10186"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "ae5482c54c8421af36c0c8ef76f78cc5119855f9a5d6c694debaed569a8d9522",
+      "cid_blake2b": "bafk2bzacecp2tei2xph5srww5oeqq6ggbnthl4y4wbhtigkiwccjc7vmvyrl6"
+    },
+    {
+      "entry_id": "GAC-02-037",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "GRU & SVR Archives",
+      "physical_facility": "GRU: Khoroshevskoye Shosse 76B, Moscow; SVR: Yasenevo, 38th km MKAD, Moscow, Russia",
+      "network_fabric_or_path": "Russian MoD / SVR closed physical vaults & ZSPD military intranet",
+      "technical_architecture": "Paper dossiers and isolated electronic intelligence registries",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "fcded93235d6ebe95a3907333afa2d273d3c4286964619e0cf5435ec708069cb",
+      "cid_blake2b": "bafk2bzacecydh3mxsylwjrtjzwf4lmawy4aqmjjxcxetcezxhl36il2ipkj2m"
+    },
+    {
+      "entry_id": "GAC-02-038",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Mossad, DGSE, ASIS, CSIS Archives",
+      "physical_facility": "Tel Aviv (Glilot); 141 Blvd Mortier, Paris; R.G. Casey Bldg, Canberra; 1941 Ogilvie Rd, Ottawa",
+      "network_fabric_or_path": "Respective sovereign air-gapped national intelligence networks",
+      "technical_architecture": "Operational foreign/domestic intelligence archives",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "b76c058f89b7f9feeca1f81e25a92406fd053bd60feeb17b181a41b45a0d9958",
+      "cid_blake2b": "bafk2bzaceccctdmrqsy7uluxj6puhijhterig65kzim42wfemqu2emlqk6eos"
+    },
+    {
+      "entry_id": "GAC-02-039",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "NATO Archives (Brussels & SHAPE)",
+      "physical_facility": "NATO HQ, Blvd Léopold III, 1110 Brussels & SHAPE, 7010 Casteau/Mons, Belgium",
+      "network_fabric_or_path": "Public archive DB: https://archives.nato.int/ ; Operational: NSWAN / BICES",
+      "technical_architecture": "AtoM archival database (PDF/EAD XML) & NATO Secret WAN",
+      "public_urls": [
+        "https://archives.nato.int/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "27c7a45871db44716c3a1c5dec5482797049625f419950de71cbaaa9b95bb261",
+      "cid_blake2b": "bafk2bzacedcg2wjowd3gdli6izwh6btx3tzolhfb5oapp2vovesrbhyimczvq"
+    },
+    {
+      "entry_id": "GAC-02-040",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Pentagon SAPCO & WUSAP Archives",
+      "physical_facility": "The Pentagon, 1400 Defense Pentagon, Washington, DC 20301",
+      "network_fabric_or_path": "SAPNet / JWICS compartmented vaults",
+      "technical_architecture": "Special Access Program physical & air-gapped electronic registries",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "b1b31ba04ba3a95eef0be30d84b8f919687739b7cc0ed38762dc0087efaf3580",
+      "cid_blake2b": "bafk2bzacecbbx3rtbdxonbxvqjwlohbil4gfzhhpnimqaurqlgwnmwmt6pfqc"
+    },
+    {
+      "entry_id": "GAC-02-041",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "AFRL Directed Energy, NRL Spacecraft & NAVWAR (SPAWAR)",
+      "physical_facility": "Kirtland AFB, NM (AFRL); 4555 Overlook Ave SW, Washington, DC (NRL); 4301 Pacific Hwy, San Diego, CA (NAVWAR)",
+      "network_fabric_or_path": "SIPRNet / JWICS; public STI reports: https://discover.dtic.mil/",
+      "technical_architecture": "Classified defense R&D repositories & DTIC Distribution A PDFs",
+      "public_urls": [
+        "https://discover.dtic.mil/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "1b8c952f6c00fddda1f04ca533e6f813956c62ae2651fc9dda35fd8ad56a9057",
+      "cid_blake2b": "bafk2bzaceaeu4mu4mjuui2kotz3npnm6jgdsidjonwsdikhm2jb2k46erss4m"
+    },
+    {
+      "entry_id": "GAC-02-042",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "DIA Defense Collection Matrix & NGA Imagery",
+      "physical_facility": "DIA: 200 MacDill Blvd, Washington, DC; NGA: 7500 GEOINT Dr, Springfield, VA",
+      "network_fabric_or_path": "JWICS / NSG; Open NGA geodesy: https://earth-info.nga.mil/ & https://www.tearline.mil/",
+      "technical_architecture": "Intelligence collection tasking matrix & NITF/GeoTIFF imagery stores",
+      "public_urls": [
+        "https://earth-info.nga.mil/",
+        "https://www.tearline.mil/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "5d00d3f871e74377aa9ce581f76319dabe2b7d8eeb0a6b00ab2bee06b5987138",
+      "cid_blake2b": "bafk2bzacediu6ut2omv4tt4dbdswx4c75bsq2bzgn34zs2hm3kpakko5lheyw"
+    },
+    {
+      "entry_id": "GAC-02-043",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "NURO Archives",
+      "physical_facility": "The Pentagon / Washington Navy Yard, Washington, DC",
+      "network_fabric_or_path": "JWICS / U.S. Navy compartmented network",
+      "technical_architecture": "Subsea reconnaissance & bathymetric/cable intelligence records",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "469647359775aef206377ea31c799e0a3289c41d43e84319f70bdf56a2cea718",
+      "cid_blake2b": "bafk2bzacec7ggsdbfdlqqayba3e32qda4vh67npiprdhmjqa3soob2fnxvbge"
+    },
+    {
+      "entry_id": "GAC-02-044",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "NRO CORONA / ARGON / LANYARD & Historical Archive",
+      "physical_facility": "NRO HQ: 14675 Lee Rd, Chantilly, VA 20151; USGS EROS: 47914 252nd St, Sioux Falls, SD 57198",
+      "network_fabric_or_path": "Direct imagery API: https://m2m.cr.usgs.gov/api/api/json/stable/ ; Web: https://earthexplorer.usgs.gov/ ; Docs: https://www.nro.gov/FOIA/FOIA-Electronic-Reading-Room/",
+      "technical_architecture": "Scanned 70mm reconnaissance film strips (GeoTIFF/JPEG) & PDF dossiers",
+      "public_urls": [
+        "https://m2m.cr.usgs.gov/api/api/json/stable/",
+        "https://earthexplorer.usgs.gov/",
+        "https://www.nro.gov/FOIA/FOIA-Electronic-Reading-Room/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "0d1eeb46f0f8e5b225704a4c66928dc9a947e92a1b361d4dfa27df9bd45a8c13",
+      "cid_blake2b": "bafk2bzacedrkbkf3ec5vkxghce2iobdtzqmz7ijhom4xxhlrrafns6fwgpq54"
+    },
+    {
+      "entry_id": "GAC-02-045",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "NARA SCIF (National Declassification Center)",
+      "physical_facility": "8601 Adelphi Rd, College Park, MD 20740",
+      "network_fabric_or_path": "Physical SCIF vault; released lists: https://www.archives.gov/declassification/ndc/releases",
+      "technical_architecture": "Accessioned federal classified boxes & digital release logs",
+      "public_urls": [
+        "https://www.archives.gov/declassification/ndc/releases"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "2f3905cb70f17717d769b39e45dd5c2fe1132063615c75a8908cfa51d6abdfbf",
+      "cid_blake2b": "bafk2bzaceasml45hfpjycrbcaglh66744vmi5wnvci6tsapz7cxy36ricp7ie"
+    },
+    {
+      "entry_id": "GAC-02-046",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "UK National Archives (Kew & Winsford DeepStore)",
+      "physical_facility": "Bessant Dr, Kew TW9 4DU & Bradford Rd, Winsford CW7 2PE, UK",
+      "network_fabric_or_path": "REST API: https://discovery.nationalarchives.gov.uk/API/records/v1/details/",
+      "technical_architecture": "Parchment/paper/digital crown records indexed via Discovery API",
+      "public_urls": [
+        "https://discovery.nationalarchives.gov.uk/API/records/v1/details/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "37d46a3c74603cc1c733516ce6ace168dc49906e91b7b161e682e01dd12045bb",
+      "cid_blake2b": "bafk2bzacecea2k2v6v2g47dph3m65223mwbvqo4f4nhg5ivm3be3qdix4kcyk"
+    },
+    {
+      "entry_id": "GAC-02-047",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Swiss Federal Archives (BAR / Depot Baragge)",
+      "physical_facility": "Archivstrasse 24, 3003 Bern, Switzerland",
+      "network_fabric_or_path": "Direct catalog: https://www.recherche.bar.admin.ch/recherche/#/en/search/simple",
+      "technical_architecture": "Federal dossiers, digitized PDFs, and SIP archival packages",
+      "public_urls": [
+        "https://www.recherche.bar.admin.ch/recherche/#/en/search/simple"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "635d060cd17e9846699173549b6500d09b7dab87dced3afd7235a5af5609200d",
+      "cid_blake2b": "bafk2bzaceatozjujsge72ey44yg74weei6xek3pqfrtkgqihhw2m43nwf2bqu"
+    },
+    {
+      "entry_id": "GAC-02-048",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "K20 Military Command Bunker",
+      "physical_facility": "Kandersteg / Kandergrund, Canton of Bern, Switzerland",
+      "network_fabric_or_path": "Swiss Armed Forces isolated military underground network",
+      "technical_architecture": "Subterranean military command & national continuity archive",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "39cb305eef520f2ef0972c630c5a266f6785fea84f25755731e88dead9d86df3",
+      "cid_blake2b": "bafk2bzacectpcr5lxfth7r36pmn4g3jsl3vvktbz3njdevbc3uxkai47wbbnm"
+    },
+    {
+      "entry_id": "GAC-02-049",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Cheyenne Mountain, Raven Rock (Site R) & Mount Weather",
+      "physical_facility": "1 NORAD Rd, Colorado Springs, CO 80914; 2231 Raven Rock Mtn Rd, Fairfield, PA 17214; 19844 Blue Ridge Mtn Rd, Bluemont, VA 20135",
+      "network_fabric_or_path": "SIPRNet / JWICS / NORAD ITW/AA / FEMA National Warning System",
+      "technical_architecture": "Hardened subterranean command, telemetry, and federal COOP databases",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "66916f1752ddbe9a589d1ee1a1ee4422643618103c7e098ee534f91ce576bca5",
+      "cid_blake2b": "bafk2bzacedcqaco6oqteo6mohorshvntyguvae36lc5tmmsn7jg7y4p222xru"
+    },
+    {
+      "entry_id": "GAC-02-050",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Wright-Patterson AFB FTD (NASIC)",
+      "physical_facility": "4180 Watson Way, Wright-Patterson AFB, OH 45433",
+      "network_fabric_or_path": "JWICS / SIPRNet; legacy FTD translations: https://discover.dtic.mil/",
+      "technical_architecture": "Foreign aerospace technical intelligence library & DTIC AD reports",
+      "public_urls": [
+        "https://discover.dtic.mil/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "35fc0814c05f87720b4af1a6fda6459f4289902e109a93080e629dcccc3dcf21",
+      "cid_blake2b": "bafk2bzacecbugdvnh4cjt3xk2x3w6p5jbapk7ufmxzx3zt5pdxhc7pnxmxwpa"
+    },
+    {
+      "entry_id": "GAC-02-051",
+      "category_id": 2,
+      "category_name": "Intelligence Archives, Statutory Declassifications, Defense & Continuity Enclaves",
+      "source_name": "Area 51 (Groom Lake) Technical Library",
+      "physical_facility": "Groom Lake, NTTR, Lincoln County, NV (37°14'06\"N 115°48'40\"W)",
+      "network_fabric_or_path": "Air-gapped USAF flight-test range telemetry / SAPNet; declassified A-12/U-2: https://www.cia.gov/readingroom/collection/aquatone-and-oxcart",
+      "technical_architecture": "Flight-test instrumentation data & historical declassified PDF dossiers",
+      "public_urls": [
+        "https://www.cia.gov/readingroom/collection/aquatone-and-oxcart"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [
+        {
+          "dms_raw": "37°14'06\"N 115°48'40\"W",
+          "lat": 37.235,
+          "lon": -115.8111111,
+          "h3_res15_hex": "8f5a7a6ccb694ec",
+          "h3_res9_hex": "89005a7a400b694",
+          "h3_res9_u64": 616999366518945428,
+          "s2_level14_token": "95e80fa5",
+          "mgrs_1m": "11S PB 05458 21604",
+          "olc_plus_code": "859665PQ+2H2"
+        }
+      ],
+      "sha256": "a86525ea74047eeac6a3caccd5f4d46e67acb429a814d6b77dba9f2fba5a6ab8",
+      "cid_blake2b": "bafk2bzacebdklrfjqinuw5dp2yirhaqvg4432kk63jtpgq35qlndg3ubyoilc"
+    },
+    {
+      "entry_id": "GAC-03-052",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "SWIFT Belgium & Data Centers",
+      "physical_facility": "HQ: Ave Adèle 1, 1310 La Hulpe, Belgium; OPCs: Culpeper (VA, USA), Zoeterwoude (NL), Diemtigen (BE, Switzerland)",
+      "network_fabric_or_path": "Private transport: SWIFTNet over SIPN via Alliance Access/Gateway (FIN, InterAct, FileAct)",
+      "technical_architecture": "ISO 20022 XML / MT financial message routing & 124-day encrypted operational store",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "38709ae3504f10ef042641365b00402549527d0ce5f835e945d4ccb34b87fa3c",
+      "cid_blake2b": "bafk2bzaceapdizbxcmhdyqtvgcpbtd4fcz3fjvcqehv3u43csmgcuwdkngvus"
+    },
+    {
+      "entry_id": "GAC-03-053",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "FinCEN Files",
+      "physical_facility": "FinCEN HQ, Vienna, VA (BSA E-Filing intranet); ICIJ mirror: Washington, DC",
+      "network_fabric_or_path": "Public transaction CSV: https://www.icij.org/investigations/fincen-files/download-fincen-files-transaction-data/",
+      "technical_architecture": "Bank Secrecy Act SAR filings (internal) & extracted wire-transfer CSV graph",
+      "public_urls": [
+        "https://www.icij.org/investigations/fincen-files/download-fincen-files-transaction-data/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "53074bb33ad4952af840a17bb4be6e1339fc83d438cead696ae84ef5f08630e9",
+      "cid_blake2b": "bafk2bzacea2ei2cuoosiltrt3sqn3e6dl6s4mmm7z4j6zr26rwg2przwii3sk"
+    },
+    {
+      "entry_id": "GAC-03-054",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "OECD CRS Data Exchange",
+      "physical_facility": "OECD, 2 Rue André Pascal, 75016 Paris, France",
+      "network_fabric_or_path": "Transport: OECD Common Transmission System (CTS 2.0, AS4/XML); Schemas: https://www.oecd.org/tax/automatic-exchange/common-reporting-standard/schema-and-user-guide/",
+      "technical_architecture": "Encrypted XML inter-tax-authority file exchange (CRS XML Schema v2.0)",
+      "public_urls": [
+        "https://www.oecd.org/tax/automatic-exchange/common-reporting-standard/schema-and-user-guide/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "cc5faeb8057c7be4edb96fbc29803822b4e7c6554836e3003cd56b00f9bf8374",
+      "cid_blake2b": "bafk2bzaceaofpkvu3fqz5tqc7zlhpwrgm73eqmebnj4t62nockadjn2alboro"
+    },
+    {
+      "entry_id": "GAC-03-055",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Beneficial Ownership Registers",
+      "physical_facility": "National business registries & OpenOwnership",
+      "network_fabric_or_path": "OpenOwnership API: https://register.openownership.org/api/v1/ ; UK PSC API: https://api.company-information.service.gov.uk/company/ ; UK Bulk: http://download.companieshouse.gov.uk/en_pscdata.html ; US BOI: https://boiefiling.fincen.gov/",
+      "technical_architecture": "Beneficial Ownership Data Standard (BODS JSON), REST JSON, and national SQL registries",
+      "public_urls": [
+        "https://register.openownership.org/api/v1/",
+        "https://api.company-information.service.gov.uk/company/",
+        "http://download.companieshouse.gov.uk/en_pscdata.html",
+        "https://boiefiling.fincen.gov/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "64ef0d6dd4012325dbf226a918132ba22b3e64a90be3559212caaf61f3867724",
+      "cid_blake2b": "bafk2bzacec46e6rjxs6fopmmg3gjprvhq36dcoecf4uvafds2zifrib5tqefq"
+    },
+    {
+      "entry_id": "GAC-03-056",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "LEI Database (GLEIF)",
+      "physical_facility": "St. Alban-Vorstadt 5, 4052 Basel, Switzerland",
+      "network_fabric_or_path": "REST API: https://api.gleif.org/api/v1/lei-records ; Bulk Golden Copy: https://www.gleif.org/en/lei-data/gleif-golden-copy/download-the-golden-copy",
+      "technical_architecture": "ISO 17442 JSON:API, CDF XML, and Level 2 parent-child ownership CSVs",
+      "public_urls": [
+        "https://api.gleif.org/api/v1/lei-records",
+        "https://www.gleif.org/en/lei-data/gleif-golden-copy/download-the-golden-copy"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "e42193c15c2b24c33eb5d95b373bdb02b1c677608252764801c4df64695a5d2d",
+      "cid_blake2b": "bafk2bzaceagrur4ftwgtga2tby6t636mu5abykro4aqsb7szqkixngi32atma"
+    },
+    {
+      "entry_id": "GAC-03-057",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "BIS Data Center & Ledgers",
+      "physical_facility": "Centralbahnplatz 2, 4002 Basel, Switzerland",
+      "network_fabric_or_path": "Public stats API: https://stats.bis.org/api/v2/ (SDMX REST) & https://data.bis.org/bulkdownload ; Central-bank banking ledgers on private BIS SWIFT/internal network",
+      "technical_architecture": "SDMX-JSON/XML/CSV time series & private institutional banking ledgers",
+      "public_urls": [
+        "https://stats.bis.org/api/v2/",
+        "https://data.bis.org/bulkdownload"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "aa16e1b71da2ff309de9fe99b7b79fa41eecd3e5ef93241ab4c7b3455afda781",
+      "cid_blake2b": "bafk2bzacea6qo44tpoqpd6lothnxjehibe3ximgwgtjf26vfutbhkojm2mb5e"
+    },
+    {
+      "entry_id": "GAC-03-058",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "IMF Conditionalities Archive (MONA)",
+      "physical_facility": "700 19th St NW, Washington, DC 20431",
+      "network_fabric_or_path": "https://www.imf.org/external/np/pdr/mona/index.aspx",
+      "technical_architecture": "Relational Excel/CSV cumulative dumps of program benchmarks and reviews",
+      "public_urls": [
+        "https://www.imf.org/external/np/pdr/mona/index.aspx"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "60324122a2eb5fcb09fd3ced83d69e7659c1ead4efeeacab99cb4f69261f65f9",
+      "cid_blake2b": "bafk2bzacedo5il7rb5goyz66ul57bnmywhqlbu6batvad2xzxc6uz32wnubre"
+    },
+    {
+      "entry_id": "GAC-03-059",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "World Bank Project Archives",
+      "physical_facility": "1818 H St NW, Washington, DC 20433",
+      "network_fabric_or_path": "Projects API: https://search.worldbank.org/api/v2/projects ; Documents API: https://search.worldbank.org/api/v2/wds",
+      "technical_architecture": "REST JSON/XML project metadata and full-text PDF/TXT reports",
+      "public_urls": [
+        "https://search.worldbank.org/api/v2/projects",
+        "https://search.worldbank.org/api/v2/wds"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "9fe6b283c91ac3b16c800f83aea3374caec994531ab9f13fd080d303636985c8",
+      "cid_blake2b": "bafk2bzacebdb46i2vis2b445o54zj452vzddyh6o6ac2ilxuwrld25gtbvako"
+    },
+    {
+      "entry_id": "GAC-03-060",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Federal Reserve FOMC Transcripts",
+      "physical_facility": "20th St & Constitution Ave NW, Washington, DC 20551",
+      "network_fabric_or_path": "https://www.federalreserve.gov/monetarypolicy/fomc_historical_year.htm",
+      "technical_architecture": "Verbatim PDF transcripts, Tealbooks, Greenbooks, and Bluebooks (5-year release lag)",
+      "public_urls": [
+        "https://www.federalreserve.gov/monetarypolicy/fomc_historical_year.htm"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "218bc8b142a9422296e509f81edd0fae6e81d94baff17a53eee14d36bc2e34fc",
+      "cid_blake2b": "bafk2bzacec2e7xelblvswhah3f73i7ep3u7qmj3jpc3rewaiccrhzfs5pj3ae"
+    },
+    {
+      "entry_id": "GAC-03-061",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "FRBNY Gold Vault",
+      "physical_facility": "33 Liberty St, New York, NY 10045 (subterranean Manhattan schist vault)",
+      "network_fabric_or_path": "Aggregate data path (H.4.1 Earmarked Gold): https://www.federalreserve.gov/datadownload/",
+      "technical_architecture": "Physical gold bar custody compartments & Federal Reserve ledger accounts",
+      "public_urls": [
+        "https://www.federalreserve.gov/datadownload/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "405f6475c0a41501f4ddd78acfb1cc0ef1a72ff62f134b6eef040d1216064669",
+      "cid_blake2b": "bafk2bzaceatbeajeu74xcw3dzlfd7yks4f2a6g2vjwdn6phxfhvv252rxktim"
+    },
+    {
+      "entry_id": "GAC-03-062",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Bank of England Vault & Archive",
+      "physical_facility": "Threadneedle St, London EC2R 8AH, UK",
+      "network_fabric_or_path": "Vault CSV/XLSX: https://www.bankofengland.co.uk/statistics/gold ; Archive DB: https://www.bankofengland.co.uk/archive/catalogue",
+      "technical_architecture": "Physical gold bullion vaults, monthly troy-ounce series, and historical ledgers",
+      "public_urls": [
+        "https://www.bankofengland.co.uk/statistics/gold",
+        "https://www.bankofengland.co.uk/archive/catalogue"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "4c5c2eb7d3a35a89ddf72e33bf75031acd8fbcd49d41fed0a188c6acecebb62e",
+      "cid_blake2b": "bafk2bzaceadgmbdspzfn6pza3dowmddqth2c2ba2c43sizpsms6ngzasa6ojm"
+    },
+    {
+      "entry_id": "GAC-03-063",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "LBMA Clearing Data",
+      "physical_facility": "1-2 Royal Exchange Buildings, London EC3V 3LF, UK",
+      "network_fabric_or_path": "https://www.lbma.org.uk/prices-and-data/london-vault-data & https://www.lbma.org.uk/prices-and-data/clearing-statistics",
+      "technical_architecture": "Monthly vault totals & daily LPMCL clearing statistics (JSON/CSV)",
+      "public_urls": [
+        "https://www.lbma.org.uk/prices-and-data/london-vault-data",
+        "https://www.lbma.org.uk/prices-and-data/clearing-statistics"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "b9c9e132d1baf18409f2aa9aad001295fd90c9b40eee276d588de09f7687992f",
+      "cid_blake2b": "bafk2bzacedf3rgpkquyh4jcmxnksjglbo7o5hikdycrm525iems5g4soq6rge"
+    },
+    {
+      "entry_id": "GAC-03-064",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "CME Order Book Archives",
+      "physical_facility": "CME Aurora Data Center, 2905 Diehl Rd, Aurora, IL 60502",
+      "network_fabric_or_path": "https://datamine.cmegroup.com/ (SFTP / AWS S3 delivery)",
+      "technical_architecture": "MDP 3.0 Simple Binary Encoding (SBE) & PCAP Market-by-Order (MBO) tick archives",
+      "public_urls": [
+        "https://datamine.cmegroup.com/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "01a9771f652ece4f6c808965b8181ae40e402f771fba86f7da444375078b5195",
+      "cid_blake2b": "bafk2bzacebc2mbgzkqixk3uahutp2cocas7l3jvkzndoycmf4vpkzpo4qtfk6"
+    },
+    {
+      "entry_id": "GAC-03-065",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "DTCC Data Centers & Vault",
+      "physical_facility": "55 Water St, New York, NY 10041; Jersey City, NJ; Tampa, FL",
+      "network_fabric_or_path": "Private fabric: DTCC SMART leased network; APIs: https://www.dtcc.com/api-marketplace ; Public Swap Data Repository (DDR): https://pddata.dtcc.com/ppd/",
+      "technical_architecture": "Physical immobilized securities vault (Cede & Co.), mainframe settlement ledgers, and CSV swap feeds",
+      "public_urls": [
+        "https://www.dtcc.com/api-marketplace",
+        "https://pddata.dtcc.com/ppd/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "417976dc981e0be21e3277e39605e24a5284ff153334766ed7aa7625f8bd283d",
+      "cid_blake2b": "bafk2bzaceaawupyd2xexjh55kv6wl4yd6qcf6f5lijpm42lueakhv3cqavsua"
+    },
+    {
+      "entry_id": "GAC-03-066",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Euroclear Bank (Brussels)",
+      "physical_facility": "1 Blvd du Roi Albert II, 1210 Brussels, Belgium",
+      "network_fabric_or_path": "Private fabric: EasyWay / EUCLID / SWIFTNet ICSD settlement gateways",
+      "technical_architecture": "Eurobond & cross-border securities settlement ledgers",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "b41dd656d677bcb15b52dc8e321a8b6ec783e3f6aa01f23ee45ce99125353057",
+      "cid_blake2b": "bafk2bzaceay66jkbcufxx3jwntnic5hj75swghh6ocbkcz4ckkaqqb3ffwcwo"
+    },
+    {
+      "entry_id": "GAC-03-067",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Clearstream (Luxembourg)",
+      "physical_facility": "42 Ave John F. Kennedy, L-1855 Luxembourg",
+      "network_fabric_or_path": "Private fabric: Xact Web Portal / Xact File Transfer / CreationOnline / SWIFTNet",
+      "technical_architecture": "ICSD securities custody & settlement ledgers",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "2a6540d9bafdd5715bbcf0f46bb13c358453bc9943027748fc33f355f448c48b",
+      "cid_blake2b": "bafk2bzacebdjtpgnmovpelewyurnwh5ip5e7g2dlbabgzw46v5ofooenxblv2"
+    },
+    {
+      "entry_id": "GAC-03-068",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Vatican Bank (IOR)",
+      "physical_facility": "Torrione Niccolò V, Cortile Sisto V, 00120 Vatican City",
+      "network_fabric_or_path": "Annual audited reports: https://www.ior.va/content/ior/en/media/annual-report.html ; core ledgers on private Vatican banking network",
+      "technical_architecture": "Institutional core banking database & historical paper archive",
+      "public_urls": [
+        "https://www.ior.va/content/ior/en/media/annual-report.html"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "38d4ffa36edfb43f6b6a97ccdfe8690b6e518948d19458cb8a840247212a27e9",
+      "cid_blake2b": "bafk2bzacebhip4w2tu2frliod437jy2hoiz3xjbyphtlcobv3v6y63evs6cpa"
+    },
+    {
+      "entry_id": "GAC-03-069",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Cayman Islands Registry",
+      "physical_facility": "133 Elgin Ave, George Town, Grand Cayman KY1-9000",
+      "network_fabric_or_path": "https://www.ciregistry.ky/coris/ (CORIS Registry Portal)",
+      "technical_architecture": "Electronic corporate registry & physical filing vault",
+      "public_urls": [
+        "https://www.ciregistry.ky/coris/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "c754c5530dc1414b39d6b7ef3e79e5efd7c4754588906aa504a26a94bb77238d",
+      "cid_blake2b": "bafk2bzacebggpwuzw3zxmuytiqitmbyrzxihdtuigpcqb7cdbtxfx4kj22qf6"
+    },
+    {
+      "entry_id": "GAC-03-070",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Delaware Corporate Registry",
+      "physical_facility": "401 Federal St, Suite 4, Dover, DE 19901",
+      "network_fabric_or_path": "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx",
+      "technical_architecture": "ICIS entity database (file number, status, incorporation date, registered agent)",
+      "public_urls": [
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "f672921a33b2675db43ed8fca9636643623ccbdd3056f1cd35d287d7c9ad5e71",
+      "cid_blake2b": "bafk2bzacebjf2jqsb3n535u23ylk7mlnxmbjsx4c5fveg6egwp2vmzrwha744"
+    },
+    {
+      "entry_id": "GAC-03-071",
+      "category_id": 3,
+      "category_name": "Financial Clearing Networks, Central Banks, Corporate & Offshore Databases",
+      "source_name": "Panama, Paradise, Pandora, Offshore, Swiss & Lux Leaks",
+      "physical_facility": "ICIJ, 1730 Rhode Island Ave NW, Washington, DC",
+      "network_fabric_or_path": "Bulk CSV zip: https://offshoreleaks-data.icij.org/offshoreleaks/csv/full-oldb.LATEST.zip ; Graph DB: https://offshoreleaks.icij.org/pages/database ; Lux Leaks: https://www.icij.org/investigations/luxembourg-leaks/explore-documents-luxembourg-leaks-database/",
+      "technical_architecture": "Neo4j property graph & normalized relational CSVs (Entities, Officers, Intermediaries, Addresses)",
+      "public_urls": [
+        "https://offshoreleaks-data.icij.org/offshoreleaks/csv/full-oldb.LATEST.zip",
+        "https://offshoreleaks.icij.org/pages/database",
+        "https://www.icij.org/investigations/luxembourg-leaks/explore-documents-luxembourg-leaks-database/"
+      ],
+      "access_boundary": "PUBLIC_BULK_DOWNLOAD",
+      "coordinates": [],
+      "sha256": "be9e5a3fddc79094e6b9e936099cdfc118e2ae98124f1c3b8b1c513af765e9c0",
+      "cid_blake2b": "bafk2bzacecvdp4j2qnmsysakfcermocn5lxlvfofji476vjhrgpbs4kzkv6jy"
+    },
+    {
+      "entry_id": "GAC-04-072",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "DTIC Technical Reports Database",
+      "physical_facility": "8725 John J. Kingman Rd, Fort Belvoir, VA 22060",
+      "network_fabric_or_path": "Public Dist. A: https://discover.dtic.mil/ ; Restricted Dist. B-F: https://regw.dtic.mil/ (NIPRNet/SIPRNet)",
+      "technical_architecture": "Full-text defense engineering PDF/XML technical report repository",
+      "public_urls": [
+        "https://discover.dtic.mil/",
+        "https://regw.dtic.mil/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "af1e60f4c4f5172bd7bfbd5806097d307f6007f45143dfc49da48c9c22a5bae9",
+      "cid_blake2b": "bafk2bzacea5h4r2tidnhks5tbvqgpl52t5uznq4voqpevgo5wxnteylaljwlg"
+    },
+    {
+      "entry_id": "GAC-04-073",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "NASA NTRS",
+      "physical_facility": "NASA Langley Research Center, Hampton, VA 23681",
+      "network_fabric_or_path": "REST API: https://ntrs.nasa.gov/api/citations/search",
+      "technical_architecture": "ElasticSearch JSON metadata & full-text aerospace PDFs",
+      "public_urls": [
+        "https://ntrs.nasa.gov/api/citations/search"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "4c571344d66edfbbec3d6bd1cce68dae26c9fd60d7004fadd8067d5fc6f80e8c",
+      "cid_blake2b": "bafk2bzacec5tgbkobqelv3rufezmkar6e2b353ibyvehssx23dwwt24fbkui6"
+    },
+    {
+      "entry_id": "GAC-04-074",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "NASA Planetary Data System (PDS)",
+      "physical_facility": "JPL (Pasadena, CA) & 7 university discipline nodes",
+      "network_fabric_or_path": "Search API: https://pds.nasa.gov/api/search/1/products ; Direct volumes: https://pds-imaging.jpl.nasa.gov/volumes/ & https://pds-geosciences.wustl.edu/",
+      "technical_architecture": "PDS4 XML-labeled raw/calibrated spacecraft telemetry, FITS, and IMG archives",
+      "public_urls": [
+        "https://pds.nasa.gov/api/search/1/products",
+        "https://pds-imaging.jpl.nasa.gov/volumes/",
+        "https://pds-geosciences.wustl.edu/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "a7ac4364a1b2c89a8e3638981325087d6d21183c147af68dd8282fb7ad57681d",
+      "cid_blake2b": "bafk2bzaceb5zgvrj2zencmkw5z7syqrygwu7kfayodgppik2pqw2wznjqmxdu"
+    },
+    {
+      "entry_id": "GAC-04-075",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "NASA Lunar Sample Vaults (JSC)",
+      "physical_facility": "Building 31N, Johnson Space Center, 2101 E NASA Pkwy, Houston, TX 77058",
+      "network_fabric_or_path": "Digital catalog: https://curator.jsc.nasa.gov/lunar/samplecatalog/ ; 3D X-ray CT scans: https://ares.jsc.nasa.gov/astromaterials3d/",
+      "technical_architecture": "Nitrogen-purged stainless-steel pristine cabinets & public petrographic/CT database",
+      "public_urls": [
+        "https://curator.jsc.nasa.gov/lunar/samplecatalog/",
+        "https://ares.jsc.nasa.gov/astromaterials3d/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "38357659b665ecc4ed477aa911611ec0bc4170f12cfb682112b4480470185261",
+      "cid_blake2b": "bafk2bzacecwknp5jswwyykw5rpzu5kzcpkgl3gjasn2nmnohupe4aylqtx2nc"
+    },
+    {
+      "entry_id": "GAC-04-076",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "Mars Sample Receiving Facility",
+      "physical_facility": "Unbuilt (planned federal BSL-4 curation facility)",
+      "network_fabric_or_path": "Program architecture records: https://science.nasa.gov/mission/mars-sample-return/",
+      "technical_architecture": "Planned physical bio-containment curation vault (no active database)",
+      "public_urls": [
+        "https://science.nasa.gov/mission/mars-sample-return/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "874dff9ee2bf9705d1e6f0f1f069f9fea3103aa290761c13490c011311be0da1",
+      "cid_blake2b": "bafk2bzaceafrglwh5n6li77jydqav7n2vw5a3sueuxn56cm3qm6yfqc6iws6k"
+    },
+    {
+      "entry_id": "GAC-04-077",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "NASA JPL Vault & Ames Research Center",
+      "physical_facility": "4800 Oak Grove Dr, Pasadena, CA 91109 (JPL); Moffett Field, CA 94035 (Ames)",
+      "network_fabric_or_path": "Internal NASA Engineering Network (NEN); public data feeds https://ntrs.nasa.gov/ & https://pds.nasa.gov/",
+      "technical_architecture": "Flight-project engineering repositories & wind-tunnel/aeronautics telemetry",
+      "public_urls": [
+        "https://ntrs.nasa.gov/",
+        "https://pds.nasa.gov/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "945ecffdc56608ea96bf7eb9d999904e3f74c0d47f1a68d718e8a72e85eee4d3",
+      "cid_blake2b": "bafk2bzacebankqzvz6nkpecdtn5a3tfifby7oauub6zo4fwejfxfxs6mtjjoi"
+    },
+    {
+      "entry_id": "GAC-04-078",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "LANL, LLNL & Sandia Libraries",
+      "physical_facility": "Los Alamos, NM 87545; Livermore, CA 94550; Albuquerque, NM 87123",
+      "network_fabric_or_path": "Classified: DOE Enterprise Secure Network (ESN); Open DOE STI API: https://www.osti.gov/api/v1/records",
+      "technical_architecture": "Air-gapped nuclear weapons code/test vaults & OSTI XML/JSON/PDF archive",
+      "public_urls": [
+        "https://www.osti.gov/api/v1/records"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "cebb75f49c45fe8a303cf282d997831ce8e61544422db8a1da2ae89f882026ec",
+      "cid_blake2b": "bafk2bzacedqj6fv3osssptnqbjhnjs56y2zftkxx6vfizklyokeeyvkwy7ms4"
+    },
+    {
+      "entry_id": "GAC-04-079",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "Argonne APS, ORNL Graphite Reactor, BNL AGS",
+      "physical_facility": "Lemont, IL 60439; Oak Ridge, TN 37830; Upton, NY 11973",
+      "network_fabric_or_path": "DOE OSTI API: https://www.osti.gov/api/v1/records ; ORNL DAAC: https://daac.ornl.gov/ ; APS: https://www.aps.anl.gov/ ; BNL: https://www.bnl.gov/rhic/",
+      "technical_architecture": "Beamline HDF5/NeXus experimental datasets & digitized historical reactor logs",
+      "public_urls": [
+        "https://www.osti.gov/api/v1/records",
+        "https://daac.ornl.gov/",
+        "https://www.aps.anl.gov/",
+        "https://www.bnl.gov/rhic/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "60688eed1760e1242b0859683b3501d9ecf86e5016e169b2e02f59d708cf08b3",
+      "cid_blake2b": "bafk2bzacebzndcctrmbw22v2siwilrrotzsfpj77d235zaxbltkygcmpgnf2e"
+    },
+    {
+      "entry_id": "GAC-04-080",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "CERN Data Centre & Archive",
+      "physical_facility": "Esplanade des Particules 1, 1217 Meyrin & Prévessin, CH/FR",
+      "network_fabric_or_path": "EOS XRootD: root://eospublic.cern.ch//eos/opendata/ ; Open Data API: https://opendata.cern.ch/api/records/ ; CDS API: https://cds.cern.ch/api/",
+      "technical_architecture": "CERN Tape Archive (CTA), EOS disk pools, and ROOT/InvenioRDM records",
+      "public_urls": [
+        "root://eospublic.cern.ch//eos/opendata/",
+        "https://opendata.cern.ch/api/records/",
+        "https://cds.cern.ch/api/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "80dd74e2e9997128837df899b057755484694b7642742511d02196a84644f147",
+      "cid_blake2b": "bafk2bzacebhaufrrcqnty6wa4zd4jds2qescscemziqzfhcql3nxanqpwhosw"
+    },
+    {
+      "entry_id": "GAC-04-081",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "DARPA IPTO & Project Archives",
+      "physical_facility": "675 N Randolph St, Arlington, VA 22203",
+      "network_fabric_or_path": "Technical reports: https://discover.dtic.mil/ ; Historical IPTO papers: https://archives.lib.umn.edu/",
+      "technical_architecture": "DTIC accessioned PDFs & university archival manuscripts",
+      "public_urls": [
+        "https://discover.dtic.mil/",
+        "https://archives.lib.umn.edu/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "a223130da4bd540addff457b8a0b982bd96e55b322c333e74ddda273a634dc77",
+      "cid_blake2b": "bafk2bzaced57qyowk2snkfypq4saxnxe3dtqfl2yvn3vgjvzvhqnb4h4kkw3a"
+    },
+    {
+      "entry_id": "GAC-04-082",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "USPTO Patent Sequences, Patent Center & 35 U.S.C. 181",
+      "physical_facility": "600 Dulany St, Alexandria, VA 22314",
+      "network_fabric_or_path": "Open Data: https://data.uspto.gov/ ; Sequences: https://bulkdata.uspto.gov/data/patent/sequence/ ; Dockets: https://patentcenter.uspto.gov/ ; Secrecy Orders: TC 3600 offline docket",
+      "technical_architecture": "WIPO ST.25/ST.26 XML sequence listings, Patent Center JSON/PDFs, and offline Secrecy Order registry",
+      "public_urls": [
+        "https://data.uspto.gov/",
+        "https://bulkdata.uspto.gov/data/patent/sequence/",
+        "https://patentcenter.uspto.gov/"
+      ],
+      "access_boundary": "PUBLIC_BULK_DOWNLOAD",
+      "coordinates": [],
+      "sha256": "2d959010a5f281caf23cbf36a7c648c39dc13a8a412ed0b5994c37a1ecf6da09",
+      "cid_blake2b": "bafk2bzaceboixk5lzd66ostbvnmasong4klaygno5j4q4wf3zg6kkbgp5kq4a"
+    },
+    {
+      "entry_id": "GAC-04-083",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "EPO Patent Sequences & Restricted Files",
+      "physical_facility": "Bob-van-Benthem-Platz 1, Munich, DE & Patentlaan 2, Rijswijk, NL",
+      "network_fabric_or_path": "OPS REST API: https://ops.epo.org/3.2/rest-services/ ; EBI Patent Sequences FTP: https://ftp.ebi.ac.uk/pub/databases/patentdata/",
+      "technical_architecture": "XML patent text/sequences; defense-screened applications held by national patent offices",
+      "public_urls": [
+        "https://ops.epo.org/3.2/rest-services/",
+        "https://ftp.ebi.ac.uk/pub/databases/patentdata/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "08eedbe871f4b62c7547ec0961637f9ad40a8d930ee13035948c2db08ceda4d9",
+      "cid_blake2b": "bafk2bzacebjxklk26wgtmbkxia2vfarkpbz262w3qdigpoybzcixbpvdio2wk"
+    },
+    {
+      "entry_id": "GAC-04-084",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "WIPO Global Brand Database",
+      "physical_facility": "34 Chemin des Colombettes, 1211 Geneva, Switzerland",
+      "network_fabric_or_path": "https://branddb.wipo.int/en/quicksearch & https://www3.wipo.int/madrid/monitor/en/",
+      "technical_architecture": "Indexed trademark/Madrid XML & image-similarity database",
+      "public_urls": [
+        "https://branddb.wipo.int/en/quicksearch",
+        "https://www3.wipo.int/madrid/monitor/en/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "18d61c539454a5312a7a16ce3c0ea7b3eeb2bafd84e4ab65b7fd0a878e4334a4",
+      "cid_blake2b": "bafk2bzaceadhlauqampjadstpjixpjqlmi4j7b4n7nziapzjapf6vcwez2zrc"
+    },
+    {
+      "entry_id": "GAC-04-085",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "JPO, KIPO, CNIPA & Rospatent (Closed / Secret Sections)",
+      "physical_facility": "Tokyo; Daejeon; Beijing; Moscow",
+      "network_fabric_or_path": "Open portals: https://www.j-platpat.inpit.go.jp/ , https://www.kipris.or.kr/ , https://pss-system.cponline.cnipa.gov.cn/ , https://searchplatform.rospatent.gov.ru/ ; Secret sections: offline defense registries",
+      "technical_architecture": "National patent XML/SQL databases & air-gapped state-secret patent vaults",
+      "public_urls": [
+        "https://www.j-platpat.inpit.go.jp/",
+        "https://www.kipris.or.kr/",
+        "https://pss-system.cponline.cnipa.gov.cn/",
+        "https://searchplatform.rospatent.gov.ru/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "c55112e47a47c5f467dfc0aa11ed916c3ddf6fbb7d3cec840fd949633e91c017",
+      "cid_blake2b": "bafk2bzaceadx6syqtfccpgop7yq5u5btpkxackucecbcd6wk7bdlirn6e7vlc"
+    },
+    {
+      "entry_id": "GAC-04-086",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "USGS Core Research Center",
+      "physical_facility": "Bldg 810, Denver Federal Center, Lakewood, CO 80225",
+      "network_fabric_or_path": "https://my.usgs.gov/crcwc/",
+      "technical_architecture": "Physical rock core racks (over 1.8M ft) & SQL well-core metadata catalog",
+      "public_urls": [
+        "https://my.usgs.gov/crcwc/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "8d62240cf8fd000cd61095f9c7c2a611fa4a5f7c19b96ca0bbedc7c8e6b77c85",
+      "cid_blake2b": "bafk2bzacec5jopujd47x4pjeskl4oq2nr46wilpay7nomflbh7dzocw3vk4kw"
+    },
+    {
+      "entry_id": "GAC-04-087",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "British Geological Survey (Keyworth)",
+      "physical_facility": "Nicker Hill, Keyworth, Nottingham NG12 5GG, UK",
+      "network_fabric_or_path": "OGC API: https://ogcapi.bgs.ac.uk/ ; GeoIndex: https://mapapps2.bgs.ac.uk/geoindex/home.html",
+      "technical_architecture": "National Geological Repository physical cores & GeoJSON/OGC borehole API",
+      "public_urls": [
+        "https://ogcapi.bgs.ac.uk/",
+        "https://mapapps2.bgs.ac.uk/geoindex/home.html"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "410be1713236aad31d3ab70f2cf6d206597e63da06e17d711afe285bcae56a8a",
+      "cid_blake2b": "bafk2bzacecbpxynk4ah7ziiqcuvx6fxhh2kya23svvnxxwclulie3fhkg7k2w"
+    },
+    {
+      "entry_id": "GAC-04-088",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "ICDP & ODP/IODP Core Repositories",
+      "physical_facility": "GFZ Potsdam / BGR Berlin-Spandau (DE); MARUM Bremen (DE); Texas A&M (USA); Kochi (JP)",
+      "network_fabric_or_path": "ICDP: https://www.icdp-online.org/projects/ ; IODP LIMS: https://web.iodp.tamu.edu/LORE/ ; Janus: https://iodp.tamu.edu/janusweb/",
+      "technical_architecture": "Refrigerated ocean/continental drill-core vaults & tabular core-logging databases",
+      "public_urls": [
+        "https://www.icdp-online.org/projects/",
+        "https://web.iodp.tamu.edu/LORE/",
+        "https://iodp.tamu.edu/janusweb/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "8ad08ddaa74c6ef19a4e19b4747824ac6ce8c9274241f9e7aea087eb34e69048",
+      "cid_blake2b": "bafk2bzacebrugzw3jnoq64dxrr4auevh4h3u4kzaqvfhrg3qzim7vx2soaznu"
+    },
+    {
+      "entry_id": "GAC-04-089",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "Ice Core Repositories (US, DK, RU)",
+      "physical_facility": "Bldg 810, Lakewood, CO (NSF-ICF); Tagensvej 16, Copenhagen (NBI); 38 Bering St, St. Petersburg (AARI)",
+      "network_fabric_or_path": "US Inventory: https://icecores.org/inventory ; Danish Data: https://www.iceandclimate.nbi.ku.dk/data/ ; Bulk paleodata: https://www.ncei.noaa.gov/pub/data/paleo/icecore/",
+      "technical_architecture": "Sub-zero (-36°C) physical ice vaults & ASCII/CSV isotope/gas time series",
+      "public_urls": [
+        "https://icecores.org/inventory",
+        "https://www.iceandclimate.nbi.ku.dk/data/",
+        "https://www.ncei.noaa.gov/pub/data/paleo/icecore/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "a88c0101a41b87dde3566b0573ccae87e03729b96fd9b54489c4fd6017fd9ae2",
+      "cid_blake2b": "bafk2bzaceao5uomqgcgobljykrbmqhgpzzbimmwomv4uaqhmepyth66gqyggw"
+    },
+    {
+      "entry_id": "GAC-04-090",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "Svalbard Global Seed Vault & Crop Trust",
+      "physical_facility": "Platåberget, Longyearbyen 9170, Svalbard, Norway (78°14'09\"N 15°29'29\"E)",
+      "network_fabric_or_path": "Direct accession portal: https://seedvault.nordgen.org/ ; Genesys PGR API: https://api.genesys-pgr.org/api/v1/",
+      "technical_architecture": "Permafrost -18°C seed chambers & public JSON/CSV accession registry",
+      "public_urls": [
+        "https://seedvault.nordgen.org/",
+        "https://api.genesys-pgr.org/api/v1/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [
+        {
+          "dms_raw": "78°14'09\"N 15°29'29\"E",
+          "lat": 78.2358333,
+          "lon": 15.4913889,
+          "h3_res15_hex": "8f77a26622c107c",
+          "h3_res9_hex": "890077a24022c10",
+          "h3_res9_u64": 617001370121284624,
+          "s2_level14_token": "459c5353",
+          "mgrs_1m": "33X WG 11184 84735",
+          "olc_plus_code": "CFCQ6FPR+8HJ"
+        }
+      ],
+      "sha256": "95aca15e878b3c3bfc59ad57b3a1d145bda8251ab9adb20c4e35612178692cbe",
+      "cid_blake2b": "bafk2bzacebbqwe3fnxdi4ba6riyep433foxqrms5czdiav6p2vf6hqnsbsefo"
+    },
+    {
+      "entry_id": "GAC-04-091",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "Millennium Seed Bank",
+      "physical_facility": "Wakehurst Place, Ardingly, West Sussex RH17 6TN, UK",
+      "network_fabric_or_path": "https://brahmsonline.kew.org/msbp/SeedData/DW",
+      "technical_architecture": "Sub-zero subterranean seed vault & BRAHMS botanical database",
+      "public_urls": [
+        "https://brahmsonline.kew.org/msbp/SeedData/DW"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "b714066f2a16b2bea9b8e8ebf33a7c087233311a1eb92d8216a1e866eb0986bb",
+      "cid_blake2b": "bafk2bzacecvc2zgni7h3fqd4wnbwct4vrnn465copaq3d26qlkihuzyaaplay"
+    },
+    {
+      "entry_id": "GAC-04-092",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "Antarctic Treaty Secretariat, USAP, BAS, RAE & Lake Vostok",
+      "physical_facility": "Buenos Aires (Maipú 757); Cambridge (High Cross); St. Petersburg (38 Bering St); Vostok Station (78°27'52\"S 106°50'14\"E)",
+      "network_fabric_or_path": "ATS: https://www.ats.aq/devAS/Info/Documents ; USAP: https://www.usap-dc.org/search ; BAS: https://data.bas.ac.uk/ ; AARI: https://www.aari.ru/",
+      "technical_architecture": "Treaties/EIA databases, Antarctic GIS/geophysical NetCDF/GeoTIFF archives",
+      "public_urls": [
+        "https://www.ats.aq/devAS/Info/Documents",
+        "https://www.usap-dc.org/search",
+        "https://data.bas.ac.uk/",
+        "https://www.aari.ru/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [
+        {
+          "dms_raw": "78°27'52\"S 106°50'14\"E",
+          "lat": -78.4644444,
+          "lon": 106.8372222,
+          "h3_res15_hex": "8f0833fbf2fe47d",
+          "h3_res9_hex": "89000833c032fe4",
+          "h3_res9_u64": 616993712597315556,
+          "s2_level14_token": "af76419f",
+          "mgrs_1m": "48C WT 41007 89153",
+          "olc_plus_code": "2PH8GRPP+6VH"
+        }
+      ],
+      "sha256": "c5378b13dc470beeb869028dddfbbe144b7995386405d9847491b1623f1ef53a",
+      "cid_blake2b": "bafk2bzacecetfbqnlkjmjcr2lzzbwyhuhuoonk2nrdjlkw4vtc5aeq3oafcm6"
+    },
+    {
+      "entry_id": "GAC-04-093",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "Marion Island Meteorological Archive",
+      "physical_facility": "Marion Island (46°52'34\"S 37°51'32\"E); SAWS Pretoria / SAEON",
+      "network_fabric_or_path": "Direct GHCN CSV: https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/SFM00068994.csv ; https://catalogue.saeon.ac.za/",
+      "technical_architecture": "Continuous synoptic meteorological & upper-air time series (1948-present)",
+      "public_urls": [
+        "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/SFM00068994.csv",
+        "https://catalogue.saeon.ac.za/"
+      ],
+      "access_boundary": "PUBLIC_BULK_DOWNLOAD",
+      "coordinates": [
+        {
+          "dms_raw": "46°52'34\"S 37°51'32\"E",
+          "lat": -46.8761111,
+          "lon": 37.8588889,
+          "h3_res15_hex": "8f1eaa76e6bb000",
+          "h3_res9_hex": "89001eaa4026bb0",
+          "h3_res9_u64": 616995256235355056,
+          "s2_level14_token": "a1a39bd3",
+          "mgrs_1m": "37G DJ 13046 07971",
+          "olc_plus_code": "4G5V4VF5+HH2"
+        }
+      ],
+      "sha256": "ab183e0181ca1d2d6aba01133054773c22ef9c002429910f4cb473623df83108",
+      "cid_blake2b": "bafk2bzacedgigzoxm4yjnqyrgpv7zjzaziywz5oaktmyxj4hvd3hdqxxxumgw"
+    },
+    {
+      "entry_id": "GAC-04-094",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "HAARP Data Archives",
+      "physical_facility": "Mile 11.3 Tok Cutoff, Gakona, AK 99586 (62°23'30\"N 145°09'00\"W); UAF Fairbanks",
+      "network_fabric_or_path": "https://haarp.gi.alaska.edu/diagnostic-suite & https://optics.gi.alaska.edu/",
+      "technical_architecture": "Ionosonde, magnetometer, riometer, and VHF radar HDF5/FITS/CSV telemetry",
+      "public_urls": [
+        "https://haarp.gi.alaska.edu/diagnostic-suite",
+        "https://optics.gi.alaska.edu/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [
+        {
+          "dms_raw": "62°23'30\"N 145°09'00\"W",
+          "lat": 62.3916667,
+          "lon": -145.15,
+          "h3_res15_hex": "8f6c5e0e46320fe",
+          "h3_res9_hex": "89006c5e0006320",
+          "h3_res9_u64": 617000595886203680,
+          "s2_level14_token": "56b57b7b",
+          "mgrs_1m": "06V WQ 95642 19181",
+          "olc_plus_code": "93JP9RRX+MX9"
+        }
+      ],
+      "sha256": "34f59677adedf16e0b90cc00cd7471cfdfa1e93210ca2f934ce6fe2df6dd53da",
+      "cid_blake2b": "bafk2bzacechcpusjpjfb2owdibbpgibrtadcix6ux4um5khvtbecpxspdwap2"
+    },
+    {
+      "entry_id": "GAC-04-095",
+      "category_id": 4,
+      "category_name": "Scientific Laboratories, Aerospace, Patent, Earth-Core, Polar & Space Archives",
+      "source_name": "SETI ATA & Breakthrough Listen",
+      "physical_facility": "Hat Creek Radio Observatory, CA & Green Bank, WV / Parkes, NSW",
+      "network_fabric_or_path": "https://seti.berkeley.edu/opendata (direct HTTP bulk directories, e.g. http://blpd0.ssl.berkeley.edu/) ; https://www.seti.org/ata",
+      "technical_architecture": "Raw radio spectrogram Filterbank (.fil) and HDF5 (.h5) petabyte archives",
+      "public_urls": [
+        "https://seti.berkeley.edu/opendata",
+        "http://blpd0.ssl.berkeley.edu/",
+        "https://www.seti.org/ata"
+      ],
+      "access_boundary": "PUBLIC_BULK_DOWNLOAD",
+      "coordinates": [],
+      "sha256": "bbefbfdfff314d374e4c1c199b9c698228e186d46708a0eafc975f0267ffbe68",
+      "cid_blake2b": "bafk2bzacebgro6fwpkfrbtxhrphxpqz3sypimenimn7jpykynavjeup2flzum"
+    },
+    {
+      "entry_id": "GAC-05-096",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "dbGaP (NIH)",
+      "physical_facility": "NCBI, 8600 Rockville Pike, Bethesda, MD 20894",
+      "network_fabric_or_path": "Study catalog: https://www.ncbi.nlm.nih.gov/gap/ ; FTP: https://ftp.ncbi.nlm.nih.gov/dbgap/studies/ ; API: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gap",
+      "technical_architecture": "SRA/BAM/VCF encrypted genomic datasets + XML phenotype dictionaries",
+      "public_urls": [
+        "https://www.ncbi.nlm.nih.gov/gap/",
+        "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gap"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "d6564e1b5c1be6507f7fcf54f28c209f52626326d354bd318b9f5c0f74dc71f9",
+      "cid_blake2b": "bafk2bzacea6bkx5dtts5zgq5rsqgcepabb45bvzbqijak63ljavf3iph63btk"
+    },
+    {
+      "entry_id": "GAC-05-097",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "UK Biobank & SRE (RAP)",
+      "physical_facility": "1-2 Spectrum Way, Stockport SK3 0SA, UK (automated -80°C biobank)",
+      "network_fabric_or_path": "Data Showcase: https://biobank.ndph.ox.ac.uk/showcase/ ; Schema: https://biobank.ndph.ox.ac.uk/ukb/scdown.cgi ; Cloud enclave: https://ukbiobank.dnanexus.com/",
+      "technical_architecture": "500k-participant WGS, MRI, and EHR tables on DNAnexus/AWS London",
+      "public_urls": [
+        "https://biobank.ndph.ox.ac.uk/showcase/",
+        "https://biobank.ndph.ox.ac.uk/ukb/scdown.cgi",
+        "https://ukbiobank.dnanexus.com/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "b32ba29078d0a4b95e6fabee3a2f86960b4a207b6f021673ba7b1dc1dd092534",
+      "cid_blake2b": "bafk2bzaceaqcouviut6idoxejekm43zloo5xegbwhqafbf5n2iiw23vqhlhx4"
+    },
+    {
+      "entry_id": "GAC-05-098",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "ClinicalStudyDataRequest.com",
+      "physical_facility": "Multi-sponsor clinical trial data consortium",
+      "network_fabric_or_path": "https://www.clinicalstudydatarequest.com/Search-for-Studies.aspx",
+      "technical_architecture": "Virtual SAS/R/Stata analytical workspace over CDISC/SDTM trial datasets",
+      "public_urls": [
+        "https://www.clinicalstudydatarequest.com/Search-for-Studies.aspx"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "c531632a5c43e093cd88e893166181839184d5f52f192206b3715272d87128ac",
+      "cid_blake2b": "bafk2bzacedgggadpck6lrirrzynq2wdvqjhcgxm6mgoi2iyn4tarbunqqqryo"
+    },
+    {
+      "entry_id": "GAC-05-099",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "HGDP & 1000 Genomes",
+      "physical_facility": "EMBL-EBI, Wellcome Genome Campus, Hinxton CB10 1SD, UK",
+      "network_fabric_or_path": "Direct FTP/HTTPS: https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/ ; AWS: s3://1000genomes/ ; EGA: https://ega-archive.org/",
+      "technical_architecture": "High-coverage CRAM/BAM alignments & bgzipped VCF files",
+      "public_urls": [
+        "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/",
+        "s3://1000genomes/",
+        "https://ega-archive.org/"
+      ],
+      "access_boundary": "PUBLIC_BULK_DOWNLOAD",
+      "coordinates": [],
+      "sha256": "f799a8161c9336d2ad05272468f7064e3345342c7906db3c68782b60fac87914",
+      "cid_blake2b": "bafk2bzacedoyi3fede3hmfdr46v7mph3nfkf6l7lgt7z2vaptfx5ubquh7f6a"
+    },
+    {
+      "entry_id": "GAC-05-100",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "Venter Institute / Celera Raw Data",
+      "physical_facility": "JCVI, 4120 Capricorn Ln, La Jolla, CA 92037",
+      "network_fabric_or_path": "GenBank WGS path: https://www.ncbi.nlm.nih.gov/Traces/wgs/?val=AADC01",
+      "technical_architecture": "FASTA/Trace Archive whole-genome shotgun assembly (AADC01000000)",
+      "public_urls": [
+        "https://www.ncbi.nlm.nih.gov/Traces/wgs/?val=AADC01"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "fa1c6bcb599b7b862e9b11243fba814895aa1596c4b1ded2264fe2ae0fe21123",
+      "cid_blake2b": "bafk2bzaceczzbn64u6jy4kie7rugkrx27q7wly7gnwfpfbvl6pdlvf447zq5i"
+    },
+    {
+      "entry_id": "GAC-05-101",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "deCODE Genetics, 23andMe, AncestryDNA",
+      "physical_facility": "Sturlugata 8, Reykjavik (IS); South San Francisco, CA; Lehi, UT",
+      "network_fabric_or_path": "Private corporate cloud/HPC clusters; deCODE GWAS summary stats: https://www.decode.com/summarydata/",
+      "technical_architecture": "Proprietary SNP array/WGS & genealogical graph databases",
+      "public_urls": [
+        "https://www.decode.com/summarydata/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "b8e1dd3e3f1f7e9e5c0820a7c12a04d08a6514c8afca0266a587745e5e16ff1d",
+      "cid_blake2b": "bafk2bzaceayzivxardhyqooxlfvgdzrop5gbejas54xfvolysrwmwr4il2vzo"
+    },
+    {
+      "entry_id": "GAC-05-102",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "FBI CODIS & Interpol DNA Gateway",
+      "physical_facility": "FBI Lab, 2501 Investigation Pkwy, Quantico, VA; Interpol HQ, 200 Quai Charles de Gaulle, Lyon, FR",
+      "network_fabric_or_path": "FBI CJIS / NCIC private WAN; Interpol I-24/7 encrypted global police network; NDIS stats: https://le.fbi.gov/science-and-lab/biometrics-and-fingerprints/codis/codis-ndis-statistics",
+      "technical_architecture": "Indexed STR forensic allele profiles (20 core CODIS loci)",
+      "public_urls": [
+        "https://le.fbi.gov/science-and-lab/biometrics-and-fingerprints/codis/codis-ndis-statistics"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "815027a357a219fd614a232c3191e9d267ef715cc8196fc486ea9031bc26c08d",
+      "cid_blake2b": "bafk2bzacedryinqty27mbzbvc3bgigko4z2uzb4u2ey2nn3tyacsuxhyj4mag"
+    },
+    {
+      "entry_id": "GAC-05-103",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "WHO GISRS",
+      "physical_facility": "WHO HQ, Ave Appia 20, 1211 Geneva, Switzerland",
+      "network_fabric_or_path": "FluNet OData API: https://xmart-api-public.who.int/FLUMART/VIW_FNT ; Sequences: https://gisaid.org/",
+      "technical_architecture": "Epidemiological JSON/CSV tables, viral FASTA sequences, and physical collaborating-center isolates",
+      "public_urls": [
+        "https://xmart-api-public.who.int/FLUMART/VIW_FNT",
+        "https://gisaid.org/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "534ece6ffe77d18cb208733c6b752d3145e17907b112b7a8718a5a3930584e36",
+      "cid_blake2b": "bafk2bzaceceacrbnfopnejxlsge6x6fxidohwnkdavvfpskwtds5kirwdnsls"
+    },
+    {
+      "entry_id": "GAC-05-104",
+      "category_id": 5,
+      "category_name": "Genomic, Clinical, Forensic DNA & High-Containment Pathogen Repositories",
+      "source_name": "CDC Atlanta, USAMRIID, Porton Down (DSTL), Edgewood, Vector, Plum Island / NBAF",
+      "physical_facility": "1600 Clifton Rd NE, Atlanta, GA; 1425 Porter St, Fort Detrick, MD; Porton Down, Salisbury SP4 0JQ, UK; APG Edgewood, MD; Koltsovo, Novosibirsk 630559, RU; Orient Point, NY / Manhattan, KS",
+      "network_fabric_or_path": "Physical BSL-3/BSL-4 cryo-freezers & defense/health internal networks; Select Agent list: https://www.selectagents.gov/sat/list.htm ; historical Porton files: https://discovery.nationalarchives.gov.uk/",
+      "technical_architecture": "Liquid-nitrogen viral/bacterial seed stocks, chemical agent analytical libraries, and laboratory records",
+      "public_urls": [
+        "https://www.selectagents.gov/sat/list.htm",
+        "https://discovery.nationalarchives.gov.uk/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "fdc9a178311609941dbcb87eead3dfb573d061056be1d66732d9d14274a75094",
+      "cid_blake2b": "bafk2bzacea34q3m4if2p6lz5mulrs3xwzdt7uhnirx6d44fmdr5zkvoux57gs"
+    },
+    {
+      "entry_id": "GAC-06-105",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Journal Paywall Databases (Elsevier, Springer, Wiley)",
+      "physical_facility": "Amsterdam; Heidelberg; Hoboken, NJ",
+      "network_fabric_or_path": "Elsevier API: https://api.elsevier.com/content/search/sciencedirect ; Springer API: https://api.springernature.com/meta/v2/json ; Wiley TDM: https://api.wiley.com/onlinelibrary/tdm/v1/articles/",
+      "technical_architecture": "JATS XML, JSON metadata, and full-text PDF repositories",
+      "public_urls": [
+        "https://api.elsevier.com/content/search/sciencedirect",
+        "https://api.springernature.com/meta/v2/json",
+        "https://api.wiley.com/onlinelibrary/tdm/v1/articles/"
+      ],
+      "access_boundary": "AUTH_REQUIRED_API",
+      "coordinates": [],
+      "sha256": "1f4023824a9a44c369297d2b942e0551f59d0aec5553c6f07520aeaa1254a1b0",
+      "cid_blake2b": "bafk2bzacecdby2sl7yz3h6swyyqqferjje3i3iunpl5ik3vgbf6myulnb5ngu"
+    },
+    {
+      "entry_id": "GAC-06-106",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "LSEG (Thomson Reuters) World-Check",
+      "physical_facility": "10 Paternoster Square, London EC4M 7LS, UK",
+      "network_fabric_or_path": "REST API: https://api-worldcheck.refinitiv.com/v2/",
+      "technical_architecture": "Structured PEP, sanctions, and adverse-media entity graph",
+      "public_urls": [
+        "https://api-worldcheck.refinitiv.com/v2/"
+      ],
+      "access_boundary": "AUTH_REQUIRED_API",
+      "coordinates": [],
+      "sha256": "11ca8349be9f06cbd90e8290804b6e5f4ea5450efde7559679a54262617cd9d9",
+      "cid_blake2b": "bafk2bzacec55c6mumpcuzp5365bac7szr7edli3hn5cfx5eeq3p6c2ojtomo4"
+    },
+    {
+      "entry_id": "GAC-06-107",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Palantir Gotham & Metropolis (Foundry)",
+      "physical_facility": "1200 17th St, Denver, CO 80202 (software vendor; data resides on client hardware)",
+      "network_fabric_or_path": "Tenant-hosted VPC/on-prem/IL5-IL6 clusters; Foundry REST API v2: https://{tenant}.palantirfoundry.com/api/v2/",
+      "technical_architecture": "Object-ontology graph & distributed Parquet/Spark backend",
+      "public_urls": [
+        "https://{tenant}.palantirfoundry.com/api/v2/"
+      ],
+      "access_boundary": "AUTH_REQUIRED_API",
+      "coordinates": [],
+      "sha256": "01e58dbc557af7443db24fd3c9bfb3aeb18d24a02adf73c136382da61499eefc",
+      "cid_blake2b": "bafk2bzaceaeme6k4oexuoh5dhdj4xpaacuz4vcpqkij6pdassmczll3elqdf2"
+    },
+    {
+      "entry_id": "GAC-06-108",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "LexisNexis Accurint",
+      "physical_facility": "1000 Alderman Dr, Alpharetta, GA 30005",
+      "network_fabric_or_path": "Portal: https://secure.accurint.com/ ; XML/SOAP Gateway: https://wsonline.seisint.com/",
+      "technical_architecture": "HPCC Systems distributed record-linkage database",
+      "public_urls": [
+        "https://secure.accurint.com/",
+        "https://wsonline.seisint.com/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "386076c9063d7751ebe8bb1e5fdc7749885f62a8845939dc2d3076df09752ef4",
+      "cid_blake2b": "bafk2bzaceakxe5gjv5x7asdakjl3tqko3azshn5wcwfi7ndxr3ao6w4e3xkho"
+    },
+    {
+      "entry_id": "GAC-06-109",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Experian, Equifax, TransUnion & Experian DataLabs",
+      "physical_facility": "Costa Mesa, CA / San Diego, CA (DataLabs); Atlanta, GA; Chicago, IL",
+      "network_fabric_or_path": "B2B Gateways: https://api.experian.com/ , https://api.equifax.com/ , https://api.transunion.com/",
+      "technical_architecture": "Consumer credit tradeline & identity-resolution mainframes/clouds",
+      "public_urls": [
+        "https://api.experian.com/",
+        "https://api.equifax.com/",
+        "https://api.transunion.com/"
+      ],
+      "access_boundary": "AUTH_REQUIRED_API",
+      "coordinates": [],
+      "sha256": "f4b3ab1731d4e8d412486f19cf335467a0cdf27300fdbe20bebaa2e0d5c5bbc3",
+      "cid_blake2b": "bafk2bzacebamaj2z7tck7uawxci62lswzammngduycgdgw6noboxxfc3occp6"
+    },
+    {
+      "entry_id": "GAC-06-110",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Bell Labs, IBM Almaden, Google X, DeepMind, Microsoft/Google Source Vaults",
+      "physical_facility": "Murray Hill, NJ; 650 Harry Rd, San Jose, CA; Mountain View, CA; 6-8 Handyside St, London; Redmond, WA",
+      "network_fabric_or_path": "Internal corporate networks: Google Piper, Microsoft internal Azure DevOps / VFS for Git, private R&D archives",
+      "technical_architecture": "Monolithic version-control filesystems & physical lab notebook vaults",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "0bb593d4de1aad781e864d69e3dd1a5cdcdd3bbfa9251d4daec552423b486108",
+      "cid_blake2b": "bafk2bzacecyrpioajxrllofq3zhgelvvdhjharvv73cnolk2s3pekblppkkhi"
+    },
+    {
+      "entry_id": "GAC-06-111",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Wolfram Alpha Backend",
+      "physical_facility": "100 Trade Center Dr, Champaign, IL 61820",
+      "network_fabric_or_path": "API: https://api.wolframalpha.com/v2/query & https://www.wolframalpha.com/api/v1/llm-api",
+      "technical_architecture": "Symbolic Wolfram Language computational knowledge engine",
+      "public_urls": [
+        "https://api.wolframalpha.com/v2/query",
+        "https://www.wolframalpha.com/api/v1/llm-api"
+      ],
+      "access_boundary": "AUTH_REQUIRED_API",
+      "coordinates": [],
+      "sha256": "c5f7bfc3672b5b7cdee1a85e0e46b051ee0ac2d39f73ded078928df9675f3a79",
+      "cid_blake2b": "bafk2bzaced7k2cgftegpu4huye4v2ff7rxx57ku2fhdqcpya62l3mkt675voi"
+    },
+    {
+      "entry_id": "GAC-06-112",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Google Knowledge Graph",
+      "physical_facility": "Google global data centers",
+      "network_fabric_or_path": "REST API: https://kgsearch.googleapis.com/v1/entities:search",
+      "technical_architecture": "JSON-LD Schema.org entity graph",
+      "public_urls": [
+        "https://kgsearch.googleapis.com/v1/entities:search"
+      ],
+      "access_boundary": "AUTH_REQUIRED_API",
+      "coordinates": [],
+      "sha256": "b00e825ea460f408a1e1ef43653433b1d88b0239103deeee317ebb27c916cea2",
+      "cid_blake2b": "bafk2bzaced4b72rv6tkqnzl7fidbnirhltjhmqa3o7r3kwrnabpt466ryfzmg"
+    },
+    {
+      "entry_id": "GAC-06-113",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Facebook Social Graph, LinkedIn Economic Graph, X Firehose",
+      "physical_facility": "Menlo Park, CA; Sunnyvale, CA; Bastrop/Austin, TX",
+      "network_fabric_or_path": "Meta Graph API: https://graph.facebook.com/v21.0/ ; LinkedIn: https://economicgraph.linkedin.com/ ; X Archive API: https://api.x.com/2/tweets/search/all",
+      "technical_architecture": "Distributed social/economic graph shards & full-archive streaming JSON",
+      "public_urls": [
+        "https://graph.facebook.com/v21.0/",
+        "https://economicgraph.linkedin.com/",
+        "https://api.x.com/2/tweets/search/all"
+      ],
+      "access_boundary": "AUTH_REQUIRED_API",
+      "coordinates": [],
+      "sha256": "274358813828c7f646a73fac310472b4a8bed8cfd9035d0e99048cbc94feaf41",
+      "cid_blake2b": "bafk2bzaceb572msbfpodqogqrjz5mqcgnvjb577utcco26oxhu2md4mfqy3sk"
+    },
+    {
+      "entry_id": "GAC-06-114",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Cambridge Analytica Archives",
+      "physical_facility": "Seized hardware previously at 55 New Oxford St, London WC1A 1BS (UK ICO custody)",
+      "network_fabric_or_path": "Regulatory archive: https://ico.org.uk/action-weve-taken/investigation-into-data-analytics-for-political-purposes/",
+      "technical_architecture": "Forensic disk images held by UK regulators/liquidators",
+      "public_urls": [
+        "https://ico.org.uk/action-weve-taken/investigation-into-data-analytics-for-political-purposes/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "987e2d1741354c1187fd5e73416cb95ca57cbf8e4a3b38058ce0189ebd9a6e8c",
+      "cid_blake2b": "bafk2bzacebcqozoj4f5vqlfncf2n3d4zoefe32z5d3v4jgjksamx3kzvnqqbm"
+    },
+    {
+      "entry_id": "GAC-06-115",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Iron Mountain Underground (Boyers PA; Winsford UK) & Equinix Vaults",
+      "physical_facility": "1137 Branchton Rd, Boyers, PA 16020; Winsford CW7 2PE, UK; Equinix Geneva (GV1/GV2)",
+      "network_fabric_or_path": "Physical subterranean vaults & private tenant colocation; Equinix Fabric API: https://api.equinix.com/",
+      "technical_architecture": "Isolated tenant tape/film/paper racks & bare-metal colocation cages",
+      "public_urls": [
+        "https://api.equinix.com/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "95985861a5448f6ecc13e84d12ea399b4d9ddb60182d6c372fb7bb3cb2e42d40",
+      "cid_blake2b": "bafk2bzaceahqptg3vexobtb6ndb54lbye3g4b2tkoftbjxy2er7h5zhra52fk"
+    },
+    {
+      "entry_id": "GAC-06-116",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Mt Pelerin (Zug/Geneva) & ID Quantique (Geneva)",
+      "physical_facility": "Mt Pelerin: Rue du Rhône 14, Geneva / Zug; ID Quantique: Rue Eugène-Marziano 25, 1227 Acacias, Geneva",
+      "network_fabric_or_path": "Mt Pelerin API: https://api.mtpelerin.com/ ; ID Quantique: standalone customer-deployed QKD/QRNG hardware appliances",
+      "technical_architecture": "Regulated crypto bridge API & local optical QKD key-exchange hardware",
+      "public_urls": [
+        "https://api.mtpelerin.com/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "80b198a1dbc1bd62a355f51e3058fec798949e00e1b38d4f65b2b814241f59df",
+      "cid_blake2b": "bafk2bzaceaqmdf3np4azwxicxio2ph6x6u5hneybs2atjrbfk4hnj37qrj3bm"
+    },
+    {
+      "entry_id": "GAC-06-117",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Bitcoin Blockchain",
+      "physical_facility": "Distributed global P2P nodes (TCP port 8333)",
+      "network_fabric_or_path": "DNS seeds: seed.bitcoin.sipa.be, dnsseed.bluematt.me ; Genesis hash: 000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+      "technical_architecture": "SHA-256d append-only UTXO Merkle ledger (bitcoind LevelDB/flat .blk files)",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "efc1d71e8a98fe1c6e00c0b0030c7088cdb1fff1019f00773883c2b72bfeaa8d",
+      "cid_blake2b": "bafk2bzacebkwc2l7l64swn5kdchtdv2s2feuk5t6e5kwul3no2iuieeepezv6"
+    },
+    {
+      "entry_id": "GAC-06-118",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Ethereum Genesis Block",
+      "physical_facility": "Distributed global P2P nodes (TCP/UDP 30303 / CL 9000)",
+      "network_fabric_or_path": "Genesis hash: 0xd4e56740f876aef8c010b86a40d5f56745a118d0906a34e69aec8c0db1cb8fa3 (sync via geth/reth/lighthouse)",
+      "technical_architecture": "Modified Merkle Patricia Trie state DB & beacon chain",
+      "public_urls": [],
+      "access_boundary": "AIR_GAPPED_OFFLINE_ONLY",
+      "coordinates": [],
+      "sha256": "5ff3166b8ce7922822c1ca7c57a23ec39bb485f07db1e1945674bc77b8827d1b",
+      "cid_blake2b": "bafk2bzacedf52fqtftx2wurriqagmg4ikpbialpndzhupvk4yh6nei7ywwklm"
+    },
+    {
+      "entry_id": "GAC-06-119",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "Library Genesis (LibGen) & Sci-Hub",
+      "physical_facility": "Rotating offshore hosting servers & distributed BitTorrent/IPFS nodes",
+      "network_fabric_or_path": "Distributed via BitTorrent SQL catalog dumps (libgen MySQL dumps) and IPFS CIDs",
+      "technical_architecture": "Content-addressed MD5/DOI PDF/EPUB collections",
+      "public_urls": [],
+      "access_boundary": "PUBLIC_BULK_DOWNLOAD",
+      "coordinates": [],
+      "sha256": "2e47bcd0639481c17c4fb5243eb636614eb10aa735a5b89b5caa1dfa74843220",
+      "cid_blake2b": "bafk2bzacecgyfkxbraqa3tgjkuajw6pehg3gijgj65j2ju4drs6lksucelln4"
+    },
+    {
+      "entry_id": "GAC-06-120",
+      "category_id": 6,
+      "category_name": "Commercial Publishers, Data Brokers, Tech Monorepos, Colocation & Crypto/Leak Nodes",
+      "source_name": "WikiLeaks Insurance Files, Vault 7, Vault 8 & Sonic Screwdriver",
+      "physical_facility": "Distributed web mirrors & BitTorrent swarm",
+      "network_fabric_or_path": "https://wikileaks.org/vault7/ ; https://wikileaks.org/vault7/document/SonicScrewdriver/ ; https://wikileaks.org/vault8/ ; Insurance torrents: https://file.wikileaks.org/torrent/",
+      "technical_architecture": "Confluence HTML dumps, Hive C source code, and AES-256 encrypted archives",
+      "public_urls": [
+        "https://wikileaks.org/vault7/",
+        "https://wikileaks.org/vault7/document/SonicScrewdriver/",
+        "https://wikileaks.org/vault8/",
+        "https://file.wikileaks.org/torrent/"
+      ],
+      "access_boundary": "PUBLIC_BULK_DOWNLOAD",
+      "coordinates": [],
+      "sha256": "7436d33b48601baa9c988ebb509b961aa3acb3bcb57459f2c148f4d24dbd3f3d",
+      "cid_blake2b": "bafk2bzaceaketnc233btlcenjmvzfviyyjgn7zwym6agtmpxcwuiiqa452occ"
+    },
+    {
+      "entry_id": "GAC-07-121",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Vatican Apostolic Archive (Archivum Secretum)",
+      "physical_facility": "Cortile del Belvedere, 00120 Vatican City (41°54'16\"N 12°27'16\"E)",
+      "network_fabric_or_path": "https://www.archivioapostolicovaticano.va/content/aav/en/consultazione/inventari.html",
+      "technical_architecture": "85 km of physical shelves (bunker beneath Cortile della Pigna) & digital finding aids",
+      "public_urls": [
+        "https://www.archivioapostolicovaticano.va/content/aav/en/consultazione/inventari.html"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [
+        {
+          "dms_raw": "41°54'16\"N 12°27'16\"E",
+          "lat": 41.9044444,
+          "lon": 12.4544444,
+          "h3_res15_hex": "8f5dcc78a236d0c",
+          "h3_res9_hex": "89005dcc402236d",
+          "h3_res9_u64": 616999594689176429,
+          "s2_level14_token": "132f6065",
+          "mgrs_1m": "33T TG 88860 42300",
+          "olc_plus_code": "8FHJWF33+QQG"
+        }
+      ],
+      "sha256": "2cd4b23735609877b4ac575e92315d2a66867062e70462035d0c912e7f35d8fc",
+      "cid_blake2b": "bafk2bzacec7euxxnqooqy57pwb3fy6kfrtog4qdrgaxov2nx7ndrw7vihz4ag"
+    },
+    {
+      "entry_id": "GAC-07-122",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Vatican Archivio della Segreteria di Stato & Specola",
+      "physical_facility": "Palazzo Apostolico, 00120 Vatican City & Palazzo Pontificio, 00073 Castel Gandolfo, Italy",
+      "network_fabric_or_path": "https://www.archiviostoricosegretariato.va/ ; https://www.vaticanobservatory.va/",
+      "technical_architecture": "Diplomatic archival series (AA.EE.SS.) & historical glass astronomical photographic plates",
+      "public_urls": [
+        "https://www.archiviostoricosegretariato.va/",
+        "https://www.vaticanobservatory.va/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "c318d78362f308312e00b1fae04d79a27a20d95bf219a6e6d5f04e0a0f62aa18",
+      "cid_blake2b": "bafk2bzacedecrky3rmxjvqyi6shndbsmkhuhlqwnpojf3nagpjtapjsm47dns"
+    },
+    {
+      "entry_id": "GAC-07-123",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Jesuit (ARSI), Opus Dei & Order of Malta Archives",
+      "physical_facility": "Borgo Santo Spirito 4 (ARSI); Viale Bruno Buozzi 73 (Opus Dei); Via dei Condotti 68 (Malta), Rome, Italy",
+      "network_fabric_or_path": "ARSI: https://www.arsi.jesuits.global/cataloghi/ ; Malta historical codices (AOM): National Library of Malta, Valletta",
+      "technical_architecture": "Ecclesiastical manuscript vaults & institutional archival catalogs",
+      "public_urls": [
+        "https://www.arsi.jesuits.global/cataloghi/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "8642c0562deba2fb648010ca09d8aaa68e691e08efc4199d86872075e741e0df",
+      "cid_blake2b": "bafk2bzacecikarrp574vf4nmgxa62j6i4oyqdgahqctyv3drfcusa3rxtysrk"
+    },
+    {
+      "entry_id": "GAC-07-124",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "FamilySearch, Granite Mountain Vault & BYU Special Collections",
+      "physical_facility": "Granite Mtn Vault: Little Cottonwood Canyon, Sandy, UT (40°34'27\"N 111°46'36\"W); BYU: Harold B. Lee Library, Provo, UT 84602",
+      "network_fabric_or_path": "FamilySearch API: https://api.familysearch.org/platform/ ; Search: https://www.familysearch.org/search/ ; BYU: https://archives.lib.byu.edu/",
+      "technical_architecture": "Climate-controlled granite microfilm/digital preservation vault & REST genealogical graph",
+      "public_urls": [
+        "https://api.familysearch.org/platform/",
+        "https://www.familysearch.org/search/",
+        "https://archives.lib.byu.edu/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [
+        {
+          "dms_raw": "40°34'27\"N 111°46'36\"W",
+          "lat": 40.5741667,
+          "lon": -111.7766667,
+          "h3_res15_hex": "8f5cda4d0c20eb7",
+          "h3_res9_hex": "89005cda400c20e",
+          "h3_res9_u64": 616999529727705614,
+          "s2_level14_token": "96062dc5",
+          "mgrs_1m": "12T VK 34262 91777",
+          "olc_plus_code": "85GCH6FF+M88"
+        }
+      ],
+      "sha256": "0c06f3ed7af0c3bbb991ec16e919f49ffee4918120f1c804266abb1c7c8717a2",
+      "cid_blake2b": "bafk2bzacedxjxvuet2shafmsv2o64idhliw33lfhsikq3gltls4clqhwkn6xg"
+    },
+    {
+      "entry_id": "GAC-07-125",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Scientology Vaults (Trementina & Gold Base)",
+      "physical_facility": "Trementina Base, NM (35°31'28\"N 104°34'20\"W); 19625 Gilman Springs Rd, San Jacinto, CA (33°50'15\"N 116°59'31\"W)",
+      "network_fabric_or_path": "Offline subterranean physical vaults (no network interface)",
+      "technical_architecture": "Laser-engraved stainless-steel/titanium plates in sealed titanium capsules",
+      "public_urls": [],
+      "access_boundary": "PHYSICAL_VAULT_ONLY",
+      "coordinates": [
+        {
+          "dms_raw": "35°31'28\"N 104°34'20\"W",
+          "lat": 35.5244444,
+          "lon": -104.5722222,
+          "h3_res15_hex": "8f5943070d68cd4",
+          "h3_res9_hex": "89005943000d68c",
+          "h3_res9_u64": 616999282968417932,
+          "s2_level14_token": "965bbca3",
+          "mgrs_1m": "13S EV 38784 31288",
+          "olc_plus_code": "857QGCFH+Q4C"
+        },
+        {
+          "dms_raw": "33°50'15\"N 116°59'31\"W",
+          "lat": 33.8375,
+          "lon": -116.9919444,
+          "h3_res15_hex": "8f580fedcb33910",
+          "h3_res9_hex": "8900580fc00b339",
+          "h3_res9_u64": 616999200491615033,
+          "s2_level14_token": "95cf4803",
+          "mgrs_1m": "11S NT 00745 44138",
+          "olc_plus_code": "8555R2Q5+263"
+        }
+      ],
+      "sha256": "2a8ba3f5f5ee77f3b8fe6d20d60f17018cb8a6a085864666db135e4741f8365a",
+      "cid_blake2b": "bafk2bzaceacvtoqggp6hdakbrszxo5dcgnuwqlcryzbxh76vaejaz7fngtceo"
+    },
+    {
+      "entry_id": "GAC-07-126",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Rockefeller Archive Center, Ford Foundation & Carnegie Endowment",
+      "physical_facility": "RAC/Ford: 15 Dayton Ave, Sleepy Hollow, NY 10591; Carnegie: Butler Library, 535 W 114th St, New York, NY 10027",
+      "network_fabric_or_path": "RAC/Ford API & DB: https://dimes.rockarch.org/ (https://api.rockarch.org/) ; Carnegie EAD: https://findingaids.library.columbia.edu/ead/nnc-rb/ldpd_4079609",
+      "technical_architecture": "ArchivesSpace JSON/EAD finding aids & digitized philanthropic records",
+      "public_urls": [
+        "https://dimes.rockarch.org/",
+        "https://api.rockarch.org/",
+        "https://findingaids.library.columbia.edu/ead/nnc-rb/ldpd_4079609"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "bf4e51900beb44510ec0826e02e90b79e59d589a799db787dcb3f4f8430aa3d7",
+      "cid_blake2b": "bafk2bzacechpq3zqdfb2cqtyeupzuh23wdadqaiuzocjnjfb5ovgoac2625am"
+    },
+    {
+      "entry_id": "GAC-07-127",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Smithsonian Archives & Anthropological Archives (NAA)",
+      "physical_facility": "600 Maryland Ave SW, Washington, DC 20024 & 4210 Silver Hill Rd, Suitland, MD 20746",
+      "network_fabric_or_path": "Open Access API: https://api.si.edu/openaccess/api/v1.0/ ; SOVA: https://sova.si.edu/",
+      "technical_architecture": "CC0 JSON metadata, digitized collections, and physical anthropological vaults",
+      "public_urls": [
+        "https://api.si.edu/openaccess/api/v1.0/",
+        "https://sova.si.edu/"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "c21835158093456bcb00a1f0acfe182dfc66a755a31f0777ef885a1bae52dc48",
+      "cid_blake2b": "bafk2bzaced5wmepfayxd4nu5khya4byddibanw2pzslowh2jog42xty7mc4xa"
+    },
+    {
+      "entry_id": "GAC-07-128",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Library of Congress Geography & Map Vault",
+      "physical_facility": "James Madison Bldg, Room LM-B01, 101 Independence Ave SE, Washington, DC 20540",
+      "network_fabric_or_path": "JSON API: https://www.loc.gov/maps/?fo=json",
+      "technical_architecture": "Over 5.5M physical maps/atlases & IIIF high-resolution GeoTIFF/JPEG2000 scans",
+      "public_urls": [
+        "https://www.loc.gov/maps/?fo=json"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "ef853601e9f6416348531cf3550976c49bbe8ca02cd3703e7eb3145141e08ac2",
+      "cid_blake2b": "bafk2bzacebe6nfd3zdk3rba5mayddtjzrx2qroodtomg63qz5cbl4ngwaby4u"
+    },
+    {
+      "entry_id": "GAC-07-129",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Petra Underground & Qumran / Dead Sea Scrolls",
+      "physical_facility": "Petra: Wadi Musa, Jordan (30°19'43\"N 35°26'31\"E); DSS: Rockefeller Museum & Israel Museum, Jerusalem",
+      "network_fabric_or_path": "DSS Multispectral DB: https://www.deadseascrolls.org.il/explore-the-archive ; Petra GIS: http://megajordan.org/",
+      "technical_architecture": "Multispectral parchment scans & archaeological GIS layers",
+      "public_urls": [
+        "https://www.deadseascrolls.org.il/explore-the-archive",
+        "http://megajordan.org/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [
+        {
+          "dms_raw": "30°19'43\"N 35°26'31\"E",
+          "lat": 30.3286111,
+          "lon": 35.4419444,
+          "h3_res15_hex": "8f559127a64d009",
+          "h3_res9_hex": "8900559100264d0",
+          "h3_res9_u64": 616999029028578512,
+          "s2_level14_token": "15016ef1",
+          "mgrs_1m": "36R YU 34775 57726",
+          "olc_plus_code": "8G2Q8CHR+CQW"
+        }
+      ],
+      "sha256": "5000a7e08f8bb22231042eddc071169dd7c07f38e9bbbe5985df183d8b6f9b80",
+      "cid_blake2b": "bafk2bzacea45xknop6zgbjwkx6lmrue4xzqcrtchatobfbm6szoxz7xvw4a2y"
+    },
+    {
+      "entry_id": "GAC-07-130",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Tibetan Deposit Libraries & Mount Athos Archives",
+      "physical_facility": "Dzogchen Monastery, Garzê, Sichuan; Karyes 63086, Mount Athos, Greece",
+      "network_fabric_or_path": "Tibetan BDRC API: https://library.bdrc.io/ (https://purl.bdrc.io/) ; Mount Athos Digital Ark: https://www.mountathos.gr/",
+      "technical_architecture": "Digitized xylographs/manuscripts (RDF/IIIF) & physical monastic codex rooms",
+      "public_urls": [
+        "https://library.bdrc.io/",
+        "https://purl.bdrc.io/",
+        "https://www.mountathos.gr/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "a171f1e1bd21e82522bac553d5df6f56f61f62dea33c0000fcd96e735f28ab75",
+      "cid_blake2b": "bafk2bzacebsavujms3nqdpgziycff2ifhmdsdgfnxeq2q4qi6fylii4xnsrqk"
+    },
+    {
+      "entry_id": "GAC-07-131",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Penn Museum, British Museum, Louvre, Hermitage, Pergamon, Iraq, Afghanistan & CASS Archaeology",
+      "physical_facility": "Philadelphia; London/Shinfield; Liévin (FR); St. Petersburg; Berlin; Baghdad; Kabul; Beijing",
+      "network_fabric_or_path": "Penn/Cuneiform: https://cdli.mpiwg-berlin.mpg.de/ ; BM: https://www.britishmuseum.org/collection ; Louvre JSON: https://collections.louvre.fr/ ; Hermitage: https://collections.hermitagemuseum.org/ ; Pergamon: https://recherche.smb.museum/ ; CASS: http://www.kaogu.cn/",
+      "technical_architecture": "Physical reserve depots & IIIF/JSON-LD/CDLI artifact databases",
+      "public_urls": [
+        "https://cdli.mpiwg-berlin.mpg.de/",
+        "https://www.britishmuseum.org/collection",
+        "https://collections.louvre.fr/",
+        "https://collections.hermitagemuseum.org/",
+        "https://recherche.smb.museum/",
+        "http://www.kaogu.cn/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "d69f2647c1a85621e16d04be1f4a23976f45e70617e178c8b60952feb3c26a3c",
+      "cid_blake2b": "bafk2bzacecprnlsvfcfbkusc4obsrggk63p7tvswjbksaezazfbqqlyu7q2b4"
+    },
+    {
+      "entry_id": "GAC-07-132",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Nikola Tesla Museum & Edison National Historical Park",
+      "physical_facility": "Tesla: Krunska 51, 11000 Belgrade, Serbia; Edison: 211 Main St, West Orange, NJ 07052",
+      "network_fabric_or_path": "Tesla: https://nikolateslamuseum.org/ ; Edison Digital Notebooks: https://edisondigital.rutgers.edu/",
+      "technical_architecture": "Physical laboratory notebooks, blueprints, and 180k+ digitized notebook pages",
+      "public_urls": [
+        "https://nikolateslamuseum.org/",
+        "https://edisondigital.rutgers.edu/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "b7dba085680216fa04db071ed88b17039537cf54a12d1984ac4bdb063184bb20",
+      "cid_blake2b": "bafk2bzaceb55df4ec23kohiqxqrnsefjndgunzo26zrgwih4putymxucqveqy"
+    },
+    {
+      "entry_id": "GAC-07-133",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Stanford, Harvard, Yale Societies & Bohemian Grove",
+      "physical_facility": "Stanford, CA; Cambridge, MA; New Haven, CT; Monte Rio, CA (38°28'01\"N 122°59'58\"W)",
+      "network_fabric_or_path": "Stanford: https://oac.cdlib.org/institutions/Stanford+University ; Kaczynski papers: https://findingaids.lib.umich.edu/catalog/umich-scl-kaczynski ; Harvard: https://hollisarchives.lib.harvard.edu/ ; Yale: https://archives.yale.edu/ ; Bohemian Club: https://oac.cdlib.org/findaid/ark:/13030/tf8m3nb538/",
+      "technical_architecture": "University manuscript collections & private club physical files",
+      "public_urls": [
+        "https://oac.cdlib.org/institutions/Stanford+University",
+        "https://findingaids.lib.umich.edu/catalog/umich-scl-kaczynski",
+        "https://hollisarchives.lib.harvard.edu/",
+        "https://archives.yale.edu/",
+        "https://oac.cdlib.org/findaid/ark:/13030/tf8m3nb538/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [
+        {
+          "dms_raw": "38°28'01\"N 122°59'58\"W",
+          "lat": 38.4669444,
+          "lon": -122.9994444,
+          "h3_res15_hex": "8f5b5ab18a22289",
+          "h3_res9_hex": "89005b5a800a222",
+          "h3_res9_u64": 616999426715591202,
+          "s2_level14_token": "95847485",
+          "mgrs_1m": "10S EH 00048 57625",
+          "olc_plus_code": "84CVF282+Q6F"
+        }
+      ],
+      "sha256": "17822085ed051d02da6a4eb418a436aad8664dbb9136e7158766949bc4c9d8ea",
+      "cid_blake2b": "bafk2bzaceapmy5kwsyxdfz2xe2zgkvxqb7nsdhbsjublqpoljzx2kiepo5i5i"
+    },
+    {
+      "entry_id": "GAC-07-134",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Tavistock, RAND, Battelle, Rothschild, Warburg, CFR, Chatham House, Trilateral, Bilderberg, Pilgrims Society",
+      "physical_facility": "London; Santa Monica, CA; Columbus, OH; Paris; New York; Princeton, NJ; Leiden, NL",
+      "network_fabric_or_path": "Tavistock: https://wellcomecollection.org/works?query=SA/TIH ; RAND: https://www.rand.org/pubs.html ; Rothschild: https://guide-to-the-archive.rothschildarchive.org/ ; Warburg: https://iconographic.warburg.sas.ac.uk/ ; CFR: https://findingaids.princeton.edu/catalog/MC104 ; Bilderberg: https://bilderbergmeetings.org/meetings/ ; Trilateral: https://www.trilateral.org/publications/",
+      "technical_architecture": "Institutional manuscripts, EAD finding aids, and published policy/participant archives",
+      "public_urls": [
+        "https://wellcomecollection.org/works?query=SA/TIH",
+        "https://www.rand.org/pubs.html",
+        "https://guide-to-the-archive.rothschildarchive.org/",
+        "https://iconographic.warburg.sas.ac.uk/",
+        "https://findingaids.princeton.edu/catalog/MC104",
+        "https://bilderbergmeetings.org/meetings/",
+        "https://www.trilateral.org/publications/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "7f330e211d9fc36c1d37233da2ff35fbefbabbfc002d3c0db72e38d3b4c3fab0",
+      "cid_blake2b": "bafk2bzacedpba5g7pwj4zjfycoqoji6c4hammxc6iuydn756acqoglpoecmcc"
+    },
+    {
+      "entry_id": "GAC-07-135",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "Global Media Archives (AP, Reuters, BBC, CNN, Fox, NYT, WaPo, Guardian, Le Monde, Der Spiegel, Asahi)",
+      "physical_facility": "Respective HQ newsrooms & BBC Caversham (Peppard Rd, Reading RG4 8TZ)",
+      "network_fabric_or_path": "NYT API: https://api.nytimes.com/svc/search/v2/articlesearch.json ; Guardian API: https://content.guardianapis.com/search ; AP: https://newsroom.ap.org/ ; BBC: https://www.bbc.co.uk/archive/ ; Der Spiegel: https://www.spiegel.de/spiegel/print/ ; Nixon Tapes: https://www.nixonlibrary.gov/white-house-tapes",
+      "technical_architecture": "Internal DAM/video vaults, editorial morgues, and JSON article search APIs",
+      "public_urls": [
+        "https://api.nytimes.com/svc/search/v2/articlesearch.json",
+        "https://content.guardianapis.com/search",
+        "https://newsroom.ap.org/",
+        "https://www.bbc.co.uk/archive/",
+        "https://www.spiegel.de/spiegel/print/",
+        "https://www.nixonlibrary.gov/white-house-tapes"
+      ],
+      "access_boundary": "PUBLIC_API",
+      "coordinates": [],
+      "sha256": "2881b131324fa0fc98713dc06cb8feef5c8a846f84b29d2b0cbacded5b3c60f8",
+      "cid_blake2b": "bafk2bzacedjyo4p2ko5ycrgeq7uoa7dvtqe35kosjwischzlt6lkalp4yq3u4"
+    },
+    {
+      "entry_id": "GAC-07-136",
+      "category_id": 7,
+      "category_name": "Ecclesiastical, Museum, University, Think-Tank, Media & Judicial Archives",
+      "source_name": "TerraMar Project, Epstein Records & NXIVM Archives",
+      "physical_facility": "Former NYC/USVI/Clifton Park sites; physical evidence in SDNY/EDNY/FBI custody",
+      "network_fabric_or_path": "TerraMar Wayback: https://web.archive.org/web/*/theterramarproject.org ; Epstein: https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/ & https://vault.fbi.gov/jeffrey-epstein ; NXIVM: https://www.courtlistener.com/docket/6374665/united-states-v-raniere/",
+      "technical_architecture": "PACER/RECAP federal court dockets, unsealed exhibits, and FBI FOIA PDFs",
+      "public_urls": [
+        "https://web.archive.org/web/*/theterramarproject.org",
+        "https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/",
+        "https://vault.fbi.gov/jeffrey-epstein",
+        "https://www.courtlistener.com/docket/6374665/united-states-v-raniere/"
+      ],
+      "access_boundary": "PUBLIC_WEB_CATALOG",
+      "coordinates": [],
+      "sha256": "bf3e0ec2cdfe60000cdb32835192ad51062cf4d515abce4d8f1308df31c999fe",
+      "cid_blake2b": "bafk2bzaceciape4q74nauihei6ym5qkjeu2lfucghsjofewh4jdrvma37p2im"
+    }
+  ],
+  "catalog_sha256": "9149f8cf875678887640ac73ae35200c4dd4eb260c3d1724876c4002282d4316",
+  "catalog_cid_blake2b": "bafk2bzacedx5s36yirbt5j7m6x6zvpcjf6izau42bxa7iihk2pamb4venfqtq"
+}

@@ -1,0 +1,36 @@
+[Unit]
+Description=Global IPLD/SCITT Cross-Registry Graph Indexer & Discrepancy Solver
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=5001
+Group=5001
+WorkingDirectory=/opt/scitt-causal-fabric
+ExecStart=/usr/bin/python3 /opt/scitt-causal-fabric/service/cli.py serve --db /var/lib/scitt-worm/global_scitt_causal_fabric.sqlite3 --host 127.0.0.1 --port 8790
+Restart=on-failure
+RestartSec=5s
+
+# Process & cgroups v2 Resource Isolation
+CPUAccounting=yes
+CPUQuota=200%
+MemoryAccounting=yes
+MemoryMax=1G
+TasksMax=128
+TimeoutStopSec=15s
+
+# Zero-Trust Sandboxing
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+ReadWritePaths=/var/lib/scitt-worm
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

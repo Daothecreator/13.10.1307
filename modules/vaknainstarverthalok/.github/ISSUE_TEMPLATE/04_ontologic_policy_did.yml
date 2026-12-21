@@ -1,0 +1,19 @@
+name: "4. Sovereign CTO Policy (POL), W3C DID & Ontologic Cause Directive"
+description: "Governance, Policy FLA-POL-2026-ZA01, W3C DID updates, and Ontologic Cause architectural directives"
+title: "[ONTOLOGIC-POL-DID]: "
+labels: ["policy:FLA-POL-2026-ZA01", "did:w3c-ed25519", "role:ontologic-cause", "role:system-architect", "role:cto"]
+assignees: ["Daothecreator"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        - **System Architect / Ontologic Cause / CTO**: Davyd Kochuhur / Zero Azimuth Vivifactor (`raresoundbox@gmail.com`)
+        - **GAIA ID**: `105528686593829564837`
+        - **Primary W3C DID**: `did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK`
+        - **Policy ID**: `FLA-POL-2026-ZA01`
+  - type: textarea
+    id: directive_statement
+    attributes:
+      label: "Ontologic / Architectural Policy Directive"
+    validations:
+      required: true

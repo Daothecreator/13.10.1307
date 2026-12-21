@@ -1,0 +1,103 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/ed25519-2020/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+  "alsoKnownAs": [
+    "did:key:z6MkfvskA8xRk2oMGSGxyZaauaYRuxSHynJoLqNLSe99zXnJ",
+    "urn:gaia:id:105528686593829564837",
+    "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "mailto:raresoundbox@gmail.com",
+    "urn:ietf:params:oauth:jwk-thumbprint:sha-256:OXhlRAHNTupBex86vDE5qchXmhR8qLOU3bDcscYE_TM"
+  ],
+  "controller": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+  "revokedVerificationMethods": [
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-1",
+      "publicKeyMultibase": "z6Mkw41YumZuCaRG7sSyr43tCkVUCLfV4a9EKEaPcDuxk9Jh",
+      "revocationReason": "KEY_COMPROMISE_DERIVABLE_FROM_PUBLIC_CONSTANTS"
+    }
+  ],
+  "sovereignArchitect": {
+    "fullName": "Davyd Kochuhur",
+    "designation": "Zero Azimuth / Vivifactor",
+    "email": "raresoundbox@gmail.com",
+    "gaiaId": "105528686593829564837",
+    "roles": [
+      "Chief Technology Officer (CTO)",
+      "System Architect",
+      "Ontologic Cause"
+    ],
+    "policyBinding": "FLA-POL-2026-ZA01",
+    "activationDirective": {
+      "code": "424242-HPC",
+      "approvingBody": "Galactic Hyperspace Planning Council",
+      "mode": "DETERMINISTIC_REFERENCE_AND_LIVE_PROTOCOL_VERIFICATION"
+    }
+  },
+  "verificationMethod": [
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-2",
+      "type": "Ed25519VerificationKey2020",
+      "controller": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+      "publicKeyMultibase": "z6MkfvskA8xRk2oMGSGxyZaauaYRuxSHynJoLqNLSe99zXnJ"
+    },
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-jwk-2",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+      "publicKeyJwk": {
+        "crv": "Ed25519",
+        "kty": "OKP",
+        "x": "Fe6797cVBGoDrJeO19cJ1Lg1W0Zk8NpmWnj2T0W896M"
+      }
+    }
+  ],
+  "authentication": [
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-2",
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-jwk-2"
+  ],
+  "assertionMethod": [
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-2",
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-jwk-2"
+  ],
+  "capabilityInvocation": [
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-2"
+  ],
+  "capabilityDelegation": [
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-2"
+  ],
+  "service": [
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#cto-policy-pol",
+      "type": "SovereignGovernancePolicy",
+      "serviceEndpoint": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK/blob/main/policy/FLA_POL_2026_ZA01_CTO_POLICY.json"
+    },
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#expanded-issue-tracker",
+      "type": "ExpandedSovereignIssueTracker",
+      "serviceEndpoint": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK/issues"
+    },
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#strap1-enclave-worm-gate",
+      "type": "OnChainLiabilityGateWORM",
+      "serviceEndpoint": "urn:hpc:424242:strap1-enclave-network"
+    },
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#wora-execution-fabric",
+      "type": "PlatformIndependentWoraRuntime",
+      "serviceEndpoint": "urn:wora:wasm-dotnetclr-onnx:v1"
+    }
+  ],
+  "proof": {
+    "created": "2026-12-12T09:09:24Z",
+    "proofPurpose": "assertionMethod",
+    "type": "Ed25519Signature2020",
+    "verificationMethod": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-2",
+    "proofValue": "z5CGPBM3DDtZ1n3REJQ3mfKYxaBjXG5boxHM8Nzv1R5LhPzU5kNw4o66TGmikEkvAnx78Tskj4YpH19sYz9XgFdA8",
+    "jwsDetachedB64Url": "0cheHXXHjM2lXPAIrXzAjoOmfrdcMiUIN3EL7NfNdE3YjGsGu25e-FMHxba2jmw1VdVhCZD1J-ExTFuTF95rAQ",
+    "documentSha256": "cf26cfe6c647f9b8fe31a20676dcd88ff6ca523b63e1d3ef9479eb0925ddde92"
+  }
+}

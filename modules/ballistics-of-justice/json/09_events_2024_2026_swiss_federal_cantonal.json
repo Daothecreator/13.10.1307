@@ -1,0 +1,167 @@
+{
+  "dataset": "09_events_2024_2026_swiss_federal_cantonal",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 20,
+  "records": [
+    {
+      "date_iso": "2024-01-01",
+      "institution": "Swiss Federal Council / FTA",
+      "named_actors": "Federal Council",
+      "event_title": "OECD BEPS 2.0 MindStV (SR 642.161) entry into force",
+      "verified_outcome": "15% domestic top-up tax (QDMTT) for MNE groups >= EUR 750M; IIR activated 2025-01-01 (AS 2024 692).",
+      "source_url": "https://www.efd.admin.ch/en/implementation-oecd-minimum-tax-rate-switzerland"
+    },
+    {
+      "date_iso": "2024-03-08",
+      "institution": "Staatsarchiv Graubünden",
+      "named_actors": "Reto Weiss (State Archivist); Sandro Decurtins (Deputy)",
+      "event_title": "Online release of Bundstagsprotokolle 1567–1797",
+      "verified_outcome": "Complete digitized protocols of the Free State of the Three Leagues published online; 500th anniversary of 1524 Bundsbrief commemorated May–Sep 2024.",
+      "source_url": "https://www.gr.ch/DE/Medien/Mitteilungen/MMStaka/2024/Seiten/2024030801.aspx"
+    },
+    {
+      "date_iso": "2024-04-15",
+      "institution": "Swiss Federal Council / NASA",
+      "named_actors": "Guy Parmelin (Head of EAER); Bill Nelson (NASA)",
+      "event_title": "Switzerland signs Artemis Accords",
+      "verified_outcome": "Switzerland became 37th signatory state to the civil space exploration framework in Washington, D.C.",
+      "source_url": "https://www.admin.ch/en/nsb?id=100719"
+    },
+    {
+      "date_iso": "2024-09-18",
+      "institution": "Swiss Federal Assembly",
+      "named_actors": "Affair 24.023 / Dispatch BBl 2024 529",
+      "event_title": "WEF Davos 2025–2027 Security & Armed Forces Decrees",
+      "verified_outcome": "Authorized up to 5,000 armed forces personnel/yr (DDPS ceiling CHF 32M/yr) and CHF 7.65M 3-yr federal credit (CHF 2.55M/yr).",
+      "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240023"
+    },
+    {
+      "date_iso": "2024-11-11",
+      "institution": "Federal Office of Justice (FOJ / BJ)",
+      "named_actors": "FOJ / Civil Registries",
+      "event_title": "Launch of Infostar New Generation (Infostar NG)",
+      "verified_outcome": "Replaced 2005 electronic civil status register nationwide (SR 211.112.2) with electronic document archive (WS 10.24.11.02).",
+      "source_url": "https://www.bj.admin.ch/de/einfuehrung-infostar-new-generation"
+    },
+    {
+      "date_iso": "2024-12-11",
+      "institution": "United Federal Assembly",
+      "named_actors": "Karin Keller-Sutter (2025 President); Guy Parmelin (Vice President)",
+      "event_title": "Election of 2025 Swiss Presidency",
+      "verified_outcome": "Karin Keller-Sutter (FDP/SG, FDF) elected 2025 President of the Confederation; Guy Parmelin Vice President.",
+      "source_url": "https://www.efd.admin.ch/en/presidential-year-2025"
+    },
+    {
+      "date_iso": "2025-03-12",
+      "institution": "United Federal Assembly",
+      "named_actors": "Martin Pfister (The Centre/ZG) succeeding Viola Amherd",
+      "event_title": "Federal Council replacement election",
+      "verified_outcome": "Martin Pfister elected 123rd Federal Councillor (134 votes, 2nd ballot); assumed Head of DDPS on 2025-04-01.",
+      "source_url": "https://www.admin.ch/en/federal-councillor-martin-pfister"
+    },
+    {
+      "date_iso": "2025-03-27",
+      "institution": "Swiss Federal Council / Council of Europe",
+      "named_actors": "Albert Rösti (Federal Councillor, DETEC)",
+      "event_title": "Signature of Council of Europe AI Framework Convention",
+      "verified_outcome": "Signed in Strasbourg; Federal Council roadmap (2025-02-12 & 2026-10-28) sets sector-specific AI bill consultation for end-2026/Jan 2027.",
+      "source_url": "https://www.admin.ch/en/nsb?id=104646"
+    },
+    {
+      "date_iso": "2025-04-01",
+      "institution": "NCSC / BACS",
+      "named_actors": "Florian Schütz (Director, NCSC/BACS)",
+      "event_title": "Mandatory 24-hour critical-infrastructure cyber reporting (ISG SR 128)",
+      "verified_outcome": "222 mandatory reports filed Apr–Dec 2025; fines up to CHF 100k effective 2025-10-01; H1 2026 logged 200 mandatory & 27,128 voluntary reports.",
+      "source_url": "https://www.bacs.admin.ch/en/26-jb-en"
+    },
+    {
+      "date_iso": "2025-09-28",
+      "institution": "Swiss Electorate",
+      "named_actors": "Federal Chancellery / FOJ",
+      "event_title": "Referendum approval of Federal e-ID Act (BGEID)",
+      "verified_outcome": "Approved 50.39% Yes (49.55% turnout); on 2026-06-30 Federal Council deferred e-ID issuance to H1 2027 (swiyu trust infra) for AI/deepfake hardening.",
+      "source_url": "https://www.eid.admin.ch/en/20260625-neuer-zeitplan-fuer-die-einfuehrung-der-e-id-und-der-vertrauensinfrastruktur-en"
+    },
+    {
+      "date_iso": "2025-11-10",
+      "institution": "Switzerland / European Union",
+      "named_actors": "Guy Parmelin (EAER); Ekaterina Zaharieva (EU Commissioner)",
+      "event_title": "Signature of EU Programmes Agreement (EUPA, SR 0.420.518.0)",
+      "verified_outcome": "Retroactive to 2025-01-01: associates Switzerland to Horizon Europe, Euratom, Digital Europe, and ITER (from 2026-01-01).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2025/873/en"
+    },
+    {
+      "date_iso": "2025-11-26",
+      "institution": "Swiss Federal Council / SIF",
+      "named_actors": "Federal Council / SIF",
+      "event_title": "Enactment of revised AEOIA (AS 2026 48) & 2026 CARF deferral",
+      "verified_outcome": "Revised CRS active 2026-01-01; operational application of OECD CARF crypto reporting deferred to earliest 2027-01-01.",
+      "source_url": "https://www.sif.admin.ch/en/newnsb/oAaJyRFS1lqJ7PN3sLJTP"
+    },
+    {
+      "date_iso": "2025-12-10",
+      "institution": "United Federal Assembly",
+      "named_actors": "Guy Parmelin (2026 President); Ignazio Cassis (Vice President)",
+      "event_title": "Election of 2026 Swiss Presidency",
+      "verified_outcome": "Guy Parmelin (SVP/VD) elected 2026 President with record 203 votes; announced resignation 2026-10-02 effective 2026-12-31 (replacement vote 2026-12-09).",
+      "source_url": "https://www.admin.ch/en/federal-council-elections-9-december-2026"
+    },
+    {
+      "date_iso": "2026-03-02",
+      "institution": "Switzerland / European Commission",
+      "named_actors": "Guy Parmelin (2026 President); Ursula von der Leyen (EC President)",
+      "event_title": "Signature of Switzerland–EU Bilaterals III package",
+      "verified_outcome": "Signed in Brussels; Parliamentary Dispatch adopted 2026-03-13 following May 2025 initialling.",
+      "source_url": "https://www.europa.eda.admin.ch/en/dispatch-swiss-eu-package"
+    },
+    {
+      "date_iso": "2026-03-08",
+      "institution": "Swiss Electorate",
+      "named_actors": "BFS / Federal Chancellery",
+      "event_title": "March 2026 Federal Popular Vote (5 proposals)",
+      "verified_outcome": "Approved: Cash Counter-Proposal (73.4%), Individual Taxation (54.3%). Rejected: Cash Initiative (45.6%), SBC 200-franc (38.1%), Climate Fund (29.3%).",
+      "source_url": "https://www.bfs.admin.ch/bfs/en/home/statistics/politics/popular-votes/year-2026.html"
+    },
+    {
+      "date_iso": "2026-06-14",
+      "institution": "Swiss Electorate & Canton Graubünden",
+      "named_actors": "Marcus Caduff, Martin Bühler, Peter Peyer, Carmelia Maissen, Valérie Favre Accola",
+      "event_title": "June 2026 Federal Vote & Graubünden Cantonal Elections",
+      "verified_outcome": "Federal: 'No 10M Switzerland' rejected (45.2% Yes); Civilian Service Act approved (52.5%). GR: Favre Accola (SVP) won open executive seat; SVP +10 seats in 120-seat Grand Council.",
+      "source_url": "https://www.gr.ch/DE/Medien/Mitteilungen/MMStaka/2026/Seiten/2026061404.aspx"
+    },
+    {
+      "date_iso": "2026-06-30",
+      "institution": "IDRG / Societad Retorumantscha (Chur)",
+      "named_actors": "Stefano Negrinelli & Daniel Telli (Editors, elected Feb 2026)",
+      "event_title": "DRG Vol. 15 Double Fascicles 201/202 & 203/204",
+      "verified_outcome": "Fascicle 201/202 (mogul–mor I, Oct 2025) and 203/204 (mor–mort I, 2026) issued; Vol. 15 completion scheduled 2027.",
+      "source_url": "https://idrg.ch/de/idrg-ch/"
+    },
+    {
+      "date_iso": "2026-10-01",
+      "institution": "Swiss Federal Council / SIF / FOJ",
+      "named_actors": "Federal Council / SIF",
+      "event_title": "Entry into force of revised AMLA (SR 955.0) & LETA (transpareg.admin.ch)",
+      "verified_outcome": "Launched centralized federal beneficial ownership transparency register ahead of 2027–2028 FATF mutual evaluation.",
+      "source_url": "https://www.admin.ch/en/newnsb/x3sKLxCJ6S3dQJtfvy0Tb"
+    },
+    {
+      "date_iso": "2026-10-21",
+      "institution": "Swiss Federal Council / FTA",
+      "named_actors": "Federal Council",
+      "event_title": "MindStV Amendment (AS 2026 578, in force 2026-11-15)",
+      "verified_outcome": "Deferred Jan 2025 OECD Guidance on pre-transition deferred tax assets to fiscal years starting 2025-01-01.",
+      "source_url": "https://www.admin.ch/de/newnsb/n4O7kFJHdGCY"
+    },
+    {
+      "date_iso": "2026-11-29",
+      "institution": "Swiss Electorate & Canton Aargau",
+      "named_actors": "Federal Chancellery / Staatskanzlei AG",
+      "event_title": "November 29, 2026 Federal Popular Vote & Aargau Tax Ballot",
+      "verified_outcome": "Provisional vote-day results: Fireworks Restriction approved (59.8% Yes), War Materiel Act approved (54.3% Yes); AHV VAT rejected (55.2% No), Married Couples Tax rejected (58.9% No).",
+      "source_url": "https://www.admin.ch/en/popular-vote-on-29-november-2026"
+    }
+  ]
+}

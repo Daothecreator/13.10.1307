@@ -1,0 +1,78 @@
+{
+  "status": "VERIFIED_PASS",
+  "policy_id": "FLA-POL-2026-ZA01",
+  "executed_utc": "2026-12-09T22:38:06.589164+00:00",
+  "dag_verification": {
+    "acyclic": true,
+    "edge_count": 17,
+    "topological_node_count": 25,
+    "topological_order": [
+      "CMP-2026-03",
+      "MW-2026-06",
+      "MW-2026-14",
+      "SYS-2026-001",
+      "SYS-2026-002",
+      "SYS-2026-003",
+      "SYS-2026-004",
+      "SYS-2026-006",
+      "VIO-2026-06",
+      "CAP-2026-005",
+      "AST-2026-004",
+      "DST-2026-001",
+      "DST-2026-002",
+      "JVA-2026-001",
+      "MW-2026-01",
+      "MW-2026-03",
+      "MW-2026-10",
+      "MW-2026-02",
+      "MW-2026-08",
+      "MW-2026-13",
+      "CMP-2026-13",
+      "CMP-2026-01",
+      "JVA-2026-004",
+      "JVA-2026-002",
+      "CAP-2026-008"
+    ]
+  },
+  "manifest_sha256": "dc08d6de9874bc5c01711916a03e7fc92ee35d07a21db1fbf680d31f267d5907",
+  "sqlite_worm": {
+    "db_path": "AUDITS_DB.sqlite",
+    "total_rows_loaded": 99,
+    "worm_update_blocked": true,
+    "worm_delete_blocked": true,
+    "view_row_count": 13
+  },
+  "postgres_worm": {
+    "skipped": true,
+    "reason": "No DOW_AUDIT_PG_DSN configured"
+  },
+  "exact_decimal_reconciliation": {
+    "sum_table01_budgetary_resources_usd": "3248878063954.08",
+    "sum_table01_obligated_amount_usd": "1642272458844.19",
+    "sum_table01_fbwt_balance_usd": "1108300000000.00",
+    "sum_table03_tangible_assets_at_risk_usd": "1059600000000.00",
+    "sum_table06_quantified_distortions_usd": "1373316500000.00",
+    "sum_table07_ada_confirmed_violations_usd": "98800000.00",
+    "sum_table08_unsupported_jv_adjustments_usd": "561400000000.00"
+  },
+  "table_row_counts": {
+    "01_budget_treasury_tas": 9,
+    "02_icfr_material_weaknesses": 14,
+    "03_tangible_assets_property": 6,
+    "04_it_systems_ffmia_compliance": 6,
+    "05_procurement_contracts_ai": 5,
+    "06_off_balance_sheet_distortions": 6,
+    "07_statutory_violations_oversight": 8,
+    "08_journal_voucher_adjustments": 6,
+    "09_component_audit_opinions": 13,
+    "10_remediation_cap_milestones": 9,
+    "11_causal_accountability_graph": 17
+  },
+  "component_opinion_distribution": {
+    "DEFERRED_EXTENSION": 5,
+    "DISCLAIMER": 2,
+    "REMOVED_STANDALONE_AFR": 4,
+    "TWO_YEAR_CYCLE_YEAR1": 1,
+    "UNMODIFIED": 1
+  }
+}

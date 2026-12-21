@@ -1,0 +1,48 @@
+{
+  "verified_at": "2026-12-19T04:25:22.742314+00:00",
+  "overall_status": "PASS",
+  "checks_passed": 8,
+  "checks_total": 8,
+  "checks": [
+    {
+      "check": "manifest_sha256_integrity",
+      "passed": true,
+      "detail": "Verified 16 files; mismatches=0"
+    },
+    {
+      "check": "sqlite_100pct_completeness",
+      "passed": true,
+      "detail": "verified_english=383/383, raw_rows=406/406, urls=1081, identifiers=453, discrepancies=231, edges=727"
+    },
+    {
+      "check": "english_language_purity",
+      "passed": true,
+      "detail": "Cyrillic chars in verified JSON=0, Master Dossier=0"
+    },
+    {
+      "check": "worm_linear_event_journal_chain",
+      "passed": true,
+      "detail": "Verified 5 chained events; head=19eb1a47155334f4..."
+    },
+    {
+      "check": "worm_security_audit_chain",
+      "passed": true,
+      "detail": "Verified 3 chained audit records; head=fdf238e3acda0b19..."
+    },
+    {
+      "check": "worm_sqlstate_55000_triggers",
+      "passed": true,
+      "detail": "4/4 tamper ops blocked=True"
+    },
+    {
+      "check": "graphml_xml_validity",
+      "passed": true,
+      "detail": "Root={http://graphml.graphdrawing.org/xmlns}graphml"
+    },
+    {
+      "check": "zero_placeholder_gate",
+      "passed": true,
+      "detail": "Forbidden placeholder hits=0"
+    }
+  ]
+}
