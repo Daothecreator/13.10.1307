@@ -1,0 +1,19 @@
+{
+  "questdb": {
+    "version_2026": "QuestDB 10.4.0",
+    "ilp_http_url": "http://${QUESTDB_HOST}:9000/write",
+    "pgwire_port": 8812,
+    "partition_by": "DAY",
+    "wal_enabled": true,
+    "dedup_upsert_keys": [
+      "ts",
+      "sensor_id"
+    ]
+  },
+  "influxdb3": {
+    "version_2026": "InfluxDB 3 Core/Enterprise",
+    "flight_sql_grpc": "grpc+tls://${INFLUX3_HOST}:443",
+    "write_lp_endpoint": "https://${INFLUX3_HOST}/api/v3/write_lp",
+    "storage_format": "Apache Parquet on Object Storage"
+  }
+}

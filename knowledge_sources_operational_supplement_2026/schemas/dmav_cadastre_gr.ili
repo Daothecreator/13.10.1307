@@ -1,0 +1,33 @@
+INTERLIS 2.4;
+
+MODEL KS_DMAV_Cadastre_V1 (en)
+  AT "https://knowledge-sources.local/models"
+  VERSION "2026-12-23" =
+
+  DOMAIN
+    LV95Coord = COORD 2480000.000 .. 2850000.000 [INTERLIS.m],
+                      1070000.000 .. 1310000.000 [INTERLIS.m],
+                      ROTATION 2 -> 1;
+
+  TOPIC Cadastre =
+
+    CLASS Parcel =
+      EGRID : MANDATORY TEXT*14;
+      BFSNr : MANDATORY 1 .. 9999;
+      ParcelNumber : MANDATORY TEXT*12;
+      Area_m2 : MANDATORY 1 .. 100000000;
+      Geometry : MANDATORY SURFACE WITH (STRAIGHTS, ARCS) VERTEX LV95Coord WITHOUT OVERLAPS > 0.001;
+      GrundbuchSystem : MANDATORY (Terris, Capitastra, Intercapi, Other);
+    UNIQUE EGRID;
+    END Parcel;
+
+    CLASS Building =
+      EGID : MANDATORY 1 .. 999999999;
+      EDID : 0 .. 99;
+      Location : MANDATORY LV95Coord;
+    UNIQUE EGID;
+    END Building;
+
+  END Cadastre;
+
+END KS_DMAV_Cadastre_V1.

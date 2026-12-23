@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UANodeSet xmlns="http://opcfoundation.org/UA/2011/03/UANodeSet.xsd"
+           xmlns:uax="http://opcfoundation.org/UA/2008/02/Types.xsd">
+  <NamespaceUris>
+    <Uri>urn:knowledge-sources:ot:sensor:2026</Uri>
+  </NamespaceUris>
+  <UAObject NodeId="ns=1;i=1001" BrowseName="1:Pyrheliometer_CHP1_PAY">
+    <DisplayName>Kipp and Zonen CHP 1 Pyrheliometer (BSRN PAY #21)</DisplayName>
+    <References>
+      <Reference ReferenceType="Organizes" IsForward="false">i=85</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=58</Reference>
+    </References>
+  </UAObject>
+  <UAVariable NodeId="ns=1;i=1002" BrowseName="1:DirectNormalIrradiance" ParentNodeId="ns=1;i=1001" DataType="Double" AccessLevel="1">
+    <DisplayName>Direct Normal Irradiance (W/m2)</DisplayName>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;i=1001</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+    <Value>
+      <uax:Double>820.0</uax:Double>
+    </Value>
+  </UAVariable>
+</UANodeSet>

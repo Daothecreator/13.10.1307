@@ -1,0 +1,23 @@
+{
+  "connector": "Bloomberg BLPAPI / B-PIPE / Data License Plus (DL+)",
+  "sdk_version_2026": "BLPAPI v3.26.10.1",
+  "transport": {
+    "bpipe_host": "${BBG_BPIPE_HOST}",
+    "bpipe_port": 8194,
+    "tls_mode": "mTLS_PKCS12",
+    "auth_service": "//blp/apiauth",
+    "mktdata_service": "//blp/mktdata",
+    "refdata_service": "//blp/refdata"
+  },
+  "data_license_rest": {
+    "base_url": "https://api.bloomberg.com/eap",
+    "auth": "JWT_RS256",
+    "catalog_endpoint": "/catalogs/{catalogId}/datasets/"
+  },
+  "key_identifiers": [
+    "FIGI",
+    "ISIN",
+    "CUSIP",
+    "BBG_TICKER"
+  ]
+}

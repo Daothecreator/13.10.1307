@@ -1,0 +1,11 @@
+{
+  "connector": "OASIS MQTT 5.0 / Eclipse Sparkplug B OT Telemetry",
+  "protocol_version": "5.0",
+  "broker_uri": "mqtts://${MQTT_BROKER_HOST}:8883",
+  "tls_version": "TLSv1.3",
+  "sparkplug_namespace": "spBv1.0",
+  "topic_pattern": "spBv1.0/{group_id}/{message_type}/{edge_node_id}/{device_id}",
+  "qos": 1,
+  "session_expiry_interval_s": 3600,
+  "payload_encoding": "protobuf_sparkplug_b"
+}

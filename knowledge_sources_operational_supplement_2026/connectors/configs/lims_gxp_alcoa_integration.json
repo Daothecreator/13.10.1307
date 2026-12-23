@@ -1,0 +1,20 @@
+{
+  "connector": "GxP LIMS / CDS / OMERO Integration (21 CFR Part 11 & EU GMP Annex 11)",
+  "targets": {
+    "labware_lims": "https://${LIMS_HOST}/api/v2/samples",
+    "starlims_qm_12_2": "https://${STARLIMS_HOST}/starlims/api/v1",
+    "waters_empower_3_9": "https://${EMPOWER_HOST}/Empower/WebAPI/v1",
+    "thermo_chromeleon_7_4": "https://${CHROMELEON_HOST}/api/v1/sequences",
+    "omero_5_6": "https://${OMERO_HOST}/api/v0/m/images/"
+  },
+  "alcoa_plus_enforcements": {
+    "electronic_signature_required": true,
+    "audit_trail_immutable": true,
+    "raw_file_sha256_on_ingest": true,
+    "data_interchange_formats": [
+      "Allotrope ASM JSON",
+      "AnIML XML",
+      "OME-TIFF"
+    ]
+  }
+}

@@ -1,0 +1,471 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ks: <https://knowledge-sources.local/id/> .
+
+ks:KS-09-01-001 a prov:Entity ;
+  dcterms:title "CH-VD · PAY · PANGAEA.992975 · BSRN 21 · July 2025" ;
+  dcterms:spatial "CH-VD" ;
+  prov:hadPrimarySource <https://doi.pangaea.de/10.1594/PANGAEA.992975> ;
+  dcterms:publisher "Scientific File · MeteoSwiss / AWI PANGAEA" .
+
+ks:KS-09-01-002 a prov:Entity ;
+  dcterms:title "CERN · CMS · Validated Runs · 1002" ;
+  dcterms:spatial "CERN" ;
+  prov:hadPrimarySource <https://opendata.cern.ch/record/1002> ;
+  dcterms:publisher "Scientific File · CERN Open Data" .
+
+ks:KS-09-01-003 a prov:Entity ;
+  dcterms:title "CERN · CMS · `/MuOniaParked/Run2012B-22Jan2013-v1/AOD`" ;
+  dcterms:spatial "CERN" ;
+  prov:hadPrimarySource <https://opendata.cern.ch/record/cms-6017> ;
+  dcterms:publisher "Dataset Card · CERN Open Data (`cms-6017`)" .
+
+ks:KS-09-01-004 a prov:Entity ;
+  dcterms:title "CH-GR · Grundeigentümer abfragen" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://geo.gr.ch/rm/geodienste/grundeigentuemer-abfragen> ;
+  dcterms:publisher "Cadastral Access · Canton Graubünden" .
+
+ks:KS-09-01-005 a prov:Entity ;
+  dcterms:title "CH-ZH · Grundbuch · GIS-Browser" ;
+  dcterms:spatial "CH-ZH" ;
+  prov:hadPrimarySource <https://www.zh.ch/de/planen-bauen/geoinformation/kataster/grundbuch.html> ;
+  dcterms:publisher "Cadastral Access · Canton Zürich" .
+
+ks:KS-09-01-006 a prov:Entity ;
+  dcterms:title "CH-GR · Tarasp · ACEB HA 72 · ID-4210218" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://search.kulturarchiv.ch/item/27966/> ;
+  dcterms:publisher "Archival Item Card · Kulturarchiv Unterengadin" .
+
+ks:KS-09-01-007 a prov:Entity ;
+  dcterms:title "CH-GR · rm · *Illustrius grazius Signiurs, e Superiurs!*" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.e-rara.ch/kbg/download/pdf/29207218#page=2> ;
+  dcterms:publisher "Digitized Text · e-rara.ch (Kantonsbibliothek Graubünden)" .
+
+ks:KS-09-01-008 a prov:Entity ;
+  dcterms:title "CH-GR · rm · Archiv Cultural Engiadina Bassa · ACEB HA 41" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://search.kulturarchiv.ch/collection/10069/> ;
+  dcterms:publisher "Archival Inventory · Kulturarchiv Unterengadin" .
+
+ks:KS-09-01-009 a prov:Entity ;
+  dcterms:title "CH-GR · ACEB · Dokumente" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.archivcultural.ch/de/dokumente/> ;
+  dcterms:publisher "Archive Access Portal · Archiv Cultural Engiadina Bassa" .
+
+ks:KS-09-01-010 a prov:Entity ;
+  dcterms:title "VA · AAV · Registra Vaticana · `ASV, Reg. Vat. 1, f. 1r`" ;
+  dcterms:spatial "VA" ;
+  prov:hadPrimarySource <https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Catalogo%2011-2022.pdf#page=91> ;
+  dcterms:publisher "Archival Reproduction · Archivio Apostolico Vaticano" .
+
+ks:KS-09-01-011 a prov:Entity ;
+  dcterms:title "VA · BAV · Biblioteca Apostolica Vaticana · `Vat.lat.2026`" ;
+  dcterms:spatial "VA" ;
+  prov:hadPrimarySource <https://digi.vatlib.it/view/MSS_Vat.lat.2026/0001> ;
+  dcterms:publisher "Manuscript Card · DigiVatLib" .
+
+ks:KS-09-01-012 a prov:Entity ;
+  dcterms:title "LI · Vaduz · Liechtensteinisches Landesarchiv · Rheinberger-Archiv" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.llv.li/de/landesverwaltung/amt-fuer-kultur/landesarchiv/recherche> ;
+  dcterms:publisher "Archival Inventory · LLA Vaduz" .
+
+ks:KS-09-01-013 a prov:Entity ;
+  dcterms:title "LI · Liechtensteinisches Urkundenbuch I" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.lub.li/lub1/> ;
+  dcterms:publisher "Charter Edition Inventory · LUB I" .
+
+ks:KS-09-01-014 a prov:Entity ;
+  dcterms:title "LI · Liechtensteinisches Urkundenbuch II" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.lub2.li/> ;
+  dcterms:publisher "Charter Edition Inventory · LUB II" .
+
+ks:KS-09-01-015 a prov:Entity ;
+  dcterms:title "LI · Grundbuchauszüge" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.llv.li/de/privatpersonen/bauen-und-wohnen/grundstueck-und-eigentum/grundbuchauszuege> ;
+  dcterms:publisher "Land-Registry Access · Amt für Justiz Liechtenstein" .
+
+ks:KS-09-01-016 a prov:Entity ;
+  dcterms:title "AT · Dynasty · `AT-OeStA/HHStA UR FUK`" ;
+  dcterms:spatial "AT" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/detail.aspx?ID=1140> ;
+  dcterms:publisher "Archival Fonds Inventory · ÖStA Vienna" .
+
+ks:KS-09-01-017 a prov:Entity ;
+  dcterms:title "AT · Dynasty · `AT-OESTA/HHStA UR FUK 1`" ;
+  dcterms:spatial "AT" ;
+  prov:hadPrimarySource <https://archivinformationssystem.at/detail.aspx?ID=10963> ;
+  dcterms:publisher "Single Charter Card · ÖStA Vienna" .
+
+ks:KS-09-01-018 a prov:Entity ;
+  dcterms:title "CH · Davos · Ding Xuexiang · Annual Meeting 2025" ;
+  dcterms:spatial "CH" ;
+  prov:hadPrimarySource <https://www.weforum.org/stories/global-cooperation/davos-2025-special-address-ding-xuexiang-vice-premier-china/> ;
+  dcterms:publisher "Speech Transcript · World Economic Forum" .
+
+ks:KS-09-02-001 a prov:Entity ;
+  dcterms:title "ACEB HA 72 · Tarasp · Scuol · Vulpera · Chur · 1899 · 2 S." ;
+  dcterms:spatial "ACEB HA 72" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "ACEB / Kulturarchiv Unterengadin (`CH-GR`)" .
+
+ks:KS-09-02-002 a prov:Entity ;
+  dcterms:title "ACEB HA 41 · 10069 · Annalas 9 · Trastüt civil da l Honorata Drettüra Sur Val Tasna" ;
+  dcterms:spatial "ACEB HA 41" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "ACEB / Kulturarchiv (`CH-GR`)" .
+
+ks:KS-09-02-003 a prov:Entity ;
+  dcterms:title "e-rara · 29207218 · PDF 2" ;
+  dcterms:spatial "e-rara" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "e-rara.ch / Kantonsbibliothek Graubünden (`CH-GR`)" .
+
+ks:KS-09-02-004 a prov:Entity ;
+  dcterms:title "ASV · Reg. Vat. 1 · f. 1r · 91" ;
+  dcterms:spatial "ASV" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "Archivio Apostolico Vaticano (`VA`)" .
+
+ks:KS-09-02-005 a prov:Entity ;
+  dcterms:title "MSS_Vat.lat.2026 · 0001" ;
+  dcterms:spatial "MSS_Vat.lat.2026" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "Biblioteca Apostolica Vaticana (`VA`)" .
+
+ks:KS-09-02-006 a prov:Entity ;
+  dcterms:title "LUB I · ≤ 1416" ;
+  dcterms:spatial "LUB I" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "LLA / Historischer Verein (`LI`)" .
+
+ks:KS-09-02-007 a prov:Entity ;
+  dcterms:title "LUB II · 1417–1510" ;
+  dcterms:spatial "LUB II" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "LLA / Historischer Verein (`LI`)" .
+
+ks:KS-09-02-008 a prov:Entity ;
+  dcterms:title "LUB III · 1511–1613" ;
+  dcterms:spatial "LUB III" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "LLA / Historischer Verein (`LI`)" .
+
+ks:KS-09-02-009 a prov:Entity ;
+  dcterms:title "LUB IV · 1614–1712" ;
+  dcterms:spatial "LUB IV" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "LLA / Historischer Verein (`LI`)" .
+
+ks:KS-09-02-010 a prov:Entity ;
+  dcterms:title "HHStA · UR FUK · ID 1140 · 1239–1918" ;
+  dcterms:spatial "HHStA" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "ÖStA / HHStA Vienna (`AT`)" .
+
+ks:KS-09-02-011 a prov:Entity ;
+  dcterms:title "HHStA · UR FUK 1 · ID 10963 · 18.02.1239 · пергамент · 3 печати · 1 утраченная печать" ;
+  dcterms:spatial "HHStA" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "ÖStA / HHStA Vienna (`AT`)" .
+
+ks:KS-09-02-012 a prov:Entity ;
+  dcterms:title "MO 2268 · Kommode · Holz, Bein · 94 × 145 × 69 cm" ;
+  dcterms:spatial "MO 2268" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "Liechtenstein Princely Collections (`LI/AT`)" .
+
+ks:KS-10-01-001 a prov:Entity ;
+  dcterms:title "CH-GR · Grundbuchämter" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11> ;
+  dcterms:publisher "**Terris**" .
+
+ks:KS-10-01-002 a prov:Entity ;
+  dcterms:title "CH-GR · Grundbuchämter" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11> ;
+  dcterms:publisher "**Capitastra**" .
+
+ks:KS-10-01-003 a prov:Entity ;
+  dcterms:title "CH-GR · Nachführungsstellen AV" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11> ;
+  dcterms:publisher "**Geonis**" .
+
+ks:KS-10-01-004 a prov:Entity ;
+  dcterms:title "CH-GR · Nachführungsstellen AV" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11> ;
+  dcterms:publisher "**GeosPro**" .
+
+ks:KS-10-01-005 a prov:Entity ;
+  dcterms:title "CH-GR · Nachführungsstellen AV" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11> ;
+  dcterms:publisher "**AutoCAD Map 3D · Fachschale AV**" .
+
+ks:KS-10-01-006 a prov:Entity ;
+  dcterms:title "CH-ZH · Grundbuchämter & Nachführungsstellen AV" ;
+  dcterms:spatial "CH-ZH" ;
+  prov:hadPrimarySource <https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/geoinformation/kataster/amtliche-vermessung/weisungen/av02_03_anhang2_avgbs_betriebshandbuch.pdf#page=3> ;
+  dcterms:publisher "**eGBZH**" .
+
+ks:KS-10-01-007 a prov:Entity ;
+  dcterms:title "CH-GE · Office du registre foncier → Authorized Users" ;
+  dcterms:spatial "CH-GE" ;
+  prov:hadPrimarySource <https://www.ge.ch/consulter-registre-foncier/demander-acces-ligne-intercapi-portail-terravis> ;
+  dcterms:publisher "**Intercapi**" .
+
+ks:KS-10-01-008 a prov:Entity ;
+  dcterms:title "CH-GE · Office du registre foncier → Authorized Users" ;
+  dcterms:spatial "CH-GE" ;
+  prov:hadPrimarySource <https://www.ge.ch/consulter-registre-foncier/demander-acces-ligne-intercapi-portail-terravis> ;
+  dcterms:publisher "**Portail Terravis · SIX Terravis SA**" .
+
+ks:KS-10-01-009 a prov:Entity ;
+  dcterms:title "CH-GR · rm · swisstopo → Street/Address Registries" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.gr.ch/RM/instituziuns/administraziun/dvs/awt/statistik/projekte/Seiten/GWR-Erweiterung.aspx> ;
+  dcterms:publisher "**REA (GWR)**" .
+
+ks:KS-10-01-010 a prov:Entity ;
+  dcterms:title "CH-GR · rm · swisstopo → Street/Address Registries" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.gr.ch/RM/instituziuns/administraziun/dvs/awt/statistik/projekte/Seiten/GWR-Erweiterung.aspx> ;
+  dcterms:publisher "**Mesiraziun uffiziala (MU)**" .
+
+ks:KS-10-01-011 a prov:Entity ;
+  dcterms:title "CH-GR · rm · Canton → REA Population" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://www.gr.ch/RM/instituziuns/administraziun/ekud/anu/aktuelles/mitteilungen/Seiten/2025_1.aspx> ;
+  dcterms:publisher "**Heating Systems Survey 2025**" .
+
+ks:KS-10-01-012 a prov:Entity ;
+  dcterms:title "CH-GR · rm · DRG Editorial Board" ;
+  dcterms:spatial "CH-GR" ;
+  prov:hadPrimarySource <https://online.drg.ch/pdf/DRG_11.pdf#page=5> ;
+  dcterms:publisher "**Robert de Planta Materials & Cartoteca DRG**" .
+
+ks:KS-10-01-013 a prov:Entity ;
+  dcterms:title "LI · Grundbuch · Liechtenstein" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.llv.li/import/srk/rechenschaftsberichte/archiv-2010/pdf-llv-rk_rb2010_praesidium.pdf#page=14> ;
+  dcterms:publisher "**Terris**" .
+
+ks:KS-10-01-014 a prov:Entity ;
+  dcterms:title "LI · Landesarchiv" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.llv.li/import/srk/rechenschaftsberichte/archiv-2015/rb15-rechenschaftsbericht-2015.pdf#page=132> ;
+  dcterms:publisher "**ScopeArchiv V5.1 → `LASC03`**" .
+
+ks:KS-10-01-015 a prov:Entity ;
+  dcterms:title "LI · LUB II Editors" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`LLA · RA 12/3/1/1 · fol. 4v–7v`**" .
+
+ks:KS-10-01-016 a prov:Entity ;
+  dcterms:title "LI · LUB II Editors" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`Gemeindearchiv Vaduz · GemA V, U1`**" .
+
+ks:KS-10-01-017 a prov:Entity ;
+  dcterms:title "LI · LUB II Editors" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`Gemeindearchiv Gamprin · GemA G, U2`**" .
+
+ks:KS-10-01-018 a prov:Entity ;
+  dcterms:title "LI · LUB II Editors" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`Pfarrarchiv Bendern · PfarrA Be, U9`**" .
+
+ks:KS-10-01-019 a prov:Entity ;
+  dcterms:title "LI · LUB II Editors" ;
+  dcterms:spatial "LI" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1460&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`LLA · Schä U13 · Urbar der Kirche Schaan`**" .
+
+ks:KS-10-01-020 a prov:Entity ;
+  dcterms:title "LI → CH/AT · LUB II Editors" ;
+  dcterms:spatial "LI → CH/AT" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`Stadtarchiv Chur · RA. 1502.006`**" .
+
+ks:KS-10-01-021 a prov:Entity ;
+  dcterms:title "LI → CH/AT · LUB II Editors" ;
+  dcterms:spatial "LI → CH/AT" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`Ortsgemeindearchiv Mels · Urk. Nr. 143`**" .
+
+ks:KS-10-01-022 a prov:Entity ;
+  dcterms:title "LI → CH/AT · LUB II Editors" ;
+  dcterms:spatial "LI → CH/AT" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`HHStA Wien · RK, Maximiliana 13-1, fol. 107r–v`**" .
+
+ks:KS-10-01-023 a prov:Entity ;
+  dcterms:title "LI → CH/AT · LUB II Editors" ;
+  dcterms:spatial "LI → CH/AT" ;
+  prov:hadPrimarySource <https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F> ;
+  dcterms:publisher "**`Regesta Imperii XIV/4 · 17095`**" .
+
+ks:KS-10-01-024 a prov:Entity ;
+  dcterms:title "VA · AAV · Sala Leone XIII" ;
+  dcterms:spatial "VA" ;
+  prov:hadPrimarySource <https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca.pdf#page=8> ;
+  dcterms:publisher "**Schedario Garampi**" .
+
+ks:KS-10-01-025 a prov:Entity ;
+  dcterms:title "VA · AAV · `Reg. Aven.` Search" ;
+  dcterms:spatial "VA" ;
+  prov:hadPrimarySource <https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62> ;
+  dcterms:publisher "**`Indici 557–669, 1036, 1101`**" .
+
+ks:KS-10-01-026 a prov:Entity ;
+  dcterms:title "VA · AAV · `Reg. Lat.` Search" ;
+  dcterms:spatial "VA" ;
+  prov:hadPrimarySource <https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62> ;
+  dcterms:publisher "**`Indici 319A, 320–430, 685, 690, 705, 1039, 1040 · Blocchetti VII`**" .
+
+ks:KS-10-01-027 a prov:Entity ;
+  dcterms:title "VA · AAV · `Reg. Suppl.` Search" ;
+  dcterms:spatial "VA" ;
+  prov:hadPrimarySource <https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62> ;
+  dcterms:publisher "**`Indici 195, 431–436`**" .
+
+ks:KS-10-01-028 a prov:Entity ;
+  dcterms:title "VA · AAV · `Reg. Vat.` Search" ;
+  dcterms:spatial "VA" ;
+  prov:hadPrimarySource <https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62> ;
+  dcterms:publisher "**`Indici 133, 240–289, 1037, 1038 · Schedario Garampi`**" .
+
+ks:KS-10-01-029 a prov:Entity ;
+  dcterms:title "VA · AAV Staff & Sala Sisto V Readers" ;
+  dcterms:spatial "VA" ;
+  prov:hadPrimarySource <https://www.archivioapostolicovaticano.va/content/aav/it/attivita/ricerca-e-conservazione/acquisizioni-digitali.html> ;
+  dcterms:publisher "**AAV Internal Digital-Copy System**" .
+
+ks:KS-10-01-030 a prov:Entity ;
+  dcterms:title "LI/AT · Fürstliche Sammlungen" ;
+  dcterms:spatial "LI/AT" ;
+  prov:hadPrimarySource <https://www.liechtensteincollections.at/sammlungen-online/kommode5> ;
+  dcterms:publisher "**`Sammlungen Online · Datenbankauszug`**" .
+
+ks:KS-10-01-031 a prov:Entity ;
+  dcterms:title "AT · HHStA Archivists · FUK" ;
+  dcterms:spatial "AT" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/detail.aspx?ID=1140> ;
+  dcterms:publisher "**Source-Fonds Repertories**" .
+
+ks:KS-10-01-032 a prov:Entity ;
+  dcterms:title "CMS · Data Quality Monitoring" ;
+  dcterms:spatial "CMS" ;
+  prov:hadPrimarySource <https://opendata.cern.ch/record/1002> ;
+  dcterms:publisher "**Run Registry**" .
+
+ks:KS-10-01-033 a prov:Entity ;
+  dcterms:title "CMS · Open Data Analysts" ;
+  dcterms:spatial "CMS" ;
+  prov:hadPrimarySource <https://opendata.cern.ch/docs/cms-guide-for-condition-database> ;
+  dcterms:publisher "**CMS Condition Database**" .
+
+ks:KS-10-01-034 a prov:Entity ;
+  dcterms:title "BSRN · WRMC → PANGAEA" ;
+  dcterms:spatial "BSRN" ;
+  prov:hadPrimarySource <https://bsrn.awi.de/data/conditions-of-data-release/> ;
+  dcterms:publisher "**Monthly BSRN Station Files**" .
+
+ks:KS-10-01-035 a prov:Entity ;
+  dcterms:title "BSRN · WRMC → BSRN Users" ;
+  dcterms:spatial "BSRN" ;
+  prov:hadPrimarySource <https://bsrn.awi.de/data/conditions-of-data-release/> ;
+  dcterms:publisher "**BSRN-Toolbox**" .
+
+ks:KS-10-01-036 a prov:Entity ;
+  dcterms:title "Davos · Ding Xuexiang (2025)" ;
+  dcterms:spatial "Davos" ;
+  prov:hadPrimarySource <https://www.weforum.org/stories/global-cooperation/davos-2025-special-address-ding-xuexiang-vice-premier-china/> ;
+  dcterms:publisher "**WTO Statistics**" .
+
+ks:KS-10-01-037 a prov:Entity ;
+  dcterms:title "Davos · Li Qiang (2024)" ;
+  dcterms:spatial "Davos" ;
+  prov:hadPrimarySource <https://www.weforum.org/stories/geographies-in-depth/li-qiang-china-special-address-davos-2024?trk=article-ssr-frontend-pulse_little-text-block> ;
+  dcterms:publisher "**World Bank Estimates**" .
+
+ks:KS-10-01-038 a prov:Entity ;
+  dcterms:title "Davos → Science · Johan Rockström (Richardson et al. 2023)" ;
+  dcterms:spatial "Davos → Science" ;
+  prov:hadPrimarySource <https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318/pdf/#page=14> ;
+  dcterms:publisher "**`NASA Earth Observations · AURA_OZONE_M`**" .
+
+ks:KS-10-01-039 a prov:Entity ;
+  dcterms:title "Davos → Science · Johan Rockström (Richardson et al. 2023)" ;
+  dcterms:spatial "Davos → Science" ;
+  prov:hadPrimarySource <https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318/pdf/#page=14> ;
+  dcterms:publisher "**`CRU TS3.23 · 1901–2014`**" .
+
+ks:KS-10-02-001 a prov:Entity ;
+  dcterms:title "AVGBS · §11.1 · GIHA / ALG" ;
+  dcterms:spatial "AVGBS" ;
+  prov:hadPrimarySource <https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11> ;
+  dcterms:publisher "Canton Graubünden (GIHA & ALG)" .
+
+ks:KS-10-02-002 a prov:Entity ;
+  dcterms:title "AV02 Anhang 2 · AVGBS Betriebshandbuch · 01.10.2024" ;
+  dcterms:spatial "AV02 Anhang 2" ;
+  prov:hadPrimarySource <https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/geoinformation/kataster/amtliche-vermessung/weisungen/av02_03_anhang2_avgbs_betriebshandbuch.pdf#page=3> ;
+  dcterms:publisher "Canton Zürich (ARE / Notariatsinspektorat)" .
+
+ks:KS-10-02-003 a prov:Entity ;
+  dcterms:title "ScopeArchiv V5.1 · LASC03 · 2015" ;
+  dcterms:spatial "ScopeArchiv V5.1" ;
+  prov:hadPrimarySource <https://www.llv.li/de/landesverwaltung/amt-fuer-kultur/landesarchiv> ;
+  dcterms:publisher "Liechtensteinisches Landesarchiv" .
+
+ks:KS-10-02-004 a prov:Entity ;
+  dcterms:title "DRG XI · Pled sin via · V" ;
+  dcterms:spatial "DRG XI" ;
+  prov:hadPrimarySource <https://online.drg.ch/?lang=rm> ;
+  dcterms:publisher "Societad Retorumantscha / DRG" .
+
+ks:KS-10-02-005 a prov:Entity ;
+  dcterms:title "Schedario Garampi · Benefici · Indici 445–474" ;
+  dcterms:spatial "Schedario Garampi" ;
+  prov:hadPrimarySource <https://www.archivioapostolicovaticano.va/> ;
+  dcterms:publisher "Archivio Apostolico Vaticano" .
+
+ks:KS-10-02-006 a prov:Entity ;
+  dcterms:title "Regesta Imperii XIV/4 · 17095 · Maximiliana-Akten 7a/2 · fol. 50f." ;
+  dcterms:spatial "Regesta Imperii XIV/4" ;
+  prov:hadPrimarySource <https://www.archivinformationssystem.at/> ;
+  dcterms:publisher "Regesta Imperii / HHStA Vienna" .
+
+ks:KS-10-02-007 a prov:Entity ;
+  dcterms:title "WTO Statistics · World Economic Forum · Davos 2025" ;
+  dcterms:spatial "WTO Statistics" ;
+  prov:hadPrimarySource <https://www.weforum.org/> ;
+  dcterms:publisher "WTO / WEF" .
+
+ks:KS-10-02-008 a prov:Entity ;
+  dcterms:title "World Bank Estimates · World Economic Forum · Davos 2024" ;
+  dcterms:spatial "World Bank Estimates" ;
+  prov:hadPrimarySource <https://www.weforum.org/> ;
+  dcterms:publisher "World Bank / WEF" .
+
+ks:KS-10-02-009 a prov:Entity ;
+  dcterms:title "NASA AURA_OZONE_M · CRU TS3.23 · Richardson et al. · 2023 · p. 14" ;
+  dcterms:spatial "NASA AURA_OZONE_M" ;
+  prov:hadPrimarySource <https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318/> ;
+  dcterms:publisher "NASA GSFC / UEA CRU / *Science Advances*" .

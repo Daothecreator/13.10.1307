@@ -1,0 +1,32 @@
+* TI LM2596S-ADJEVM (SNVU536 / SNVS124G) Equivalent 150 kHz Buck Stage Netlist
+* Compatible with ngspice-47 / LTspice / Xyce
+.param VIN_VAL=24
+.param FSW=150k
+.param DUTY=0.228
+.param LVAL=47u
+.param CVAL=220u
+.param ESR_C=0.05
+.param RLOAD=2.5
+
+Vin in 0 DC {VIN_VAL}
+Vpwm gate 0 PULSE(0 10 0 20n 20n {DUTY/FSW} {1/FSW})
+
+* Idealized NPN switch model + Schottky catch diode
+S1 in sw gate 0 SWMOD
+.model SWMOD SW(Ron=0.18 Roff=1Meg Vt=5 Vh=0.5)
+Dcatch 0 sw DSHOT
+.model DSHOT D(Is=1e-5 N=1.05 Rs=0.04 BV=40)
+
+L1 sw out {LVAL} Rser=0.035 IC=2.0
+Resr out cap_n {ESR_C}
+Cout cap_n 0 {CVAL} IC=5.0
+Rload out 0 {RLOAD}
+
+* Feedback divider (R1=1k, R2=3.065k -> Vfb=1.23V at Vout=5.0V)
+R2 out fb 3065
+R1 fb 0 1000
+
+.tran 200n 2m 1.5m uic
+.meas tran VOUT_AVG AVG v(out) FROM=1.6m TO=2.0m
+.meas tran VOUT_PP PP v(out) FROM=1.6m TO=2.0m
+.end

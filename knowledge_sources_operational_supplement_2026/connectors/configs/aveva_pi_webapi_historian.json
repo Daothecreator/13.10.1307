@@ -1,0 +1,15 @@
+{
+  "connector": "AVEVA PI System / SIMATIC Process Historian 2026 / Ignition 8.3",
+  "pi_web_api": {
+    "base_url": "https://${PI_SERVER}/piwebapi",
+    "auth": "Kerberos_or_Bearer",
+    "af_server": "${PI_AF_SERVER}",
+    "stream_recorded_endpoint": "/streams/{webId}/recorded",
+    "omf_ingress_endpoint": "/omf"
+  },
+  "ignition_8_3_historian": {
+    "internal_engine": "QuestDB Core Historian",
+    "opcua_port": 62541,
+    "rest_api": "https://${IGNITION_HOST}:8043/data/api/v1"
+  }
+}

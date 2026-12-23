@@ -1,0 +1,13 @@
+{
+  "connector": "LSEG DataScope Select & Tick History REST API",
+  "dns_migration_notice": "PCN215272 (migrated from refinitiv.com to lseg.com Dec 2025)",
+  "base_url": "https://selectapi.datascope.lseg.com/RestApi/v1",
+  "auth_endpoint": "/Authentication/RequestToken",
+  "extraction_endpoint": "/Extractions/ExtractRaw",
+  "tick_history_template": "TickHistoryTimeAndSalesExtractionRequest",
+  "compression": "gzip",
+  "rate_limit_headers": [
+    "X-RateLimit-Remaining",
+    "Retry-After"
+  ]
+}

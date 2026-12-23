@@ -1,0 +1,123 @@
+{
+  "archive_name": "knowledge_sources_full_archive_2026.zip",
+  "compiled_utc": "2026-12-23T16:45:00Z",
+  "total_files": 23,
+  "total_items": 1369,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2006,
+      "sha256": "c14a5dac7994c65dc91a6023efbef3add6de9857f01e2cc422230f5ffe2278d3"
+    },
+    {
+      "path": "data/knowledge_sources_full.csv",
+      "bytes": 1416966,
+      "sha256": "695c0375390eab5f1f22c4132729e031b7e01721ec72b42ca3de5f3cc1e65d99"
+    },
+    {
+      "path": "data/knowledge_sources_full.json",
+      "bytes": 2172755,
+      "sha256": "f004ed43f2afc3ebd36bf787f82da26d7bec5a7bff35cccfe2c063a8b4aa3ccd"
+    },
+    {
+      "path": "data/knowledge_sources_full.jsonl",
+      "bytes": 2009680,
+      "sha256": "55158c143e9a028f344b91cc16f637442d636422d12aeaa5e7ef2e6e267affa4"
+    },
+    {
+      "path": "data/knowledge_sources_full.tsv",
+      "bytes": 1399154,
+      "sha256": "0c997a5a87b18b666ab150467ea6c7a93b6c28f380ae02969b5cd4dfa3c812a8"
+    },
+    {
+      "path": "data/lineage.csv",
+      "bytes": 34111,
+      "sha256": "6a9f905717a2d0156104a4b03331e4caebef6519f2984f96a56dcfd524194944"
+    },
+    {
+      "path": "data/sources.csv",
+      "bytes": 95910,
+      "sha256": "6e0f6e5669017c5bcd63f0f3b96814829b2e4f49e7cf85c6551c8ceba536bdea"
+    },
+    {
+      "path": "database/knowledge_sources.sqlite",
+      "bytes": 2502656,
+      "sha256": "efc233841c0ffde58ac0e4538f69a3504ccb744f5cf03b784d319f61d5a4c806"
+    },
+    {
+      "path": "master_compendium/00_MASTER_INDEX.md",
+      "bytes": 1752,
+      "sha256": "6309d6a0729f4679d717dd5af94f5626006b02a63d4e4530548cc4381b029ded"
+    },
+    {
+      "path": "master_compendium/01_information_access.md",
+      "bytes": 230369,
+      "sha256": "57035be69aaee149a6222f0db260dde2b9b5853d105e1d11133df14b6272f862"
+    },
+    {
+      "path": "master_compendium/02_primary_data_ownership.md",
+      "bytes": 224071,
+      "sha256": "8efb07378c76048644b952fa1af82429115720957c49cbb703a920224c0cf7ae"
+    },
+    {
+      "path": "master_compendium/03_technology_ownership.md",
+      "bytes": 240427,
+      "sha256": "56d7e23950d5043a6cba8ff0d94531ac5a8700d8ba01af10164cb0344db0388c"
+    },
+    {
+      "path": "master_compendium/04_reproducible_capability.md",
+      "bytes": 317128,
+      "sha256": "e4d7fd27058c409204c30bdb0da9afeda0ba64799ebbd6329b68daa9e1799be5"
+    },
+    {
+      "path": "master_compendium/05_foundational_figures_dynasties_archives_institutional_actors.md",
+      "bytes": 92337,
+      "sha256": "2f2ce7d60517dd9ee2dcc403c8052fba64cb5cd3661759981b908d973ed1943d"
+    },
+    {
+      "path": "master_compendium/06_integrated_engineering_knowledge_frameworks.md",
+      "bytes": 35950,
+      "sha256": "2dd2c70c3e110e1d23b50cd9bd0e9c072bbdaef20141f8f6becbaca83b54943f"
+    },
+    {
+      "path": "master_compendium/07_primary_web_addresses_thematic_corpora_technical_documents.md",
+      "bytes": 61822,
+      "sha256": "26e9cd7e2d258f95ba4e29d80464c0fb9e474931b490d16a20d946b54143d36e"
+    },
+    {
+      "path": "master_compendium/08_technical_fields_ontological_schemas_keys_identifiers.md",
+      "bytes": 94837,
+      "sha256": "8bbc97378cde4320bd01cae879d1e3aae6557519fb1eae6808f902ba84e3e803"
+    },
+    {
+      "path": "master_compendium/09_archival_scientific_records_and_shelfmarks.md",
+      "bytes": 30709,
+      "sha256": "06af443aed01df9534f2f8ac93f6f629fa40044c7b20834554591b74ef49a5a2"
+    },
+    {
+      "path": "master_compendium/10_registry_provenance_links_actors_editions.md",
+      "bytes": 57067,
+      "sha256": "719524e03c1947386aa5de778745cfaf94a2acd1a5b81560aadfcdac3cca342b"
+    },
+    {
+      "path": "master_compendium/11_verified_measurements_checksums_commands_filters_artifacts.md",
+      "bytes": 36846,
+      "sha256": "6212c15b6902360757c1a878d05640724c084c98d57f86f45ad41ec763a55717"
+    },
+    {
+      "path": "master_compendium/knowledge_sources_master_specification.md",
+      "bytes": 422109,
+      "sha256": "59cdce8738b53100d8d25450545571296888e32b520cddaa4444ffe0022a79db"
+    },
+    {
+      "path": "scripts/reproduce.sh",
+      "bytes": 1018,
+      "sha256": "5af75c229b63019e3647bd38ad9f2d73540b957e732a5bb32fb7a1b63825ec4f"
+    },
+    {
+      "path": "scripts/verify_archive.py",
+      "bytes": 2702,
+      "sha256": "8632f984b5558ac864a33b014a9cd2cdec0e7f1ccaaded5767c8d3ced7b9c884"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "connector": "Swiss Official Cadastral Surveying & Land Registry (DMAV v1.0 / INTERLIS 2.4 / AVGBS 3x2)",
+  "crs": "EPSG:2056 (CH1903+ / LV95)",
+  "vertical_datum": "LN02 / LHN95",
+  "models": [
+    "DMAV_Grundstuecke_V1_0",
+    "DMAV_Bodenbedeckung_V1_0",
+    "GBDBS_V2_1"
+  ],
+  "cli_commands": {
+    "validate_xtf": "java -jar ilivalidator.jar --modeldir '%ILI_DIR;https://models.geo.admin.ch' input_dmav.xtf",
+    "import_postgis": "java -jar ili2pg.jar --dbhost localhost --dbdatabase cadastre --dbschema dmav --defaultSrsCode 2056 --createGeomIdx --import input_dmav.xtf"
+  },
+  "reference_model_file": "schemas/dmav_cadastre_gr.ili"
+}

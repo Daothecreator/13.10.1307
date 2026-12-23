@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://knowledge-sources.local/schemas/knowledge_object.schema.json",
+  "title": "Unified Knowledge Source & Engineering Provenance Object (Section VIII Complete)",
+  "type": "object",
+  "required": [
+    "item_id",
+    "entity_name",
+    "section_code",
+    "subsection_code",
+    "primary_source_uri",
+    "provenance"
+  ],
+  "properties": {
+    "item_id": {
+      "type": "string",
+      "pattern": "^KS-[0-9]{2}-[0-9]{2}-[0-9]{3}$"
+    },
+    "entity_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "section_code": {
+      "enum": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI",
+        "VII",
+        "VIII",
+        "IX",
+        "X",
+        "XI"
+      ]
+    },
+    "subsection_code": {
+      "type": "string",
+      "pattern": "^[IVX]+\\.[0-9]+$"
+    },
+    "primary_source_uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "engineering_object": {
+      "type": "object",
+      "description": "Section VIII.1 \u2014 Engineering & Technical Object Fields",
+      "properties": {
+        "object_id": {
+          "type": "string"
+        },
+        "object_type": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string"
+        },
+        "version_revision": {
+          "type": "string"
+        },
+        "lifecycle_state": {
+          "enum": [
+            "draft",
+            "in_review",
+            "released",
+            "obsolete"
+          ]
+        },
+        "governing_standard": {
+          "type": "string"
+        },
+        "nominal_value": {
+          "type": "number"
+        },
+        "tolerance_band": {
+          "type": "string"
+        },
+        "unit_ucum": {
+          "type": "string"
+        },
+        "operating_envelope": {
+          "type": "string"
+        },
+        "uncertainty_k2": {
+          "type": "number"
+        },
+        "verification_status": {
+          "type": "string"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "description": "Section VIII.2 \u2014 Provenance, Fixity & Custody",
+      "required": [
+        "verified_utc"
+      ],
+      "properties": {
+        "source_uri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "doi_or_pid": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "byte_length": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verified_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "custodian_org": {
+          "type": "string"
+        },
+        "license_spdx": {
+          "type": "string"
+        },
+        "ed25519_signature": {
+          "type": "string"
+        }
+      }
+    },
+    "geospatial_cadastre": {
+      "type": "object",
+      "description": "Section VIII.4 \u2014 Geospatial & Swiss/European Cadastral Fields",
+      "properties": {
+        "crs_epsg": {
+          "type": "string",
+          "examples": [
+            "EPSG:4326",
+            "EPSG:2056"
+          ]
+        },
+        "latitude_deg": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude_deg": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        "elevation_m": {
+          "type": "number"
+        },
+        "egid": {
+          "type": "integer"
+        },
+        "edid": {
+          "type": "integer"
+        },
+        "egrid": {
+          "type": "string"
+        },
+        "bfs_municipality_nr": {
+          "type": "integer"
+        }
+      }
+    },
+    "archival_shelfmark": {
+      "type": "object",
+      "description": "Section VIII.6 \u2014 Archival Fonds & Diplomatic Provenance",
+      "properties": {
+        "archive_code": {
+          "type": "string"
+        },
+        "fonds_id": {
+          "type": "string"
+        },
+        "shelfmark": {
+          "type": "string"
+        },
+        "ais_record_id": {
+          "type": "string"
+        },
+        "iiif_manifest_uri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "diplomatic_status": {
+          "enum": [
+            "Or.",
+            "Abschr.",
+            "Konzept",
+            "Regest",
+            "Digital_Facsimile"
+          ]
+        }
+      }
+    }
+  }
+}

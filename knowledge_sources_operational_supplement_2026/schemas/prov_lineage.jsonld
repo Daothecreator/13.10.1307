@@ -1,0 +1,1179 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "ks": "https://knowledge-sources.local/id/"
+  },
+  "@graph": [
+    {
+      "@id": "ks:KS-09-01-001",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-VD · PAY · PANGAEA.992975 · BSRN 21 · July 2025",
+      "dcterms:spatial": "CH-VD",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Scientific File · MeteoSwiss / AWI PANGAEA"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://doi.pangaea.de/10.1594/PANGAEA.992975"
+      },
+      "dcterms:description": "`https://doi.pangaea.de/10.1594/PANGAEA.992975` (`BSRN-1.0`, 1-minute surface radiation, 44,640 rows, 4,570,541 bytes, `PAY.tab`)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-002",
+      "@type": "prov:Entity",
+      "dcterms:title": "CERN · CMS · Validated Runs · 1002",
+      "dcterms:spatial": "CERN",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Scientific File · CERN Open Data"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://opendata.cern.ch/record/1002"
+      },
+      "dcterms:description": "`https://opendata.cern.ch/record/1002` (`Cert_190456-208686_8TeV_22Jan2013ReReco_Collisions12_JSON.txt`, 35.8 KiB, CC0-1.0, 572 runs, 2,601 lumi ranges)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-003",
+      "@type": "prov:Entity",
+      "dcterms:title": "CERN · CMS · `/MuOniaParked/Run2012B-22Jan2013-v1/AOD`",
+      "dcterms:spatial": "CERN",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Dataset Card · CERN Open Data (`cms-6017`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://opendata.cern.ch/record/cms-6017"
+      },
+      "dcterms:description": "`https://opendata.cern.ch/record/cms-6017` (DOI `10.7483/OPENDATA.CMS.ZCFQ.Q557`, Global Tag `FT53_V21A_AN6`, 2012 data published 2017)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-004",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · Grundeigentümer abfragen",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Cadastral Access · Canton Graubünden"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://geo.gr.ch/rm/geodienste/grundeigentuemer-abfragen"
+      },
+      "dcterms:description": "`https://geo.gr.ch/rm/geodienste/grundeigentuemer-abfragen` (Romansh official geoservice portal)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-005",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-ZH · Grundbuch · GIS-Browser",
+      "dcterms:spatial": "CH-ZH",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Cadastral Access · Canton Zürich"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.zh.ch/de/planen-bauen/geoinformation/kataster/grundbuch.html"
+      },
+      "dcterms:description": "`https://www.zh.ch/de/planen-bauen/geoinformation/kataster/grundbuch.html` (linked to `eGBZH` & GIS-Browser)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-006",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · Tarasp · ACEB HA 72 · ID-4210218",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Archival Item Card · Kulturarchiv Unterengadin"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://search.kulturarchiv.ch/item/27966/"
+      },
+      "dcterms:description": "`https://search.kulturarchiv.ch/item/27966/` (Tarasp, Scuol, Vulpera, Chur; 1899; 2 pp.; `ACEB HA 72`)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-007",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · rm · *Illustrius grazius Signiurs, e Superiurs!*",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Digitized Text · e-rara.ch (Kantonsbibliothek Graubünden)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.e-rara.ch/kbg/download/pdf/29207218#page=2"
+      },
+      "dcterms:description": "`https://www.e-rara.ch/kbg/download/pdf/29207218#page=2` (e-rara ID `29207218`, PDF p. 2, Romansh historical text)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-008",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · rm · Archiv Cultural Engiadina Bassa · ACEB HA 41",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Archival Inventory · Kulturarchiv Unterengadin"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://search.kulturarchiv.ch/collection/10069/"
+      },
+      "dcterms:description": "`https://search.kulturarchiv.ch/collection/10069/` (Collection `10069`, *Annalas 9*, *Trastüt civil da l Honorata Drettüra Sur Val Tasna*)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-009",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · ACEB · Dokumente",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Archive Access Portal · Archiv Cultural Engiadina Bassa"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivcultural.ch/de/dokumente/"
+      },
+      "dcterms:description": "`https://www.archivcultural.ch/de/dokumente/` (official ACEB institutional documentation & reading-room rules)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-010",
+      "@type": "prov:Entity",
+      "dcterms:title": "VA · AAV · Registra Vaticana · `ASV, Reg. Vat. 1, f. 1r`",
+      "dcterms:spatial": "VA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Archival Reproduction · Archivio Apostolico Vaticano"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Catalogo%2011-2022.pdf#page=91"
+      },
+      "dcterms:description": "`https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Catalogo%2011-2022.pdf#page=91` (AAV Catalog 11-2022, p. 91)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-011",
+      "@type": "prov:Entity",
+      "dcterms:title": "VA · BAV · Biblioteca Apostolica Vaticana · `Vat.lat.2026`",
+      "dcterms:spatial": "VA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Manuscript Card · DigiVatLib"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://digi.vatlib.it/view/MSS_Vat.lat.2026/0001"
+      },
+      "dcterms:description": "`https://digi.vatlib.it/view/MSS_Vat.lat.2026/0001` (IIIF Manifest: `https://digi.vatlib.it/iiif/MSS_Vat.lat.2026/manifest.json`)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-012",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · Vaduz · Liechtensteinisches Landesarchiv · Rheinberger-Archiv",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Archival Inventory · LLA Vaduz"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.llv.li/de/landesverwaltung/amt-fuer-kultur/landesarchiv/recherche"
+      },
+      "dcterms:description": "`https://www.llv.li/de/landesverwaltung/amt-fuer-kultur/landesarchiv/recherche` (LLA ScopeArchiv search portal)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-013",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · Liechtensteinisches Urkundenbuch I",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Charter Edition Inventory · LUB I"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub.li/lub1/"
+      },
+      "dcterms:description": "`https://www.lub.li/lub1/` (chronological charter corpus `≤ 1416`)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-014",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · Liechtensteinisches Urkundenbuch II",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Charter Edition Inventory · LUB II"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/"
+      },
+      "dcterms:description": "`https://www.lub2.li/` (chronological charter corpus `1417–1510`, Brandis era)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-015",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · Grundbuchauszüge",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Land-Registry Access · Amt für Justiz Liechtenstein"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.llv.li/de/privatpersonen/bauen-und-wohnen/grundstueck-und-eigentum/grundbuchauszuege"
+      },
+      "dcterms:description": "`https://www.llv.li/de/privatpersonen/bauen-und-wohnen/grundstueck-und-eigentum/grundbuchauszuege`",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-016",
+      "@type": "prov:Entity",
+      "dcterms:title": "AT · Dynasty · `AT-OeStA/HHStA UR FUK`",
+      "dcterms:spatial": "AT",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Archival Fonds Inventory · ÖStA Vienna"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/detail.aspx?ID=1140"
+      },
+      "dcterms:description": "`https://www.archivinformationssystem.at/detail.aspx?ID=1140` (ID `1140`, *Habsburg-Lothringische Familienurkunden*, **1239–1918**)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-017",
+      "@type": "prov:Entity",
+      "dcterms:title": "AT · Dynasty · `AT-OESTA/HHStA UR FUK 1`",
+      "dcterms:spatial": "AT",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Single Charter Card · ÖStA Vienna"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://archivinformationssystem.at/detail.aspx?ID=10963"
+      },
+      "dcterms:description": "`https://archivinformationssystem.at/detail.aspx?ID=10963` (ID `10963`, **18.02.1239**, parchment, 3 seals, 1 lost; Rudolf von Habsburg)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-01-018",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH · Davos · Ding Xuexiang · Annual Meeting 2025",
+      "dcterms:spatial": "CH",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Speech Transcript · World Economic Forum"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.weforum.org/stories/global-cooperation/davos-2025-special-address-ding-xuexiang-vice-premier-china/"
+      },
+      "dcterms:description": "`https://www.weforum.org/stories/global-cooperation/davos-2025-special-address-ding-xuexiang-vice-premier-china/` (Jan 21, 2025)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-001",
+      "@type": "prov:Entity",
+      "dcterms:title": "ACEB HA 72 · Tarasp · Scuol · Vulpera · Chur · 1899 · 2 S.",
+      "dcterms:spatial": "ACEB HA 72",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "ACEB / Kulturarchiv Unterengadin (`CH-GR`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "Fonds `HA 72`, 4 Lower Engadine/Chur localities, dated **1899**, physical extent **2 pages** (`2 S.`), item ID `4210218`",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-002",
+      "@type": "prov:Entity",
+      "dcterms:title": "ACEB HA 41 · 10069 · Annalas 9 · Trastüt civil da l Honorata Drettüra Sur Val Tasna",
+      "dcterms:spatial": "ACEB HA 41",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "ACEB / Kulturarchiv (`CH-GR`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "Fonds `HA 41`, portal collection `10069`, cross-referenced to *Annalas da la Societad Retorumantscha* Vol. 9 (civil code of Sur Val Tasna)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-003",
+      "@type": "prov:Entity",
+      "dcterms:title": "e-rara · 29207218 · PDF 2",
+      "dcterms:spatial": "e-rara",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "e-rara.ch / Kantonsbibliothek Graubünden (`CH-GR`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "Persistent e-rara object ID `29207218`, target locator **PDF page 2**",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-004",
+      "@type": "prov:Entity",
+      "dcterms:title": "ASV · Reg. Vat. 1 · f. 1r · 91",
+      "dcterms:spatial": "ASV",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Archivio Apostolico Vaticano (`VA`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "*Registra Vaticana* Vol. **1**, **folio 1 recto**, reproduced on **p. 91** of AAV *Catalogo 11-2022*",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-005",
+      "@type": "prov:Entity",
+      "dcterms:title": "MSS_Vat.lat.2026 · 0001",
+      "dcterms:spatial": "MSS_Vat.lat.2026",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Biblioteca Apostolica Vaticana (`VA`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "Manuscript *Vaticanus Latinus 2026*, digital image frame **0001** on DigiVatLib (IIIF manifest verified)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-006",
+      "@type": "prov:Entity",
+      "dcterms:title": "LUB I · ≤ 1416",
+      "dcterms:spatial": "LUB I",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "LLA / Historischer Verein (`LI`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "*Liechtensteinisches Urkundenbuch* Part I covering all charters up to **1416** (pre-Brandis era)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-007",
+      "@type": "prov:Entity",
+      "dcterms:title": "LUB II · 1417–1510",
+      "dcterms:spatial": "LUB II",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "LLA / Historischer Verein (`LI`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "*Liechtensteinisches Urkundenbuch* Part II covering **1417–1510** (Freiherren von Brandis era)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-008",
+      "@type": "prov:Entity",
+      "dcterms:title": "LUB III · 1511–1613",
+      "dcterms:spatial": "LUB III",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "LLA / Historischer Verein (`LI`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "*Liechtensteinisches Urkundenbuch* Part III covering **1511–1613** (Grafen von Sulz era)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-009",
+      "@type": "prov:Entity",
+      "dcterms:title": "LUB IV · 1614–1712",
+      "dcterms:spatial": "LUB IV",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "LLA / Historischer Verein (`LI`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "*Liechtensteinisches Urkundenbuch* Part IV covering **1614–1712** (Grafen von Hohenems era through Vaduz sale)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-010",
+      "@type": "prov:Entity",
+      "dcterms:title": "HHStA · UR FUK · ID 1140 · 1239–1918",
+      "dcterms:spatial": "HHStA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "ÖStA / HHStA Vienna (`AT`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "Fonds *Habsburg-Lothringische Familienurkunden*, AIS ID **1140**, spanning **1239-02-18 to 1918-04-20**",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-011",
+      "@type": "prov:Entity",
+      "dcterms:title": "HHStA · UR FUK 1 · ID 10963 · 18.02.1239 · пергамент · 3 печати · 1 утраченная печать",
+      "dcterms:spatial": "HHStA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "ÖStA / HHStA Vienna (`AT`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "Individual charter #1, AIS ID **10963**, dated **Feb 18, 1239**, medium **parchment**, **3 surviving seals + 1 lost seal**",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-09-02-012",
+      "@type": "prov:Entity",
+      "dcterms:title": "MO 2268 · Kommode · Holz, Bein · 94 × 145 × 69 cm",
+      "dcterms:spatial": "MO 2268",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Liechtenstein Princely Collections (`LI/AT`)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "Object inventory **MO 2268**, Commode (*Kommode*), anonymous master, **wood & bone**, **94 × 145 × 69 cm** (`Sammlungen Online`)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-001",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · Grundbuchämter",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Terris**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11"
+      },
+      "dcterms:description": "`ПО` (Software) · [AVGR 200.502 IT Guideline p. 11](https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11) · [terris.ch](https://www.terris.ch/index.html)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-002",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · Grundbuchämter",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Capitastra**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11"
+      },
+      "dcterms:description": "`ПО` (Software) · [AVGR 200.502 p. 11](https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11) · [Bedag Capitastra](https://www.bedag.ch/de/services/produkte/capitastra-effiziente-fuehrung-des-grundbuchs-und-auskunft-ueber-grundbuchdaten-im-self-service.php)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-003",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · Nachführungsstellen AV",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Geonis**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11"
+      },
+      "dcterms:description": "`ПО` (Software) · [AVGR 200.502 p. 11](https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-004",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · Nachführungsstellen AV",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**GeosPro**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11"
+      },
+      "dcterms:description": "`ПО` (Software) · [AVGR 200.502 p. 11](https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-005",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · Nachführungsstellen AV",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**AutoCAD Map 3D · Fachschale AV**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11"
+      },
+      "dcterms:description": "`ПО` (Software) · [AVGR 200.502 p. 11](https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-006",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-ZH · Grundbuchämter & Nachführungsstellen AV",
+      "dcterms:spatial": "CH-ZH",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**eGBZH**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/geoinformation/kataster/amtliche-vermessung/weisungen/av02_03_anhang2_avgbs_betriebshandbuch.pdf#page=3"
+      },
+      "dcterms:description": "`Реестр` (Registry) · [AV02 Anhang 2 AVGBS Manual p. 3](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/geoinformation/kataster/amtliche-vermessung/weisungen/av02_03_anhang2_avgbs_betriebshandbuch.pdf#page=3)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-007",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GE · Office du registre foncier → Authorized Users",
+      "dcterms:spatial": "CH-GE",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Intercapi**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.ge.ch/consulter-registre-foncier/demander-acces-ligne-intercapi-portail-terravis"
+      },
+      "dcterms:description": "`Доступ` (Access) · [Canton Geneva Portal](https://www.ge.ch/consulter-registre-foncier/demander-acces-ligne-intercapi-portail-terravis)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-008",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GE · Office du registre foncier → Authorized Users",
+      "dcterms:spatial": "CH-GE",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Portail Terravis · SIX Terravis SA**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.ge.ch/consulter-registre-foncier/demander-acces-ligne-intercapi-portail-terravis"
+      },
+      "dcterms:description": "`Доступ` (Access) · [Canton Geneva Portal](https://www.ge.ch/consulter-registre-foncier/demander-acces-ligne-intercapi-portail-terravis)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-009",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · rm · swisstopo → Street/Address Registries",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**REA (GWR)**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/RM/instituziuns/administraziun/dvs/awt/statistik/projekte/Seiten/GWR-Erweiterung.aspx"
+      },
+      "dcterms:description": "`Реестр` (Registry) · [GR GWR-Erweiterung](https://www.gr.ch/RM/instituziuns/administraziun/dvs/awt/statistik/projekte/Seiten/GWR-Erweiterung.aspx) · [housing-stat.ch EGID Query](https://www.housing-stat.ch/de/data/query/adrtoegid.html)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-010",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · rm · swisstopo → Street/Address Registries",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Mesiraziun uffiziala (MU)**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/RM/instituziuns/administraziun/dvs/awt/statistik/projekte/Seiten/GWR-Erweiterung.aspx"
+      },
+      "dcterms:description": "`Геоданные` (Geodata) · [GR GWR-Erweiterung](https://www.gr.ch/RM/instituziuns/administraziun/dvs/awt/statistik/projekte/Seiten/GWR-Erweiterung.aspx)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-011",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · rm · Canton → REA Population",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Heating Systems Survey 2025**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/RM/instituziuns/administraziun/ekud/anu/aktuelles/mitteilungen/Seiten/2025_1.aspx"
+      },
+      "dcterms:description": "`Сбор` (Collection) · [GR ANU Notice 2025_1](https://www.gr.ch/RM/instituziuns/administraziun/ekud/anu/aktuelles/mitteilungen/Seiten/2025_1.aspx)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-012",
+      "@type": "prov:Entity",
+      "dcterms:title": "CH-GR · rm · DRG Editorial Board",
+      "dcterms:spatial": "CH-GR",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Robert de Planta Materials & Cartoteca DRG**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://online.drg.ch/pdf/DRG_11.pdf#page=5"
+      },
+      "dcterms:description": "`Картотека` (Card Index) · [DRG Vol. 11 p. 5](https://online.drg.ch/pdf/DRG_11.pdf#page=5)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-013",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · Grundbuch · Liechtenstein",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Terris**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.llv.li/import/srk/rechenschaftsberichte/archiv-2010/pdf-llv-rk_rb2010_praesidium.pdf#page=14"
+      },
+      "dcterms:description": "`ПО` (Software) · [LLV Rechenschaftsbericht 2010 p. 14](https://www.llv.li/import/srk/rechenschaftsberichte/archiv-2010/pdf-llv-rk_rb2010_praesidium.pdf#page=14)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-014",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · Landesarchiv",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**ScopeArchiv V5.1 → `LASC03`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.llv.li/import/srk/rechenschaftsberichte/archiv-2015/rb15-rechenschaftsbericht-2015.pdf#page=132"
+      },
+      "dcterms:description": "`База` (Database) · [LLV Rechenschaftsbericht 2015 p. 132](https://www.llv.li/import/srk/rechenschaftsberichte/archiv-2015/rb15-rechenschaftsbericht-2015.pdf#page=132)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-015",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · LUB II Editors",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`LLA · RA 12/3/1/1 · fol. 4v–7v`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1490](https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-016",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · LUB II Editors",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Gemeindearchiv Vaduz · GemA V, U1`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1490](https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-017",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · LUB II Editors",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Gemeindearchiv Gamprin · GemA G, U2`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1490](https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-018",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · LUB II Editors",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Pfarrarchiv Bendern · PfarrA Be, U9`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1490](https://www.lub2.li/decaderegister.aspx?LubYear=1490&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-019",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI · LUB II Editors",
+      "dcterms:spatial": "LI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`LLA · Schä U13 · Urbar der Kirche Schaan`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1460&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1460](https://www.lub2.li/decaderegister.aspx?LubYear=1460&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-020",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI → CH/AT · LUB II Editors",
+      "dcterms:spatial": "LI → CH/AT",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Stadtarchiv Chur · RA. 1502.006`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1510](https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-021",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI → CH/AT · LUB II Editors",
+      "dcterms:spatial": "LI → CH/AT",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Ortsgemeindearchiv Mels · Urk. Nr. 143`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1510](https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-022",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI → CH/AT · LUB II Editors",
+      "dcterms:spatial": "LI → CH/AT",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`HHStA Wien · RK, Maximiliana 13-1, fol. 107r–v`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1510](https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-023",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI → CH/AT · LUB II Editors",
+      "dcterms:spatial": "LI → CH/AT",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Regesta Imperii XIV/4 · 17095`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [LUB II Decade Register 1510](https://www.lub2.li/decaderegister.aspx?LubYear=1510&lftColBl5=%3F%3F)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-024",
+      "@type": "prov:Entity",
+      "dcterms:title": "VA · AAV · Sala Leone XIII",
+      "dcterms:spatial": "VA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Schedario Garampi**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca.pdf#page=8"
+      },
+      "dcterms:description": "`Картотека` (Card Index) · [AAV Indice dei Fondi p. 8](https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca.pdf#page=8)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-025",
+      "@type": "prov:Entity",
+      "dcterms:title": "VA · AAV · `Reg. Aven.` Search",
+      "dcterms:spatial": "VA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Indici 557–669, 1036, 1101`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62"
+      },
+      "dcterms:description": "`Указатель` (Index) · [AAV Indice 2024 p. 62](https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-026",
+      "@type": "prov:Entity",
+      "dcterms:title": "VA · AAV · `Reg. Lat.` Search",
+      "dcterms:spatial": "VA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Indici 319A, 320–430, 685, 690, 705, 1039, 1040 · Blocchetti VII`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62"
+      },
+      "dcterms:description": "`Указатель` (Index) · [AAV Indice 2024 p. 62](https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-027",
+      "@type": "prov:Entity",
+      "dcterms:title": "VA · AAV · `Reg. Suppl.` Search",
+      "dcterms:spatial": "VA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Indici 195, 431–436`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62"
+      },
+      "dcterms:description": "`Указатель` (Index) · [AAV Indice 2024 p. 62](https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-028",
+      "@type": "prov:Entity",
+      "dcterms:title": "VA · AAV · `Reg. Vat.` Search",
+      "dcterms:spatial": "VA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Indici 133, 240–289, 1037, 1038 · Schedario Garampi`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62"
+      },
+      "dcterms:description": "`Указатель` (Index) · [AAV Indice 2024 p. 62](https://www.archivioapostolicovaticano.va/content/dam/aav/documenti/Indice%20dei%20Fondi%20e%20relativi%20mezzi%20di%20descrizione%20e%20di%20ricerca%202024.pdf#page=62)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-029",
+      "@type": "prov:Entity",
+      "dcterms:title": "VA · AAV Staff & Sala Sisto V Readers",
+      "dcterms:spatial": "VA",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**AAV Internal Digital-Copy System**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivioapostolicovaticano.va/content/aav/it/attivita/ricerca-e-conservazione/acquisizioni-digitali.html"
+      },
+      "dcterms:description": "`Доступ` (Access) · [AAV Acquisizioni Digitali](https://www.archivioapostolicovaticano.va/content/aav/it/attivita/ricerca-e-conservazione/acquisizioni-digitali.html)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-030",
+      "@type": "prov:Entity",
+      "dcterms:title": "LI/AT · Fürstliche Sammlungen",
+      "dcterms:spatial": "LI/AT",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`Sammlungen Online · Datenbankauszug`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.liechtensteincollections.at/sammlungen-online/kommode5"
+      },
+      "dcterms:description": "`Инвентарь` (Inventory) · [Liechtenstein Collections MO 2268](https://www.liechtensteincollections.at/sammlungen-online/kommode5)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-031",
+      "@type": "prov:Entity",
+      "dcterms:title": "AT · HHStA Archivists · FUK",
+      "dcterms:spatial": "AT",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Source-Fonds Repertories**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/detail.aspx?ID=1140"
+      },
+      "dcterms:description": "`Указатель` (Index) · [ÖStA ID 1140](https://www.archivinformationssystem.at/detail.aspx?ID=1140)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-032",
+      "@type": "prov:Entity",
+      "dcterms:title": "CMS · Data Quality Monitoring",
+      "dcterms:spatial": "CMS",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Run Registry**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://opendata.cern.ch/record/1002"
+      },
+      "dcterms:description": "`База` (Database) · [CERN Record 1002](https://opendata.cern.ch/record/1002) · [CERN Record 6017](https://opendata.cern.ch/record/cms-6017)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-033",
+      "@type": "prov:Entity",
+      "dcterms:title": "CMS · Open Data Analysts",
+      "dcterms:spatial": "CMS",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**CMS Condition Database**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://opendata.cern.ch/docs/cms-guide-for-condition-database"
+      },
+      "dcterms:description": "`База` (Database) · [CMS Conditions Guide](https://opendata.cern.ch/docs/cms-guide-for-condition-database)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-034",
+      "@type": "prov:Entity",
+      "dcterms:title": "BSRN · WRMC → PANGAEA",
+      "dcterms:spatial": "BSRN",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**Monthly BSRN Station Files**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://bsrn.awi.de/data/conditions-of-data-release/"
+      },
+      "dcterms:description": "`Набор` (Dataset) · [BSRN Release Conditions](https://bsrn.awi.de/data/conditions-of-data-release/) · [PANGAEA.992975](https://doi.pangaea.de/10.1594/PANGAEA.992975)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-035",
+      "@type": "prov:Entity",
+      "dcterms:title": "BSRN · WRMC → BSRN Users",
+      "dcterms:spatial": "BSRN",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**BSRN-Toolbox**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://bsrn.awi.de/data/conditions-of-data-release/"
+      },
+      "dcterms:description": "`ПО` (Software) · [BSRN Release Conditions](https://bsrn.awi.de/data/conditions-of-data-release/)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-036",
+      "@type": "prov:Entity",
+      "dcterms:title": "Davos · Ding Xuexiang (2025)",
+      "dcterms:spatial": "Davos",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**WTO Statistics**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.weforum.org/stories/global-cooperation/davos-2025-special-address-ding-xuexiang-vice-premier-china/"
+      },
+      "dcterms:description": "`Цитирование` (Citation) · [WEF Davos 2025 Transcript](https://www.weforum.org/stories/global-cooperation/davos-2025-special-address-ding-xuexiang-vice-premier-china/)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-037",
+      "@type": "prov:Entity",
+      "dcterms:title": "Davos · Li Qiang (2024)",
+      "dcterms:spatial": "Davos",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**World Bank Estimates**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.weforum.org/stories/geographies-in-depth/li-qiang-china-special-address-davos-2024?trk=article-ssr-frontend-pulse_little-text-block"
+      },
+      "dcterms:description": "`Вне отбора` (Out-of-selection ref) · [WEF Davos 2024 Transcript](https://www.weforum.org/stories/geographies-in-depth/li-qiang-china-special-address-davos-2024?trk=article-ssr-frontend-pulse_little-text-block)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-038",
+      "@type": "prov:Entity",
+      "dcterms:title": "Davos → Science · Johan Rockström (Richardson et al. 2023)",
+      "dcterms:spatial": "Davos → Science",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`NASA Earth Observations · AURA_OZONE_M`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318/pdf/#page=14"
+      },
+      "dcterms:description": "`Библиография` · [PMC10499318 p. 14](https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318/pdf/#page=14) · [NASA NEO Archive](https://neo.gsfc.nasa.gov/archive/geotiff.float/AURA_OZONE_M/) · [WEF Davos Jan 20, 2026 Session](https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2026/sessions/how-can-we-build-prosperity-within-planetary-boundaries)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-01-039",
+      "@type": "prov:Entity",
+      "dcterms:title": "Davos → Science · Johan Rockström (Richardson et al. 2023)",
+      "dcterms:spatial": "Davos → Science",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "**`CRU TS3.23 · 1901–2014`**"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318/pdf/#page=14"
+      },
+      "dcterms:description": "`Библиография` · [PMC10499318 p. 14](https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318/pdf/#page=14) · [CEDA Catalog UUID](https://catalogue.ceda.ac.uk/uuid/5dca9487dc614711a3a933e44a933ad3/) · [WEF Davos Jan 20, 2026 Session](https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2026/sessions/how-can-we-build-prosperity-within-planetary-boundaries)",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-001",
+      "@type": "prov:Entity",
+      "dcterms:title": "AVGBS · §11.1 · GIHA / ALG",
+      "dcterms:spatial": "AVGBS",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Canton Graubünden (GIHA & ALG)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.gr.ch/DE/institutionen/verwaltung/dvs/alg/Dokumente%20Geoinformation%20Rechtsgrundlagen/AVGR_200.502_IT_Richtlinie_Datenaustausch_AVGBS_im_Kanton_Graub%C3%BCnden.pdf#page=11"
+      },
+      "dcterms:description": "Section 11.1 of Graubünden IT Guideline `AVGR 200.502` specifying deployed *Grundbuch* and AV software",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-002",
+      "@type": "prov:Entity",
+      "dcterms:title": "AV02 Anhang 2 · AVGBS Betriebshandbuch · 01.10.2024",
+      "dcterms:spatial": "AV02 Anhang 2",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Canton Zürich (ARE / Notariatsinspektorat)"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/planen-bauen/geoinformation/kataster/amtliche-vermessung/weisungen/av02_03_anhang2_avgbs_betriebshandbuch.pdf#page=3"
+      },
+      "dcterms:description": "Operating manual effective **October 1, 2024** governing `eGBZH` ↔ Official Surveying AVGBS data exchange",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-003",
+      "@type": "prov:Entity",
+      "dcterms:title": "ScopeArchiv V5.1 · LASC03 · 2015",
+      "dcterms:spatial": "ScopeArchiv V5.1",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Liechtensteinisches Landesarchiv"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.llv.li/de/landesverwaltung/amt-fuer-kultur/landesarchiv"
+      },
+      "dcterms:description": "2015 *Rechenschaftsbericht* (p. 132) documenting ScopeArchiv V5.1 production database `LASC03`",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-004",
+      "@type": "prov:Entity",
+      "dcterms:title": "DRG XI · Pled sin via · V",
+      "dcterms:spatial": "DRG XI",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Societad Retorumantscha / DRG"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://online.drg.ch/?lang=rm"
+      },
+      "dcterms:description": "*Dicziunari Rumantsch Grischun* Volume **XI**, Preface (*Pled sin via*), page **V**",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-005",
+      "@type": "prov:Entity",
+      "dcterms:title": "Schedario Garampi · Benefici · Indici 445–474",
+      "dcterms:spatial": "Schedario Garampi",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Archivio Apostolico Vaticano"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivioapostolicovaticano.va/"
+      },
+      "dcterms:description": "30-volume *Benefici* sub-series of Cardinal Garampi's card index housed in *Sala Indici Leone XIII*",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-006",
+      "@type": "prov:Entity",
+      "dcterms:title": "Regesta Imperii XIV/4 · 17095 · Maximiliana-Akten 7a/2 · fol. 50f.",
+      "dcterms:spatial": "Regesta Imperii XIV/4",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "Regesta Imperii / HHStA Vienna"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.archivinformationssystem.at/"
+      },
+      "dcterms:description": "Calendar entry **17095** (Maximilian I, Vol. XIV/4) citing *Maximiliana-Akten* `7a/2`, folio `50f.`",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-007",
+      "@type": "prov:Entity",
+      "dcterms:title": "WTO Statistics · World Economic Forum · Davos 2025",
+      "dcterms:spatial": "WTO Statistics",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "WTO / WEF"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.weforum.org/"
+      },
+      "dcterms:description": "Primary statistical source cited in Vice Premier Ding Xuexiang's Jan 21, 2025 Davos Special Address",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-008",
+      "@type": "prov:Entity",
+      "dcterms:title": "World Bank Estimates · World Economic Forum · Davos 2024",
+      "dcterms:spatial": "World Bank Estimates",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "World Bank / WEF"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://www.weforum.org/"
+      },
+      "dcterms:description": "Primary macro-estimate source cited in Premier Li Qiang's Jan 16, 2024 Davos Special Address",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    },
+    {
+      "@id": "ks:KS-10-02-009",
+      "@type": "prov:Entity",
+      "dcterms:title": "NASA AURA_OZONE_M · CRU TS3.23 · Richardson et al. · 2023 · p. 14",
+      "dcterms:spatial": "NASA AURA_OZONE_M",
+      "prov:wasAttributedTo": {
+        "@type": "prov:Agent",
+        "dcterms:title": "NASA GSFC / UEA CRU / *Science Advances*"
+      },
+      "prov:hadPrimarySource": {
+        "@id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499318/"
+      },
+      "dcterms:description": "Page 14 bibliographic anchor inside Richardson et al. (2023) linking planetary boundaries to raw gridded archives",
+      "prov:generatedAtTime": "2026-12-23T00:00:00Z"
+    }
+  ]
+}

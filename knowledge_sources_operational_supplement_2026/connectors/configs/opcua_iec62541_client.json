@@ -1,0 +1,13 @@
+{
+  "connector": "OPC UA Industrial Automation Client (IEC 62541)",
+  "spec_version_2026": "OPC UA 1.05.07 (April 2026)",
+  "endpoint_url": "opc.tcp://${PLC_OR_HISTORIAN_HOST}:4840",
+  "security_policy": "Basic256Sha256",
+  "security_mode": "SignAndEncrypt",
+  "client_cert_pem": "${OPCUA_CLIENT_CERT_PATH}",
+  "client_key_pem": "${OPCUA_CLIENT_KEY_PATH}",
+  "subscription_publishing_interval_ms": 250,
+  "sampling_interval_ms": 100,
+  "queue_size": 100,
+  "reference_nodeset": "schemas/opcua_nodeset_sensor.xml"
+}

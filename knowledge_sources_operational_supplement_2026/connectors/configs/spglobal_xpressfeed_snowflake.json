@@ -1,0 +1,15 @@
+{
+  "connector": "S&P Global Capital IQ Pro / Xpressfeed / With Intelligence",
+  "release_note_2026": "With Intelligence integrated Dec 2026 + MCP connector",
+  "snowflake_share": {
+    "account": "${SNOWFLAKE_ACCOUNT}",
+    "warehouse": "SPG_XPRESSFEED_WH",
+    "database": "SPGLOBAL_XPRESSFEED",
+    "schema": "CIQ_CORE",
+    "role": "SPG_READER_ROLE"
+  },
+  "rest_api": {
+    "base_url": "https://api-ciq.marketintelligence.spglobal.com/gdsapi/rest/v3/clientservice.json",
+    "auth": "OAuth2_ClientCredentials"
+  }
+}
