@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPC Unified Architecture - Part 7: Profiles (Full)</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/site.css?v=mRoJyOy4deBVvAp2kD0aAJP7QGindNVzPsQlPJTOBb8" />
+    <script>
+    (function () {
+        try {
+            var w = parseInt(localStorage.getItem('opc.tocWidth'), 10);
+            if (w >= 180 && w <= 900) {
+                document.documentElement.style.setProperty('--toc-w', w + 'px');
+            }
+        } catch (e) { /* private mode / storage disabled — keep the CSS default */ }
+    })();
+    </script>
+        <link rel="canonical" href="https://reference.opcfoundation.org/specs/OPC-10000-7/full" />
+        <meta property="og:url" content="https://reference.opcfoundation.org/specs/OPC-10000-7/full" />
+        <meta property="og:title" content="OPC Unified Architecture - Part 7: Profiles" />
+        <meta name="description" content="1 Scope This document specifies value and structure of Profiles in the OPC Unified Architecture. The actual Profiles are maintained in an online database and accessible via&#x2026;" />
+        <meta property="og:description" content="1 Scope This document specifies value and structure of Profiles in the OPC Unified Architecture. The actual Profiles are maintained in an online database and accessible via&#x2026;" />
+        <script type="application/ld&#x2B;json">{"@context":"https://schema.org","@type":"TechArticle","headline":"OPC Unified Architecture - Part 7: Profiles","name":"OPC Unified Architecture - Part 7: Profiles","description":"1 Scope This document specifies value and structure of Profiles in the OPC Unified Architecture. The actual Profiles are maintained in an online database and accessible via…","url":"https://reference.opcfoundation.org/specs/OPC-10000-7/full","inLanguage":"en","isPartOf":{"@type":"TechArticle","name":"OPC Unified Architecture - Part 7: Profiles","url":"https://reference.opcfoundation.org/specs/OPC-10000-7"}}</script>
+</head>
+<body>
+    <header b-9bvyxychcn class="site-header">
+        <div b-9bvyxychcn class="site-header-inner">
+                <button b-9bvyxychcn class="toc-toggle" aria-label="Open table of contents" aria-expanded="false" aria-controls="toc-pane">
+                    <span b-9bvyxychcn></span><span b-9bvyxychcn></span><span b-9bvyxychcn></span>
+                </button>
+            <a b-9bvyxychcn href="/" aria-label="OPC Foundation home">
+                <img src="/images/opclogo.png" class="site-logo" alt="OPC Foundation" />
+            </a>
+                <span b-9bvyxychcn class="site-header-spec">OPC Unified Architecture - Part 7: Profiles</span>
+                <form class="header-search" action="/specs/OPC-10000-7/search" method="get" role="search">
+                    <input b-9bvyxychcn type="search" name="q" placeholder="Search…" aria-label="Search this specification" />
+                    <button b-9bvyxychcn type="submit">Go</button>
+                </form>
+            <a b-9bvyxychcn class="header-report" href="mailto:webmaster@opcfoundation.org?subject=Online%20Reference%20Problem%20Report&amp;body=Current%20page%3A%20https%3A%2F%2Freference.opcfoundation.org%2Fspecs%2FOPC-10000-7%2Ffull" title="Report Problem" aria-label="Report Problem">
+                <svg b-9bvyxychcn viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                    <path b-9bvyxychcn fill="currentColor" d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+        <div b-9bvyxychcn class="spec-layout">
+            <nav b-9bvyxychcn id="toc-pane" class="toc-pane" aria-label="Table of contents">
+                        <a b-9bvyxychcn class="version-badge" href="/specs/OPC-10000-7">v1.05.02</a>
+                <ul class="toc-list"><li><a href="#1"><span class="toc-num">1</span><span class="toc-title">Scope</span></a></li><li><a href="#2"><span class="toc-num">2</span><span class="toc-title">Normative references</span></a></li><li><a href="#3"><span class="toc-num">3</span><span class="toc-title">Terms, definitions, and abbreviations</span></a><ul><li><a href="#3.1"><span class="toc-num">3.1</span><span class="toc-title">Terms and definitions</span></a><ul><li><a href="#3.1.1"><span class="toc-num">3.1.1</span><span class="toc-title">application</span></a></li><li><a href="#3.1.2"><span class="toc-num">3.1.2</span><span class="toc-title">Application Profile</span></a></li><li><a href="#3.1.3"><span class="toc-num">3.1.3</span><span class="toc-title">ConformanceUnit</span></a></li><li><a href="#3.1.4"><span class="toc-num">3.1.4</span><span class="toc-title">ConformanceGroup</span></a></li><li><a href="#3.1.5"><span class="toc-num">3.1.5</span><span class="toc-title">Facet</span></a></li><li><a href="#3.1.6"><span class="toc-num">3.1.6</span><span class="toc-title">ProfileCategory</span></a></li><li><a href="#3.1.7"><span class="toc-num">3.1.7</span><span class="toc-title">TestCase</span></a></li><li><a href="#3.1.8"><span class="toc-num">3.1.8</span><span class="toc-title">TestLab</span></a></li></ul></li><li><a href="#3.2"><span class="toc-num">3.2</span><span class="toc-title">Abbreviations</span></a></li></ul></li><li><a href="#4"><span class="toc-num">4</span><span class="toc-title">Profile Model</span></a><ul><li><a href="#4.1"><span class="toc-num">4.1</span><span class="toc-title">General</span></a></li><li><a href="#4.2"><span class="toc-num">4.2</span><span class="toc-title">Conformance Units and Conformance Groups</span></a></li><li><a href="#4.3"><span class="toc-num">4.3</span><span class="toc-title">Profiles</span></a></li><li><a href="#4.4"><span class="toc-num">4.4</span><span class="toc-title">Profile Categories</span></a></li><li><a href="#4.5"><span class="toc-num">4.5</span><span class="toc-title">Profile conformance</span></a></li><li><a href="#4.6"><span class="toc-num">4.6</span><span class="toc-title">Conventions for Profile definitions</span></a></li><li><a href="#4.7"><span class="toc-num">4.7</span><span class="toc-title">Profile versioning</span></a></li><li><a href="#4.8"><span class="toc-num">4.8</span><span class="toc-title">Applications</span></a></li></ul></li></ul>
+            </nav>
+            <div b-9bvyxychcn id="toc-resizer" class="toc-resizer" role="separator" aria-orientation="vertical"
+                 aria-controls="toc-pane" aria-label="Resize table of contents" tabindex="0"
+                 aria-valuemin="180" aria-valuemax="900"
+                 title="Drag to resize · double-click to reset"></div>
+            <div b-9bvyxychcn class="toc-backdrop" aria-hidden="true"></div>
+            <main b-9bvyxychcn id="content" class="content-pane" role="main">
+                <article class="full-document">
+    <section id="1"><h2><span class="sec-number">1</span> Scope</h2><p id="toc_330200953">This document specifies value and structure of <em data-term="profiles" id="t-1">Profiles</em> in the OPC Unified Architecture.</p><p>The actual <em data-term="profiles" id="t-2">Profiles</em> are maintained in an online database and accessible via <a class="ext-link" href="https://profiles.opcfoundation.org/" target="_blank" rel="noopener noreferrer">https://profiles.opcfoundation.org/</a>.</p><p>OPC UA <em data-term="profiles" id="t-3">Profiles</em> are used to segregate features with regard to testing of OPC UA products and the nature of the testing (tool based or lab based). This includes the testing performed by the OPC Foundation provided OPC UA CTT (a self-test tool) and by the OPC Foundation provided independent certification test labs. This could equally as well refer to test tools provided by another organization or a test lab provided by another organization. What is important is the concept of automated tool based testing versus lab based testing. The scope of this standard includes defining functionality that can only be tested in a lab and defining the grouping of functionality that is to be used when testing OPC UA products either in a lab or using automated tools. The definition of actual <em data-term="testcases" id="t-4">TestCases</em> is not within the scope of this document, but the general categories of TestCases are within the scope of this document.</p><p>Most OPC UA applications will conform to several, but not all of the <em data-term="profiles" id="t-5">Profiles</em>.</p></section><section id="2"><h2><span class="sec-number">2</span> Normative references</h2><p>The following documents, in whole or in part, are normatively referenced in this document and are indispensable for its application. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document applies.</p><p id="ref_uapart1">OPC 10000-1<em data-term="," id="t-1">, </em><em data-term="opc unified architecture - part 1: overview and concepts" id="t-2">OPC Unified Architecture - Part 1: Overview and Concepts</em></p><div class="ref-list"><div class="ref-entry" id="ref_uapart2"><div class="ref-citation">OPC 10000-2, <em data-term="opc unified architecture - part 2: security model" id="t-3">OPC Unified Architecture - Part 2: Security Model</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part2/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part2/</a></div></div><div class="ref-entry" id="ref_uapart3"><div class="ref-citation">OPC 10000-3, <em data-term="opc unified architecture - part 3: address space model" id="t-4">OPC Unified Architecture - Part 3: Address Space Model</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part3/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part3/</a></div></div><div class="ref-entry" id="ref_uapart4"><div class="ref-citation">OPC 10000-4, <em data-term="opc unified architecture - part 4: services" id="t-5">OPC Unified Architecture - Part 4: Services</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part4/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part4/</a></div></div><div class="ref-entry" id="ref_compliancepart8"><div class="ref-citation">Compliance Part 8 UA Server, <em data-term="opc test lab specification: part 8 - ua server" id="t-6">OPC Test Lab Specification: Part 8 - UA Server</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/Test/Part8/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/Test/Part8/</a></div></div><div class="ref-entry" id="ref_compliancepart9"><div class="ref-citation">Compliance Part 9 UA Client, <em data-term="opc test lab specification: part 9 - ua client" id="t-7">OPC Test Lab Specification: Part 9 - UA Client</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/Test/Part9/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/Test/Part9/</a></div></div></div></section><section id="3"><h2><span class="sec-number">3</span> Terms, definitions, and abbreviations</h2></section><section id="3.1"><h3><span class="sec-number">3.1</span> Terms and definitions</h3><p>For the purposes of this document, the terms and definitions given in <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_uapart1" data-rid="ref_uapart1" href="/specs/OPC-10000-7/2#ref_uapart1">OPC 10000-1</a>, <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_uapart2" data-rid="ref_uapart2" href="/specs/OPC-10000-7/2#ref_uapart2">OPC 10000-2</a>, and <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-7/2#ref_uapart3">OPC 10000-3</a>, and <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-7/2#ref_uapart4">OPC 10000-4</a> as well as the following apply. An overview of the terms defined in this standard and their interaction can be viewed in <a class="xref" data-section-id="d7e1e26f-dc26-43b9-bb96-659802ff170f" data-anchor="fig_1_profile-conformanceunit-testcases" data-rid="fig_1_profile-conformanceunit-testcases" href="/specs/OPC-10000-7/4.1#fig_1_profile-conformanceunit-testcases">Figure 1</a>.</p></section><section id="3.1.1"><h4><span class="sec-number">3.1.1</span> application</h4><div class="sts-term"></div><p>a software program that executes or implements some aspect of OPC UA</p><aside class="note"><p>Note 1 to entry: The application could run on any machine and perform any function. The application could be software or it could be a hardware application, the only requirement is that it implements OPC UA.</p></aside></section><section id="3.1.2"><h4><span class="sec-number">3.1.2</span> Application Profile</h4><div class="sts-term"></div><p>a <em data-term="profile" id="t-1">Profile</em> that defines all features necessary to build a functional OPC UA application</p><aside class="note"><p>Note 1 to entry: An <em data-term="application profile" id="t-2">Application Profile</em> in particular adds definitions of the transport and security requirements. <em data-term="application profiles" id="t-3">Application Profiles</em> are organized in the &quot;Application Profiles&quot; <em data-term="profilecategory" id="t-4">ProfileCategory</em>.</p></aside></section><section id="3.1.3"><h4><span class="sec-number">3.1.3</span> ConformanceUnit</h4><div class="sts-term"></div><p>a specific set of OPC UA features that can be tested as a single entity</p><aside class="note"><p>Note 1 to entry: A ConformanceUnit can cover a group of services, portions of services or information models.</p></aside></section><section id="3.1.4"><h4><span class="sec-number">3.1.4</span> ConformanceGroup</h4><div class="sts-term"></div><p>a group of ConformanceUnits that is given a name</p><aside class="note"><p>Note 1 to entry: This grouping is only to assist in organizing ConformanceUnits. Typical ConformanceGroups include groups for each of the service sets in OPC UA and each of the Information Model standards.</p></aside></section><section id="3.1.5"><h4><span class="sec-number">3.1.5</span> Facet</h4><div class="sts-term"></div><p>a Profile dedicated to a specific feature that a <em data-term="server" id="t-1">Server</em> or <em data-term="client" id="t-2">Client</em> may require</p><aside class="note"><p>Note 1 to entry: <em data-term="facets" id="t-3">Facets</em> are typically combined to form higher-level <em data-term="profiles" id="t-4">Profiles</em>. The use of the term <em data-term="facet" id="t-5">Facet</em> in the title of a <em data-term="profile" id="t-6">Profile</em> indicates that the given <em data-term="profile" id="t-7">Profile</em> is not a standalone <em data-term="profile" id="t-8">Profile</em>.</p></aside></section><section id="3.1.6"><h4><span class="sec-number">3.1.6</span> ProfileCategory</h4><div class="sts-term"></div><p>arranges Profiles into application classes, such as <em data-term="server" id="t-1">Server</em> or <em data-term="client" id="t-2">Client</em></p><aside class="note"><p>Note 1 to entry: These categories help determine what a given <em data-term="profile" id="t-3">Profile</em> is used for. For additional details see <a class="xref xref-broken" data-rid="ref_272937126" href="#">0</a>.</p></aside></section><section id="3.1.7"><h4><span class="sec-number">3.1.7</span> TestCase</h4><div class="sts-term"></div><p>a technical description of a set of steps required to test a particular function or information model</p><aside class="note"><p>Note 1 to entry: <em data-term="testcases" id="t-1">TestCases</em> provide sufficient details to allow a developer to implement them in code. <em data-term="testcases" id="t-2">TestCases</em> also provide a detailed summary of the expected result(s) from the execution of the implemented code and any precondition(s) that must be established before the <em data-term="testcase" id="t-3">TestCase</em> can be executed.</p></aside></section><section id="3.1.8"><h4><span class="sec-number">3.1.8</span> TestLab</h4><div class="sts-term"></div><p>a facility that is designated to provide testing services</p><aside class="note"><p>Note 1 to entry: These services include but are not limited to personal that directly perform testing, automated testing and a formal repeatable process. The OPC Foundation has provided detailed standard describing OPC UA <em data-term="testlabs" id="t-1">TestLabs</em> and the testing they are to provided (see <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_compliancepart8" data-rid="ref_compliancepart8" href="/specs/OPC-10000-7/2#ref_compliancepart8">Compliance Part 8 UA Server</a>, <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_compliancepart9" data-rid="ref_compliancepart9" href="/specs/OPC-10000-7/2#ref_compliancepart9">Compliance Part 9 UA Client</a>).</p><p></p></aside></section><section id="3.2"><h3><span class="sec-number">3.2</span> Abbreviations</h3><figure class="table-wrap"><table><tbody><tr><td>DA</td><td>Data Access</td></tr><tr><td>CTT</td><td>Compliance Test Tool</td></tr><tr><td>HA</td><td>Historical Access</td></tr><tr><td>HMI</td><td>Human Machine Interface</td></tr></tbody></table></figure></section><section id="4"><h2><span class="sec-number">4</span> Profile Model</h2></section><section id="4.1"><h3><span class="sec-number">4.1</span> General</h3><p>The OPC Unified architecture multipart standard describes a number of <em data-term="services" id="t-1">Services</em> and a variety of information models. These <em data-term="services" id="t-2">Services</em> and information models can be referred to as features of a <em data-term="server" id="t-3">Server</em> or <em data-term="client" id="t-4">Client</em>. <em data-term="servers" id="t-5">Servers</em> and <em data-term="clients" id="t-6">Clients</em> need to be able to describe which features they support and wish to have certified. This document provides a grouping of these features. The individual features are grouped into <em data-term="conformanceunits" id="t-7">ConformanceUnits</em> which are further grouped into <em data-term="profiles" id="t-8">Profiles</em>. <a class="xref" data-section-id="d7e1e26f-dc26-43b9-bb96-659802ff170f" data-anchor="fig_1_profile-conformanceunit-testcases" data-rid="fig_1_profile-conformanceunit-testcases" href="/specs/OPC-10000-7/4.1#fig_1_profile-conformanceunit-testcases">Figure 1</a> provides an overview of the interactions between <em data-term="profiles" id="t-9">Profiles</em>, <em data-term="conformanceunits" id="t-10">ConformanceUnits</em> and <em data-term="testcases" id="t-11">TestCases</em>. The large arrows indicate the components that are used to construct the parent. For example a <em data-term="profile" id="t-12">Profile</em> is constructed from <em data-term="profiles" id="t-13">Profiles</em> and <em data-term="conformanceunits" id="t-14">ConformanceUnits</em>. The figure also illustrates a feature of the OPC UA Compliance Test Tool (CTT), in that it will test if a requested <em data-term="profile" id="t-15">Profile</em> passes all <em data-term="conformanceunits" id="t-16">ConformanceUnits</em>. It will also test all other <em data-term="conformanceunits" id="t-17">ConformanceUnits</em> and report any other <em data-term="profiles" id="t-18">Profiles</em> that pass conformance testing. The individual <em data-term="testcases" id="t-19">TestCases </em>are defined in separate documents see <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_compliancepart8" data-rid="ref_compliancepart8" href="/specs/OPC-10000-7/2#ref_compliancepart8">Compliance Part 8 UA Server</a> and <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_compliancepart9" data-rid="ref_compliancepart9" href="/specs/OPC-10000-7/2#ref_compliancepart9">Compliance Part 9 UA Client</a>. The <em data-term="testcases" id="t-20">TestCases</em> are related back to the appropriate <em data-term="conformanceunits" id="t-21">ConformanceUnits</em> defined in this standard. This relationship is also displayed by the OPC UA Compliance Test Tool.</p><figure id="fig_1_profile-conformanceunit-testcases"><img class="figure-img" src="/img/a74ffa0921ad9a958652d86b6ba14b194aebe582516fba7ae5acafd77e34a800.png" alt="" /><figcaption>Figure 1 - Profile - ConformanceUnit - TestCases</figcaption></figure></section><section id="4.2"><h3><span class="sec-number">4.2</span> Conformance Units and Conformance Groups</h3><p>Each <em data-term="conformanceunit" id="t-1">ConformanceUnit</em><em data-term="" id="t-2"><strong> </strong></em>represents a specific set of features (e.g. a group of services, portions of services or information models) that can be tested as a single entity. <em data-term="conformanceunits" id="t-3">ConformanceUnits</em> are the building blocks of a <em data-term="profile" id="t-4">Profile</em>. Each <em data-term="conformanceunit" id="t-5">ConformanceUnit </em>can also be used as a test category. For each <em data-term="conformanceunit," id="t-6">ConformanceUnit,</em> there would be a number of TestCases that test the functionality described by the <em data-term="conformanceunit." id="t-7">ConformanceUnit.</em> The description of a <em data-term="conformanceunit" id="t-8">ConformanceUnit</em> is intended to provide enough information to illustrate the required functionality, but in many cases to obtain a complete understanding of the <em data-term="conformanceunit" id="t-9">ConformanceUnit </em>the reader may be required to also examine the appropriate part of OPC UA. Additional Information regarding testing of a <em data-term="conformanceunit" id="t-10">ConformanceUnit</em> are provided in the <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_compliancepart8" data-rid="ref_compliancepart8" href="/specs/OPC-10000-7/2#ref_compliancepart8">Compliance Part 8 UA Server</a> or <a class="xref" data-section-id="d2141f48-d598-4ba0-9246-e01823e6d96d" data-anchor="ref_compliancepart9" data-rid="ref_compliancepart9" href="/specs/OPC-10000-7/2#ref_compliancepart9">Compliance Part 9 UA Client</a> test standards.</p><p>The same features do not appear in more than one <em data-term="conformanceunit" id="t-11">ConformanceUnit</em>.</p><p>For improved clarity, the large list of <em data-term="conformanceunits" id="t-12">ConformanceUnits</em> is arranged into named <em data-term="conformancegroups" id="t-13">ConformanceGroups</em>. These groups reflect different OPC UA aspects like the <em data-term="service sets" id="t-14">Service Sets</em>, security, transport, and <em data-term="information models" id="t-15">Information Models</em>.</p><p>
+          <em data-term="conformancegroups" id="t-16">ConformanceGroups</em> have no impact on testing; they are used only for organizational reasons. These groups and the <em data-term="conformanceunits" id="t-17">ConformanceUnits</em> that they describe are available at <a class="ext-link" href="https://profiles.opcfoundation.org/conformanceunit/" target="_blank" rel="noopener noreferrer">https://profiles.opcfoundation.org/conformanceunit/</a>.</p></section><section id="4.3"><h3><span class="sec-number">4.3</span> Profiles</h3><p>A <em data-term="profile" id="t-1">Profile</em> is a named aggregation of <em data-term="conformanceunits" id="t-2">ConformanceUnits</em> and other <em data-term="profiles" id="t-3">Profiles</em>. To support a <em data-term="profile" id="t-4">Profile</em>, an application has to support the <em data-term="conformanceunits" id="t-5">ConformanceUnits</em> and all aggregated <em data-term="profiles" id="t-6">Profiles</em>. The definition of <em data-term="profiles" id="t-7">Profiles</em> is an ongoing activity, in that it is expected that new <em data-term="profiles" id="t-8">Profiles</em> will be added in the future.</p><p>Multiple <em data-term="profiles" id="t-9">Profiles</em> may include the same <em data-term="conformanceunit" id="t-10">ConformanceUnit</em>.</p><p>Testing of a <em data-term="profile" id="t-11">Profile</em> consists of testing the individual <em data-term="conformanceunits" id="t-12">ConformanceUnits</em> that comprise the <em data-term="profile" id="t-13">Profile</em>.</p><p>
+          <em data-term="profiles" id="t-14">Profiles</em> are named based on naming conventions (see <a class="xref" data-section-id="2999b4ee-ca84-4b99-ae43-5b7477641b97" data-rid="sec_4-5_profile-conformance" href="/specs/OPC-10000-7/4.5">4.5</a> for details).</p></section><section id="4.4"><h3><span class="sec-number">4.4</span> Profile Categories</h3><p>
+          <em data-term="profiles" id="t-1">Profiles</em> are grouped into categories to help vendors and end users understand the applicability of a <em data-term="profile" id="t-2">Profile</em>.</p><p>
+          <a class="xref" data-section-id="4032e44c-1a6f-4a89-bc46-24691c221bdb" data-anchor="tbl_1_profile-categories" data-rid="tbl_1_profile-categories" href="/specs/OPC-10000-7/4.4#tbl_1_profile-categories">Table 1</a> contains the list of currently defined <em data-term="profilecategories" id="t-3">ProfileCategories</em>.</p><figure class="table-wrap" id="tbl_1_profile-categories"><figcaption>
+            Table 1 - Profile Categories
+          </figcaption><table><thead><tr><th>Category</th><th>Description</th></tr></thead><tbody><tr><td>Application Profiles</td><td>Application level <em data-term="profiles" id="t-4">Profiles</em> represent a collection of <em data-term="facets" id="t-5">Facets</em> necessary to build a functional OPC UA Application.They specifically include Transport Profiles and generally also Security Profiles.</td></tr><tr><td>Server</td><td>Profiles of this category specify functions of an OPC UA Server. The URI of such Profiles can be exposed in the Server capabilities.</td></tr><tr><td>Client</td><td>Profiles of this category specify functions of an OPC UA Client.</td></tr><tr><td>Publisher</td><td>Profiles of this category specify functions of an OPC UA Publisher.</td></tr><tr><td>Subscriber</td><td>Profiles of this category specify functions of an OPC UA Subscriber.</td></tr><tr><td>Transport</td><td>Profiles of this category specify specific protocol mappings. The URI of such Profiles has to be part of an Endpoint Description.</td></tr><tr><td>Security</td><td>Profiles of this category specify security related functions. Security policies are part of this category. The URI of Client-Server security policies has to be part of an Endpoint Description returned from the GetEndpoints Service.</td></tr><tr><td>Global Directory Service</td><td>Profiles of this category specify functions for global discovery and certificate management.</td></tr></tbody></table></figure></section><section id="4.5"><h3><span class="sec-number">4.5</span> Profile conformance</h3><p>An OPC UA application shall implement all mandatory <em data-term="conformanceunits" id="t-1">ConformanceUnits</em> in a <em data-term="profile" id="t-2">Profile </em>in order to be compliant with the <em data-term="profile" id="t-3">Profile</em>. Some <em data-term="profiles" id="t-4">Profiles</em> contain optional <em data-term="conformanceunits" id="t-5">ConformanceUnits</em>. Optional means that an application has the option to not support the <em data-term="conformanceunit" id="t-6">ConformanceUnit</em>. However, if supported, the application shall pass all tests associated with the <em data-term="conformanceunit" id="t-7">ConformanceUnit</em>. If an OPC UA application desires to be listed as supporting the optional <em data-term="conformanceunit" id="t-8">ConformanceUnit</em> then it shall include any required information model items in the configuration provided for certification testing. The test result that is generated by the certification testing lists all optional <em data-term="conformanceunits" id="t-9">ConformanceUnits</em> and whether they are supported or not by the tested OPC UA application. </p><p>
+          <em data-term="profiles" id="t-10">Profiles</em> may also include other <em data-term="profiles" id="t-11">Profiles</em>. If a <em data-term="profile" id="t-12">Profile</em> is included it means that it is mandatory and the same conformance rules apply to it.</p></section><section id="4.6"><h3><span class="sec-number">4.6</span> Conventions for Profile definitions</h3><p>
+          <em data-term="profiles" id="t-1">Profiles</em> have the following naming conventions: </p><p>
+          <em data-term="profiles" id="t-2">Profiles</em> intended for specific application types have the application type in their titles. Currently defined application types are Server, Client, Publisher, Subscriber, and GDS.</p><p>The term Facet in the title of a <em data-term="profile" id="t-3">Profile</em> indicates that this <em data-term="profile" id="t-4">Profile</em> concerns a specific feature of OPC UA. Such <em data-term="profiles" id="t-5">Profiles</em> are expected to be combined with <em data-term="application" id="t-6">Application</em> <em data-term="profiles" id="t-7">Profiles</em> to define the complete functionality of an OPC UA application.</p></section><section id="4.7"><h3><span class="sec-number">4.7</span> Profile versioning</h3><p>Versioning of <em data-term="profile" id="t-1">Profile</em> is accomplished with a naming convention. Whenever a profile is revised, the year of the new revision is added to the name. Example:</p><figure class="table-wrap"><table><tbody><tr><td>
+                  <strong>Version 1</strong>
+                </td><td>
+                  <strong>Core Server Facet</strong>
+                </td></tr><tr><td>Version 2</td><td>Core 2017 Server Facet</td></tr><tr><td>Version 3</td><td>Core 2022 Server Facet</td></tr></tbody></table></figure></section><section id="4.8"><h3><span class="sec-number">4.8</span> Applications</h3><p>A vendor that is developing an OPC UA application, shall review the list of available <em data-term="profiles" id="t-1">Profiles</em>. From this list the vendor shall select the <em data-term="profiles" id="t-2">Profiles</em> that include the functionality required by the application. Conformance to a single <em data-term="profile" id="t-3">Profile</em> may not yield a complete application. In most cases multiple <em data-term="profiles" id="t-4">Profiles</em> are needed to yield a useful application. All UA applications shall support at least one <em data-term="application profile." id="t-5">Application Profile.</em></p><p>For example an HMI <em data-term="client" id="t-6">Client</em> application may choose to support the Minimum UA Client 2022 Profile, the &quot;Data Access Client Facet&quot;, the &quot;DataChange Subscriber Client Facet&quot; and the &quot;Attribute Write Client Facet&quot;. This list of <em data-term="profiles" id="t-7">Profiles</em> would allow the <em data-term="client" id="t-8">Client</em> to communicate with an OPC UA <em data-term="server" id="t-9">Server</em> using UA-TCP/UA Security/UA Binary. It would be able to subscribe for data, write to data and would support the DA data model.</p><p>
+          <em data-term="clients" id="t-10">Clients</em> should take into account the types of <em data-term="servers" id="t-11">Servers</em> and <em data-term="server" id="t-12">Server</em> <em data-term="profiles" id="t-13">Profiles</em> that they are targeted to support. Some <em data-term="servers" id="t-14">Servers</em> might not support <em data-term="subscriptions" id="t-15">Subscriptions</em> and <em data-term="clients" id="t-16">Clients</em> should be able to fall back to the Read <em data-term="service." id="t-17">Service.</em></p><p>A special case is a generic <em data-term="client" id="t-18">Client</em> that is designed to communicate with a large number of <em data-term="servers" id="t-19">Servers</em> and therefore able to perform a broad range of functionality. &quot;Standard UA <em data-term="client" id="t-20">Client</em> <em data-term="profile&quot;" id="t-21">Profile&quot;</em> has been defined for this kind of <em data-term="clients" id="t-22">Clients</em>. </p><p>Many <em data-term="clients" id="t-23">Clients</em>, however, will be specialized and do not need all of the functionality in the &quot;Standard UA Client Profile&quot;<em data-term="" id="t-24"> </em>and thus would only support the limited set of functionality they require. A trend <em data-term="client" id="t-25">Client</em>, for example, would only need functionality to subscribe to or read data. </p><p>____________</p></section><section id="agreement-of-use"><h2>Agreement of Use</h2><p>COPYRIGHT RESTRICTIONS</p><p>Any unauthorized use of this specification may violate copyright laws, trademark laws, and communications regulations and statutes. This document contains information which is protected by copyright. All Rights Reserved. No part of this work covered by copyright herein may be reproduced or used in any form or by any means--graphic, electronic, or mechanical, including photocopying, recording, taping, or information storage and retrieval systems--without permission of the copyright owner.</p><p>OPC Foundation members and non-members are prohibited from copying and redistributing this specification. All copies must be obtained on an individual basis, directly from the OPC Foundation Web site <a class="ext-link" href="http://www.opcfoundation.org/" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org</a>.</p><p>PATENTS</p><p>The attention of adopters is directed to the possibility that compliance with or adoption of OPC specifications may require use of an invention covered by patent rights. OPC shall not be responsible for identifying patents for which a license may be required by any OPC specification, or for conducting legal inquiries into the legal validity or scope of those patents that are brought to its attention. OPC specifications are prospective and advisory only. Prospective users are responsible for protecting themselves against liability for infringement of patents.</p><p>WARRANTY AND LIABILITY DISCLAIMERS</p><p>WHILE THIS PUBLICATION IS BELIEVED TO BE ACCURATE, IT IS PROVIDED &quot;AS IS&quot; AND MAY CONTAIN ERRORS OR MISPRINTS. THE OPC FOUDATION MAKES NO WARRANTY OF ANY KIND, EXPRESSED OR IMPLIED, WITH REGARD TO THIS PUBLICATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTY OF TITLE OR OWNERSHIP, IMPLIED WARRANTY OF MERCHANTABILITY OR WARRANTY OF FITNESS FOR A PARTICULAR PURPOSE OR USE. IN NO EVENT SHALL THE OPC FOUNDATION BE LIABLE FOR ERRORS CONTAINED HEREIN OR FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, RELIANCE OR COVER DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA OR USE, INCURRED BY ANY USER OR ANY THIRD PARTY IN CONNECTION WITH THE FURNISHING, PERFORMANCE, OR USE OF THIS MATERIAL, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p><p>The entire risk as to the quality and performance of software developed using this specification is borne by you. </p><p>RESTRICTED RIGHTS LEGEND</p><p>This Specification is provided with Restricted Rights. Use, duplication or disclosure by the U.S. government is subject to restrictions as set forth in (a) this Agreement pursuant to DFARs 227.7202-3(a); (b) subparagraph (c)(1)(i) of the Rights in Technical Data and Computer Software clause at DFARs 252.227-7013; or (c) the Commercial Computer Software Restricted Rights clause at FAR 52.227-19 subdivision (c)(1) and (2), as applicable. Contractor / manufacturer are the OPC Foundation,. 16101 N. 82nd Street, Suite 3B, Scottsdale, AZ, 85260-1830</p><p>COMPLIANCE</p><p>The OPC Foundation shall at all times be the sole entity that may authorize developers, suppliers and sellers of hardware and software to use certification marks, trademarks or other special designations to indicate compliance with these materials. Products developed using this specification may claim compliance or conformance with this specification if and only if the software satisfactorily meets the certification requirements set by the OPC Foundation. Products that do not meet these requirements may claim only that the product was based on this specification and must not claim compliance or conformance with this specification. </p><p>Trademarks</p><p>Most computer and software brand names have trademarks or registered trademarks. The individual trademarks have not been listed here.</p><p>GENERAL PROVISIONS</p><p>Should any provision of this Agreement be held to be void, invalid, unenforceable or illegal by a court, the validity and enforceability of the other provisions shall not be affected thereby. </p><p>This Agreement shall be governed by and construed under the laws of the State of Minnesota, excluding its choice or law rules.</p><p>This Agreement embodies the entire understanding between the parties with respect to, and supersedes any prior understanding or agreement (oral or written) relating to, this specification. </p><p>ISSUE REPORTING</p><p>The OPC Foundation strives to maintain the highest quality standards for its published specifications; hence they undergo constant review and refinement. Readers are encouraged to report any issues and view any existing errata here: <a class="ext-link" href="http://www.opcfoundation.org/errata" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/errata</a>.</p><p id="toc_329699254">Revision 1.05.02 Highlights</p><p>The following table includes the major Mantis issues resolved with this revision.</p><figure class="table-wrap"><table><tbody><tr><td>
+                  <strong>Mantis ID</strong>
+                </td><td>
+                  <strong>Scope</strong>
+                </td><td>
+                  <strong>Summary</strong>
+                </td><td>
+                  <strong>Resolution</strong>
+                </td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=2906" target="_blank" rel="noopener noreferrer">2906</a>
+                </td><td>Errata</td><td>Deprecate Kerberos</td><td>Changed status of Issued Token Facets to &quot;deprecated&quot;.</td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=6990" target="_blank" rel="noopener noreferrer">6990</a>
+                </td><td>Feature</td><td>New Conformance Units used in Node Tables</td><td><p>A number of conformance units have been added to cover all nodes defined in UA parts that define base information elements.</p><p>A few CUs have been replaced by new CUs.</p><p></p><p>New Facet &quot;Exposes Type System Server Facet&quot; created.</p></td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=6995" target="_blank" rel="noopener noreferrer">6995</a>
+                </td><td>Errata</td><td>Create Minimum Client Facet mainly for companion specifications</td><td><p>Created this Facet as suggested.</p><p>In addition, the Core 2022 Client Facet has been modified to match the requirements for Minimum UA Client and Standard UA Client.</p></td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=7041" target="_blank" rel="noopener noreferrer">7041</a>
+                </td><td>Feature</td><td>Add ECC Security Policy</td><td><p>ECC-curve25519 is the required policy for low-end UA applications where security was not required.</p><p>Added proper conformance units to Nano Server and Minimum Client.</p></td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=7034" target="_blank" rel="noopener noreferrer">7034</a>
+                </td><td>Errata</td><td>Client support for unencrypted passwords is mandatory</td><td>Split the CU into 2 where one requires encryption of the password and the other does not. The CU that requires encryption is mandatory.</td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=7000" target="_blank" rel="noopener noreferrer">7000</a>
+                </td><td>Errata</td><td>Clients shall support a deadband filter</td><td>Support / use of the absolute deadband filter is now mandatory in the DataChange Subscriber Client Facet.</td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=6538" target="_blank" rel="noopener noreferrer">6538</a>
+                </td><td>Feature</td><td>Conformance units missing for well defined roles</td><td>Added CU &quot;Security Role Well Known Group 2&quot; and &quot;Security Role Well Known Group 3&quot; to cover the remaining user roles.</td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=5938" target="_blank" rel="noopener noreferrer">5938</a>
+                </td><td>Errata</td><td>Remove limit requirements</td><td><p>All limit requirements have been removed. In case where a functional requirement was implied, this requirement has been transformed into a base functional unit.</p><p>Added mandatory &quot;documentation&quot; CUs for limits.</p></td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=4413" target="_blank" rel="noopener noreferrer">4413</a>
+                </td><td>Feature</td><td>Security Default ApplicationInstance Certificate missing for Clients</td><td>Added as mandatory to Core 2022 Client Facet.</td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=6673" target="_blank" rel="noopener noreferrer">6673</a>
+                </td><td>Feature</td><td>No time synchronization for existing full-featured profiles</td><td>Added the time sync Facet to Core Client and Core Server Facets.</td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=7003" target="_blank" rel="noopener noreferrer">7003</a>
+                </td><td>Feature</td><td>Require OperationLimits for all supported features</td><td><p>The Capability CUs are now mandatory in all facets</p><p>Core 2022 (Base Info Server Capabilities 2)</p><p>Node Mgmt 2022 (Base Info Node Mgmt Capabilities)</p><p>Method 2022 (Method Capabilities)</p><p>User Role Base 2022 (Base Info Security Role Capabilities)</p><p>Subscription 2022 (Base Info Server Capabilities Subscriptions)</p><p>Event Subscr 2022 (Base Info Events Capabilities, Base Info Server Capabilities Subscriptions)</p><p>Hist Data 2022 (Base Info History Read Capabilities, Base Info History ReadData Capabilities, Base Info History UpdateData Capabilities)</p><p>Hist Events 2022 (Base Info History ReadEvents Capabilities, Base Info History UpdateEvents Capabilities)</p></td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=6993" target="_blank" rel="noopener noreferrer">6993</a>
+                </td><td>Feature</td><td>Require ECC Policy</td><td><p>Either ECC-curve25519 or ECC-nist256 are required for low-end UA applications where security was not required.</p><p>Added proper conformance units to Nano Server and Minimum Client.</p></td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=7390" target="_blank" rel="noopener noreferrer">7390</a>
+                </td><td>Feature</td><td>Add support for server user management</td><td>Created a CU for Server and Client and added as optional to the User Role Management Facets.</td></tr></tbody></table></figure></section>
+</article>
+
+            </main>
+        </div>
+
+    
+
+    <!-- In-page find bar (Ctrl+F) -->
+    <div b-9bvyxychcn id="find-bar" class="find-bar" hidden aria-label="Find on page">
+        <input b-9bvyxychcn id="find-input" type="text" placeholder="Find on page…" autocomplete="off" spellcheck="false" aria-label="Search text" />
+        <span b-9bvyxychcn id="find-count" class="find-count" aria-live="polite"></span>
+        <button b-9bvyxychcn id="find-prev" class="find-btn" title="Previous (Shift+Enter)">&#x2191;</button>
+        <button b-9bvyxychcn id="find-next" class="find-btn" title="Next (Enter)">&#x2193;</button>
+        <button b-9bvyxychcn id="find-close" class="find-btn find-close-btn" title="Close (Escape)" aria-label="Close">&#x2715;</button>
+    </div>
+
+    <script>
+    // ── ToC mobile drawer ────────────────────────────────────────────────────────
+    (function () {
+        var b = document.body;
+        function closeToc() {
+            b.classList.remove('toc-open');
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('.toc-toggle')) {
+                var open = b.classList.toggle('toc-open');
+                var btn = e.target.closest('.toc-toggle');
+                btn.setAttribute('aria-expanded', String(open));
+            } else if (e.target.closest('.toc-backdrop') || e.target.closest('.toc-list a')) {
+                closeToc();
+            }
+        });
+    })();
+
+    // ── ToC pane resizer ─────────────────────────────────────────────────────────
+    // Writes --toc-w on <html> and persists it; the <head> script above replays it on
+    // the next page, so the width survives normal server-rendered navigation.
+    (function () {
+        var DEFAULT = 300, MIN = 180, KEY = 'opc.tocWidth';
+        var handle = document.getElementById('toc-resizer');
+        var layout = document.querySelector('.spec-layout');
+        if (!handle || !layout) return;
+
+        // Never let the ToC squeeze the content pane below a readable width.
+        function maxWidth() { return Math.max(MIN, Math.min(900, window.innerWidth - 320)); }
+
+        function current() {
+            var v = parseInt(getComputedStyle(document.documentElement)
+                             .getPropertyValue('--toc-w'), 10);
+            return isNaN(v) ? DEFAULT : v;
+        }
+
+        // The width the user asked for, before clamping — kept so a temporarily narrow
+        // window does not permanently shrink their preference.
+        var desired = current();
+
+        function apply(px, persist) {
+            var w = Math.round(Math.max(MIN, Math.min(maxWidth(), px)));
+            document.documentElement.style.setProperty('--toc-w', w + 'px');
+            handle.setAttribute('aria-valuenow', String(w));
+            if (persist) {
+                desired = w;
+                try { localStorage.setItem(KEY, String(w)); } catch (e) { }
+            }
+            return w;
+        }
+
+        handle.setAttribute('aria-valuenow', String(desired));
+
+        handle.addEventListener('pointerdown', function (e) {
+            if (e.button !== 0) return;
+            e.preventDefault();
+            handle.setPointerCapture(e.pointerId);
+            document.body.classList.add('toc-resizing');
+            var originX = layout.getBoundingClientRect().left;
+
+            function onMove(ev) { apply(ev.clientX - originX, false); }
+            function onUp(ev) {
+                handle.removeEventListener('pointermove', onMove);
+                handle.removeEventListener('pointerup', onUp);
+                handle.removeEventListener('pointercancel', onUp);
+                document.body.classList.remove('toc-resizing');
+                apply(ev.type === 'pointercancel' ? current() : ev.clientX - originX, true);
+            }
+            handle.addEventListener('pointermove', onMove);
+            handle.addEventListener('pointerup', onUp);
+            handle.addEventListener('pointercancel', onUp);
+        });
+
+        handle.addEventListener('dblclick', function () {
+            apply(DEFAULT, true);
+        });
+
+        handle.addEventListener('keydown', function (e) {
+            var step = e.shiftKey ? 50 : 10;
+            if (e.key === 'ArrowLeft')       { apply(current() - step, true); }
+            else if (e.key === 'ArrowRight') { apply(current() + step, true); }
+            else if (e.key === 'Home')       { apply(DEFAULT, true); }
+            else return;
+            e.preventDefault();
+        });
+
+        // A narrowed window can invalidate the stored width; re-clamp the *preference*
+        // (not the clamped value) so the chosen width returns when the window grows.
+        // Below the breakpoint the ToC is an overlay drawer sized by the stylesheet
+        // (min(--toc-w, 85vw)) — leave it alone rather than clamping against a viewport
+        // the drawer does not share with the content.
+        var narrow = window.matchMedia('(max-width: 768px)');
+        function sync() { if (!narrow.matches) { apply(desired, false); } }
+        window.addEventListener('resize', sync);
+        sync();
+    })();
+
+    // ── Scroll active ToC item into view on load ─────────────────────────────────
+    (function () {
+        var pane   = document.getElementById('toc-pane');
+        var active = pane && pane.querySelector('.toc-list a.active');
+        if (active) active.scrollIntoView({ block: 'center' });
+    })();
+
+    // ── In-page find bar (Ctrl/Cmd+F) ────────────────────────────────────────────
+    (function () {
+        var bar   = document.getElementById('find-bar');
+        var input = document.getElementById('find-input');
+        var count = document.getElementById('find-count');
+        var marks = [];
+        var cur   = -1;
+        var tocHits = [];   // ToC anchors holding a match — declipped while the find bar is open
+
+        // Content first, then the ToC: reading matches come before navigational ones.
+        function getPanes() {
+            var content = document.getElementById('content') ||
+                          document.querySelector('.content-pane') ||
+                          document.querySelector('main');
+            var toc = document.getElementById('toc-pane');
+            return [content, toc].filter(Boolean);
+        }
+
+        function clearMarks() {
+            marks.forEach(function (m) {
+                if (!m.parentNode) return;
+                m.parentNode.replaceChild(document.createTextNode(m.textContent), m);
+            });
+            getPanes().forEach(function (p) { p.normalize(); });
+            tocHits.forEach(function (a) { a.classList.remove('find-hit'); });
+            tocHits = [];
+            marks = [];
+            cur   = -1;
+        }
+
+        function highlightIn(pane, query) {
+            var lq = query.toLowerCase();
+            var walker = document.createTreeWalker(pane, NodeFilter.SHOW_TEXT, {
+                acceptNode: function (node) {
+                    var tag = node.parentElement && node.parentElement.tagName;
+                    return (tag === 'SCRIPT' || tag === 'STYLE')
+                        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+                }
+            });
+            var nodes = [];
+            var node;
+            while ((node = walker.nextNode())) nodes.push(node);
+            nodes.forEach(function (textNode) {
+                var text = textNode.textContent;
+                var lt   = text.toLowerCase();
+                var pos  = 0;
+                var frags = [];
+                var found = false;
+                while (pos < text.length) {
+                    var idx = lt.indexOf(lq, pos);
+                    if (idx < 0) { frags.push(document.createTextNode(text.slice(pos))); break; }
+                    found = true;
+                    if (idx > pos) frags.push(document.createTextNode(text.slice(pos, idx)));
+                    var m = document.createElement('mark');
+                    m.textContent = text.slice(idx, idx + query.length);
+                    frags.push(m);
+                    marks.push(m);
+                    pos = idx + lq.length;
+                }
+                if (!found) return;
+                var parent = textNode.parentNode;
+                var ref    = textNode.nextSibling;
+                // ToC titles are ellipsised to one line, so a match in the middle of a long
+                // title would be invisible — declip the entry that holds it.
+                var anchor = parent.closest ? parent.closest('.toc-list a') : null;
+                if (anchor && !anchor.classList.contains('find-hit')) {
+                    anchor.classList.add('find-hit');
+                    tocHits.push(anchor);
+                }
+                parent.removeChild(textNode);
+                frags.forEach(function (f) { parent.insertBefore(f, ref); });
+            });
+        }
+
+        function highlight(query) {
+            clearMarks();
+            count.textContent = '';
+            if (!query) return;
+            getPanes().forEach(function (pane) { highlightIn(pane, query); });
+            if (marks.length > 0) { scrollToMark(0); }
+            else { count.textContent = 'No results'; }
+        }
+
+        function inToc(m) {
+            return !!(m.closest && m.closest('#toc-pane'));
+        }
+
+        var tocOpenedByFind = false;
+        function setDrawer(open) {
+            document.body.classList.toggle('toc-open', open);
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', String(open));
+        }
+
+        function scrollToMark(idx) {
+            if (!marks.length) return;
+            marks.forEach(function (m, i) { m.className = i === idx ? 'find-current' : ''; });
+            var m = marks[idx];
+            // On mobile the ToC is an off-screen drawer — open it before scrolling into it,
+            // and put it back when the walk returns to the content pane.
+            if (window.matchMedia('(max-width: 768px)').matches) {
+                if (inToc(m)) { setDrawer(true); tocOpenedByFind = true; }
+                else if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            }
+            m.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            cur = idx;
+            count.textContent = (cur + 1) + ' of ' + marks.length + (inToc(m) ? ' · contents' : '');
+        }
+
+        function openBar() { bar.hidden = false; input.focus(); input.select(); }
+        function closeBar() {
+            clearMarks();
+            if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            bar.hidden = true; input.value = ''; count.textContent = '';
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'f') { e.preventDefault(); openBar(); }
+            if (e.key === 'Escape' && !bar.hidden) closeBar();
+        });
+        input.addEventListener('input', function () { highlight(input.value); });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                if (marks.length) scrollToMark(e.shiftKey
+                    ? (cur - 1 + marks.length) % marks.length
+                    : (cur + 1) % marks.length);
+            }
+        });
+        document.getElementById('find-prev').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur - 1 + marks.length) % marks.length);
+        });
+        document.getElementById('find-next').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur + 1) % marks.length);
+        });
+        document.getElementById('find-close').addEventListener('click', closeBar);
+    })();
+
+    // ── Term click → keyword search ───────────────────────────────────────────────
+    (function () {
+        document.addEventListener('click', function (e) {
+            var el = e.target.closest('em[data-term]');
+            if (!el) return;
+            e.preventDefault();
+            var term = el.getAttribute('data-term');
+            if (!term) return;
+            var form   = document.querySelector('.header-search');
+            var action = form ? form.getAttribute('action') : null;
+            if (!action) {
+                var m = window.location.pathname.match(/^\/specs\/([^/]+)/);
+                action = m ? '/specs/' + m[1] + '/search' : null;
+            }
+            if (action) window.location.href = action + '?q=' + encodeURIComponent(term) + '&tab=term';
+        });
+    })();
+    </script>
+</body>
+</html>

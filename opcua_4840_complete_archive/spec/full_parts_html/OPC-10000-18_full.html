@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPC Unified Architecture - Part 18: Role-Based Security (Full)</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/site.css?v=mRoJyOy4deBVvAp2kD0aAJP7QGindNVzPsQlPJTOBb8" />
+    <script>
+    (function () {
+        try {
+            var w = parseInt(localStorage.getItem('opc.tocWidth'), 10);
+            if (w >= 180 && w <= 900) {
+                document.documentElement.style.setProperty('--toc-w', w + 'px');
+            }
+        } catch (e) { /* private mode / storage disabled — keep the CSS default */ }
+    })();
+    </script>
+        <link rel="canonical" href="https://reference.opcfoundation.org/specs/OPC-10000-18/full" />
+        <meta property="og:url" content="https://reference.opcfoundation.org/specs/OPC-10000-18/full" />
+        <meta property="og:title" content="OPC Unified Architecture - Part 18: Role-Based Security" />
+        <meta name="description" content="1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model describes the basic infrastructure to model role-based security. 2 Normative references The&#x2026;" />
+        <meta property="og:description" content="1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model describes the basic infrastructure to model role-based security. 2 Normative references The&#x2026;" />
+        <script type="application/ld&#x2B;json">{"@context":"https://schema.org","@type":"TechArticle","headline":"OPC Unified Architecture - Part 18: Role-Based Security","name":"OPC Unified Architecture - Part 18: Role-Based Security","description":"1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model describes the basic infrastructure to model role-based security. 2 Normative references The…","url":"https://reference.opcfoundation.org/specs/OPC-10000-18/full","inLanguage":"en","isPartOf":{"@type":"TechArticle","name":"OPC Unified Architecture - Part 18: Role-Based Security","url":"https://reference.opcfoundation.org/specs/OPC-10000-18"}}</script>
+</head>
+<body>
+    <header b-9bvyxychcn class="site-header">
+        <div b-9bvyxychcn class="site-header-inner">
+                <button b-9bvyxychcn class="toc-toggle" aria-label="Open table of contents" aria-expanded="false" aria-controls="toc-pane">
+                    <span b-9bvyxychcn></span><span b-9bvyxychcn></span><span b-9bvyxychcn></span>
+                </button>
+            <a b-9bvyxychcn href="/" aria-label="OPC Foundation home">
+                <img src="/images/opclogo.png" class="site-logo" alt="OPC Foundation" />
+            </a>
+                <span b-9bvyxychcn class="site-header-spec">OPC Unified Architecture - Part 18: Role-Based Security</span>
+                <form class="header-search" action="/specs/OPC-10000-18/search" method="get" role="search">
+                    <input b-9bvyxychcn type="search" name="q" placeholder="Search…" aria-label="Search this specification" />
+                    <button b-9bvyxychcn type="submit">Go</button>
+                </form>
+            <a b-9bvyxychcn class="header-report" href="mailto:webmaster@opcfoundation.org?subject=Online%20Reference%20Problem%20Report&amp;body=Current%20page%3A%20https%3A%2F%2Freference.opcfoundation.org%2Fspecs%2FOPC-10000-18%2Ffull" title="Report Problem" aria-label="Report Problem">
+                <svg b-9bvyxychcn viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                    <path b-9bvyxychcn fill="currentColor" d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+        <div b-9bvyxychcn class="spec-layout">
+            <nav b-9bvyxychcn id="toc-pane" class="toc-pane" aria-label="Table of contents">
+                        <a b-9bvyxychcn class="version-badge" href="/specs/OPC-10000-18">v1.05.06</a>
+                <ul class="toc-list"><li><a href="#1"><span class="toc-num">1</span><span class="toc-title">Scope</span></a></li><li><a href="#2"><span class="toc-num">2</span><span class="toc-title">Normative references</span></a></li><li><a href="#3"><span class="toc-num">3</span><span class="toc-title">Terms, definitions, abbreviated terms and conventions</span></a><ul><li><a href="#3.1"><span class="toc-num">3.1</span><span class="toc-title">Terms and definitions</span></a></li></ul></li><li><a href="#4"><span class="toc-num">4</span><span class="toc-title">Role Model</span></a><ul><li><a href="#4.1"><span class="toc-num">4.1</span><span class="toc-title">General</span></a></li><li><a href="#4.2"><span class="toc-num">4.2</span><span class="toc-title">RoleSetType</span></a><ul><li><a href="#4.2.1"><span class="toc-num">4.2.1</span><span class="toc-title">RoleSetType definition</span></a></li><li><a href="#4.2.2"><span class="toc-num">4.2.2</span><span class="toc-title">AddRole Method</span></a></li><li><a href="#4.2.3"><span class="toc-num">4.2.3</span><span class="toc-title">RemoveRole Method</span></a></li></ul></li><li><a href="#4.3"><span class="toc-num">4.3</span><span class="toc-title">RoleSet</span></a></li><li><a href="#4.4"><span class="toc-num">4.4</span><span class="toc-title">RoleType</span></a><ul><li><a href="#4.4.1"><span class="toc-num">4.4.1</span><span class="toc-title">RoleType definition</span></a></li><li><a href="#4.4.2"><span class="toc-num">4.4.2</span><span class="toc-title">EndpointType</span></a></li><li><a href="#4.4.3"><span class="toc-num">4.4.3</span><span class="toc-title">IdentityMappingRuleType</span></a></li><li><a href="#4.4.4"><span class="toc-num">4.4.4</span><span class="toc-title">IdentityCriteriaType</span></a></li><li><a href="#4.4.5"><span class="toc-num">4.4.5</span><span class="toc-title">AddIdentity Method</span></a></li><li><a href="#4.4.6"><span class="toc-num">4.4.6</span><span class="toc-title">RemoveIdentity Method</span></a></li><li><a href="#4.4.7"><span class="toc-num">4.4.7</span><span class="toc-title">AddApplication Method</span></a></li><li><a href="#4.4.8"><span class="toc-num">4.4.8</span><span class="toc-title">RemoveApplication Method</span></a></li><li><a href="#4.4.9"><span class="toc-num">4.4.9</span><span class="toc-title">AddEndpoint Method</span></a></li><li><a href="#4.4.10"><span class="toc-num">4.4.10</span><span class="toc-title">RemoveEndpoint Method</span></a></li></ul></li><li><a href="#4.5"><span class="toc-num">4.5</span><span class="toc-title">RoleMappingRuleChangedAuditEventType</span></a></li></ul></li><li><a href="#5"><span class="toc-num">5</span><span class="toc-title">User Management Model</span></a><ul><li><a href="#5.1"><span class="toc-num">5.1</span><span class="toc-title">General</span></a></li><li><a href="#5.2"><span class="toc-num">5.2</span><span class="toc-title">UserManagementType</span></a><ul><li><a href="#5.2.1"><span class="toc-num">5.2.1</span><span class="toc-title">UserManagementType definition</span></a></li><li><a href="#5.2.2"><span class="toc-num">5.2.2</span><span class="toc-title">PasswordOptionsMask</span></a></li><li><a href="#5.2.3"><span class="toc-num">5.2.3</span><span class="toc-title">UserConfigurationMask</span></a></li><li><a href="#5.2.4"><span class="toc-num">5.2.4</span><span class="toc-title">UserManagementDataType</span></a></li><li><a href="#5.2.5"><span class="toc-num">5.2.5</span><span class="toc-title">AddUser Method</span></a></li><li><a href="#5.2.6"><span class="toc-num">5.2.6</span><span class="toc-title">ModifyUser Method</span></a></li><li><a href="#5.2.7"><span class="toc-num">5.2.7</span><span class="toc-title">RemoveUser Method</span></a></li><li><a href="#5.2.8"><span class="toc-num">5.2.8</span><span class="toc-title">ChangePassword Method</span></a></li></ul></li><li><a href="#5.3"><span class="toc-num">5.3</span><span class="toc-title">UserManagement</span></a></li></ul></li></ul>
+            </nav>
+            <div b-9bvyxychcn id="toc-resizer" class="toc-resizer" role="separator" aria-orientation="vertical"
+                 aria-controls="toc-pane" aria-label="Resize table of contents" tabindex="0"
+                 aria-valuemin="180" aria-valuemax="900"
+                 title="Drag to resize · double-click to reset"></div>
+            <div b-9bvyxychcn class="toc-backdrop" aria-hidden="true"></div>
+            <main b-9bvyxychcn id="content" class="content-pane" role="main">
+                <article class="full-document">
+    <section id="1"><h2><span class="sec-number">1</span> Scope</h2><p>This part of the OPC Unified Architecture defines an Information Model. The Information Model describes the basic infrastructure to model role-based security.</p></section><section id="2"><h2><span class="sec-number">2</span> Normative references</h2><p>The following documents, in whole or in part, are normatively referenced in this document and are indispensable for its application. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments and errata) applies.</p><p id="ref_uapart1">OPC 10000-1, <em data-term="opc unified architecture - part 1: concepts" id="t-1">OPC Unified Architecture - Part 1: Concepts</em></p><div class="ref-list"><div class="ref-entry" id="ref_uapart3"><div class="ref-citation">OPC 10000-3, <em data-term="opc unified architecture - part 3: address space model" id="t-2">OPC Unified Architecture - Part 3: Address Space Model</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part3/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part3/</a></div></div><div class="ref-entry" id="ref_uapart4"><div class="ref-citation">OPC 10000-4, <em data-term="opc unified architecture - part 4: services" id="t-3">OPC Unified Architecture - Part 4: Services</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part4/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part4/</a></div></div><div class="ref-entry" id="ref_uapart5"><div class="ref-citation">OPC 10000-5, <em data-term="opc unified architecture - part 5: information model" id="t-4">OPC Unified Architecture - Part 5: Information Model</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part5/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part5/</a></div></div><div class="ref-entry" id="ref_uapart6"><div class="ref-citation">OPC 10000-6, <em data-term="opc unified architecture - part 6: mappings" id="t-5">OPC Unified Architecture - Part 6: Mappings</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part6/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part6/</a></div></div><div class="ref-entry" id="ref_uapart8"><div class="ref-citation">OPC 10000-8, <em data-term="opc unified architecture - part 8: data access" id="t-6">OPC Unified Architecture - Part 8: Data Access</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part8/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part8/</a></div></div><div class="ref-entry" id="ref_uapart12"><div class="ref-citation">OPC 10000-12, <em data-term="opc unified architecture - part 12: discovery and global services" id="t-7">OPC Unified Architecture - Part 12: Discovery and Global Services</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part12/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part12/</a></div></div></div></section><section id="3"><h2><span class="sec-number">3</span> Terms, definitions, abbreviated terms and conventions</h2></section><section id="3.1"><h3><span class="sec-number">3.1</span> Terms and definitions</h3><p>For the purposes of this document, the terms and definitions given in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart1" data-rid="ref_uapart1" href="/specs/OPC-10000-18/2#ref_uapart1">OPC 10000-1</a>, <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-18/2#ref_uapart3">OPC 10000-3</a> and <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a> apply.</p></section><section id="4"><h2><span class="sec-number">4</span> Role Model</h2></section><section id="4.1"><h3><span class="sec-number">4.1</span> General</h3><p>OPC UA defines a standard approach for implementing role-based security. <em data-term="servers" id="t-1">Servers</em> may choose to implement part or all of the mechanisms defined here. The OPC UA approach assigns <em data-term="permissions" id="t-2">Permissions</em> to <em data-term="roles" id="t-3">Roles</em> for each <em data-term="node" id="t-4">Node</em> in the <em data-term="addressspace" id="t-5">AddressSpace</em>. <em data-term="clients" id="t-6">Clients</em> are then granted <em data-term="roles" id="t-7">Roles</em> when they create a <em data-term="session" id="t-8">Session</em> based on the information provided by the <em data-term="client" id="t-9">Client</em>.</p><p>
+          <em data-term="roles" id="t-10">Roles</em> are used to separate authentication (determining who a <em data-term="client" id="t-11">Client</em> is with a user token and <em data-term="client" id="t-12">Client</em> application identity) from authorization (<em data-term="permissions" id="t-13">Permissions</em> determining what the <em data-term="client" id="t-14">Client</em> is allowed to do). By separating these tasks <em data-term="servers" id="t-15">Servers</em> can allow centralized services to manage user identities and credentials while the <em data-term="server" id="t-16">Server</em> only manages the <em data-term="permissions" id="t-17">Permissions</em> for <em data-term="roles" id="t-18">Roles</em> on its <em data-term="nodes" id="t-19">Nodes</em>.</p><p>
+          <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-18/2#ref_uapart3">OPC 10000-3</a> defines the possible <em data-term="permissions" id="t-20">Permissions</em> and the representation as <em data-term="node attributes" id="t-21">Node Attributes</em>.</p><p>
+          <a class="xref" data-section-id="d5c21d1d-e853-48b0-989d-9c8b1bbd5761" data-anchor="fig_1_role-management-overview" data-rid="fig_1_role-management-overview" href="/specs/OPC-10000-18/4.1#fig_1_role-management-overview">Figure 1</a> depicts the <em data-term="objecttypes" id="t-22">ObjectTypes</em>, <em data-term="objects" id="t-23">Objects</em> and their components used to represent the <em data-term="role" id="t-24">Role</em> management.</p><figure id="fig_1_role-management-overview"><img class="figure-img" src="/img/c88fb6b5e60e6a1cc4b7983618d7e7c298ba1ba69ca2b23f2347fb424fe4d1a2.png" alt="" /><figcaption>Figure 1 - Role management overview</figcaption></figure></section><section id="4.2"><h3><span class="sec-number">4.2</span> RoleSetType</h3></section><section id="4.2.1"><h4><span class="sec-number">4.2.1</span> RoleSetType definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="roleset" id="t-1">RoleSet</em> <em data-term="object defined in" id="t-2">Object defined in </em><a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a> is a <em data-term="rolesettype" id="t-3">RoleSetType</em> which is formally defined in <a class="xref" data-section-id="b503c6a2-ea9c-4c07-b930-929d0ac1a8d6" data-anchor="tbl_1_rolesettype-definition" data-rid="tbl_1_rolesettype-definition" href="/specs/OPC-10000-18/4.2.1#tbl_1_rolesettype-definition">Table 1</a>.</p><figure class="table-wrap" id="tbl_1_rolesettype-definition"><figcaption>
+              Table 1 - RoleSetType definition
+            </figcaption><table><tbody><tr><td>
+                    <em data-term="attribute" id="t-4">
+                      <strong>Attribute</strong>
+                    </em>
+                  </td><td colspan="5">
+                    <em data-term="value" id="t-5">
+                      <strong>Value</strong>
+                    </em>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RoleSetType</td></tr><tr><td>IsAbstract</td><td colspan="5">False</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <em data-term="node" id="t-6">
+                      <strong>Node</strong>
+                    </em>
+                    <strong> Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Modelling Rule</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Subtype of <em data-term="baseobjecttype" id="t-7">BaseObjectType </em>defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td>HasComponent</td><td>Object</td><td>&lt;RoleName&gt;</td><td></td><td>RoleType</td><td>OptionalPlaceholder</td></tr><tr><td>HasComponent</td><td>Method</td><td>AddRole</td><td colspan="2">Defined in <a class="xref" data-section-id="acb5e99b-4048-460f-ab19-c2956f2b78da" data-rid="sec_4-2-2_addrole-method" href="/specs/OPC-10000-18/4.2.2">4.2.2</a>.</td><td>Mandatory</td></tr><tr><td>HasComponent</td><td>Method</td><td>RemoveRole</td><td colspan="2">Defined in <a class="xref" data-section-id="2c25ae65-7ba1-48f5-bda8-bbb9a6e15e82" data-rid="sec_4-2-3_removerole-method" href="/specs/OPC-10000-18/4.2.3">4.2.3</a>.</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info ServerType</td></tr></tbody></table></figure><p>The <em data-term="addrole" id="t-8">AddRole</em> <em data-term="method" id="t-9">Method</em> allows configuration <em data-term="clients" id="t-10">Clients</em> to add a new <em data-term="role" id="t-11">Role</em> to the <em data-term="server" id="t-12">Server</em>.</p><p>The <em data-term="removerole" id="t-13">RemoveRole</em> <em data-term="method" id="t-14">Method</em> allows configuration <em data-term="clients" id="t-15">Clients</em> to remove a <em data-term="role" id="t-16">Role</em> from the <em data-term="server" id="t-17">Server</em>.</p></section><section id="4.2.2"><h4><span class="sec-number">4.2.2</span> AddRole Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to add a <em data-term="role" id="t-2">Role </em>to the <em data-term="roleset object" id="t-3">RoleSet Object</em> defined in <a class="xref" data-section-id="861e8110-636b-4d20-9cc8-fb907a73c49c" data-rid="sec_4-3_roleset" href="/specs/OPC-10000-18/4.3">4.3</a><em data-term="." id="t-4">.</em></p><p>The combination of the NamespaceUri and<em data-term="rolename" id="t-5"> RoleName</em> parameters are used to construct the <em data-term="browsename" id="t-6">BrowseName</em> for the new <em data-term="node" id="t-7">Node</em>. The BrowseName shall be unique within the <em data-term="roleset object" id="t-8">RoleSet Object</em>.</p><p>If the optional <em data-term="properties" id="t-9">Properties</em> <em data-term="endpointsexclude" id="t-10">EndpointsExclude</em> and <em data-term="applicationsexclude" id="t-11">ApplicationsExclude</em> are available on the <em data-term="role" id="t-12">Role</em> <em data-term="object" id="t-13">Object</em> created with this <em data-term="method" id="t-14">Method</em>, the initial values of the <em data-term="endpointsexclude" id="t-15">EndpointsExclude</em> and <em data-term="applicationsexclude" id="t-16">ApplicationsExclude</em> Properties shall be TRUE.</p><p>The <em data-term="client" id="t-17">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin role" id="t-18">SecurityAdmin Role</em> when invoking this <em data-term="method" id="t-19">Method</em> on the <em data-term="server" id="t-20">Server</em>.</p><p>
+            <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-18/2#ref_uapart3">OPC 10000-3</a> defines well-known <em data-term="roles" id="t-21">Roles</em>. If this <em data-term="method" id="t-22">Method</em> is to be used to add a well-known <em data-term="role" id="t-23">Role</em>, the name of the <em data-term="role" id="t-24">Role</em> from <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-18/2#ref_uapart3">OPC 10000-3</a> shall be used together with the OPC UA namespace URI. The <em data-term="server" id="t-25">Server</em> shall use the <em data-term="nodeids" id="t-26">NodeIds</em> for the well-known <em data-term="roles" id="t-27">Roles</em> in this case. The <em data-term="nodeids" id="t-28">NodeIds</em> for the well-known <em data-term="roles" id="t-29">Roles</em> are defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart6" data-rid="ref_uapart6" href="/specs/OPC-10000-18/2#ref_uapart6">OPC 10000-6</a>.</p><p>Signature</p><pre><code>	AddRole (
+		[in]	String 		RoleName,
+	[in]	String 		NamespaceUri,
+	[out]	NodeId 		RoleNodeId
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>RoleName</td><td>The name of the <em data-term="role" id="t-30">Role</em>.</td></tr><tr><td>NamespaceUri</td><td>The <em data-term="namespaceuri" id="t-31">NamespaceUri</em> qualifies the <em data-term="rolename" id="t-32">RoleName</em>. If this value is null or empty then the resulting <em data-term="browsename" id="t-33">BrowseName</em> will be qualified by the <em data-term="server's" id="t-34">Server's</em> <em data-term="namespaceuri" id="t-35">NamespaceUri</em>.</td></tr><tr><td>RoleNodeId</td><td>The <em data-term="nodeid" id="t-36">NodeId</em> assigned by the <em data-term="server" id="t-37">Server</em> to the new <em data-term="node" id="t-38">Node</em>.</td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>
+                    Bad_InvalidArgument
+                  </td><td><p>The <em data-term="rolename" id="t-39">RoleName</em> or NamespaceUri is not valid. </p><p>The text associated with the error shall indicate the exact problem.</p></td></tr><tr><td>Bad_NotSupported</td><td>The <em data-term="server" id="t-40">Server</em> does not allow more <em data-term="roles" id="t-41">Roles</em> to be added.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The caller does not have the necessary <em data-term="permissions" id="t-42">Permissions</em>.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The <em data-term="securechannel" id="t-43">SecureChannel</em> is not encrypted.</td></tr><tr><td>Bad_AlreadyExists</td><td>The <em data-term="role" id="t-44">Role</em> already exists in the <em data-term="server" id="t-45">Server</em>.</td></tr><tr><td>Bad_ResourceUnavailable</td><td>The <em data-term="server" id="t-46">Server</em> does not have enough resources to add the role.</td></tr></tbody></table></figure><p>The <em data-term="addrole" id="t-47">AddRole</em> <em data-term="method" id="t-48">Method</em> representation in the <em data-term="addressspace" id="t-49">AddressSpace</em> is formally defined in <a class="xref" data-section-id="acb5e99b-4048-460f-ab19-c2956f2b78da" data-anchor="tbl_2_addrole-method-addressspace-definition" data-rid="tbl_2_addrole-method-addressspace-definition" href="/specs/OPC-10000-18/4.2.2#tbl_2_addrole-method-addressspace-definition">Table 2</a>.</p><figure class="table-wrap" id="tbl_2_addrole-method-addressspace-definition"><figcaption>
+              Table 2 - AddRole Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">AddRole</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>0:OutputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security Role Server Management</td></tr></tbody></table></figure></section><section id="4.2.3"><h4><span class="sec-number">4.2.3</span> RemoveRole Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to remove a <em data-term="role" id="t-2">Role </em>from the <em data-term="roleset object." id="t-3">RoleSet Object.</em></p><p>The <em data-term="rolenodeid" id="t-4">RoleNodeId</em> is the <em data-term="nodeid" id="t-5">NodeId</em> of the <em data-term="role object" id="t-6">Role Object</em> to remove.</p><p>The <em data-term="server" id="t-7">Server</em> may prohibit the removal of some <em data-term="roles" id="t-8">Roles</em> because they are necessary for the <em data-term="server" id="t-9">Server</em> to function.</p><p>If a <em data-term="role" id="t-10">Role</em> is removed all <em data-term="permissions" id="t-11">Permissions</em> associated with the <em data-term="role" id="t-12">Role</em> shall be deleted. Ideally these changes should take effect immediately; however, some lag may occur.</p><p>The <em data-term="client" id="t-13">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin role" id="t-14">SecurityAdmin Role</em> when invoking this <em data-term="method" id="t-15">Method</em> on the <em data-term="server" id="t-16">Server</em>.</p><p>Signature</p><pre><code>	RemoveRole (
+		[in]	NodeId RoleNodeId
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>RoleNodeId</td><td>The <em data-term="nodeid" id="t-17">NodeId</em> of the <em data-term="role object" id="t-18">Role Object</em>.</td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>
+                    Bad_NodeIdUnknown
+                  </td><td>The specified <em data-term="role" id="t-19">Role</em> <em data-term="object" id="t-20">Object</em> does not exist.</td></tr><tr><td>Bad_NotSupported</td><td>The <em data-term="server" id="t-21">Server</em> does not allow the <em data-term="role object" id="t-22">Role Object</em> to be removed.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The caller does not have the necessary <em data-term="permissions" id="t-23">Permissions</em>.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The <em data-term="securechannel" id="t-24">SecureChannel</em> is not encrypted.</td></tr><tr><td>Bad_RequestNotAllowed</td><td>The specified Role Object cannot be removed.</td></tr></tbody></table></figure><p>The <em data-term="removerole" id="t-25">RemoveRole</em> <em data-term="method" id="t-26">Method</em> representation in the <em data-term="addressspace" id="t-27">AddressSpace</em> is formally defined in <a class="xref" data-section-id="2c25ae65-7ba1-48f5-bda8-bbb9a6e15e82" data-anchor="tbl_3_removerole-method-addressspace-definition" data-rid="tbl_3_removerole-method-addressspace-definition" href="/specs/OPC-10000-18/4.2.3#tbl_3_removerole-method-addressspace-definition">Table 3</a>.</p><figure class="table-wrap" id="tbl_3_removerole-method-addressspace-definition"><figcaption>
+              Table 3 - RemoveRole Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RemoveRole</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security Role Server Management</td></tr></tbody></table></figure></section><section id="4.3"><h3><span class="sec-number">4.3</span> RoleSet</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="roleset object" id="t-1">RoleSet Object</em> defined in <a class="xref" data-section-id="861e8110-636b-4d20-9cc8-fb907a73c49c" data-anchor="tbl_4_roleset-definition" data-rid="tbl_4_roleset-definition" href="/specs/OPC-10000-18/4.3#tbl_4_roleset-definition">Table 4</a> is used to publish all <em data-term="roles" id="t-2">Roles</em> supported by the <em data-term="server" id="t-3">Server</em>.</p><figure class="table-wrap" id="tbl_4_roleset-definition"><figcaption>
+            Table 4 - RoleSet definition
+          </figcaption><table><tbody><tr><td>
+                  <em data-term="attribute" id="t-4">
+                    <strong>Attribute</strong>
+                  </em>
+                </td><td colspan="5">
+                  <em data-term="value" id="t-5">
+                    <strong>Value</strong>
+                  </em>
+                </td></tr><tr><td>BrowseName</td><td colspan="5">RoleSet</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th>
+                  <em data-term="node" id="t-6">
+                    <strong>Node</strong>
+                  </em>
+                  <strong> Class</strong>
+                </th><th>
+                  <strong>BrowseName </strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Modelling Rule</strong>
+                </th></tr></thead><tbody><tr><td colspan="6">ComponentOf the <em data-term="servercapabilities" id="t-7">ServerCapabilities</em> <em data-term="object" id="t-8">Object</em> defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td>HasTypeDefinition</td><td>ObjectType</td><td>RoleSetType</td><td></td><td></td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>Anonymous</td><td></td><td>RoleType</td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>AuthenticatedUser</td><td></td><td>RoleType</td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>TrustedApplication</td><td></td><td>RoleType</td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>Observer</td><td></td><td>RoleType</td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>Operator</td><td></td><td>RoleType</td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>Engineer</td><td></td><td>RoleType</td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>Supervisor</td><td></td><td>RoleType</td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>ConfigureAdmin</td><td></td><td>RoleType</td><td></td></tr><tr><td>HasComponent</td><td>Object</td><td>SecurityAdmin</td><td></td><td>RoleType</td><td></td></tr></tbody></table><table><thead><tr><th colspan="6">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="6">Security Role Server Base 2</td></tr></tbody></table></figure><p>
+          <em data-term="servers" id="t-9">Servers</em> should support the well-known <em data-term="roles" id="t-10">Roles</em> which are defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-18/2#ref_uapart3">OPC 10000-3</a>.</p><p>The default <em data-term="identities" id="t-11">Identities</em> for the <em data-term="anonymous" id="t-12">Anonymous</em> <em data-term="role" id="t-13">Role</em> shall be <em data-term="identities" id="t-14">Identities</em> with the <em data-term="criteriatype" id="t-15">criteriaType</em> <em data-term="identitycriteriatype.anonymous" id="t-16">IdentityCriteriaType.Anonymous</em> and the <em data-term="criteriatype" id="t-17">criteriaType</em> <em data-term="identitycriteriatype.authenticateduser" id="t-18">IdentityCriteriaType.AuthenticatedUser</em>. The <em data-term="anonymous role" id="t-19">Anonymous Role</em> is the default <em data-term="role" id="t-20">Role</em> which is always assigned to all <em data-term="sessions" id="t-21">Sessions</em>. The <em data-term="anonymous" id="t-22">Anonymous</em> <em data-term="role" id="t-23">Role</em> is the default <em data-term="role" id="t-24">Role</em> which is always assigned to all Sessions.</p><p>The default <em data-term="identities" id="t-25">Identities</em> for the <em data-term="authenticateduser role" id="t-26">AuthenticatedUser Role</em> shall be an identity with the <em data-term="criteriatype" id="t-27">criteriaType</em> <em data-term="identitycriteriatype.authenticateduser" id="t-28">IdentityCriteriaType.AuthenticatedUser</em>.</p><p>The default <em data-term="identities" id="t-29">Identities</em> for the <em data-term="trustedapplication role" id="t-30">TrustedApplication Role</em> shall be an identity with the <em data-term="criteriatype" id="t-31">criteriaType</em> <em data-term="identitycriteriatype.trustedapplication" id="t-32">IdentityCriteriaType.TrustedApplication</em>.</p><p>A <em data-term="server" id="t-33">Server</em> shall not allow changes to the <em data-term="roles anonymous, authenticateduser" id="t-34">Roles Anonymous, AuthenticatedUser</em> and <em data-term="trustedapplication" id="t-35">TrustedApplication</em>.</p><p>A <em data-term="server" id="t-36">Server</em> shall not allow the deletion of the well-known <em data-term="roles anonymous" id="t-37">Roles Anonymous</em> and <em data-term="authenticateduser" id="t-38">AuthenticatedUser</em> <em data-term="trustedapplication" id="t-39">TrustedApplication</em>.</p><p>The additional definition for the conformance units of the instances is defined in <a class="xref" data-section-id="861e8110-636b-4d20-9cc8-fb907a73c49c" data-anchor="tbl_5_roleset-additional-conformance-units" data-rid="tbl_5_roleset-additional-conformance-units" href="/specs/OPC-10000-18/4.3#tbl_5_roleset-additional-conformance-units">Table 5</a>.</p><figure class="table-wrap" id="tbl_5_roleset-additional-conformance-units"><figcaption>
+            Table 5 - RoleSet Additional Conformance Units
+          </figcaption><table><tbody><tr><td>
+                  <strong>BrowsePath</strong>
+                </td><td>
+                  <strong>Conformance Units</strong>
+                </td></tr><tr><td>ConfigureAdmin</td><td>Security Role Well Known</td></tr><tr><td>SecurityAdmin</td><td>Security Role Well Known</td></tr><tr><td>Anonymous</td><td>Security Role Well Known Group 2</td></tr><tr><td>AuthenticatedUser</td><td>Security Role Well Known Group 2</td></tr><tr><td>TrustedApplication</td><td>Security Role TrustedApplication</td></tr><tr><td>Observer</td><td>Security Role Well Known Group 3</td></tr><tr><td>Operator</td><td>Security Role Well Known Group 3</td></tr><tr><td>Engineer</td><td>Security Role Well Known Group 3</td></tr><tr><td>Supervisor</td><td>Security Role Well Known Group 3</td></tr></tbody></table></figure></section><section id="4.4"><h3><span class="sec-number">4.4</span> RoleType</h3></section><section id="4.4.1"><h4><span class="sec-number">4.4.1</span> RoleType definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>Each <em data-term="role" id="t-1">Role</em> <em data-term="object" id="t-2">Object</em> has the <em data-term="properties" id="t-3">Properties</em> and <em data-term="methods" id="t-4">Methods</em> defined by the <em data-term="roletype" id="t-5">RoleType</em> which is formally defined in <a class="xref" data-section-id="14f00792-b3b1-462a-8c6b-8b7d923f58b5" data-anchor="tbl_6_roletype-definition" data-rid="tbl_6_roletype-definition" href="/specs/OPC-10000-18/4.4.1#tbl_6_roletype-definition">Table 6</a>.</p><figure class="table-wrap" id="tbl_6_roletype-definition"><figcaption>
+              Table 6 - RoleType definition
+            </figcaption><table><tbody><tr><td>
+                    <em data-term="attribute" id="t-6">
+                      <strong>Attribute</strong>
+                    </em>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RoleType</td></tr><tr><td>IsAbstract</td><td colspan="5">False</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <em data-term="node" id="t-7">
+                      <strong>Node</strong>
+                    </em>
+                    <strong> Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Modelling Rule</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Subtype of BaseObjectType</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>HasProperty</td><td>Variable</td><td>Identities</td><td><p>IdentityMapping</p><p>RuleType []</p></td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>ApplicationsExclude</td><td>Boolean</td><td>PropertyType</td><td>Optional</td></tr><tr><td>HasProperty</td><td>Variable</td><td>Applications</td><td>String []</td><td>PropertyType</td><td>Optional</td></tr><tr><td>HasProperty</td><td>Variable</td><td>EndpointsExclude</td><td>Boolean</td><td>PropertyType</td><td>Optional</td></tr><tr><td>HasProperty</td><td>Variable</td><td>Endpoints</td><td>EndpointType []</td><td>PropertyType</td><td>Optional</td></tr><tr><td>HasProperty</td><td>Variable</td><td>CustomConfiguration</td><td>Boolean</td><td>PropertyType</td><td>Optional</td></tr><tr><td>HasComponent</td><td>Method</td><td>AddIdentity</td><td colspan="2">Defined in <a class="xref" data-section-id="57a76502-3bb4-417a-8c32-c68f2a265125" data-rid="sec_4-4-5_addidentity-method" href="/specs/OPC-10000-18/4.4.5">4.4.5</a>.</td><td>Optional</td></tr><tr><td>HasComponent</td><td>Method</td><td>RemoveIdentity</td><td colspan="2">Defined in <a class="xref" data-section-id="f1febc7a-998e-499c-b2e6-4ca8aae0f81e" data-rid="sec_4-4-6_removeidentity-method" href="/specs/OPC-10000-18/4.4.6">4.4.6</a>.</td><td>Optional</td></tr><tr><td>HasComponent</td><td>Method</td><td>AddApplication</td><td colspan="2">Defined in <a class="xref" data-section-id="74cb6472-b419-4b19-94cd-66206f06df50" data-rid="sec_4-4-7_addapplication-method" href="/specs/OPC-10000-18/4.4.7">4.4.7</a>.</td><td>Optional</td></tr><tr><td>HasComponent</td><td>Method</td><td>RemoveApplication</td><td colspan="2">Defined in <a class="xref" data-section-id="260b7f37-512c-4a90-be68-1731b5f24c60" data-rid="sec_4-4-8_removeapplication-method" href="/specs/OPC-10000-18/4.4.8">4.4.8</a>.</td><td>Optional</td></tr><tr><td>HasComponent</td><td>Method</td><td>AddEndpoint</td><td colspan="2">Defined in <a class="xref" data-section-id="d4f92706-5249-4ae4-b402-3100aede65e6" data-rid="sec_4-4-9_addendpoint-method" href="/specs/OPC-10000-18/4.4.9">4.4.9</a>.</td><td>Optional</td></tr><tr><td>HasComponent</td><td>Method</td><td>RemoveEndpoint</td><td colspan="2">Defined in <a class="xref" data-section-id="d047dd80-479f-4a71-8c31-807e2b7a91bf" data-rid="sec_4-4-10_removeendpoint-method" href="/specs/OPC-10000-18/4.4.10">4.4.10</a>.</td><td>Optional</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info ServerType</td></tr></tbody></table></figure><p>The <em data-term="properties" id="t-8">Properties</em> and <em data-term="methods" id="t-9">Methods</em> of the <em data-term="roletype" id="t-10">RoleType</em> contain sensitive security related information and shall only be browseable, readable, writeable and callable by authorized administrators through an encrypted channel.</p><p>The configuration of the <em data-term="roles" id="t-11">Roles</em> is done through <em data-term="method" id="t-12">Method</em> calls. The only exceptions are the <em data-term="applicationsexclude" id="t-13">ApplicationsExclude</em> and <em data-term="endpointsexclude" id="t-14">EndpointsExclude</em> <em data-term="properties" id="t-15">Properties</em>. The two <em data-term="properties" id="t-16">Properties</em> are configured with the <em data-term="write" id="t-17">Write</em> <em data-term="service" id="t-18">Service</em>. All other <em data-term="properties" id="t-19">Properties</em> are configured with the corresponding <em data-term="method" id="t-20">Method</em> calls. The <em data-term="currentwrite" id="t-21">CurrentWrite</em> bit of the <em data-term="accesslevel" id="t-22">AccessLevel</em> <em data-term="attribute" id="t-23">Attribute</em> for the <em data-term="properties" id="t-24">Properties</em> <em data-term="identities" id="t-25">Identities</em>, <em data-term="applications" id="t-26">Applications</em> and <em data-term="endpoints" id="t-27">Endpoints</em> shall be FALSE.</p><p>If the configuration of a <em data-term="role" id="t-28">Role</em> is changed, the <em data-term="role" id="t-29">Role</em> assignment to active <em data-term="session" id="t-30">Session</em> shall be re-evaluated and applied.</p><p>The <em data-term="identities" id="t-31">Identities</em> <em data-term="property" id="t-32">Property</em> specifies the currently configured rules for mapping a <em data-term="useridentitytoken" id="t-33">UserIdentityToken</em> to the <em data-term="role" id="t-34">Role</em>. If no user identity is configured for the Role, the<em data-term="identities" id="t-35"> Identities</em> <em data-term="property" id="t-36">Property</em> value is an empty array. If this <em data-term="property" id="t-37">Property</em> is an empty array and <em data-term="customconfiguration" id="t-38">CustomConfiguration</em> is not <em data-term="true" id="t-39">TRUE</em>, then the <em data-term="role" id="t-40">Role</em> cannot be granted to any <em data-term="session" id="t-41">Session</em>.</p><p>The <em data-term="role" id="t-42">Role</em> shall only be granted to the <em data-term="session" id="t-43">Session</em> if all of the following conditions are true:</p><p>The <em data-term="useridentitytoken" id="t-44">UserIdentityToken</em> complies with <em data-term="identities." id="t-45">Identities.</em></p><p>The <em data-term="applications property" id="t-46">Applications Property</em> is not configured or the <em data-term="client certificate" id="t-47">Client Certificate</em> complies with the <em data-term="applications" id="t-48">Applications</em> settings.</p><p>The <em data-term="endpoints property" id="t-49">Endpoints Property </em>is not configured or the <em data-term="endpoint" id="t-50">Endpoint</em> used complies with the <em data-term="endpoints" id="t-51">Endpoints</em> settings.</p><p>The <em data-term="applicationsexclude" id="t-52">ApplicationsExclude</em> <em data-term="property" id="t-53">Property</em> defines the <em data-term="applications" id="t-54">Applications</em> <em data-term="property" id="t-55">Property</em> as an include list or exclude list. </p><p>If the <em data-term="applicationsexclude" id="t-56">ApplicationsExclude</em> <em data-term="property" id="t-57">Property</em> is not provided or has a value of <em data-term="false" id="t-58">FALSE</em> then only <em data-term="applicationinstance" id="t-59">ApplicationInstance</em> <em data-term="certificates" id="t-60">Certificates</em> included in the <em data-term="applications" id="t-61">Applications</em> <em data-term="property" id="t-62">Property</em> shall be included in this <em data-term="role" id="t-63">Role</em>. All other <em data-term="applicationinstance certificates" id="t-64">ApplicationInstance Certificates</em> shall not be included in this <em data-term="role" id="t-65">Role</em>. </p><p>If the <em data-term="applicationsexclude" id="t-66">ApplicationsExclude</em> <em data-term="property" id="t-67">Property</em> has a value of <em data-term="true" id="t-68">TRUE</em> then all <em data-term="applicationinstance" id="t-69">ApplicationInstance</em> <em data-term="certificates" id="t-70">Certificates</em> included in the <em data-term="applications" id="t-71">Applications</em> <em data-term="property" id="t-72">Property</em> shall be excluded from this <em data-term="role" id="t-73">Role</em>. All other <em data-term="applicationinstance" id="t-74">ApplicationInstance</em> <em data-term="certificates" id="t-75">Certificates</em> shall be included in this <em data-term="role" id="t-76">Role</em>. </p><p>The default value of the <em data-term="applicationsexclude" id="t-77">ApplicationsExclude</em> <em data-term="property" id="t-78">Property</em> shall be TRUE if the <em data-term="applications property" id="t-79">Applications Property</em> has an empty array.</p><p>The <em data-term="applications" id="t-80">Applications</em> <em data-term="property" id="t-81">Property</em> specifies the <em data-term="applicationinstance certificates" id="t-82">ApplicationInstance Certificates</em> of <em data-term="clients" id="t-83">Clients</em> which shall be included or excluded from this <em data-term="role" id="t-84">Role</em>. Each element in the array is an <em data-term="applicationuri" id="t-85">ApplicationUri</em> from a <em data-term="client" id="t-86">Client</em> <em data-term="certificate" id="t-87">Certificate</em> which is trusted by the <em data-term="server" id="t-88">Server</em>. If <em data-term="applications" id="t-89">Applications</em> has entries in the array, the <em data-term="role" id="t-90">Role</em> shall only be granted if the <em data-term="session" id="t-91">Session</em> uses a signed or signed and encrypted communication channel.</p><p>The <em data-term="endpointsexclude" id="t-92">EndpointsExclude</em> <em data-term="property" id="t-93">Property</em> defines the <em data-term="endpoints" id="t-94">Endpoints</em> <em data-term="property" id="t-95">Property</em> as an include list or exclude list. </p><p>If the<em data-term="endpointsexclude" id="t-96"> EndpointsExclude</em> <em data-term="property" id="t-97">Property</em> is not provided or has a value of <em data-term="false" id="t-98">FALSE</em> then only <em data-term="endpoints" id="t-99">Endpoints</em> included in the <em data-term="endpoints" id="t-100">Endpoints</em> <em data-term="property" id="t-101">Property</em> shall be included in this <em data-term="role" id="t-102">Role</em>. All other <em data-term="endpoints" id="t-103">Endpoints</em> shall not be included in this <em data-term="role" id="t-104">Role</em>. </p><p>If the<em data-term="endpointsexclude" id="t-105"> EndpointsExclude</em> <em data-term="property" id="t-106">Property</em> has a value of <em data-term="true" id="t-107">TRUE</em> then all <em data-term="endpoints" id="t-108">Endpoints</em> included in the <em data-term="endpoints" id="t-109">Endpoints</em> <em data-term="property" id="t-110">Property</em> shall be excluded from this <em data-term="role" id="t-111">Role</em>. All other <em data-term="endpoints" id="t-112">Endpoints</em> shall be included in this <em data-term="role" id="t-113">Role</em>.</p><p>The default value of the <em data-term="endpointsexclude" id="t-114">EndpointsExclude</em> <em data-term="property" id="t-115">Property</em> shall be TRUE if the <em data-term="endpoints" id="t-116">Endpoints</em> <em data-term="property" id="t-117">Property</em> has an empty array.</p><p>The <em data-term="endpoints" id="t-118">Endpoints</em> <em data-term="property" id="t-119">Property</em> specifies the <em data-term="endpoints which shall be included or excluded from this" id="t-120">Endpoints which shall be included or excluded from this </em>Role. Each element in the array is an <em data-term="endpointtype" id="t-121">EndpointType</em> that contains an <em data-term="endpoint" id="t-122">Endpoint</em> description. The <em data-term="endpointurl" id="t-123">EndpointUrl</em> and the other <em data-term="endpoint" id="t-124">Endpoint</em> settings are compared with the configured <em data-term="endpoint" id="t-125">Endpoint</em> that is used by the <em data-term="securechannel" id="t-126">SecureChannel</em> for the <em data-term="session" id="t-127">Session</em>. The <em data-term="endpointtype" id="t-128">EndpointType</em> <em data-term="datatype" id="t-129">DataType</em> is defined in <a class="xref" data-section-id="0550069c-3852-437b-b754-3872752c64f2" data-rid="sec_4-4-2_endpointtype" href="/specs/OPC-10000-18/4.4.2">4.4.2</a>. Fields that have default values as defined in the <em data-term="endpointtype" id="t-130">EndpointType</em> <em data-term="datatype" id="t-131">DataType</em> are ignored during the comparison.</p><p>The <em data-term="customconfiguration property" id="t-132">CustomConfiguration Property</em> indicates that the configuration of the <em data-term="role" id="t-133">Role</em> and the assignment of the <em data-term="role" id="t-134">Role</em> to <em data-term="sessions" id="t-135">Sessions</em> is vendor specific. <em data-term="roles" id="t-136">Roles</em> are required to support the <em data-term="rolepermissions" id="t-137">RolePermissions</em> <em data-term="attribute" id="t-138">Attribute</em>. If a <em data-term="server" id="t-139">Server</em> want to support <em data-term="rolepermissions" id="t-140">RolePermissions</em> but is not able to support the standard <em data-term="role" id="t-141">Role</em> functionality, it can indicate this with the <em data-term="customconfiguration property" id="t-142">CustomConfiguration Property</em>. If <em data-term="customconfiguration" id="t-143">CustomConfiguration</em> is <em data-term="true" id="t-144">TRUE</em>, the <em data-term="server" id="t-145">Server</em> may hide the configuration options completely or the <em data-term="server" id="t-146">Server</em> may provide additional vendor specific configuration options.</p><p>The <em data-term="addidentity" id="t-147">AddIdentity</em> <em data-term="method" id="t-148">Method</em> adds a rule used to map a <em data-term="useridentitytoken" id="t-149">UserIdentityToken</em> to the <em data-term="role" id="t-150">Role</em>. If the <em data-term="server" id="t-151">Server</em> does not allow changes to the mapping rules, then the Method shall not be present. A <em data-term="server" id="t-152">Server</em> should prevent certain rules from being added to particular <em data-term="roles" id="t-153">Roles</em>. For example, a <em data-term="server" id="t-154">Server</em> should refuse to allow an ANONYMOUS_5 (see <a class="xref" data-section-id="0550069c-3852-437b-b754-3872752c64f2" data-rid="sec_4-4-2_endpointtype" href="/specs/OPC-10000-18/4.4.2">4.4.2</a>) mapping rule to be added to <em data-term="roles" id="t-155">Roles</em> with administrator privileges.</p><p>The <em data-term="removeidentity" id="t-156">RemoveIdentity</em> <em data-term="method" id="t-157">Method</em> removes a mapping rule used to map a <em data-term="useridentitytoken" id="t-158">UserIdentityToken</em> to the <em data-term="role" id="t-159">Role</em>. If the <em data-term="server" id="t-160">Server</em> does not allow changes to the mapping rules, then the <em data-term="method" id="t-161">Method</em> shall not be present.</p><p>The <em data-term="addapplication" id="t-162">AddApplication</em> <em data-term="method" id="t-163">Method</em> adds an <em data-term="applicationinstance certificate" id="t-164">ApplicationInstance Certificate</em> to the list of <em data-term="applications" id="t-165">Applications</em>. If the <em data-term="server" id="t-166">Server</em> does not enforce application restrictions or does not allow changes to the mapping rules for the <em data-term="role" id="t-167">Role</em> the Method shall not be present.</p><p>The <em data-term="removeapplication" id="t-168">RemoveApplication</em> <em data-term="method" id="t-169">Method</em> removes an <em data-term="applicationinstance certificate" id="t-170">ApplicationInstance Certificate</em> from the list of <em data-term="applications" id="t-171">Applications</em>. If the <em data-term="server" id="t-172">Server</em> does not enforce application restrictions or does not allow changes to the mapping rules for the <em data-term="role" id="t-173">Role</em> the <em data-term="method" id="t-174">Method</em> shall not be present.</p></section><section id="4.4.2"><h4><span class="sec-number">4.4.2</span> EndpointType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="structure describes an endpoint." id="t-1">structure describes an Endpoint. </em>The <em data-term="endpointtype" id="t-2">EndpointType</em> is formally defined in <a class="xref" data-section-id="0550069c-3852-437b-b754-3872752c64f2" data-anchor="tbl_7_endpointtype-structure" data-rid="tbl_7_endpointtype-structure" href="/specs/OPC-10000-18/4.4.2#tbl_7_endpointtype-structure">Table 7</a>.</p><figure class="table-wrap" id="tbl_7_endpointtype-structure"><figcaption>
+              Table 7 - EndpointType Structure
+            </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>EndpointType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">endpointUrl</p></td><td>String</td><td>The URL for the <em data-term="endpoint" id="t-3">Endpoint</em>.</td></tr><tr><td><p class="indent-1">securityMode</p></td><td>MessageSecurityMode</td><td><p>The type of message security.</p><p>The type <em data-term="messagesecuritymode" id="t-4">MessageSecurityMode</em> type is defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-18/2#ref_uapart4">OPC 10000-4</a>.</p><p>The default value is <em data-term="messagesecuritymode invalid." id="t-5">MessageSecurityMode Invalid.</em> The field is ignored for comparison if the default value is set.</p></td></tr><tr><td><p class="indent-1">securityPolicyUri</p></td><td>String</td><td><p>The URI of the <em data-term="securitypolicy" id="t-6">SecurityPolicy</em>.</p><p>The default value is an empty or null <em data-term="string." id="t-7">String.</em> The field is ignored for comparison if the default value is set.</p></td></tr><tr><td><p class="indent-1">transportProfileUri</p></td><td>String</td><td><p>The URI of the <em data-term="transport" id="t-8">Transport</em> <em data-term="profile" id="t-9">Profile</em>.</p><p>The default value is an empty or null <em data-term="string." id="t-10">String.</em> The field is ignored for comparison if the default value is set.</p></td></tr></tbody></table></figure><p>The <em data-term="endpointtype structure" id="t-11">EndpointType Structure</em> representation in the <em data-term="addressspace" id="t-12">AddressSpace</em> is defined in <a class="xref" data-section-id="0550069c-3852-437b-b754-3872752c64f2" data-anchor="tbl_8_endpointtype-definition" data-rid="tbl_8_endpointtype-definition" href="/specs/OPC-10000-18/4.4.2#tbl_8_endpointtype-definition">Table 8</a>.</p><figure class="table-wrap" id="tbl_8_endpointtype-definition"><figcaption>
+              Table 8 - EndpointType definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="4">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="4">EndpointType</td></tr><tr><td>IsAbstract</td><td colspan="4">False</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>IsAbstract</strong>
+                  </th><th>
+                    <strong>Description</strong>
+                  </th></tr></thead><tbody><tr><td colspan="5">Subtype of Structure defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a>.</td></tr></tbody></table><table><thead><tr><th colspan="5">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="5">Base Info ServerType</td></tr></tbody></table></figure></section><section id="4.4.3"><h4><span class="sec-number">4.4.3</span> IdentityMappingRuleType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="identitymappingruletype" id="t-1">IdentityMappingRuleType</em> structure defines a single rule for selecting a <em data-term="useridentitytoken" id="t-2">UserIdentityToken</em>. The structure is described in <a class="xref" data-section-id="460eae50-dd15-498d-a04f-e1ae677a1289" data-anchor="tbl_9_identitymappingruletype" data-rid="tbl_9_identitymappingruletype" href="/specs/OPC-10000-18/4.4.3#tbl_9_identitymappingruletype">Table 9</a>.</p><figure class="table-wrap" id="tbl_9_identitymappingruletype"><figcaption>
+              Table 9 - IdentityMappingRuleType
+            </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>IdentityMappingRuleType</td><td>Structure</td><td>Specifies a rule used to map a <em data-term="useridentitytoken" id="t-3">UserIdentityToken</em> to a <em data-term="role" id="t-4">Role</em>.</td></tr><tr><td><p class="indent-1">criteriaType</p></td><td><p>Enumeration</p><p>IdentityCriteriaType</p></td><td>The type of criteria contained in the identity mapping rule. The <em data-term="identitycriteriatype" id="t-5">IdentityCriteriaType</em> is defined in <a class="xref" data-section-id="017af472-8afc-4bd6-b2d5-46ff70e6d289" data-rid="sec_4-4-4_identitycriteriatype" href="/specs/OPC-10000-18/4.4.4">4.4.4</a>.</td></tr><tr><td><p class="indent-1">criteria</p></td><td>String</td><td>The criteria which the <em data-term="useridentitytoken" id="t-6">UserIdentityToken</em> must meet for a <em data-term="session" id="t-7">Session</em> to be mapped to the <em data-term="role" id="t-8">Role</em>. The meaning of the criteria depends on the <em data-term="criteriatype" id="t-9">criteriaType</em>. The <em data-term="criteria" id="t-10">criteria</em> shall be null or an empty string for <em data-term="anonymous," id="t-11">Anonymous,</em> <em data-term="authenticateduser" id="t-12">AuthenticatedUser</em> and <em data-term="trustedapplication" id="t-13">TrustedApplication</em>.</td></tr></tbody></table></figure><p>If the <em data-term="criteriatype" id="t-14">criteriaType</em> is <em data-term="username" id="t-15">UserName</em>, the <em data-term="criteria" id="t-16">criteria</em> is a name of a user known to the <em data-term="server" id="t-17">Server</em>. For example, the user could be the name of a local operating system account or a user managed by the server as defined in <a class="xref" data-section-id="7391a833-48f3-447c-a426-69289b5d3ffc" data-rid="sec_5-2_usermanagementtype" href="/specs/OPC-10000-18/5.2">5.2</a>.</p><p>If the <em data-term="criteriatype" id="t-18">criteriaType</em> is <em data-term="thumbprint" id="t-19">Thumbprint</em>, the <em data-term="criteria" id="t-20">criteria</em> is a thumbprint of a user <em data-term="certificate" id="t-21">Certificate</em>. For this criteria, the thumbprint shall be encoded as a hexadecimal string with upper case characters and without spaces.</p><p>If the <em data-term="criteriatype" id="t-22">criteriaType</em> is <em data-term="role" id="t-23">Role</em>, the <em data-term="criteria" id="t-24">criteria</em> is a name of a restriction found in the <em data-term="access token" id="t-25">Access Token</em>. For example, the <em data-term="role" id="t-26">Role</em> &quot;subscriber&quot; may only be allowed to access <em data-term="pubsub" id="t-27">PubSub</em> related <em data-term="nodes" id="t-28">Nodes</em>. If the <em data-term="issuedtokentype" id="t-29">issuedTokenType</em> of the <em data-term="access" id="t-30">Access</em> <em data-term="token" id="t-31">Token</em> is &quot;<a class="ext-link" href="http://opcfoundation.org/UA/UserToken#JWT”" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/UserToken#JWT&quot;</a>, the <em data-term="criteria" id="t-32">criteria</em> contains one of the entries in the roles array of the JWT <em data-term="issuedidentitytoken" id="t-33">IssuedIdentityToken</em>. If &quot;iss&quot; is present in the JWT <em data-term="issuedidentitytoken" id="t-34">IssuedIdentityToken</em>, the criteria is prepended by the value of &quot;iss&quot; followed by a '/' (slash).</p><p>If the <em data-term="criteriatype" id="t-35">criteriaType</em> is <em data-term="groupid" id="t-36">GroupId</em>, the <em data-term="criteria" id="t-37">criteria</em> is a generic text identifier for a user group specific to the <em data-term="authorization service." id="t-38">Authorization Service.</em> For example, an <em data-term="authorization service" id="t-39">Authorization Service</em> providing access to an Active Directory may add one or more Windows Security Groups to the <em data-term="access token" id="t-40">Access Token</em>. <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart6" data-rid="ref_uapart6" href="/specs/OPC-10000-18/2#ref_uapart6">OPC 10000-6</a> provides details on how groups are added to <em data-term="access tokens" id="t-41">Access Tokens</em>. If the <em data-term="issuedtokentype" id="t-42">issuedTokenType</em> of the <em data-term="access" id="t-43">Access</em> <em data-term="token" id="t-44">Token</em> is &quot;<a class="ext-link" href="http://opcfoundation.org/UA/UserToken#JWT”" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/UserToken#JWT&quot;</a>, the <em data-term="criteria" id="t-45">criteria</em> contain one of the entries in the groups array of the JWT <em data-term="issuedidentitytoken" id="t-46">IssuedIdentityToken</em>. If &quot;iss&quot; is present in the JWT <em data-term="issuedidentitytoken" id="t-47">IssuedIdentityToken</em>, the <em data-term="criteria" id="t-48">criteria</em> is prepended by the value of &quot;iss&quot; followed by a '/' (slash).</p><p>If the <em data-term="criteriatype" id="t-49">criteriaType</em> is <em data-term="anonymous" id="t-50">Anonymous</em>, the <em data-term="criteria" id="t-51">criteria</em> shall be null or an empty string. The <em data-term="criteriatype" id="t-52">criteriaType</em> applies if no user credentials have been provided.</p><p>If the <em data-term="criteriatype" id="t-53">criteriaType</em> is <em data-term="authenticateduser" id="t-54">AuthenticatedUser</em>, the <em data-term="criteria" id="t-55">criteria</em> shall be null or an empty string. The <em data-term="criteriatype" id="t-56">criteriaType</em> applies if any valid user credentials have been provided.</p><p>If the <em data-term="criteriatype" id="t-57">criteriaType</em> is <em data-term="trustedapplication" id="t-58">TrustedApplication</em>, the <em data-term="criteria" id="t-59">criteria</em> shall be null or an empty string. The <em data-term="criteriatype" id="t-60">criteriaType</em> applies for any <em data-term="client" id="t-61">Client</em> application with a trusted <em data-term="applicationinstance" id="t-62">ApplicationInstance</em> <em data-term="certificate" id="t-63">Certificate</em>. The <em data-term="client certificate" id="t-64">Client Certificate</em> shall be trusted by the <em data-term="server" id="t-65">Server</em> and the <em data-term="session" id="t-66">Session</em> shall use at least a signed communication channel.</p><p>If the <em data-term="criteriatype" id="t-67">criteriaType</em> is <em data-term="application" id="t-68">Application</em>, the <em data-term="criteria" id="t-69">criteria</em> is the <em data-term="applicationuri" id="t-70">ApplicationUri</em> from the <em data-term="client" id="t-71">Client</em> <em data-term="certificate" id="t-72">Certificate</em> used for the <em data-term="session" id="t-73">Session</em>. The <em data-term="client certificate" id="t-74">Client Certificate</em> shall be trusted by the <em data-term="server" id="t-75">Server</em> and the <em data-term="session" id="t-76">Session</em> shall use at least a signed communication channel. This criteria type is used if a <em data-term="role" id="t-77">Role</em> should be granted to a <em data-term="session" id="t-78">Session</em> for <em data-term="application authentication" id="t-79">Application Authentication</em> with <em data-term="anonymous" id="t-80">Anonymous</em> <em data-term="useridentitytoken" id="t-81">UserIdentityToken</em>. If a <em data-term="role" id="t-82">Role</em> should be granted to a <em data-term="session" id="t-83">Session</em> for <em data-term="application authentication" id="t-84">Application Authentication</em> combined with <em data-term="user authentication" id="t-85">User Authentication</em>, the <em data-term="applications property" id="t-86">Applications Property</em> on the <em data-term="roletype" id="t-87">RoleType</em> is combined with the <em data-term="identities property" id="t-88">Identities Property</em> on the <em data-term="roletype" id="t-89">RoleType</em> as defined in <a class="xref" data-section-id="14f00792-b3b1-462a-8c6b-8b7d923f58b5" data-rid="sec_4-4-1_roletype-definition" href="/specs/OPC-10000-18/4.4.1">4.4.1</a>.</p><p>If the <em data-term="criteriatype" id="t-90">criteriaType</em> is <em data-term="x509subject" id="t-91">X509Subject</em>, the criteria is the X509 subject name of a <em data-term="certificate" id="t-92">Certificate</em> of a user which is trusted by the <em data-term="server" id="t-93">Server</em> or the X509 subject name of an issuer of the user <em data-term="certificate" id="t-94">Certificate</em>. The format of the subject name criteria consists of a sequence of name value pairs separated by a '/'. The name shall be one of entries in <a class="xref" data-section-id="460eae50-dd15-498d-a04f-e1ae677a1289" data-anchor="tbl_10_order-for-subject-name-criteria" data-rid="tbl_10_order-for-subject-name-criteria" href="/specs/OPC-10000-18/4.4.3#tbl_10_order-for-subject-name-criteria">Table 10</a> and shall be followed by a '=' and then followed by the value, which is always enclosed in double quotes ('&quot;'). The order shall be by the order shown in <a class="xref" data-section-id="460eae50-dd15-498d-a04f-e1ae677a1289" data-anchor="tbl_10_order-for-subject-name-criteria" data-rid="tbl_10_order-for-subject-name-criteria" href="/specs/OPC-10000-18/4.4.3#tbl_10_order-for-subject-name-criteria">Table 10</a> with the lowest number first. Every value from <a class="xref" data-section-id="460eae50-dd15-498d-a04f-e1ae677a1289" data-anchor="tbl_10_order-for-subject-name-criteria" data-rid="tbl_10_order-for-subject-name-criteria" href="/specs/OPC-10000-18/4.4.3#tbl_10_order-for-subject-name-criteria">Table 10</a> present in the <em data-term="certificate" id="t-95">Certificate</em> shall be included in the criteria, others must not be included. The value may be any printable character except for '&quot;'. For example: CN=&quot;User Name&quot;/O=&quot;Company&quot;. <a class="xref" data-section-id="460eae50-dd15-498d-a04f-e1ae677a1289" data-anchor="tbl_10_order-for-subject-name-criteria" data-rid="tbl_10_order-for-subject-name-criteria" href="/specs/OPC-10000-18/4.4.3#tbl_10_order-for-subject-name-criteria">Table 10</a> contains all subject name attributes where support is required by X509 and some commonly used attributes where support is optional. Additional fields may be added in the future. If one name is used multiple times in the certificate, the name is also repeated in the criteria. The entries with the same name are entered in the order they appear in the <em data-term="certificate" id="t-96">Certificate</em>. All names listed in <a class="xref" data-section-id="460eae50-dd15-498d-a04f-e1ae677a1289" data-anchor="tbl_10_order-for-subject-name-criteria" data-rid="tbl_10_order-for-subject-name-criteria" href="/specs/OPC-10000-18/4.4.3#tbl_10_order-for-subject-name-criteria">Table 10</a> that are included in the X509 subject name shall match the content of the criteria <em data-term="string" id="t-97">String</em>. Names not included in <a class="xref" data-section-id="460eae50-dd15-498d-a04f-e1ae677a1289" data-anchor="tbl_10_order-for-subject-name-criteria" data-rid="tbl_10_order-for-subject-name-criteria" href="/specs/OPC-10000-18/4.4.3#tbl_10_order-for-subject-name-criteria">Table 10</a> are ignored.</p><figure class="table-wrap" id="tbl_10_order-for-subject-name-criteria"><figcaption>
+              Table 10 - Order for subject name criteria
+            </figcaption><table><thead><tr><th>Order</th><th>Name</th><th>Value</th></tr></thead><tbody><tr><td>1</td><td>CN</td><td>Common Name</td></tr><tr><td>2</td><td>O</td><td>Organization</td></tr><tr><td>3</td><td>OU</td><td>Organization Unit</td></tr><tr><td>4</td><td>DC</td><td>Domain Component</td></tr><tr><td>5</td><td>L</td><td>Locality</td></tr><tr><td>6</td><td>S</td><td>State</td></tr><tr><td>7</td><td>C</td><td>Country</td></tr><tr><td>8</td><td>dnQualifier</td><td>Distinguished name qualifier</td></tr><tr><td>9</td><td>serialNumber</td><td>Serial number</td></tr></tbody></table></figure><p>The <em data-term="identitymappingruletype structure" id="t-98">IdentityMappingRuleType Structure</em> representation in the <em data-term="addressspace" id="t-99">AddressSpace</em> is defined in <a class="xref" data-section-id="460eae50-dd15-498d-a04f-e1ae677a1289" data-anchor="tbl_11_identitymappingruletype-definition" data-rid="tbl_11_identitymappingruletype-definition" href="/specs/OPC-10000-18/4.4.3#tbl_11_identitymappingruletype-definition">Table 11</a>.</p><figure class="table-wrap" id="tbl_11_identitymappingruletype-definition"><figcaption>
+              Table 11 - IdentityMappingRuleType definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="4">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="4">IdentityMappingRuleType</td></tr><tr><td>IsAbstract</td><td colspan="4">False</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>IsAbstract</strong>
+                  </th><th>
+                    <strong>Description</strong>
+                  </th></tr></thead><tbody><tr><td colspan="5">Subtype of Structure defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a>.</td></tr></tbody></table><table><thead><tr><th colspan="5">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="5">Base Info ServerType</td></tr></tbody></table></figure></section><section id="4.4.4"><h4><span class="sec-number">4.4.4</span> IdentityCriteriaType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p id="ref_415521801">The <em data-term="identitycriteriatype" id="t-1">IdentityCriteriaType</em> Enumeration is defined in <a class="xref" data-section-id="017af472-8afc-4bd6-b2d5-46ff70e6d289" data-anchor="tbl_12_identitycriteriatype-values" data-rid="tbl_12_identitycriteriatype-values" href="/specs/OPC-10000-18/4.4.4#tbl_12_identitycriteriatype-values">Table 12</a>.</p><figure class="table-wrap" id="tbl_12_identitycriteriatype-values"><figcaption>
+              Table 12 - IdentityCriteriaType Values
+            </figcaption><table><thead><tr><th>Name</th><th>Value</th><th>Description</th></tr></thead><tbody><tr><td>UserName</td><td>1</td><td>The rule specifies a UserName from a <em data-term="usernameidentitytoken" id="t-2">UserNameIdentityToken</em>.</td></tr><tr><td>Thumbprint</td><td>2</td><td>The rule specifies the <em data-term="thumbprint" id="t-3">Thumbprint</em> of a user <em data-term="certificate" id="t-4">Certificate</em>.</td></tr><tr><td>Role</td><td>3</td><td>The rule is a <em data-term="role" id="t-5">Role</em> specified in an <em data-term="access token" id="t-6">Access Token</em>.</td></tr><tr><td>GroupId</td><td>4</td><td>The rule is a user group specified in the <em data-term="access token." id="t-7">Access Token.</em></td></tr><tr><td>Anonymous</td><td>5</td><td>The rule specifies <em data-term="anonymous useridentitytoken." id="t-8">Anonymous UserIdentityToken.</em></td></tr><tr><td>AuthenticatedUser</td><td>6</td><td>The rule specifies any non <em data-term="anonymous" id="t-9">Anonymous</em> <em data-term="useridentitytoken." id="t-10">UserIdentityToken.</em></td></tr><tr><td>Application</td><td>7</td><td>The rule specifies an application identity.</td></tr><tr><td>X509Subject</td><td>8</td><td>The rule specifies the X509 subject name of a user <em data-term="certificate" id="t-11">Certificate</em> or the issuerof the user <em data-term="certificate" id="t-12">Certificate</em>.</td></tr><tr><td>TrustedApplication</td><td>9</td><td>The rule specifies any trusted application that has been authenticated with a trusted <em data-term="applicationinstance" id="t-13">ApplicationInstance</em> <em data-term="certificate" id="t-14">Certificate</em> (see <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-18/2#ref_uapart4">OPC 10000-4</a>) and uses at a signed or signed and encrypted communication channel.</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-15">AddressSpace</em> is defined in <a class="xref" data-section-id="017af472-8afc-4bd6-b2d5-46ff70e6d289" data-anchor="tbl_13_identitycriteriatype-definition" data-rid="tbl_13_identitycriteriatype-definition" href="/specs/OPC-10000-18/4.4.4#tbl_13_identitycriteriatype-definition">Table 13</a>.</p><figure class="table-wrap" id="tbl_13_identitycriteriatype-definition"><figcaption>
+              Table 13 - IdentityCriteriaType Definition
+            </figcaption><table><tbody><tr><td colspan="2">
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">IdentityCriteriaType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th colspan="2">
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of the Enumeration type defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td>HasProperty</td><td colspan="2">Variable</td><td>EnumValues</td><td>EnumValueType []</td><td>PropertyType</td><td></td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Base Info ServerType</td></tr></tbody></table></figure></section><section id="4.4.5"><h4><span class="sec-number">4.4.5</span> AddIdentity Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to add an identity mapping rule to a <em data-term="role" id="t-2">Role</em>.</p><p>The <em data-term="client" id="t-3">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin role" id="t-4">SecurityAdmin Role</em> when invoking this <em data-term="method" id="t-5">Method</em> on the <em data-term="server" id="t-6">Server</em>.</p><p>Signature</p><pre><code>	AddIdentity (
+		[in]	IdentityMappingRuleType Rule
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Rule</td><td>The rule to add. </td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>
+                    Bad_InvalidArgument
+                  </td><td>The rule is not valid. </td></tr><tr><td>Bad_RequestNotAllowed</td><td>The rule cannot be added to the <em data-term="role" id="t-7">Role</em> because of <em data-term="server" id="t-8">Server</em> imposed restrictions.</td></tr><tr><td>Bad_NotSupported</td><td>The rule is not supported by the <em data-term="server" id="t-9">Server</em>.</td></tr><tr><td>Bad_AlreadyExists</td><td>An equivalent rule already exists.</td></tr><tr><td>Bad_ResourceUnavailable</td><td>The <em data-term="server" id="t-10">Server</em> does not have enough resources to add the identity mapping.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The session user is not allowed to configure the object.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The <em data-term="securechannel" id="t-11">SecureChannel</em> is not encrypted.</td></tr></tbody></table></figure><p>The <em data-term="addidentity" id="t-12">AddIdentity</em> <em data-term="method" id="t-13">Method</em> representation in the <em data-term="addressspace" id="t-14">AddressSpace</em> is formally defined in <a class="xref" data-section-id="57a76502-3bb4-417a-8c32-c68f2a265125" data-anchor="tbl_14_addidentity-method-addressspace-definition" data-rid="tbl_14_addidentity-method-addressspace-definition" href="/specs/OPC-10000-18/4.4.5#tbl_14_addidentity-method-addressspace-definition">Table 14</a>.</p><figure class="table-wrap" id="tbl_14_addidentity-method-addressspace-definition"><figcaption>
+              Table 14 - AddIdentity Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">AddIdentity</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security Role Server IdentityManagement</td></tr></tbody></table></figure></section><section id="4.4.6"><h4><span class="sec-number">4.4.6</span> RemoveIdentity Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to remove an identity mapping rule from a <em data-term="role" id="t-2">Role</em>.</p><p>The <em data-term="client" id="t-3">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin" id="t-4">SecurityAdmin</em> <em data-term="role" id="t-5">Role</em> when invoking this <em data-term="method" id="t-6">Method</em> on the <em data-term="server" id="t-7">Server</em>.</p><p>Signature</p><pre><code>	RemoveIdentity (
+		[in]	IdentityMappingRuleType Rule
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Rule</td><td>The Rule to remove. </td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_NotFound</td><td>The rule does not exist.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The session user is not allowed to configure the object.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The <em data-term="securechannel" id="t-8">SecureChannel</em> is not encrypted.</td></tr></tbody></table></figure><p>The <em data-term="removeidentity" id="t-9">RemoveIdentity</em> <em data-term="method" id="t-10">Method</em> representation in the <em data-term="addressspace" id="t-11">AddressSpace</em> is formally defined in <a class="xref" data-section-id="f1febc7a-998e-499c-b2e6-4ca8aae0f81e" data-anchor="tbl_15_removeidentity-method-addressspace-definition" data-rid="tbl_15_removeidentity-method-addressspace-definition" href="/specs/OPC-10000-18/4.4.6#tbl_15_removeidentity-method-addressspace-definition">Table 15</a>.</p><figure class="table-wrap" id="tbl_15_removeidentity-method-addressspace-definition"><figcaption>
+              Table 15 - RemoveIdentity Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RemoveIdentity</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security Role Server IdentityManagement</td></tr></tbody></table></figure></section><section id="4.4.7"><h4><span class="sec-number">4.4.7</span> AddApplication Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to add an application mapping rule to a <em data-term="role" id="t-2">Role</em>.</p><p>The <em data-term="client" id="t-3">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin" id="t-4">SecurityAdmin</em> <em data-term="role" id="t-5">Role</em> when invoking this <em data-term="method" id="t-6">Method</em> on the <em data-term="server" id="t-7">Server</em>.</p><p>Signature</p><pre><code>	AddApplication (
+		[in]	String ApplicationUri
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>ApplicationUri</td><td>The <em data-term="applicationuri" id="t-8">ApplicationUri</em> for the application. </td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>
+                    Bad_InvalidArgument
+                  </td><td>The <em data-term="applicationuri" id="t-9">ApplicationUri</em> is not valid. </td></tr><tr><td>Bad_RequestNotAllowed</td><td>The mapping cannot be added to the <em data-term="role" id="t-10">Role</em> because of <em data-term="server" id="t-11">Server</em> imposed restrictions.</td></tr><tr><td>Bad_AlreadyExists</td><td>The ApplicationUri is already assigned to the <em data-term="role" id="t-12">Role</em>.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The session user is not allowed to configure the object.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The <em data-term="securechannel" id="t-13">SecureChannel</em> is not encrypted.</td></tr><tr><td>Bad_ResourceUnavailable</td><td>The <em data-term="server" id="t-14">Server</em> does not have enough resources to add the application.</td></tr></tbody></table></figure><p>The <em data-term="addapplication" id="t-15">AddApplication</em> <em data-term="method" id="t-16">Method</em> representation in the <em data-term="addressspace" id="t-17">AddressSpace</em> is formally defined in <a class="xref" data-section-id="74cb6472-b419-4b19-94cd-66206f06df50" data-anchor="tbl_16_addapplication-method-addressspace-definition" data-rid="tbl_16_addapplication-method-addressspace-definition" href="/specs/OPC-10000-18/4.4.7#tbl_16_addapplication-method-addressspace-definition">Table 16</a>.</p><figure class="table-wrap" id="tbl_16_addapplication-method-addressspace-definition"><figcaption>
+              Table 16 - AddApplication Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">AddApplication</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security Role Server Restrict Applications</td></tr></tbody></table></figure></section><section id="4.4.8"><h4><span class="sec-number">4.4.8</span> RemoveApplication Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to remove an application mapping rule from a <em data-term="role" id="t-2">Role</em>.</p><p>The <em data-term="client" id="t-3">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin" id="t-4">SecurityAdmin</em> <em data-term="role" id="t-5">Role</em> when invoking this <em data-term="method" id="t-6">Method</em> on the <em data-term="server" id="t-7">Server</em>.</p><p>Signature</p><pre><code>	RemoveApplication (
+		[in]	String ApplicationUri
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>ApplicationUri</td><td>The <em data-term="applicationuri" id="t-8">ApplicationUri</em> for the application. </td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_NotFound</td><td>The ApplicationUri is not assigned to the <em data-term="role" id="t-9">Role</em>.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The session user is not allowed to configure the object.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The <em data-term="securechannel" id="t-10">SecureChannel</em> is not encrypted.</td></tr></tbody></table></figure><p>The <em data-term="removeapplication method" id="t-11">RemoveApplication Method</em> representation in the <em data-term="addressspace" id="t-12">AddressSpace</em> is formally defined in <a class="xref" data-section-id="260b7f37-512c-4a90-be68-1731b5f24c60" data-anchor="tbl_17_removeapplication-method-addressspace-definition" data-rid="tbl_17_removeapplication-method-addressspace-definition" href="/specs/OPC-10000-18/4.4.8#tbl_17_removeapplication-method-addressspace-definition">Table 17</a>.</p><figure class="table-wrap" id="tbl_17_removeapplication-method-addressspace-definition"><figcaption>
+              Table 17 - RemoveApplication Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RemoveApplication</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security Role Server Restrict Applications</td></tr></tbody></table></figure></section><section id="4.4.9"><h4><span class="sec-number">4.4.9</span> AddEndpoint Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to add an endpoint mapping rule to a <em data-term="role" id="t-2">Role</em>.</p><p>The <em data-term="client" id="t-3">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin" id="t-4">SecurityAdmin</em> <em data-term="role" id="t-5">Role</em> when invoking this <em data-term="method" id="t-6">Method</em> on the <em data-term="server" id="t-7">Server</em>.</p><p>Signature</p><pre><code>	AddEndpoint (
+		[in]	EndpointType Endpoint
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Endpoint</td><td>The <em data-term="endpoint to add" id="t-8">Endpoint to add</em>. </td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>
+                    Bad_InvalidArgument
+                  </td><td>The <em data-term="endpointurl" id="t-9">EndpointUrl </em>is not valid. </td></tr><tr><td>Bad_RequestNotAllowed</td><td>The mapping cannot be added to the <em data-term="role" id="t-10">Role</em> because of <em data-term="server" id="t-11">Server</em> imposed restrictions.</td></tr><tr><td>Bad_AlreadyExists</td><td>The <em data-term="endpoint" id="t-12">Endpoint</em> with the passed settings is already assigned to the <em data-term="role" id="t-13">Role</em>.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The session user is not allowed to configure the object.</td></tr><tr><td>Bad_ResourceUnavailable</td><td>The <em data-term="server" id="t-14">Server</em> does not have enough resources to add the endpoint.</td></tr></tbody></table></figure><p>The <em data-term="addendpoint method" id="t-15">AddEndpoint Method</em> representation in the <em data-term="addressspace" id="t-16">AddressSpace</em> is formally defined in <a class="xref" data-section-id="d4f92706-5249-4ae4-b402-3100aede65e6" data-anchor="tbl_18_addendpoint-method-addressspace-definition" data-rid="tbl_18_addendpoint-method-addressspace-definition" href="/specs/OPC-10000-18/4.4.9#tbl_18_addendpoint-method-addressspace-definition">Table 18</a>.</p><figure class="table-wrap" id="tbl_18_addendpoint-method-addressspace-definition"><figcaption>
+              Table 18 - AddEndpoint Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">AddEndpoint</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security Role Server Restrict Endpoints</td></tr></tbody></table></figure></section><section id="4.4.10"><h4><span class="sec-number">4.4.10</span> RemoveEndpoint Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to remove an endpoint mapping rule from a <em data-term="role" id="t-2">Role</em>.</p><p>The <em data-term="client" id="t-3">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin" id="t-4">SecurityAdmin</em> <em data-term="role" id="t-5">Role</em> when invoking this <em data-term="method" id="t-6">Method</em> on the <em data-term="server" id="t-7">Server</em>.</p><p>Signature</p><pre><code>	RemoveEndpoint (
+		[in]	EndpointType Endpoint
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Endpoint</td><td>The <em data-term="endpoint to remove" id="t-8">Endpoint to remove</em>. </td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_NotFound</td><td>The <em data-term="endpointurl" id="t-9">EndpointUrl </em>is not assigned to the <em data-term="role" id="t-10">Role</em>.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The session user is not allowed to configure the object.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The <em data-term="securechannel" id="t-11">SecureChannel</em> is not encrypted.</td></tr></tbody></table></figure><p>The <em data-term="removeendpoint method" id="t-12">RemoveEndpoint Method</em> representation in the <em data-term="addressspace" id="t-13">AddressSpace</em> is formally defined in <a class="xref" data-section-id="d047dd80-479f-4a71-8c31-807e2b7a91bf" data-anchor="tbl_19_removeendpoint-method-addressspace-definition" data-rid="tbl_19_removeendpoint-method-addressspace-definition" href="/specs/OPC-10000-18/4.4.10#tbl_19_removeendpoint-method-addressspace-definition">Table 19</a>.</p><figure class="table-wrap" id="tbl_19_removeendpoint-method-addressspace-definition"><figcaption>
+              Table 19 - RemoveEndpoint Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RemoveEndpoint</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security Role Server Restrict Endpoints</td></tr></tbody></table></figure></section><section id="4.5"><h3><span class="sec-number">4.5</span> RoleMappingRuleChangedAuditEventType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="event" id="t-1">Event</em> is raised when a mapping rule for a<em data-term="role" id="t-2"> Role</em> is changed.</p><p>This is the result of calling any of the add or remove <em data-term="methods" id="t-3">Methods</em> defined on the <em data-term="roletype" id="t-4">RoleType</em>.</p><p>It shall be raised when the <em data-term="addidentity, removeidentity, addapplication, removeapplication, addendpoint" id="t-5">AddIdentity, RemoveIdentity, AddApplication, RemoveApplication, AddEndpoint</em> or <em data-term="removeendpoint" id="t-6">RemoveEndpoint</em> Method causes an update to a <em data-term="role" id="t-7">Role</em>.</p><p>Its representation in the <em data-term="addressspace" id="t-8">AddressSpace</em> is formally defined in <a class="xref" data-section-id="941f2f20-a9c0-4dbb-aba2-e38f5745a658" data-anchor="tbl_20_rolemappingrulechangedauditeventtype-definition" data-rid="tbl_20_rolemappingrulechangedauditeventtype-definition" href="/specs/OPC-10000-18/4.5#tbl_20_rolemappingrulechangedauditeventtype-definition">Table 20</a>.</p><figure class="table-wrap" id="tbl_20_rolemappingrulechangedauditeventtype-definition"><figcaption>
+            Table 20 - RoleMappingRuleChangedAuditEventType definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">RoleMappingRuleChangedAuditEventType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">True</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName </strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>ModellingRule</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the <em data-term="auditupdatemethodeventtype" id="t-9">AuditUpdateMethodEventType</em> defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Security Role Server Base Eventing</td></tr></tbody></table></figure><p>This <em data-term="eventtype" id="t-10">EventType</em> inherits all <em data-term="properties" id="t-11">Properties</em> of the <em data-term="auditupdatemethodeventtype" id="t-12">AuditUpdateMethodEventType</em>. Their semantics are defined in<strong> </strong><a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a>.</p></section><section id="5"><h2><span class="sec-number">5</span> User Management Model</h2></section><section id="5.1"><h3><span class="sec-number">5.1</span> General</h3><p>The <em data-term="identitycriteriatype username" id="t-1">IdentityCriteriaType UserName</em> requires a local verification of user name and password to be able to assign the corresponding role. Such users can be managed by the operating sytem or by the OPC UA <em data-term="server" id="t-2">Server</em>.</p><p>The chapter defines a standard API for the management of a user list in the OPC UA <em data-term="server." id="t-3">Server.</em></p><p>
+          <a class="xref" data-section-id="9db7a76d-36e1-42f8-8dc1-7083514dec82" data-anchor="fig_2_user-management-overview" data-rid="fig_2_user-management-overview" href="/specs/OPC-10000-18/5.1#fig_2_user-management-overview">Figure 2</a> depicts the <em data-term="objecttypes" id="t-4">ObjectTypes</em>, <em data-term="objects" id="t-5">Objects</em> and their components used to represent the user management. The <em data-term="serverconfiguration object" id="t-6">ServerConfiguration Object</em> is defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart12" data-rid="ref_uapart12" href="/specs/OPC-10000-18/2#ref_uapart12">OPC 10000-12</a>.</p><figure id="fig_2_user-management-overview"><img class="figure-img" src="/img/b4ab0fd2cbfe73a7fcb79fd140b94fe20bdd8b2099fa7d31ea5fab1359d2635f.png" alt="" /><figcaption>Figure 2 - User management overview</figcaption></figure></section><section id="5.2"><h3><span class="sec-number">5.2</span> UserManagementType</h3></section><section id="5.2.1"><h4><span class="sec-number">5.2.1</span> UserManagementType definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="usermanagement" id="t-1">UserManagement</em> <em data-term="object" id="t-2">Object </em>defined in<em data-term="" id="t-3"> </em><a class="xref" data-section-id="cf81b65e-72fc-478e-9f66-f6347194dee8" data-rid="sec_5-3_usermanagement" href="/specs/OPC-10000-18/5.3"><em data-term="5.3" id="t-4">5.3</em></a> is a <em data-term="usermanagementtype" id="t-5">UserManagementType</em> which is formally defined in <a class="xref" data-section-id="6b3c4c88-5bdf-45f5-86c5-3ad881f2ee67" data-anchor="tbl_21_usermanagementtype-definition" data-rid="tbl_21_usermanagementtype-definition" href="/specs/OPC-10000-18/5.2.1#tbl_21_usermanagementtype-definition">Table 21</a>.</p><figure class="table-wrap" id="tbl_21_usermanagementtype-definition"><figcaption>
+              Table 21 - UserManagementType definition
+            </figcaption><table><tbody><tr><td>
+                    <em data-term="attribute" id="t-6">
+                      <strong>Attribute</strong>
+                    </em>
+                  </td><td colspan="5">
+                    <em data-term="value" id="t-7">
+                      <strong>Value</strong>
+                    </em>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">UserManagementType</td></tr><tr><td>IsAbstract</td><td colspan="5">False</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <em data-term="node" id="t-8">
+                      <strong>Node</strong>
+                    </em>
+                    <strong> Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Modelling Rule</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Subtype of <em data-term="baseobjecttype" id="t-9">BaseObjectType </em>defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td>HasProperty</td><td>Variable</td><td>Users</td><td>UserManagementDataType[]</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>PasswordLength</td><td>Range</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>PasswordOptions</td><td>PasswordOptionsMask</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>PasswordRestrictions</td><td>LocalizedText</td><td>PropertyType</td><td>Optional</td></tr><tr><td>HasComponent</td><td>Method</td><td>AddUser</td><td colspan="2">Defined in <a class="xref" data-section-id="d062cd6e-a16e-447f-96be-d9496199362d" data-rid="sec_5-2-5_adduser-method" href="/specs/OPC-10000-18/5.2.5">5.2.5</a>.</td><td>Mandatory</td></tr><tr><td>HasComponent</td><td>Method</td><td>ModifyUser</td><td colspan="2">Defined in <a class="xref" data-section-id="c8e09c30-c8d5-447b-b46e-88f94ff7e7c2" data-rid="sec_5-2-6_modifyuser-method" href="/specs/OPC-10000-18/5.2.6">5.2.6</a>.</td><td>Mandatory</td></tr><tr><td>HasComponent</td><td>Method</td><td>RemoveUser</td><td colspan="2">Defined in <a class="xref" data-section-id="e3cf11c9-f38a-49ae-9f4a-39ca5329174b" data-rid="sec_5-2-7_removeuser-method" href="/specs/OPC-10000-18/5.2.7">5.2.7</a>.</td><td>Mandatory</td></tr><tr><td>HasComponent</td><td>Method</td><td>ChangePassword</td><td colspan="2">Defined in <a class="xref" data-section-id="b6d06077-7ccd-41c9-af70-158cb7083c45" data-rid="sec_5-2-8_changepassword-method" href="/specs/OPC-10000-18/5.2.8">5.2.8</a>.</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security User Management Server</td></tr></tbody></table></figure><p>The <em data-term="property" id="t-10">Property</em> <em data-term="users" id="t-11">Users</em> and the <em data-term="methods" id="t-12">Methods</em> AddUser, ModifyUser and RemoveUser contain sensitive security related information and shall only be readable and callable by authorized administrators through an encrypted channel.</p><p>The the <em data-term="changepassword" id="t-13">ChangePassword </em>Method requires an encrypted channel and can be called by the <em data-term="session" id="t-14">Session</em> user if the user token type for the <em data-term="session" id="t-15">Session</em> is USERNAME.</p><p>The <em data-term="users" id="t-16">Users</em> <em data-term="property" id="t-17">Property</em> specifies the currently configured users and their settings as array of <em data-term="usermanagementdatatype" id="t-18">UserManagementDataType</em> <em data-term="structure" id="t-19">Structure</em> defined in <a class="xref" data-section-id="9b7e65b1-b096-4349-8c6b-7dde611d3977" data-rid="sec_5-2-4_usermanagementdatatype" href="/specs/OPC-10000-18/5.2.4">5.2.4</a>.</p><p>The <em data-term="property passwordlength" id="t-20">Property PasswordLength</em> defines the minimum and maximum length requirement for setting the password. A value of 0 for low indicates no limit for minimum and 0 for high indicates no limit for maximum password length. The <em data-term="range" id="t-21">Range</em> <em data-term="datatype" id="t-22">DataType</em> is defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart8" data-rid="ref_uapart8" href="/specs/OPC-10000-18/2#ref_uapart8">OPC 10000-8</a>.</p><p>The <em data-term="property passwordoptions" id="t-23">Property PasswordOptions</em> defines the password features and requirements for setting a password in a bit mask defined by the <em data-term="passwordoptionsmask" id="t-24">PasswordOptionsMask</em> <em data-term="datatype" id="t-25">DataType</em>. If the <em data-term="server" id="t-26">Server</em> does not define any special requirements nor does not support enhanced features for the password management, all bits in the bit mask are set to false.</p><p>The <em data-term="property passwordrestrictions" id="t-27">Property PasswordRestrictions</em> allows a <em data-term="server" id="t-28">Server</em> to provide additional explanations about the rules applied to new passwords accepted by the <em data-term="server" id="t-29">Server</em>.</p></section><section id="5.2.2"><h4><span class="sec-number">5.2.2</span> PasswordOptionsMask</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="datatype" id="t-1">DataType</em> <em data-term="passwordoptionsmask" id="t-2">PasswordOptionsMask</em> is formally defined in <a class="xref" data-section-id="d50544d8-f374-4fea-aa38-366e63be66f0" data-anchor="tbl_22_passwordoptionsmask-values" data-rid="tbl_22_passwordoptionsmask-values" href="/specs/OPC-10000-18/5.2.2#tbl_22_passwordoptionsmask-values">Table 22</a>.</p><figure class="table-wrap" id="tbl_22_passwordoptionsmask-values"><figcaption>
+              Table 22 - PasswordOptionsMask values
+            </figcaption><table><tbody><tr><td>
+                    <strong>Value</strong>
+                  </td><td>
+                    <strong>Bit No.</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>SupportInitialPasswordChange</td><td>0</td><td>Indicates if the server supports the feature to require a password change after the creation of the user.</td></tr><tr><td>SupportDisableUser</td><td>1</td><td>Indicates if the server supports to disable a user.</td></tr><tr><td>SupportDisableDeleteForUser</td><td>2</td><td>Indicates if the server supports the configuration <em data-term="nodelete" id="t-3">NoDelete</em> for a user.</td></tr><tr><td>SupportNoChangeForUser</td><td>3</td><td>Indicates if the server supports the configuration <em data-term="nochangebyuser" id="t-4">NoChangeByUser</em> for a user.</td></tr><tr><td>SupportDescriptionForUser</td><td>4</td><td>Indicates if the server supports to management of a description for the user.</td></tr><tr><td>RequiresUpperCaseCharacters</td><td>5</td><td>Indicates if an upper case ASCII character is required in a password.</td></tr><tr><td>RequiresLowerCaseCharacters</td><td>6</td><td>Indicates if a lower case ASCII character is required in a password.</td></tr><tr><td>RequiresDigitCharacters</td><td>7</td><td>Indicates if a digit ASCII character is required in a password.</td></tr><tr><td>RequiresSpecialCharacters</td><td>8</td><td>Indicates if a special character is required in a password.</td></tr></tbody></table></figure><p>The <em data-term="passwordoptionsmask" id="t-5">PasswordOptionsMask</em> representation in the <em data-term="addressspace" id="t-6">AddressSpace</em> is defined in <a class="xref" data-section-id="d50544d8-f374-4fea-aa38-366e63be66f0" data-anchor="tbl_23_passwordoptionsmask-definition" data-rid="tbl_23_passwordoptionsmask-definition" href="/specs/OPC-10000-18/5.2.2#tbl_23_passwordoptionsmask-definition">Table 23</a>.</p><figure class="table-wrap" id="tbl_23_passwordoptionsmask-definition"><figcaption>
+              Table 23 - PasswordOptionsMask definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">PasswordOptionsMask</td></tr><tr><td>IsAbstract</td><td colspan="5">False</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Others</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Subtype of <em data-term="uint32" id="t-7">UInt32</em> defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td>HasProperty</td><td>Variable</td><td>OptionSetValues</td><td>LocalizedText []</td><td>PropertyType</td><td></td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security User Management Server</td></tr></tbody></table></figure></section><section id="5.2.3"><h4><span class="sec-number">5.2.3</span> UserConfigurationMask</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="datatype" id="t-1">DataType</em> <em data-term="userconfigurationmask" id="t-2">UserConfigurationMask</em> is formally defined in <a class="xref" data-section-id="28c3beb2-d454-4908-b5db-a0793f76deb6" data-anchor="tbl_24_userconfigurationmask-values" data-rid="tbl_24_userconfigurationmask-values" href="/specs/OPC-10000-18/5.2.3#tbl_24_userconfigurationmask-values">Table 24</a>.</p><figure class="table-wrap" id="tbl_24_userconfigurationmask-values"><figcaption>
+              Table 24 - UserConfigurationMask values
+            </figcaption><table><tbody><tr><td>
+                    <strong>Value</strong>
+                  </td><td>
+                    <strong>Bit No.</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>NoDelete</td><td>0</td><td>The user cannot be deleted.</td></tr><tr><td>Disabled</td><td>1</td><td><p>The user is disabled.</p><p>For <em data-term="activatesession" id="t-3">ActivateSession</em>, a disabled user behaves like a user that does not exist.</p></td></tr><tr><td>NoChangeByUser</td><td>2</td><td>The user cannot change the password.</td></tr><tr><td>MustChangePassword</td><td>3</td><td><p>The user must change the password to get the assigned roles. </p><p>The <em data-term="method changepasssword" id="t-4">Method ChangePasssword</em> is used to set a new password. The <em data-term="method" id="t-5">Method</em> and the behaviour of <em data-term="activatesession" id="t-6">ActivateSession</em> are defined in <a class="xref" data-section-id="b6d06077-7ccd-41c9-af70-158cb7083c45" data-rid="sec_5-2-8_changepassword-method" href="/specs/OPC-10000-18/5.2.8">5.2.8</a>.</p><p>The <em data-term="mustchangepassword" id="t-7">MustChangePassword</em> bit set is invalid if the <em data-term="nochangebyuser" id="t-8">NoChangeByUser</em> bit is set.</p></td></tr></tbody></table></figure><p>The <em data-term="userconfigurationmask" id="t-9">UserConfigurationMask</em> representation in the <em data-term="addressspace" id="t-10">AddressSpace</em> is defined in <a class="xref" data-section-id="28c3beb2-d454-4908-b5db-a0793f76deb6" data-anchor="tbl_25_userconfigurationmask-definition" data-rid="tbl_25_userconfigurationmask-definition" href="/specs/OPC-10000-18/5.2.3#tbl_25_userconfigurationmask-definition">Table 25</a>.</p><figure class="table-wrap" id="tbl_25_userconfigurationmask-definition"><figcaption>
+              Table 25 - UserConfigurationMask definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">UserConfigurationMask</td></tr><tr><td>IsAbstract</td><td colspan="5">False</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Others</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Subtype of <em data-term="uint32" id="t-11">UInt32</em> defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td>HasProperty</td><td>Variable</td><td>OptionSetValues</td><td>LocalizedText []</td><td>PropertyType</td><td></td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security User Management Server</td></tr></tbody></table></figure></section><section id="5.2.4"><h4><span class="sec-number">5.2.4</span> UserManagementDataType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="structure datatype" id="t-1">Structure DataType</em> is used to provide the metadata for a field in a <em data-term="dataset" id="t-2">DataSet</em>. The <em data-term="usermanagementdatatype" id="t-3">UserManagementDataType</em> is formally defined in <a class="xref" data-section-id="9b7e65b1-b096-4349-8c6b-7dde611d3977" data-anchor="tbl_26_usermanagementdatatype-structure" data-rid="tbl_26_usermanagementdatatype-structure" href="/specs/OPC-10000-18/5.2.4#tbl_26_usermanagementdatatype-structure">Table 26</a>.</p><figure class="table-wrap" id="tbl_26_usermanagementdatatype-structure"><figcaption>
+              Table 26 - UserManagementDataType structure
+            </figcaption><table><tbody><tr><td>
+                    <strong>Name</strong>
+                  </td><td>
+                    <strong>Type</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>UserManagementDataType</td><td>Structure</td><td></td></tr><tr><td><p class="indent-1">userName</p></td><td>String</td><td>Name of the user.</td></tr><tr><td><p class="indent-1">userConfiguration</p></td><td>UserConfigurationMask</td><td>The configuration mask for the user.</td></tr><tr><td><p class="indent-1">description</p></td><td>String</td><td>A description for the user.</td></tr></tbody></table></figure><p>Its representation in the AddressSpace is defined in <a class="xref" data-section-id="9b7e65b1-b096-4349-8c6b-7dde611d3977" data-anchor="tbl_27_datasetmetadatatype-definition" data-rid="tbl_27_datasetmetadatatype-definition" href="/specs/OPC-10000-18/5.2.4#tbl_27_datasetmetadatatype-definition">Table 27</a>.</p><figure class="table-wrap" id="tbl_27_datasetmetadatatype-definition"><figcaption>
+              Table 27 - DataSetMetaDataType definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td>
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td>UserManagementDataType</td></tr><tr><td>IsAbstract</td><td>False</td></tr><tr><td colspan="2">Subtype of Structure defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-18/2#ref_uapart5">OPC 10000-5</a>.</td></tr><tr><td colspan="2">Conformance Units</td></tr><tr><td colspan="2">Security User Management Server</td></tr></tbody></table></figure></section><section id="5.2.5"><h4><span class="sec-number">5.2.5</span> AddUser Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to add a user to the user management of the <em data-term="server." id="t-2">Server.</em></p><p>The <em data-term="client" id="t-3">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin" id="t-4">SecurityAdmin</em> <em data-term="role" id="t-5">Role</em> when invoking this <em data-term="method" id="t-6">Method</em> on the <em data-term="server" id="t-7">Server</em>.</p><p>Signature</p><pre><code>	AddUser (
+		[in]	String 			UserName,
+	[in]	String 			Password,
+	[in]	UserConfigurationMask	UserConfiguration,
+	[in]	String 			Description
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>UserName</td><td>The name of the user to add.</td></tr><tr><td>Password</td><td>The password for the user.</td></tr><tr><td>UserConfiguration</td><td>The configuration mask for the user.</td></tr><tr><td>Description</td><td>A description for the user.</td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>
+                    Bad_AlreadyExists
+                  </td><td>The user does already exist.</td></tr><tr><td>Bad_OutOfRange</td><td>The password is outside the valid range of accepted length and characters.</td></tr><tr><td>Bad_NotSupported</td><td>The <em data-term="userconfiguration" id="t-8">UserConfiguration</em> has flags set that are not supported by the <em data-term="server" id="t-9">Server</em>. See <em data-term="passwordoptions" id="t-10">PasswordOptions</em> for flags supported by the <em data-term="server" id="t-11">Server</em>.</td></tr><tr><td>Bad_ConfigurationError</td><td>The <em data-term="userconfiguration" id="t-12">UserConfiguration</em> has invalid combinations of flags set.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The caller does not have the necessary <em data-term="permissions" id="t-13">Permissions</em>.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The communication channel is not using encryption.</td></tr><tr><td>Bad_ResourceUnavailable</td><td>The <em data-term="server" id="t-14">Server</em> does not have enough resources to add the user.</td></tr></tbody></table></figure><p>The <em data-term="adduser method" id="t-15">AddUser Method</em> representation in the <em data-term="addressspace" id="t-16">AddressSpace</em> is formally defined in <a class="xref" data-section-id="d062cd6e-a16e-447f-96be-d9496199362d" data-anchor="tbl_28_adduser-method-addressspace-definition" data-rid="tbl_28_adduser-method-addressspace-definition" href="/specs/OPC-10000-18/5.2.5#tbl_28_adduser-method-addressspace-definition">Table 28</a>.</p><figure class="table-wrap" id="tbl_28_adduser-method-addressspace-definition"><figcaption>
+              Table 28 - AddUser Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">AddUser</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security User Management Server</td></tr></tbody></table></figure></section><section id="5.2.6"><h4><span class="sec-number">5.2.6</span> ModifyUser Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to modify a user in the user management of the <em data-term="server." id="t-2">Server.</em></p><p>If the <em data-term="userconfiguration" id="t-3">UserConfiguration</em> bit <em data-term="disabled" id="t-4">Disabled</em> is changed to TRUE, all <em data-term="sessions" id="t-5">Sessions</em> and <em data-term="subscriptions" id="t-6">Subscriptions </em>associated with the disabled user shall be closed by the Server. If the user of the <em data-term="session" id="t-7">Session</em> used to call the <em data-term="method" id="t-8">Method</em> is to be disabled, the <em data-term="method" id="t-9">Method</em> shall fail with <em data-term="bad_invalidselfreference" id="t-10">Bad_InvalidSelfReference</em>.</p><p>The <em data-term="client" id="t-11">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin" id="t-12">SecurityAdmin</em> <em data-term="role" id="t-13">Role</em> when invoking this <em data-term="method" id="t-14">Method</em> on the <em data-term="server" id="t-15">Server</em>.</p><p>Signature</p><pre><code>	ModifyUser (
+		[in]	String 			UserName,
+	[in]	Boolean 			ModifyPassword,
+	[in]	String 			Password,
+	[in]	Boolean 			ModifyUserConfiguration,
+	[in]	UserConfigurationMask	UserConfiguration,
+	[in]	Boolean 			ModifyDescription,
+	[in]	String 			Description
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>UserName</td><td>The name of the user to modify.</td></tr><tr><td>ModifyPassword</td><td>Flag indicating if the password should be changed.</td></tr><tr><td>Password</td><td>The password for the user. The password is set to a null or empty string if <em data-term="modifypassword" id="t-16">ModifyPassword</em> is false. The argument is ignored if <em data-term="modifypassword" id="t-17">ModifyPassword</em> is false.</td></tr><tr><td>ModifyUserConfiguration</td><td>Flag indicating if the user configuration should be changed.</td></tr><tr><td>UserConfiguration</td><td>The configuration mask for the user. The argument is ignored if <em data-term="modifyuserconfiguration" id="t-18">ModifyUserConfiguration</em> is false.</td></tr><tr><td>ModifyDescription</td><td>Flag indicating if the user description should be changed.</td></tr><tr><td>Description</td><td>A description for the user. The argument is ignored if <em data-term="modifydescription" id="t-19">ModifyDescription</em> is false.</td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_NotFound</td><td>The user was not found in the user management.</td></tr><tr><td>Bad_OutOfRange</td><td>The password is outside the valid range of accepted length and characters.</td></tr><tr><td>Bad_NotSupported</td><td>The <em data-term="userconfiguration" id="t-20">UserConfiguration</em> has flags set that are not supported by the <em data-term="server" id="t-21">Server</em>. See <em data-term="passwordoptions" id="t-22">PasswordOptions</em> for flags supported by the <em data-term="server" id="t-23">Server</em>.</td></tr><tr><td>Bad_ConfigurationError</td><td>The <em data-term="userconfiguration" id="t-24">UserConfiguration</em> has invalid combinations of flags set.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The caller does not have the necessary <em data-term="permissions" id="t-25">Permissions</em>.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The communication channel is not using encryption.</td></tr><tr><td>Bad_InvalidSelfReference</td><td>The user to be disabled is the user of the <em data-term="session" id="t-26">Session</em> calling the <em data-term="method" id="t-27">Method</em>.</td></tr></tbody></table></figure><p>The <em data-term="modifyuser method" id="t-28">ModifyUser Method</em> representation in the <em data-term="addressspace" id="t-29">AddressSpace</em> is formally defined in <a class="xref" data-section-id="c8e09c30-c8d5-447b-b46e-88f94ff7e7c2" data-anchor="tbl_29_modifyuser-method-addressspace-definition" data-rid="tbl_29_modifyuser-method-addressspace-definition" href="/specs/OPC-10000-18/5.2.6#tbl_29_modifyuser-method-addressspace-definition">Table 29</a>.</p><figure class="table-wrap" id="tbl_29_modifyuser-method-addressspace-definition"><figcaption>
+              Table 29 - ModifyUser Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">ModifyUser</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security User Management Server</td></tr></tbody></table></figure></section><section id="5.2.7"><h4><span class="sec-number">5.2.7</span> RemoveUser Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to remove a user<em data-term="" id="t-2"> </em>from the user management of the <em data-term="server" id="t-3">Server</em>.</p><p>All <em data-term="sessions" id="t-4">Sessions</em> and <em data-term="subscriptions" id="t-5">Subscriptions </em>associated with the removed user shall be closed by the Server.</p><p>The <em data-term="client" id="t-6">Client</em> shall use an encrypted channel and shall provide user credentials with administrator rights like <em data-term="securityadmin" id="t-7">SecurityAdmin</em> <em data-term="role" id="t-8">Role</em> when invoking this <em data-term="method" id="t-9">Method</em> on the <em data-term="server" id="t-10">Server</em>.</p><p>If the user of the <em data-term="session" id="t-11">Session</em> used to call the <em data-term="method" id="t-12">Method</em> is to be removed, the <em data-term="method" id="t-13">Method</em> shall fail with <em data-term="bad_invalidselfreference" id="t-14">Bad_InvalidSelfReference</em>.</p><p>Signature</p><pre><code>	RemoveUser (
+		[in]	String 		UserName
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>UserName</td><td>The name of the user to remove.</td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>
+                    Bad_NotFound
+                  </td><td>The specified user does not exist.</td></tr><tr><td>Bad_UserAccessDenied</td><td>The caller does not have the necessary <em data-term="permissions" id="t-15">Permissions</em>.</td></tr><tr><td>Bad_NotSupported</td><td>The user cannot be deleted due to <em data-term="nodelete" id="t-16">NoDelete</em> user configuration mask setting.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The communication channel is not using encryption.</td></tr><tr><td>Bad_InvalidSelfReference</td><td>The user to remove is the user of the <em data-term="session" id="t-17">Session</em> calling the <em data-term="method" id="t-18">Method</em>.</td></tr></tbody></table></figure><p>The <em data-term="removeuser method" id="t-19">RemoveUser Method</em> representation in the <em data-term="addressspace" id="t-20">AddressSpace</em> is formally defined in <a class="xref" data-section-id="e3cf11c9-f38a-49ae-9f4a-39ca5329174b" data-anchor="tbl_30_removeuser-method-addressspace-definition" data-rid="tbl_30_removeuser-method-addressspace-definition" href="/specs/OPC-10000-18/5.2.7#tbl_30_removeuser-method-addressspace-definition">Table 30</a>.</p><figure class="table-wrap" id="tbl_30_removeuser-method-addressspace-definition"><figcaption>
+              Table 30 - RemoveUser Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RemoveUser</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security User Management Server</td></tr></tbody></table></figure></section><section id="5.2.8"><h4><span class="sec-number">5.2.8</span> ChangePassword Method</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> is used to change the password of the user for the <em data-term="session" id="t-2">Session</em> used to call the <em data-term="method" id="t-3">Method</em>. The Method shall fail with <em data-term="bad_invalidstate" id="t-4">Bad_InvalidState</em> if the user token type for the <em data-term="session" id="t-5">Session</em> is not USERNAME.</p><p>The bit <em data-term="mustchangepassword" id="t-6">MustChangePassword</em> in the <em data-term="userconfigurationmask" id="t-7">UserConfigurationMask</em> defined in <a class="xref" data-section-id="28c3beb2-d454-4908-b5db-a0793f76deb6" data-rid="sec_5-2-3_userconfigurationmask" href="/specs/OPC-10000-18/5.2.3">5.2.3</a> indicates if the <em data-term="server" id="t-8">Server</em> requires that the user changes the password.</p><p>If the user that is used to activate a <em data-term="session" id="t-9">Session</em> is required to change the password, the <em data-term="service activatesession" id="t-10">Service ActivateSession</em> shall return <em data-term="good_passwordchangerequired" id="t-11">Good_PasswordChangeRequired</em> and the activated<em data-term="session" id="t-12"> Session</em> shall have only the <em data-term="role" id="t-13">Role</em> <em data-term="anonymous" id="t-14">Anonymous</em>. In this state, the <em data-term="session" id="t-15">Session</em> shall be allowed to call <em data-term="changepassword" id="t-16">ChangePassword</em> for the user that activated the <em data-term="session" id="t-17">Session</em>. After a successful call of <em data-term="changepassword" id="t-18">ChangePassword</em>, the <em data-term="client" id="t-19">Client</em> is required to call <em data-term="activatesession" id="t-20">ActivateSession</em> with the user and the new password to apply the change and to get the <em data-term="roles" id="t-21">Roles</em> configured for the user. The successful change of the password sets the <em data-term="mustchangepassword" id="t-22">MustChangePassword</em> for the user to FALSE.</p><p>Even if the <em data-term="method" id="t-23">Method</em> is not browseable through a hierarchy for the <em data-term="session" id="t-24">Session</em> user, it shall be accessible and callable by the <em data-term="session" id="t-25">Session</em> user with the well defined <em data-term="nodeids" id="t-26">NodeIds</em> for the <em data-term="usermanagement object" id="t-27">UserManagement Object</em> and the <em data-term="changepassword" id="t-28">ChangePassword</em> <em data-term="method" id="t-29">Method</em>.</p><p>This <em data-term="method" id="t-30">Method</em> affects security and shall only be browseable and callable through an encrypted channel. It shall be callable by the <em data-term="session" id="t-31">Session</em> user if the user token type for the <em data-term="session" id="t-32">Session</em> is USERNAME, even if the <em data-term="role" id="t-33">Role</em> for the user is <em data-term="anonymous" id="t-34">Anonymous</em>.</p><p>Signature</p><pre><code>	ChangePassword (
+		[in]	String 		OldPassword,
+	[in]	String 		NewPassword
+		);
+	</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>OldPassword</td><td>The old password for the <em data-term="session" id="t-35">Session</em> user.</td></tr><tr><td>NewPassword</td><td><p>The new password for the <em data-term="session" id="t-36">Session</em> user. It is recommended that the user interface for entering the new password requires to enter the password twice to avoid typos.</p><p>The <em data-term="server" id="t-37">Server</em> can apply additional restrictions to the accepted password in addition to the one indicated by <em data-term="passwordoptionmask" id="t-38">PasswordOptionMask</em>.</p></td></tr></tbody></table></figure><p>Method Result Codes</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>ResultCode</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>
+                    Bad_IdentityTokenInvalid
+                  </td><td>The old password is not valid.</td></tr><tr><td>Bad_OutOfRange</td><td>The new password is outside the valid range of accepted length and characters.</td></tr><tr><td>Bad_InvalidState</td><td>The caller is not authenticated with a USERNAME user token.</td></tr><tr><td>Bad_NotSupported</td><td>The password cannot be changed due to <em data-term="nochangebyuser" id="t-39">NoChangeByUser</em> user configuration mask setting.</td></tr><tr><td>Bad_SecurityModeInsufficient</td><td>The communication channel is not using encryption.</td></tr><tr><td>Bad_AlreadyExists</td><td>The new password matches the old password.</td></tr></tbody></table></figure><p>The <em data-term="changepassword method" id="t-40">ChangePassword Method</em> representation in the <em data-term="addressspace" id="t-41">AddressSpace</em> is formally defined in <a class="xref" data-section-id="b6d06077-7ccd-41c9-af70-158cb7083c45" data-anchor="tbl_31_changepassword-method-addressspace-definition" data-rid="tbl_31_changepassword-method-addressspace-definition" href="/specs/OPC-10000-18/5.2.8#tbl_31_changepassword-method-addressspace-definition">Table 31</a>.</p><figure class="table-wrap" id="tbl_31_changepassword-method-addressspace-definition"><figcaption>
+              Table 31 - ChangePassword Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">ChangePassword</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>ConformanceUnits</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Security User Management Server</td></tr></tbody></table></figure></section><section id="5.3"><h3><span class="sec-number">5.3</span> UserManagement</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="usermanagement object" id="t-1">UserManagement Object</em> defined in <a class="xref" data-section-id="cf81b65e-72fc-478e-9f66-f6347194dee8" data-anchor="tbl_32_usermanagement-definition" data-rid="tbl_32_usermanagement-definition" href="/specs/OPC-10000-18/5.3#tbl_32_usermanagement-definition">Table 32</a> is used to manage users known to the <em data-term="server" id="t-2">Server</em>.</p><figure class="table-wrap" id="tbl_32_usermanagement-definition"><figcaption>
+            Table 32 - UserManagement definition
+          </figcaption><table><tbody><tr><td>
+                  <em data-term="attribute" id="t-3">
+                    <strong>Attribute</strong>
+                  </em>
+                </td><td colspan="5">
+                  <em data-term="value" id="t-4">
+                    <strong>Value</strong>
+                  </em>
+                </td></tr><tr><td>BrowseName</td><td colspan="5">UserManagement</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th>
+                  <em data-term="node" id="t-5">
+                    <strong>Node</strong>
+                  </em>
+                  <strong> Class</strong>
+                </th><th>
+                  <strong>BrowseName </strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Modelling Rule</strong>
+                </th></tr></thead><tbody><tr><td colspan="6">ComponentOf the <em data-term="serverconfiguration object" id="t-6">ServerConfiguration Object</em> defined in <a class="xref" data-section-id="70b4dfea-7615-41b7-bcbb-301b520f9c4b" data-anchor="ref_uapart12" data-rid="ref_uapart12" href="/specs/OPC-10000-18/2#ref_uapart12">OPC 10000-12</a></td></tr><tr><td>HasTypeDefinition</td><td>ObjectType</td><td>UserManagementType</td><td></td><td></td><td></td></tr></tbody></table><table><thead><tr><th colspan="6">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="6">Security User Management Server</td></tr></tbody></table></figure><p>______________</p></section><section id="agreement-of-use"><h2>Agreement of Use</h2><p>COPYRIGHT RESTRICTIONS</p><p>Any unauthorized use of this specification may violate copyright laws, trademark laws, and communications regulations and statutes. This document contains information which is protected by copyright. All Rights Reserved. No part of this work covered by copyright herein may be reproduced or used in any form or by any means--graphic, electronic, or mechanical, including photocopying, recording, taping, or information storage and retrieval systems--without permission of the copyright owner.</p><p>OPC Foundation members and non-members are prohibited from copying and redistributing this specification. All copies must be obtained on an individual basis, directly from the OPC Foundation Web site: <a class="ext-link" href="http://www.opcfoundation.org/" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org</a>.</p><p>PATENTS</p><p>The attention of adopters is directed to the possibility that compliance with or adoption of OPC specifications may require use of an invention covered by patent rights. OPC shall not be responsible for identifying patents for which a license may be required by any OPC specification, or for conducting legal inquiries into the legal validity or scope of those patents that are brought to its attention. OPC specifications are prospective and advisory only. Prospective users are responsible for protecting themselves against liability for infringement of patents.</p><p>WARRANTY AND LIABILITY DISCLAIMERS</p><p>WHILE THIS PUBLICATION IS BELIEVED TO BE ACCURATE, IT IS PROVIDED &quot;AS IS&quot; AND MAY CONTAIN ERRORS OR MISPRINTS. THE OPC FOUDATION MAKES NO WARRANTY OF ANY KIND, EXPRESSED OR IMPLIED, WITH REGARD TO THIS PUBLICATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTY OF TITLE OR OWNERSHIP, IMPLIED WARRANTY OF MERCHANTABILITY OR WARRANTY OF FITNESS FOR A PARTICULAR PURPOSE OR USE. IN NO EVENT SHALL THE OPC FOUNDATION BE LIABLE FOR ERRORS CONTAINED HEREIN OR FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, RELIANCE OR COVER DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA OR USE, INCURRED BY ANY USER OR ANY THIRD PARTY IN CONNECTION WITH THE FURNISHING, PERFORMANCE, OR USE OF THIS MATERIAL, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p><p>The entire risk as to the quality and performance of software developed using this specification is borne by you. </p><p>RESTRICTED RIGHTS LEGEND</p><p>This Specification is provided with Restricted Rights. Use, duplication or disclosure by the U.S. government is subject to restrictions as set forth in (a) this Agreement pursuant to DFARs 227.7202-3(a); (b) subparagraph (c)(1)(i) of the Rights in Technical Data and Computer Software clause at DFARs 252.227-7013; or (c) the Commercial Computer Software Restricted Rights clause at FAR 52.227-19 subdivision (c)(1) and (2), as applicable. Contractor / manufacturer are the OPC Foundation, 16101 N. 82nd Street, Suite 3B, Scottsdale, AZ, 85260-1830.</p><p>COMPLIANCE</p><p>The OPC Foundation shall at all times be the sole entity that may authorize developers, suppliers and sellers of hardware and software to use certification marks, trademarks or other special designations to indicate compliance with these materials. Products developed using this specification may claim compliance or conformance with this specification if and only if the software satisfactorily meets the certification requirements set by the OPC Foundation. Products that do not meet these requirements may claim only that the product was based on this specification and must not claim compliance or conformance with this specification. </p><p>Trademarks</p><p>Most computer and software brand names have trademarks or registered trademarks. The individual trademarks have not been listed here.</p><p>GENERAL PROVISIONS</p><p>Should any provision of this Agreement be held to be void, invalid, unenforceable or illegal by a court, the validity and enforceability of the other provisions shall not be affected thereby. </p><p>This Agreement shall be governed by and construed under the laws of the State of Minnesota, excluding its choice or law rules.</p><p>This Agreement embodies the entire understanding between the parties with respect to, and supersedes any prior understanding or agreement (oral or written) relating to, this specification. </p><p>ISSUE REPORTING</p><p>The OPC Foundation strives to maintain the highest quality standards for its published specifications, hence they undergo constant review and refinement. Readers are encouraged to report any issues and view any existing errata here: <a class="ext-link" href="http://www.opcfoundation.org/errata" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/errata</a>.</p><p> Revision 1.05.06 Highlights</p><p>The following table includes the Mantis issues resolved with this revision. </p><figure class="table-wrap"><table><tbody><tr><td>
+                  <strong>Mantis ID</strong>
+                </td><td>
+                  <strong>Scope</strong>
+                </td><td>
+                  <strong>Summary</strong>
+                </td><td>
+                  <strong>Resolution</strong>
+                </td></tr><tr><td>
+                  <a class="ext-link" href="https://apps.opcfoundation.org/mantis/view.php?id=10236" target="_blank" rel="noopener noreferrer">10236</a>
+                </td><td>Errata</td><td>Unique IssuedToken criteria</td><td>Add requirement to include the iss (issuer) information into to the Role assignment criteria for IssuedTokens</td></tr><tr><td>
+                  <a class="ext-link" href="https://apps.opcfoundation.org/mantis/view.php?id=10531" target="_blank" rel="noopener noreferrer">10531</a>
+                </td><td>Errata</td><td>CA certifiates with CriteriaTypes Thumbprint and X509Subject</td><td>X509Subject does include the direct issuing CA certificate. Thumbprint is restricted to the user certificate</td></tr><tr><td>
+                  <a class="ext-link" href="https://apps.opcfoundation.org/mantis/view.php?id=10532" target="_blank" rel="noopener noreferrer">10532</a>
+                </td><td>Errata</td><td>ModifyUser</td><td>Reject disable of session user</td></tr></tbody></table></figure></section>
+</article>
+
+            </main>
+        </div>
+
+    
+
+    <!-- In-page find bar (Ctrl+F) -->
+    <div b-9bvyxychcn id="find-bar" class="find-bar" hidden aria-label="Find on page">
+        <input b-9bvyxychcn id="find-input" type="text" placeholder="Find on page…" autocomplete="off" spellcheck="false" aria-label="Search text" />
+        <span b-9bvyxychcn id="find-count" class="find-count" aria-live="polite"></span>
+        <button b-9bvyxychcn id="find-prev" class="find-btn" title="Previous (Shift+Enter)">&#x2191;</button>
+        <button b-9bvyxychcn id="find-next" class="find-btn" title="Next (Enter)">&#x2193;</button>
+        <button b-9bvyxychcn id="find-close" class="find-btn find-close-btn" title="Close (Escape)" aria-label="Close">&#x2715;</button>
+    </div>
+
+    <script>
+    // ── ToC mobile drawer ────────────────────────────────────────────────────────
+    (function () {
+        var b = document.body;
+        function closeToc() {
+            b.classList.remove('toc-open');
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('.toc-toggle')) {
+                var open = b.classList.toggle('toc-open');
+                var btn = e.target.closest('.toc-toggle');
+                btn.setAttribute('aria-expanded', String(open));
+            } else if (e.target.closest('.toc-backdrop') || e.target.closest('.toc-list a')) {
+                closeToc();
+            }
+        });
+    })();
+
+    // ── ToC pane resizer ─────────────────────────────────────────────────────────
+    // Writes --toc-w on <html> and persists it; the <head> script above replays it on
+    // the next page, so the width survives normal server-rendered navigation.
+    (function () {
+        var DEFAULT = 300, MIN = 180, KEY = 'opc.tocWidth';
+        var handle = document.getElementById('toc-resizer');
+        var layout = document.querySelector('.spec-layout');
+        if (!handle || !layout) return;
+
+        // Never let the ToC squeeze the content pane below a readable width.
+        function maxWidth() { return Math.max(MIN, Math.min(900, window.innerWidth - 320)); }
+
+        function current() {
+            var v = parseInt(getComputedStyle(document.documentElement)
+                             .getPropertyValue('--toc-w'), 10);
+            return isNaN(v) ? DEFAULT : v;
+        }
+
+        // The width the user asked for, before clamping — kept so a temporarily narrow
+        // window does not permanently shrink their preference.
+        var desired = current();
+
+        function apply(px, persist) {
+            var w = Math.round(Math.max(MIN, Math.min(maxWidth(), px)));
+            document.documentElement.style.setProperty('--toc-w', w + 'px');
+            handle.setAttribute('aria-valuenow', String(w));
+            if (persist) {
+                desired = w;
+                try { localStorage.setItem(KEY, String(w)); } catch (e) { }
+            }
+            return w;
+        }
+
+        handle.setAttribute('aria-valuenow', String(desired));
+
+        handle.addEventListener('pointerdown', function (e) {
+            if (e.button !== 0) return;
+            e.preventDefault();
+            handle.setPointerCapture(e.pointerId);
+            document.body.classList.add('toc-resizing');
+            var originX = layout.getBoundingClientRect().left;
+
+            function onMove(ev) { apply(ev.clientX - originX, false); }
+            function onUp(ev) {
+                handle.removeEventListener('pointermove', onMove);
+                handle.removeEventListener('pointerup', onUp);
+                handle.removeEventListener('pointercancel', onUp);
+                document.body.classList.remove('toc-resizing');
+                apply(ev.type === 'pointercancel' ? current() : ev.clientX - originX, true);
+            }
+            handle.addEventListener('pointermove', onMove);
+            handle.addEventListener('pointerup', onUp);
+            handle.addEventListener('pointercancel', onUp);
+        });
+
+        handle.addEventListener('dblclick', function () {
+            apply(DEFAULT, true);
+        });
+
+        handle.addEventListener('keydown', function (e) {
+            var step = e.shiftKey ? 50 : 10;
+            if (e.key === 'ArrowLeft')       { apply(current() - step, true); }
+            else if (e.key === 'ArrowRight') { apply(current() + step, true); }
+            else if (e.key === 'Home')       { apply(DEFAULT, true); }
+            else return;
+            e.preventDefault();
+        });
+
+        // A narrowed window can invalidate the stored width; re-clamp the *preference*
+        // (not the clamped value) so the chosen width returns when the window grows.
+        // Below the breakpoint the ToC is an overlay drawer sized by the stylesheet
+        // (min(--toc-w, 85vw)) — leave it alone rather than clamping against a viewport
+        // the drawer does not share with the content.
+        var narrow = window.matchMedia('(max-width: 768px)');
+        function sync() { if (!narrow.matches) { apply(desired, false); } }
+        window.addEventListener('resize', sync);
+        sync();
+    })();
+
+    // ── Scroll active ToC item into view on load ─────────────────────────────────
+    (function () {
+        var pane   = document.getElementById('toc-pane');
+        var active = pane && pane.querySelector('.toc-list a.active');
+        if (active) active.scrollIntoView({ block: 'center' });
+    })();
+
+    // ── In-page find bar (Ctrl/Cmd+F) ────────────────────────────────────────────
+    (function () {
+        var bar   = document.getElementById('find-bar');
+        var input = document.getElementById('find-input');
+        var count = document.getElementById('find-count');
+        var marks = [];
+        var cur   = -1;
+        var tocHits = [];   // ToC anchors holding a match — declipped while the find bar is open
+
+        // Content first, then the ToC: reading matches come before navigational ones.
+        function getPanes() {
+            var content = document.getElementById('content') ||
+                          document.querySelector('.content-pane') ||
+                          document.querySelector('main');
+            var toc = document.getElementById('toc-pane');
+            return [content, toc].filter(Boolean);
+        }
+
+        function clearMarks() {
+            marks.forEach(function (m) {
+                if (!m.parentNode) return;
+                m.parentNode.replaceChild(document.createTextNode(m.textContent), m);
+            });
+            getPanes().forEach(function (p) { p.normalize(); });
+            tocHits.forEach(function (a) { a.classList.remove('find-hit'); });
+            tocHits = [];
+            marks = [];
+            cur   = -1;
+        }
+
+        function highlightIn(pane, query) {
+            var lq = query.toLowerCase();
+            var walker = document.createTreeWalker(pane, NodeFilter.SHOW_TEXT, {
+                acceptNode: function (node) {
+                    var tag = node.parentElement && node.parentElement.tagName;
+                    return (tag === 'SCRIPT' || tag === 'STYLE')
+                        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+                }
+            });
+            var nodes = [];
+            var node;
+            while ((node = walker.nextNode())) nodes.push(node);
+            nodes.forEach(function (textNode) {
+                var text = textNode.textContent;
+                var lt   = text.toLowerCase();
+                var pos  = 0;
+                var frags = [];
+                var found = false;
+                while (pos < text.length) {
+                    var idx = lt.indexOf(lq, pos);
+                    if (idx < 0) { frags.push(document.createTextNode(text.slice(pos))); break; }
+                    found = true;
+                    if (idx > pos) frags.push(document.createTextNode(text.slice(pos, idx)));
+                    var m = document.createElement('mark');
+                    m.textContent = text.slice(idx, idx + query.length);
+                    frags.push(m);
+                    marks.push(m);
+                    pos = idx + lq.length;
+                }
+                if (!found) return;
+                var parent = textNode.parentNode;
+                var ref    = textNode.nextSibling;
+                // ToC titles are ellipsised to one line, so a match in the middle of a long
+                // title would be invisible — declip the entry that holds it.
+                var anchor = parent.closest ? parent.closest('.toc-list a') : null;
+                if (anchor && !anchor.classList.contains('find-hit')) {
+                    anchor.classList.add('find-hit');
+                    tocHits.push(anchor);
+                }
+                parent.removeChild(textNode);
+                frags.forEach(function (f) { parent.insertBefore(f, ref); });
+            });
+        }
+
+        function highlight(query) {
+            clearMarks();
+            count.textContent = '';
+            if (!query) return;
+            getPanes().forEach(function (pane) { highlightIn(pane, query); });
+            if (marks.length > 0) { scrollToMark(0); }
+            else { count.textContent = 'No results'; }
+        }
+
+        function inToc(m) {
+            return !!(m.closest && m.closest('#toc-pane'));
+        }
+
+        var tocOpenedByFind = false;
+        function setDrawer(open) {
+            document.body.classList.toggle('toc-open', open);
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', String(open));
+        }
+
+        function scrollToMark(idx) {
+            if (!marks.length) return;
+            marks.forEach(function (m, i) { m.className = i === idx ? 'find-current' : ''; });
+            var m = marks[idx];
+            // On mobile the ToC is an off-screen drawer — open it before scrolling into it,
+            // and put it back when the walk returns to the content pane.
+            if (window.matchMedia('(max-width: 768px)').matches) {
+                if (inToc(m)) { setDrawer(true); tocOpenedByFind = true; }
+                else if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            }
+            m.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            cur = idx;
+            count.textContent = (cur + 1) + ' of ' + marks.length + (inToc(m) ? ' · contents' : '');
+        }
+
+        function openBar() { bar.hidden = false; input.focus(); input.select(); }
+        function closeBar() {
+            clearMarks();
+            if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            bar.hidden = true; input.value = ''; count.textContent = '';
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'f') { e.preventDefault(); openBar(); }
+            if (e.key === 'Escape' && !bar.hidden) closeBar();
+        });
+        input.addEventListener('input', function () { highlight(input.value); });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                if (marks.length) scrollToMark(e.shiftKey
+                    ? (cur - 1 + marks.length) % marks.length
+                    : (cur + 1) % marks.length);
+            }
+        });
+        document.getElementById('find-prev').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur - 1 + marks.length) % marks.length);
+        });
+        document.getElementById('find-next').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur + 1) % marks.length);
+        });
+        document.getElementById('find-close').addEventListener('click', closeBar);
+    })();
+
+    // ── Term click → keyword search ───────────────────────────────────────────────
+    (function () {
+        document.addEventListener('click', function (e) {
+            var el = e.target.closest('em[data-term]');
+            if (!el) return;
+            e.preventDefault();
+            var term = el.getAttribute('data-term');
+            if (!term) return;
+            var form   = document.querySelector('.header-search');
+            var action = form ? form.getAttribute('action') : null;
+            if (!action) {
+                var m = window.location.pathname.match(/^\/specs\/([^/]+)/);
+                action = m ? '/specs/' + m[1] + '/search' : null;
+            }
+            if (action) window.location.href = action + '?q=' + encodeURIComponent(term) + '&tab=term';
+        });
+    })();
+    </script>
+</body>
+</html>

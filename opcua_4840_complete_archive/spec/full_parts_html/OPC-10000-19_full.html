@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPC Unified Architecture - Part 19: Dictionary Reference (Full)</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/site.css?v=mRoJyOy4deBVvAp2kD0aAJP7QGindNVzPsQlPJTOBb8" />
+    <script>
+    (function () {
+        try {
+            var w = parseInt(localStorage.getItem('opc.tocWidth'), 10);
+            if (w >= 180 && w <= 900) {
+                document.documentElement.style.setProperty('--toc-w', w + 'px');
+            }
+        } catch (e) { /* private mode / storage disabled — keep the CSS default */ }
+    })();
+    </script>
+        <link rel="canonical" href="https://reference.opcfoundation.org/specs/OPC-10000-19/full" />
+        <meta property="og:url" content="https://reference.opcfoundation.org/specs/OPC-10000-19/full" />
+        <meta property="og:title" content="OPC Unified Architecture - Part 19: Dictionary Reference" />
+        <meta name="description" content="1 Scope This specification defines an Information Model of the OPC Unified Architecture. The Information Model describes the basic infrastructure to reference from an OPC UA Information Model to&#x2026;" />
+        <meta property="og:description" content="1 Scope This specification defines an Information Model of the OPC Unified Architecture. The Information Model describes the basic infrastructure to reference from an OPC UA Information Model to&#x2026;" />
+        <script type="application/ld&#x2B;json">{"@context":"https://schema.org","@type":"TechArticle","headline":"OPC Unified Architecture - Part 19: Dictionary Reference","name":"OPC Unified Architecture - Part 19: Dictionary Reference","description":"1 Scope This specification defines an Information Model of the OPC Unified Architecture. The Information Model describes the basic infrastructure to reference from an OPC UA Information Model to…","url":"https://reference.opcfoundation.org/specs/OPC-10000-19/full","inLanguage":"en","isPartOf":{"@type":"TechArticle","name":"OPC Unified Architecture - Part 19: Dictionary Reference","url":"https://reference.opcfoundation.org/specs/OPC-10000-19"}}</script>
+</head>
+<body>
+    <header b-9bvyxychcn class="site-header">
+        <div b-9bvyxychcn class="site-header-inner">
+                <button b-9bvyxychcn class="toc-toggle" aria-label="Open table of contents" aria-expanded="false" aria-controls="toc-pane">
+                    <span b-9bvyxychcn></span><span b-9bvyxychcn></span><span b-9bvyxychcn></span>
+                </button>
+            <a b-9bvyxychcn href="/" aria-label="OPC Foundation home">
+                <img src="/images/opclogo.png" class="site-logo" alt="OPC Foundation" />
+            </a>
+                <span b-9bvyxychcn class="site-header-spec">OPC Unified Architecture - Part 19: Dictionary Reference</span>
+                <form class="header-search" action="/specs/OPC-10000-19/search" method="get" role="search">
+                    <input b-9bvyxychcn type="search" name="q" placeholder="Search…" aria-label="Search this specification" />
+                    <button b-9bvyxychcn type="submit">Go</button>
+                </form>
+            <a b-9bvyxychcn class="header-report" href="mailto:webmaster@opcfoundation.org?subject=Online%20Reference%20Problem%20Report&amp;body=Current%20page%3A%20https%3A%2F%2Freference.opcfoundation.org%2Fspecs%2FOPC-10000-19%2Ffull" title="Report Problem" aria-label="Report Problem">
+                <svg b-9bvyxychcn viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                    <path b-9bvyxychcn fill="currentColor" d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+        <div b-9bvyxychcn class="spec-layout">
+            <nav b-9bvyxychcn id="toc-pane" class="toc-pane" aria-label="Table of contents">
+                        <a b-9bvyxychcn class="version-badge" href="/specs/OPC-10000-19">v1.05.03</a>
+                <ul class="toc-list"><li><a href="#1"><span class="toc-num">1</span><span class="toc-title">Scope</span></a></li><li><a href="#2"><span class="toc-num">2</span><span class="toc-title">Normative references</span></a></li><li><a href="#3"><span class="toc-num">3</span><span class="toc-title">Terms, definitions, abbreviated terms, and conventions</span></a><ul><li><a href="#3.1"><span class="toc-num">3.1</span><span class="toc-title">Terms and definitions</span></a></li></ul></li><li><a href="#4"><span class="toc-num">4</span><span class="toc-title">Dictionary Reference Information Model overview</span></a><ul><li><a href="#4.1"><span class="toc-num">4.1</span><span class="toc-title">General</span></a></li><li><a href="#4.2"><span class="toc-num">4.2</span><span class="toc-title">Overview</span></a></li></ul></li><li><a href="#5"><span class="toc-num">5</span><span class="toc-title">OPC UA ObjectTypes</span></a><ul><li><a href="#5.1"><span class="toc-num">5.1</span><span class="toc-title">DictionaryEntryType</span></a></li><li><a href="#5.2"><span class="toc-num">5.2</span><span class="toc-title">DictionaryFolderType</span></a></li><li><a href="#5.3"><span class="toc-num">5.3</span><span class="toc-title">IRDI ISO/IEC 11179-6 conformant DictionaryEntryType</span></a></li><li><a href="#5.4"><span class="toc-num">5.4</span><span class="toc-title">URI based dictionary entry type</span></a></li></ul></li><li><a href="#6"><span class="toc-num">6</span><span class="toc-title">OPC UA ReferenceTypes</span></a><ul><li><a href="#6.1"><span class="toc-num">6.1</span><span class="toc-title">HasDictionaryEntry ReferenceType</span></a></li></ul></li><li><a href="#7"><span class="toc-num">7</span><span class="toc-title">OPC UA VariableTypes</span></a><ul><li><a href="#7.1"><span class="toc-num">7.1</span><span class="toc-title">MultiStateDictionaryEntryDiscreteBaseType VariableType</span></a></li><li><a href="#7.2"><span class="toc-num">7.2</span><span class="toc-title">MultiStateDictionaryEntryDiscreteType VariableType</span></a></li></ul></li><li><a href="#8"><span class="toc-num">8</span><span class="toc-title">OPC UA Objects</span></a><ul><li><a href="#8.1"><span class="toc-num">8.1</span><span class="toc-title">Dictionaries Object</span></a></li></ul></li><li><a href="#9"><span class="toc-num">9</span><span class="toc-title">Examples (Informative)</span></a></li></ul>
+            </nav>
+            <div b-9bvyxychcn id="toc-resizer" class="toc-resizer" role="separator" aria-orientation="vertical"
+                 aria-controls="toc-pane" aria-label="Resize table of contents" tabindex="0"
+                 aria-valuemin="180" aria-valuemax="900"
+                 title="Drag to resize · double-click to reset"></div>
+            <div b-9bvyxychcn class="toc-backdrop" aria-hidden="true"></div>
+            <main b-9bvyxychcn id="content" class="content-pane" role="main">
+                <article class="full-document">
+    <section id="1"><h2><span class="sec-number">1</span> Scope</h2><p id="toc_286599560">This specification defines an Information Model of the OPC Unified Architecture. The Information Model describes the basic infrastructure to reference from an OPC UA Information Model to external dictionaries like IEC Common Data Dictionary or ECLASS.</p></section><section id="2"><h2><span class="sec-number">2</span> Normative references</h2><p>The following referenced documents are indispensable for the application of this specification. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments and errata) applies.</p><p id="ref_uapart1">OPC 10000-1<em data-term="," id="t-1">, </em><em data-term="opc unified architecture - part 1: overview and concepts" id="t-2">OPC Unified Architecture - Part 1: Overview and Concepts</em></p><div class="ref-list"><div class="ref-entry" id="ref_uapart3"><div class="ref-citation">OPC 10000-3, <em data-term="opc unified architecture - part 3: address space model" id="t-3">OPC Unified Architecture - Part 3: Address Space Model</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part3/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part3/</a></div></div><div class="ref-entry" id="ref_uapart4"><div class="ref-citation">OPC 10000-4, <em data-term="opc unified architecture - part 4: services" id="t-4">OPC Unified Architecture - Part 4: Services</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part4/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part4/</a></div></div><div class="ref-entry" id="ref_uapart5"><div class="ref-citation">OPC 10000-5, <em data-term="opc unified architecture - part 5: information model" id="t-5">OPC Unified Architecture - Part 5: Information Model</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part5/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part5/</a></div></div><div class="ref-entry" id="ref_uapart8"><div class="ref-citation">OPC 10000-8, <em data-term="opc unified architecture - part 8: data access" id="t-6">OPC Unified Architecture - Part 8: Data Access</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part8/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part8/</a></div></div><div class="ref-entry" id="ref_uapart100"><div class="ref-citation">OPC 10000-100, <em data-term="opc unified architecture - part 8: data access" id="t-7">OPC Unified Architecture - Part 8: Data Access</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part100/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part100/</a></div></div><div class="ref-entry" id="ref_ieee60559"><div class="ref-citation">ISO/IEC 11179-6, Information technology - Metadata registries (MDR) - Part 6: Registration </div><div class="ref-link"><a href="https://www.iso.org/standard/60342.html" class="ext-link" target="_blank" rel="noopener noreferrer">https://www.iso.org/standard/60342.html</a></div></div><div class="ref-entry" id="ref_iso29002"><div class="ref-citation">ISO 29002-5, Information automation systems and integration - Exchange of characteristic data - Part 5: Identification scheme </div><div class="ref-link"><a href="/specs/HYPERLINK-&quot;https://www.iso.org/standard/50773.html" class="int-link">/specs/HYPERLINK-&quot;https://www.iso.org/standard/50773.html</a></div></div><div class="ref-entry" id="ref_isoiec6523"><div class="ref-citation">ISO/IEC 6523, Information technology - Structure for the identification of organizations and organization parts </div><div class="ref-link"><a href="/specs/HYPERLINK-&quot;https://www.iso.org/standard/25773.html" class="int-link">/specs/HYPERLINK-&quot;https://www.iso.org/standard/25773.html</a></div></div></div></section><section id="3"><h2><span class="sec-number">3</span> Terms, definitions, abbreviated terms, and conventions</h2></section><section id="3.1"><h3><span class="sec-number">3.1</span> Terms and definitions</h3><p>For the purposes of this document, the terms and definitions given in <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart1" data-rid="ref_uapart1" href="/specs/OPC-10000-19/2#ref_uapart1">OPC 10000-1</a>, <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-19/2#ref_uapart3">OPC 10000-3</a>, and <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-19/2#ref_uapart5">OPC 10000-5</a> apply. </p><p>All used terms are <em data-term="italicized" id="t-1">italicized</em> in the specification.</p></section><section id="4"><h2><span class="sec-number">4</span> Dictionary Reference Information Model overview</h2></section><section id="4.1"><h3><span class="sec-number">4.1</span> General</h3><p>This document describes the basic infrastructure an OPC UA Information Model may use to reference external dictionaries like IEC Common Data Dictionary or ECLASS. It defines <em data-term="objecttypes" id="t-1">ObjectTypes</em>, <em data-term="variabletypes" id="t-2">VariableTypes</em> and a <em data-term="referencetype" id="t-3">ReferenceType</em> and explains how they should be used. </p><p>The <em data-term="objecttypes" id="t-4">ObjectTypes</em> are used to represent an external dictionary in an OPC UA <em data-term="addressspace" id="t-5">AddressSpace</em>. The <em data-term="referencetype" id="t-6">ReferenceType</em> is used to reference from Nodes in the <em data-term="addressspace" id="t-7">AddressSpace</em> to the dictionary entries. Such dictionary entries can be seen as external classification or external semantic information.</p><p>The type system of OPC UA already provides means to express the semantic of an OPC UA Object. As an example, <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart100" data-rid="ref_uapart100" href="/specs/OPC-10000-19/2#ref_uapart100">OPC 10000-100</a> defines the <em data-term="devicetype" id="t-8">DeviceType</em> ObjectType expressing that instances of this <em data-term="objecttype" id="t-9">ObjectType</em> represent devices. Subtypes of the <em data-term="devicetype" id="t-10">DeviceType</em> are used to add vendor specific semantic. However, the classification and additional semantic of the device in terms of an external data dictionary is not specified further. This document provides means to represent that an Object is for example a differential pressure transmitter in the context of an IEC Common Data Dictionary. This allows clients to automatically retrieve and identify such devices.</p><p>This document is an integral part of this standard, that is, the types defined in this document shall be used as defined. However, it is not required but strongly recommended that a Server use the types defined in this document to refer to external dictionaries. The defined types may be subtyped to refine their behaviour.</p><p>When a Server references external dictionaries using the types defined in this document, it refers from OPC UA Nodes to dictionary entries. The Server may optionally also provide the hierarchy and content of the external dictionary. Resource consumption needs to be considered, especially in scenarios where the OPC UA Server is part of the firmware of a device.</p></section><section id="4.2"><h3><span class="sec-number">4.2</span> Overview</h3><p>The types and instances defined in this document are illustrated in <a class="xref" data-section-id="f48ffbc2-6217-4ee0-b038-6ad7be7a2128" data-anchor="fig_1_the-dictionary-reference-types" data-rid="fig_1_the-dictionary-reference-types" href="/specs/OPC-10000-19/4.2#fig_1_the-dictionary-reference-types">Figure 1</a>. The <em data-term="dictionaryentrytype" id="t-1">DictionaryEntryType</em> is an abstract base type for dictionary entries. The <em data-term="irdidictionaryentrytype" id="t-2">IrdiDictionaryEntryType</em> and the <em data-term="uridictionaryentrytype" id="t-3">UriDictionaryEntryType</em> provide concrete types that can be used to represent dictionary entries. The <em data-term="hasdictionaryentry" id="t-4">HasDictionaryEntry</em> <em data-term="referencetype" id="t-5">ReferenceType</em> is used to refer an OPC UA <em data-term="node" id="t-6">Node</em> to a dictionary entry. The <em data-term="dictionaryfoldertype" id="t-7">DictionaryFolderType</em> and the <em data-term="dictionaries" id="t-8">Dictionaries</em> <em data-term="object" id="t-9">Object</em> provide an optional capability to expose the hierarchy of a referenced dictionary.</p><figure id="fig_1_the-dictionary-reference-types"><img class="figure-img" src="/img/15c32c8ad23d54efffa8eccb1a05d17fc2e008312b447f3dbf91fecd505ea3a4.png" alt="" /><figcaption>Figure 1 - The dictionary reference types</figcaption></figure></section><section id="5"><h2><span class="sec-number">5</span> OPC UA ObjectTypes</h2></section><section id="5.1"><h3><span class="sec-number">5.1</span> DictionaryEntryType</h3><p>This abstract <em data-term="objecttype" id="t-1">ObjectType</em> defines the minimum information needed to identify the data dictionary entry for a respective standard (e.g. IEC Common Data Dictionary). It is formally defined in <a class="xref" data-section-id="0413d8d1-4568-4630-a36d-48b488480b04" data-anchor="tbl_1_dictionaryentrytype-definition" data-rid="tbl_1_dictionaryentrytype-definition" href="/specs/OPC-10000-19/5.1#tbl_1_dictionaryentrytype-definition">Table 1</a>.</p><p>Concrete dictionary entry types shall inherit from the abstract <em data-term="dictionaryentrytype" id="t-2">DictionaryEntryType</em> defining additional <em data-term="properties" id="t-3">Properties</em> and <em data-term="objects" id="t-4">Objects</em> as necessary and specified by the standard body (e.g. further definitions, versioning information etc.).</p><p>An instance of such a concrete dictionary entry <em data-term="objecttype" id="t-5">ObjectType</em> represents an entry in an external data dictionary.</p><figure class="table-wrap" id="tbl_1_dictionaryentrytype-definition"><figcaption>
+            Table 1 - DictionaryEntryType definition
+          </figcaption><table><tbody><tr><td>
+                  <strong>Attribute</strong>
+                </td><td colspan="4">
+                  <strong>Value</strong>
+                </td></tr><tr><td>BrowseName</td><td colspan="4">DictionaryEntryType</td></tr><tr><td>IsAbstract</td><td colspan="4">True</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th>
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType / TypeDefinition</strong>
+                </th><th>
+                  <strong>ModellingRule</strong>
+                </th></tr></thead><tbody><tr><td colspan="5">Subtype of the BaseObjectType defined in <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-19/2#ref_uapart5">OPC 10000-5</a>.</td></tr><tr><td>HasComponent</td><td>Object</td><td>&lt;DictionaryEntryName&gt;</td><td>DictionaryEntryType</td><td>OptionalPlaceholder</td></tr></tbody></table><table><thead><tr><th colspan="5">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="5">Address Space Dictionary Entries</td></tr></tbody></table></figure><p>Instances of the <em data-term="dictionaryentrytype" id="t-6">DictionaryEntryType</em> can be nested in order to create hierarchies of dictionary entries</p></section><section id="5.2"><h3><span class="sec-number">5.2</span> DictionaryFolderType</h3><p>This <em data-term="objecttype" id="t-1">ObjectType</em> provides means to structure dictionary entry <em data-term="objects" id="t-2">Objects</em>. Multiple <em data-term="objects" id="t-3">Objects</em> of the <em data-term="dictionaryfoldertype" id="t-4">DictionaryFolderType</em> can be nested in order to create hierarchies. The <em data-term="dictionaryfoldertype" id="t-5">DictionaryFolderType</em> is formally defined in <a class="xref" data-section-id="6c1a6f06-8608-412e-8568-9384b74474a4" data-anchor="tbl_2_dictionaryfoldertype-definition" data-rid="tbl_2_dictionaryfoldertype-definition" href="/specs/OPC-10000-19/5.2#tbl_2_dictionaryfoldertype-definition">Table 2</a>.</p><figure class="table-wrap" id="tbl_2_dictionaryfoldertype-definition"><figcaption>
+            Table 2 - DictionaryFolderType definition
+          </figcaption><table><tbody><tr><td>
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td>BrowseName</td><td colspan="5">DictionaryFolderType</td></tr><tr><td>IsAbstract</td><td colspan="5">False</td></tr></tbody></table><table><thead><tr><th colspan="2">
+                  <strong>References</strong>
+                </th><th>
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType / TypeDefinition</strong>
+                </th><th>
+                  <strong>ModellingRule</strong>
+                </th></tr></thead><tbody><tr><td colspan="6">Subtype of the FolderType defined in <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-19/2#ref_uapart5">OPC 10000-5</a>.</td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>&lt;DictionaryFolderName&gt;</td><td>DictionaryFolderType</td><td>OptionalPlaceholder</td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>&lt;DictionaryEntryName&gt;</td><td>DictionaryEntryType</td><td>OptionalPlaceholder</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="6">Address Space Dictionary Entries</td></tr></tbody></table></figure></section><section id="5.3"><h3><span class="sec-number">5.3</span> IRDI ISO/IEC 11179-6 conformant DictionaryEntryType</h3><p>The <em data-term="irdidictionaryentrytype" id="t-1">IrdiDictionaryEntryType</em> defined in <a class="xref" data-section-id="18e081a2-5b20-4a95-ace5-edf1a1867bdb" data-anchor="tbl_3_irdidictionaryentrytype-definition" data-rid="tbl_3_irdidictionaryentrytype-definition" href="/specs/OPC-10000-19/5.3#tbl_3_irdidictionaryentrytype-definition">Table 3</a> is used to represent dictionary entries that use standardized semantic identifiers that conform with International Registration Data Identifiers (IRDI) defined in <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_ieee60559" data-rid="ref_ieee60559" href="/specs/OPC-10000-19/2#ref_ieee60559">ISO/IEC 11179-6</a>.</p><p>Standardized semantic identifiers are locale independent strings typically specified in international standards like IEC CDD (Common Data Dictionary) (IEC 61987). In order to avoid conflict with various name spaces in these identifiers, the registration authority identifier part of the string used shall be based on <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_iso29002" data-rid="ref_iso29002" href="/specs/OPC-10000-19/2#ref_iso29002">ISO 29002-5</a>.</p><p>
+          <a class="xref" data-section-id="18e081a2-5b20-4a95-ace5-edf1a1867bdb" data-anchor="fig_2_irdi-overview" data-rid="fig_2_irdi-overview" href="/specs/OPC-10000-19/5.3#fig_2_irdi-overview">Figure 2</a> shows the general structure and syntax defined by <a class="xref xref-broken" data-rid="ref_iec11179" href="#">ISO/IEC 11179-6</a>, <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_iso29002" data-rid="ref_iso29002" href="/specs/OPC-10000-19/2#ref_iso29002">ISO 29002-5</a> and <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_isoiec6523" data-rid="ref_isoiec6523" href="/specs/OPC-10000-19/2#ref_isoiec6523">ISO/IEC 6523</a>.</p><figure id="fig_2_irdi-overview"><img class="figure-img" src="/img/d17e31295f2a37e1e10d7f197f8ee2bb9f725d0a9369e70765e3bc5b2e7917a4.png" alt="" /><figcaption>Figure 2 - IRDI overview</figcaption></figure><p>Examples for IRDI strings defined by standards using the IRDI format</p><figure class="table-wrap"><table><tbody><tr><td>IEC CDD</td><td>	0112/2//a/61360_4#AAE867#001 	Proximity switch, Output current</td></tr><tr><td>ISO 5598</td><td>0112-1-a-18582#KAA802#s 	Pneumatic value</td></tr><tr><td>ECLASS</td><td>	0173/1///#02-8AD792#s 		Inductive distance sensor, Design of analog output</td></tr></tbody></table></figure><figure class="table-wrap" id="tbl_3_irdidictionaryentrytype-definition"><figcaption>
+            Table 3 - IrdiDictionaryEntryType Definition
+          </figcaption><table><tbody><tr><td>
+                  <strong>Attribute</strong>
+                </td><td colspan="4">
+                  <strong>Value</strong>
+                </td></tr><tr><td>BrowseName</td><td colspan="4">IrdiDictionaryEntryType</td></tr><tr><td>IsAbstract</td><td colspan="4">False</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th>
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType / TypeDefinition</strong>
+                </th><th>
+                  <strong>ModellingRule</strong>
+                </th></tr></thead><tbody><tr><td colspan="5">Subtype of the DictionaryEntryType defined in OPC 10000-5.</td></tr></tbody></table><table><thead><tr><th colspan="5">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="5">Address Space Dictionary IRDI </td></tr></tbody></table></figure><p>The identifier in the respective external dictionary shall be a unique string. This identifier is used for the <em data-term="nodeid" id="t-2">NodeId</em> and the <em data-term="browsename" id="t-3">BrowseName</em> <em data-term="attributes" id="t-4">Attributes</em> of instances of the <em data-term="dictionaryentrytype" id="t-5">DictionaryEntryType</em>. The <em data-term="identifiertype" id="t-6">IdentifierType</em> of the <em data-term="nodeid" id="t-7">NodeId</em> shall be STRING_1 with the identifier from the external dictionary as the value. </p><p>The namespace &quot;<a class="ext-link" href="http://opcfoundation.org/UA/Dictionary/IRDI”" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/Dictionary/IRDI&quot;</a> shall be used for instance of the <em data-term="irdidictionaryentrytype" id="t-8">IrdiDictionaryEntryType</em>. Subtypes may define different namespaces.</p><p>The identifier shall be immutable; meaning that it shall not be reassigned to a different dictionary entry within the scope of the namespace in future versions. Data dictionaries may be publicly defined by standard bodies such as IEC or proprietary (e.g. vendor-specific dictionaries).</p></section><section id="5.4"><h3><span class="sec-number">5.4</span> URI based dictionary entry type</h3><p>The <em data-term="uridictionaryentrytype" id="t-1">UriDictionaryEntryType</em> defined in <a class="xref" data-section-id="410f5912-608f-498d-a33a-380d9304012c" data-anchor="tbl_4_uridictionaryentrytype-definition" data-rid="tbl_4_uridictionaryentrytype-definition" href="/specs/OPC-10000-19/5.4#tbl_4_uridictionaryentrytype-definition">Table 4</a> is used to represent dictionary entries that use URIs as unique identifiers.</p><figure class="table-wrap" id="tbl_4_uridictionaryentrytype-definition"><figcaption>
+            Table 4 - UriDictionaryEntryType Definition
+          </figcaption><table><tbody><tr><td>
+                  <strong>Attribute</strong>
+                </td><td colspan="4">
+                  <strong>Value</strong>
+                </td></tr><tr><td>BrowseName</td><td colspan="4">UriDictionaryEntryType</td></tr><tr><td>IsAbstract</td><td colspan="4">False</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th>
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType / TypeDefinition</strong>
+                </th><th>
+                  <strong>ModellingRule</strong>
+                </th></tr></thead><tbody><tr><td colspan="5">Subtype of the DictionaryEntryType defined in <a class="xref" data-section-id="0413d8d1-4568-4630-a36d-48b488480b04" data-rid="sec_5-1_dictionaryentrytype" href="/specs/OPC-10000-19/5.1">5.1</a>.</td></tr></tbody></table><table><thead><tr><th colspan="5">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="5">Address Space Dictionary URI</td></tr></tbody></table></figure><p>The identifier in the respective external dictionary shall be a unique URI string. This identifier is used for the <em data-term="nodeid" id="t-2">NodeId</em> and the <em data-term="browsename" id="t-3">BrowseName</em> <em data-term="attributes" id="t-4">Attributes</em> of instances of the <em data-term="dictionaryentrytype" id="t-5">DictionaryEntryType</em>. The <em data-term="identifiertype" id="t-6">IdentifierType</em> of the <em data-term="nodeid" id="t-7">NodeId</em> shall be STRING_1 with the identifier from the external dictionary as the value. </p><p>The namespace &quot;<a class="ext-link" href="http://opcfoundation.org/UA/Dictionary/URI”" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/Dictionary/URI&quot;</a> shall be used for instance of the <em data-term="uridictionaryentrytype" id="t-8">UriDictionaryEntryType</em>. Subtypes may define different namespaces.</p><p>The identifier shall be immutable; meaning that it shall not be reassigned to a different dictionary entry within the scope of the namespace in future versions. Data dictionaries may be publicly defined by standard bodies such as IEC or proprietary (e.g. vendor-specific dictionaries).</p></section><section id="6"><h2><span class="sec-number">6</span> OPC UA ReferenceTypes</h2></section><section id="6.1"><h3><span class="sec-number">6.1</span> HasDictionaryEntry ReferenceType</h3><p>The <em data-term="hasdictionaryentry referencetype" id="t-1">HasDictionaryEntry ReferenceType</em> is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="nonhierarchicalreferences" id="t-3">NonHierarchicalReferences</em>.</p><p>The <em data-term="reference" id="t-4">Reference</em> to the dictionary entry for any <em data-term="node" id="t-5">Node</em> is provided by <em data-term="hasdictionaryentry" id="t-6">HasDictionaryEntry</em>.</p><p>The <em data-term="sourcenode" id="t-7">SourceNode</em> of this <em data-term="referencetype" id="t-8">ReferenceType</em> can be any <em data-term="node" id="t-9">Node</em>. The <em data-term="targetnode" id="t-10">TargetNode</em> of this <em data-term="referencetype" id="t-11">ReferenceType</em> shall be an <em data-term="object" id="t-12">Object</em> of <em data-term="dictionaryentrytype" id="t-13">DictionaryEntryType </em>or one of its subtypes.</p><p>Each <em data-term="node" id="t-14">Node</em> can be the <em data-term="sourcenode" id="t-15">SourceNode</em> of multiple <em data-term="hasdictionaryentry references" id="t-16">HasDictionaryEntry References </em>pointing to multiple dictionary entry<em data-term="objects" id="t-17"> Objects</em>.</p><p>The <em data-term="hasdictionaryentry referencetype" id="t-18">HasDictionaryEntry ReferenceType</em> is specified in <a class="xref" data-section-id="45506889-a889-4079-9a0a-a0fe7de9cc83" data-anchor="tbl_5_hasdictionaryentry-referencetype" data-rid="tbl_5_hasdictionaryentry-referencetype" href="/specs/OPC-10000-19/6.1#tbl_5_hasdictionaryentry-referencetype">Table 5</a>.</p><figure class="table-wrap" id="tbl_5_hasdictionaryentry-referencetype"><figcaption>
+            Table 5 - HasDictionaryEntry ReferenceType
+          </figcaption><table><tbody><tr><td>
+                  <strong>Attributes</strong>
+                </td><td colspan="3">
+                  <strong>Value</strong>
+                </td></tr><tr><td>BrowseName</td><td colspan="3">HasDictionaryEntry</td></tr><tr><td>InverseName</td><td colspan="3">DictionaryEntryOf</td></tr><tr><td>Symmetric</td><td colspan="3">False</td></tr><tr><td>IsAbstract</td><td colspan="3">False</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th>
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName </strong>
+                </th><th>
+                  <strong>Comment</strong>
+                </th></tr></thead><tbody><tr><td colspan="4">Subtype of the <em data-term="nonhierarchicalreferences referencetype" id="t-19">NonHierarchicalReferences ReferenceType</em> defined in <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-19/2#ref_uapart3">OPC 10000-3</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="4">Address Space Dictionary Entries</td></tr></tbody></table></figure></section><section id="7"><h2><span class="sec-number">7</span> OPC UA VariableTypes</h2></section><section id="7.1"><h3><span class="sec-number">7.1</span> MultiStateDictionaryEntryDiscreteBaseType VariableType</h3><p>The <em data-term="multistatedictionaryentrydiscretebasetype" id="t-1">MultiStateDictionaryEntryDiscreteBaseType</em> <em data-term="variabletype" id="t-2">VariableType</em> is a subtype of the <em data-term="multistatevaluediscretetype" id="t-3">MultiStateValueDiscreteType</em>. It provides dictionary entries for each of the possible states as well as the current state of the <em data-term="multistatevaluediscretetype" id="t-4">MultiStateValueDiscreteType</em>. It is formally defined in <a class="xref" data-section-id="d8f4927a-0838-4139-8ca8-dbcd4ce01b9e" data-anchor="tbl_6_multistatedictionaryentrydiscretebasetype-definition" data-rid="tbl_6_multistatedictionaryentrydiscretebasetype-definition" href="/specs/OPC-10000-19/7.1#tbl_6_multistatedictionaryentrydiscretebasetype-definition">Table 6</a>.</p><figure class="table-wrap" id="tbl_6_multistatedictionaryentrydiscretebasetype-definition"><figcaption>
+            Table 6 - MultiStateDictionaryEntryDiscreteBaseType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">MultiStateDictionaryEntryDiscreteBaseType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">ValueRank</td><td colspan="5">Scalar</td></tr><tr><td colspan="2">DataType</td><td colspan="5">Number</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Modelling</strong>
+                  <br />
+                  <strong>Rule</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the MultiStateValueDiscreteType defined in <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart8" data-rid="ref_uapart8" href="/specs/OPC-10000-19/2#ref_uapart8">OPC 10000-8</a></td></tr><tr><td>HasProperty</td><td colspan="2">Variable</td><td>EnumDictionaryEntries</td><td>NodeId[][]</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td colspan="2">Variable</td><td>ValueAsDictionaryEntries</td><td>NodeId[]</td><td>PropertyType</td><td>Optional</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Data Access MultiStateDictionaryEntryDBT</td></tr><tr><td colspan="7">Data Access ValueAsDictionaryEntries Property</td></tr></tbody></table></figure><p>The normal approach of associating<em data-term="dictionaryentrytype nodes" id="t-5"> DictionaryEntryType Nodes </em>with<em data-term="hasdictionaryentry references" id="t-6"> HasDictionaryEntry References </em>cannot be used with a <em data-term="multistatevaluediscretetype" id="t-7">MultiStateValueDiscreteType</em> <em data-term="variabletype" id="t-8">VariableType</em> due to the<em data-term="enumvalues property" id="t-9"> EnumValues Property </em>being an<em data-term="array, making this type necessary. references" id="t-10"> Array, making this Type necessary. References </em>can however be used for other<em data-term="variabletypes. for example, the twostatediscretetype" id="t-11"> VariableTypes. For example, the TwoStateDiscreteType </em>can use<em data-term="hasdictionaryentry references with sourcenode" id="t-12"> HasDictionaryEntry References with SourceNode </em>being<em data-term="" id="t-13"> </em>the<em data-term="truestate" id="t-14"> TrueState </em>and<em data-term="falsestate properties" id="t-15"> FalseState Properties </em>and<em data-term="targetnode" id="t-16"> TargetNode </em>being the<em data-term="dictionaryentry nodes." id="t-17"> DictionaryEntry Nodes.</em></p><p>
+          <em data-term="enumdictionaryentries" id="t-18">EnumDictionaryEntries</em> is a two-dimensional array of <em data-term="nodeids" id="t-19">NodeIds</em>. The first dimension is used to list all possible dictionary entry values for the related variable in a specific dictionary (e.g. CDD or ECLASS). The second dimension is used to reference this dictionary. The size of the first array dimension shall be the same size as the <em data-term="enumvalues property" id="t-20">EnumValues Property</em>. </p><p>ValueAsDictionaryEntries provides a list of all dictionary entry values in the different dictionaries related to the current value of the variable. The order of the array entries shall be in the same order used by the EnumDictionaryEntries Property.</p><p>If an instance of this type is writeable and the optional <em data-term="valueasdictionaryentries" id="t-21">ValueAsDictionaryEntries</em> <em data-term="property" id="t-22">Property</em> is implemented, it shall be writeable as well. <em data-term="clients" id="t-23">Clients</em> writing to the <em data-term="valueasdictionaryentries" id="t-24">ValueAsDictionaryEntries</em> <em data-term="property" id="t-25">Property</em> shall use one of the <em data-term="dictionaryentrytype" id="t-26">DictionaryEntryType</em> <em data-term="nodeids" id="t-27">NodeIds</em> defined by the Enum<em data-term="dictionaryentries" id="t-28">DictionaryEntries</em> <em data-term="property" id="t-29">Property</em>. This will have the same result as writing the value attribute, but the client does not require knowledge of the values.</p><p>The <em data-term="nodeids" id="t-30">NodeIds</em> represent the dictionary entries and can be generated with dictionary knowledge.</p></section><section id="7.2"><h3><span class="sec-number">7.2</span> MultiStateDictionaryEntryDiscreteType VariableType</h3><p>The <em data-term="multistatedictionaryentrydiscretetype" id="t-1">MultiStateDictionaryEntryDiscreteType</em> <em data-term="variabletype" id="t-2">VariableType</em> is a subtype of the <em data-term="multistatedictionaryentrydiscretebasetype" id="t-3">MultiStateDictionaryEntryDiscreteBaseType</em>. It requires the <em data-term="valueasdictionaryentries" id="t-4">ValueAsDictionaryEntries</em> <em data-term="property" id="t-5">Property</em>. It is formally defined in <a class="xref" data-section-id="1afbddb1-9e64-4a6d-ab60-bf295d286ca2" data-anchor="tbl_7_multistatedictionaryentrydiscretetype-definition" data-rid="tbl_7_multistatedictionaryentrydiscretetype-definition" href="/specs/OPC-10000-19/7.2#tbl_7_multistatedictionaryentrydiscretetype-definition">Table 7</a>.</p><figure class="table-wrap" id="tbl_7_multistatedictionaryentrydiscretetype-definition"><figcaption>
+            Table 7 - MultiStateDictionaryEntryDiscreteType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">MultiStateDictionaryEntryDiscreteType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">ValueRank</td><td colspan="5">Scalar</td></tr><tr><td colspan="2">DataType</td><td colspan="5">Number</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Modelling</strong>
+                  <br />
+                  <strong>Rule</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the MultiStateDictionaryEntryDiscreteBaseType defined in <a class="xref" data-section-id="d8f4927a-0838-4139-8ca8-dbcd4ce01b9e" data-rid="sec_7-1_multistatedictionaryentrydiscretebasetype-variabletype" href="/specs/OPC-10000-19/7.1">7.1</a></td></tr><tr><td>HasProperty</td><td colspan="2">Variable</td><td>ValueAsDictionaryEntries</td><td>NodeId[]</td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Data Access MultiStateDictionaryEntryDBT</td></tr></tbody></table></figure></section><section id="8"><h2><span class="sec-number">8</span> OPC UA Objects</h2></section><section id="8.1"><h3><span class="sec-number">8.1</span> Dictionaries Object</h3><p>The <em data-term="dictionaries" id="t-1">Dictionaries</em> Object is used as the browse entry point for dictionaries referenced in the <em data-term="server" id="t-2">Server</em>. The <em data-term="object" id="t-3">Object</em> is optional and can be used to expose the hierarchy of the referenced dictionaries or dictionary entries referenced by other <em data-term="nodes" id="t-4">Nodes</em>. </p><p>The <em data-term="dictionaries" id="t-5">Dictionaries</em> <em data-term="object" id="t-6">Object</em> is a component of the <em data-term="server" id="t-7">Server</em> <em data-term="object" id="t-8">Object</em> defined in <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-19/2#ref_uapart5">OPC 10000-5</a>. The <em data-term="dictionaries" id="t-9">Dictionaries</em> <em data-term="object" id="t-10">Object</em> references <em data-term="dictionaryentrytype" id="t-11">DictionaryEntryType</em> and <em data-term="dictionaryfoldertype" id="t-12">DictionaryFolderType</em> <em data-term="object nodes" id="t-13">Object Nodes</em>. It is formally defined in <a class="xref" data-section-id="e23fb40a-6877-458d-a85c-fad5d3f05147" data-anchor="tbl_8_dictionaries-definition" data-rid="tbl_8_dictionaries-definition" href="/specs/OPC-10000-19/8.1#tbl_8_dictionaries-definition">Table 8</a>.</p><figure class="table-wrap" id="tbl_8_dictionaries-definition"><figcaption>
+            Table 8 - Dictionaries Definition
+          </figcaption><table><tbody><tr><td>
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td>BrowseName</td><td colspan="5">Dictionaries</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th>
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName </strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>ModellingRule</strong>
+                </th></tr></thead><tbody><tr><td colspan="6">ComponentOf of the Server Object defined in OPC 10000-5.</td></tr><tr><td>HasTypeDefinition</td><td>ObjectType</td><td>DictionaryFolderType</td><td></td><td></td><td></td></tr></tbody></table><table><thead><tr><th colspan="6">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="6">Address Space Dictionary Entries</td></tr></tbody></table></figure></section><section id="9"><h2><span class="sec-number">9</span> Examples (Informative)</h2><p>The example in <a class="xref" data-section-id="1f8d1167-caf9-4c33-9f64-76076c3736fd" data-anchor="fig_3_devicetype-property-example" data-rid="fig_3_devicetype-property-example" href="/specs/OPC-10000-19/9#fig_3_devicetype-property-example">Figure 3</a> shows how OPC UA Properties of the DeviceType defined in <a class="xref" data-section-id="75d3d6ff-ada0-43f6-a839-64b6e891658e" data-anchor="ref_uapart100" data-rid="ref_uapart100" href="/specs/OPC-10000-19/2#ref_uapart100">OPC 10000-100</a> refer dictionary entries in the IEC 61987 Common Data Dictionary.</p><figure id="fig_3_devicetype-property-example"><img class="figure-img" src="/img/ef9e38c8c94fcc7f759b4888f74abe185f54cde202f03e956a4a1c6269cc6112.png" alt="" /><figcaption>Figure 3 - DeviceType Property example</figcaption></figure><p>The example in <a class="xref" data-section-id="1f8d1167-caf9-4c33-9f64-76076c3736fd" data-anchor="fig_4_example-with-references-to-classes-and-properties" data-rid="fig_4_example-with-references-to-classes-and-properties" href="/specs/OPC-10000-19/9#fig_4_example-with-references-to-classes-and-properties">Figure 4</a> shows how OPC UA <em data-term="objects" id="t-1">Objects</em> could refer to classes in the IEC 61987 Common Data Dictionary and OPC UA Properties to properties in the data dictionary.</p><p>In this example, the weight property is referenced from two OPC UA <em data-term="properties" id="t-2">Properties</em> and the different semantic is provided by the referenced classes Transmitter housing or Transmitter body of the parent OPC UA <em data-term="objects" id="t-3">Objects</em>.</p><figure id="fig_4_example-with-references-to-classes-and-properties"><img class="figure-img" src="/img/fcad465857a8245c6adadb8a426f923b6c60d019663aae043abcb79805447373.png" alt="" /><figcaption>Figure 4 - Example with references to classes and properties</figcaption></figure><p>The example in <a class="xref" data-section-id="1f8d1167-caf9-4c33-9f64-76076c3736fd" data-anchor="fig_5_example-with-two-dictionaries" data-rid="fig_5_example-with-two-dictionaries" href="/specs/OPC-10000-19/9#fig_5_example-with-two-dictionaries">Figure 5</a> shows how a server can expose the hierarchy of two dictionaries below the optional <em data-term="dictionaries object" id="t-4">Dictionaries Object</em>.</p><figure id="fig_5_example-with-two-dictionaries"><img class="figure-img" src="/img/d27904efc2bd0ea150e502ce134b4e36ab6e8a374ee6fd1efce57f0d7cc549bc.png" alt="" /><figcaption>Figure 5 - Example with two dictionaries</figcaption></figure><p>__________________</p></section><section id="agreement-of-use"><h2>Agreement of Use</h2><p>COPYRIGHT RESTRICTIONS</p><p>Any unauthorized use of this specification may violate copyright laws, trademark laws, and communications regulations and statutes. This document contains information which is protected by copyright. All Rights Reserved. No part of this work covered by copyright herein may be reproduced or used in any form or by any means--graphic, electronic, or mechanical, including photocopying, recording, taping, or information storage and retrieval systems--without permission of the copyright owner.</p><p>OPC Foundation members and non-members are prohibited from copying and redistributing this specification. All copies must be obtained on an individual basis, directly from the OPC Foundation Web site<br /><a class="ext-link" href="http://www.opcfoundation.org/" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org.</a></p><p>PATENTS</p><p>The attention of adopters is directed to the possibility that compliance with or adoption of OPC specifications may require use of an invention covered by patent rights. OPC shall not be responsible for identifying patents for which a license may be required by any OPC specification, or for conducting legal inquiries into the legal validity or scope of those patents that are brought to its attention. OPC specifications are prospective and advisory only. Prospective users are responsible for protecting themselves against liability for infringement of patents.</p><p>WARRANTY AND LIABILITY DISCLAIMERS</p><p>WHILE THIS PUBLICATION IS BELIEVED TO BE ACCURATE, IT IS PROVIDED &quot;AS IS&quot; AND MAY CONTAIN ERRORS OR MISPRINTS. THE OPC FOUDATION MAKES NO WARRANTY OF ANY KIND, EXPRESSED OR IMPLIED, WITH REGARD TO THIS PUBLICATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTY OF TITLE OR OWNERSHIP, IMPLIED WARRANTY OF MERCHANTABILITY OR WARRANTY OF FITNESS FOR A PARTICULAR PURPOSE OR USE. IN NO EVENT SHALL THE OPC FOUNDATION BE LIABLE FOR ERRORS CONTAINED HEREIN OR FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, RELIANCE OR COVER DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA OR USE, INCURRED BY ANY USER OR ANY THIRD PARTY IN CONNECTION WITH THE FURNISHING, PERFORMANCE, OR USE OF THIS MATERIAL, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p><p>The entire risk as to the quality and performance of software developed using this specification is borne by you.</p><p>RESTRICTED RIGHTS LEGEND</p><p>This Specification is provided with Restricted Rights. Use, duplication or disclosure by the U.S. government is subject to restrictions as set forth in (a) this Agreement pursuant to DFARs 227.7202-3(a); (b) subparagraph (c)(1)(i) of the Rights in Technical Data and Computer Software clause at DFARs 252.227-7013; or (c) the Commercial Computer Software Restricted Rights clause at FAR 52.227-19 subdivision (c)(1) and (2), as applicable. Contractor / manufacturer are the OPC Foundation, 16101 N. 82nd Street, Suite 3B, Scottsdale, AZ, 85260-1830.</p><p>COMPLIANCE</p><p>The OPC Foundation shall at all times be the sole entity that may authorize developers, suppliers and sellers of hardware and software to use certification marks, trademarks or other special designations to indicate compliance with these materials. Products developed using this specification may claim compliance or conformance with this specification if and only if the software satisfactorily meets the certification requirements set by the OPC Foundation. Products that do not meet these requirements may claim only that the product was based on this specification and must not claim compliance or conformance with this specification.</p><p>Trademarks</p><p>Most computer and software brand names have trademarks or registered trademarks. The individual trademarks have not been listed here.</p><p>GENERAL PROVISIONS</p><p>Should any provision of this Agreement be held to be void, invalid, unenforceable or illegal by a court, the validity and enforceability of the other provisions shall not be affected thereby.</p><p>This Agreement shall be governed by and construed under the laws of the State of Minnesota, excluding its choice or law rules.</p><p>This Agreement embodies the entire understanding between the parties with respect to, and supersedes any prior understanding or agreement (oral or written) relating to, this specification.</p><p>ISSUE REPORTING</p><p>The OPC Foundation strives to maintain the highest quality standards for its published specifications; hence they undergo constant review and refinement. Readers are encouraged to report any issues and view any existing errata here: <a class="ext-link" href="http://www.opcfoundation.org/errata" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/errata</a>.</p><p id="toc_329699254">Revision 1.05.03 Highlights</p><p>The following table includes the Mantis issues resolved with this revision. </p><figure class="table-wrap"><table><tbody><tr><td>
+                  <strong>Mantis ID</strong>
+                </td><td>
+                  <strong>Scope</strong>
+                </td><td>
+                  <strong>Summary</strong>
+                </td><td>
+                  <strong>Resolution</strong>
+                </td></tr><tr><td></td><td>Clarification</td><td>IEC Requested changes</td><td>Applied requested changes</td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=8543" target="_blank" rel="noopener noreferrer">8543</a>
+                </td><td>Clarification</td><td>eCl@sss is now ECLASS</td><td>Changed name throughout.</td></tr></tbody></table></figure></section>
+</article>
+
+            </main>
+        </div>
+
+    
+
+    <!-- In-page find bar (Ctrl+F) -->
+    <div b-9bvyxychcn id="find-bar" class="find-bar" hidden aria-label="Find on page">
+        <input b-9bvyxychcn id="find-input" type="text" placeholder="Find on page…" autocomplete="off" spellcheck="false" aria-label="Search text" />
+        <span b-9bvyxychcn id="find-count" class="find-count" aria-live="polite"></span>
+        <button b-9bvyxychcn id="find-prev" class="find-btn" title="Previous (Shift+Enter)">&#x2191;</button>
+        <button b-9bvyxychcn id="find-next" class="find-btn" title="Next (Enter)">&#x2193;</button>
+        <button b-9bvyxychcn id="find-close" class="find-btn find-close-btn" title="Close (Escape)" aria-label="Close">&#x2715;</button>
+    </div>
+
+    <script>
+    // ── ToC mobile drawer ────────────────────────────────────────────────────────
+    (function () {
+        var b = document.body;
+        function closeToc() {
+            b.classList.remove('toc-open');
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('.toc-toggle')) {
+                var open = b.classList.toggle('toc-open');
+                var btn = e.target.closest('.toc-toggle');
+                btn.setAttribute('aria-expanded', String(open));
+            } else if (e.target.closest('.toc-backdrop') || e.target.closest('.toc-list a')) {
+                closeToc();
+            }
+        });
+    })();
+
+    // ── ToC pane resizer ─────────────────────────────────────────────────────────
+    // Writes --toc-w on <html> and persists it; the <head> script above replays it on
+    // the next page, so the width survives normal server-rendered navigation.
+    (function () {
+        var DEFAULT = 300, MIN = 180, KEY = 'opc.tocWidth';
+        var handle = document.getElementById('toc-resizer');
+        var layout = document.querySelector('.spec-layout');
+        if (!handle || !layout) return;
+
+        // Never let the ToC squeeze the content pane below a readable width.
+        function maxWidth() { return Math.max(MIN, Math.min(900, window.innerWidth - 320)); }
+
+        function current() {
+            var v = parseInt(getComputedStyle(document.documentElement)
+                             .getPropertyValue('--toc-w'), 10);
+            return isNaN(v) ? DEFAULT : v;
+        }
+
+        // The width the user asked for, before clamping — kept so a temporarily narrow
+        // window does not permanently shrink their preference.
+        var desired = current();
+
+        function apply(px, persist) {
+            var w = Math.round(Math.max(MIN, Math.min(maxWidth(), px)));
+            document.documentElement.style.setProperty('--toc-w', w + 'px');
+            handle.setAttribute('aria-valuenow', String(w));
+            if (persist) {
+                desired = w;
+                try { localStorage.setItem(KEY, String(w)); } catch (e) { }
+            }
+            return w;
+        }
+
+        handle.setAttribute('aria-valuenow', String(desired));
+
+        handle.addEventListener('pointerdown', function (e) {
+            if (e.button !== 0) return;
+            e.preventDefault();
+            handle.setPointerCapture(e.pointerId);
+            document.body.classList.add('toc-resizing');
+            var originX = layout.getBoundingClientRect().left;
+
+            function onMove(ev) { apply(ev.clientX - originX, false); }
+            function onUp(ev) {
+                handle.removeEventListener('pointermove', onMove);
+                handle.removeEventListener('pointerup', onUp);
+                handle.removeEventListener('pointercancel', onUp);
+                document.body.classList.remove('toc-resizing');
+                apply(ev.type === 'pointercancel' ? current() : ev.clientX - originX, true);
+            }
+            handle.addEventListener('pointermove', onMove);
+            handle.addEventListener('pointerup', onUp);
+            handle.addEventListener('pointercancel', onUp);
+        });
+
+        handle.addEventListener('dblclick', function () {
+            apply(DEFAULT, true);
+        });
+
+        handle.addEventListener('keydown', function (e) {
+            var step = e.shiftKey ? 50 : 10;
+            if (e.key === 'ArrowLeft')       { apply(current() - step, true); }
+            else if (e.key === 'ArrowRight') { apply(current() + step, true); }
+            else if (e.key === 'Home')       { apply(DEFAULT, true); }
+            else return;
+            e.preventDefault();
+        });
+
+        // A narrowed window can invalidate the stored width; re-clamp the *preference*
+        // (not the clamped value) so the chosen width returns when the window grows.
+        // Below the breakpoint the ToC is an overlay drawer sized by the stylesheet
+        // (min(--toc-w, 85vw)) — leave it alone rather than clamping against a viewport
+        // the drawer does not share with the content.
+        var narrow = window.matchMedia('(max-width: 768px)');
+        function sync() { if (!narrow.matches) { apply(desired, false); } }
+        window.addEventListener('resize', sync);
+        sync();
+    })();
+
+    // ── Scroll active ToC item into view on load ─────────────────────────────────
+    (function () {
+        var pane   = document.getElementById('toc-pane');
+        var active = pane && pane.querySelector('.toc-list a.active');
+        if (active) active.scrollIntoView({ block: 'center' });
+    })();
+
+    // ── In-page find bar (Ctrl/Cmd+F) ────────────────────────────────────────────
+    (function () {
+        var bar   = document.getElementById('find-bar');
+        var input = document.getElementById('find-input');
+        var count = document.getElementById('find-count');
+        var marks = [];
+        var cur   = -1;
+        var tocHits = [];   // ToC anchors holding a match — declipped while the find bar is open
+
+        // Content first, then the ToC: reading matches come before navigational ones.
+        function getPanes() {
+            var content = document.getElementById('content') ||
+                          document.querySelector('.content-pane') ||
+                          document.querySelector('main');
+            var toc = document.getElementById('toc-pane');
+            return [content, toc].filter(Boolean);
+        }
+
+        function clearMarks() {
+            marks.forEach(function (m) {
+                if (!m.parentNode) return;
+                m.parentNode.replaceChild(document.createTextNode(m.textContent), m);
+            });
+            getPanes().forEach(function (p) { p.normalize(); });
+            tocHits.forEach(function (a) { a.classList.remove('find-hit'); });
+            tocHits = [];
+            marks = [];
+            cur   = -1;
+        }
+
+        function highlightIn(pane, query) {
+            var lq = query.toLowerCase();
+            var walker = document.createTreeWalker(pane, NodeFilter.SHOW_TEXT, {
+                acceptNode: function (node) {
+                    var tag = node.parentElement && node.parentElement.tagName;
+                    return (tag === 'SCRIPT' || tag === 'STYLE')
+                        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+                }
+            });
+            var nodes = [];
+            var node;
+            while ((node = walker.nextNode())) nodes.push(node);
+            nodes.forEach(function (textNode) {
+                var text = textNode.textContent;
+                var lt   = text.toLowerCase();
+                var pos  = 0;
+                var frags = [];
+                var found = false;
+                while (pos < text.length) {
+                    var idx = lt.indexOf(lq, pos);
+                    if (idx < 0) { frags.push(document.createTextNode(text.slice(pos))); break; }
+                    found = true;
+                    if (idx > pos) frags.push(document.createTextNode(text.slice(pos, idx)));
+                    var m = document.createElement('mark');
+                    m.textContent = text.slice(idx, idx + query.length);
+                    frags.push(m);
+                    marks.push(m);
+                    pos = idx + lq.length;
+                }
+                if (!found) return;
+                var parent = textNode.parentNode;
+                var ref    = textNode.nextSibling;
+                // ToC titles are ellipsised to one line, so a match in the middle of a long
+                // title would be invisible — declip the entry that holds it.
+                var anchor = parent.closest ? parent.closest('.toc-list a') : null;
+                if (anchor && !anchor.classList.contains('find-hit')) {
+                    anchor.classList.add('find-hit');
+                    tocHits.push(anchor);
+                }
+                parent.removeChild(textNode);
+                frags.forEach(function (f) { parent.insertBefore(f, ref); });
+            });
+        }
+
+        function highlight(query) {
+            clearMarks();
+            count.textContent = '';
+            if (!query) return;
+            getPanes().forEach(function (pane) { highlightIn(pane, query); });
+            if (marks.length > 0) { scrollToMark(0); }
+            else { count.textContent = 'No results'; }
+        }
+
+        function inToc(m) {
+            return !!(m.closest && m.closest('#toc-pane'));
+        }
+
+        var tocOpenedByFind = false;
+        function setDrawer(open) {
+            document.body.classList.toggle('toc-open', open);
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', String(open));
+        }
+
+        function scrollToMark(idx) {
+            if (!marks.length) return;
+            marks.forEach(function (m, i) { m.className = i === idx ? 'find-current' : ''; });
+            var m = marks[idx];
+            // On mobile the ToC is an off-screen drawer — open it before scrolling into it,
+            // and put it back when the walk returns to the content pane.
+            if (window.matchMedia('(max-width: 768px)').matches) {
+                if (inToc(m)) { setDrawer(true); tocOpenedByFind = true; }
+                else if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            }
+            m.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            cur = idx;
+            count.textContent = (cur + 1) + ' of ' + marks.length + (inToc(m) ? ' · contents' : '');
+        }
+
+        function openBar() { bar.hidden = false; input.focus(); input.select(); }
+        function closeBar() {
+            clearMarks();
+            if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            bar.hidden = true; input.value = ''; count.textContent = '';
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'f') { e.preventDefault(); openBar(); }
+            if (e.key === 'Escape' && !bar.hidden) closeBar();
+        });
+        input.addEventListener('input', function () { highlight(input.value); });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                if (marks.length) scrollToMark(e.shiftKey
+                    ? (cur - 1 + marks.length) % marks.length
+                    : (cur + 1) % marks.length);
+            }
+        });
+        document.getElementById('find-prev').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur - 1 + marks.length) % marks.length);
+        });
+        document.getElementById('find-next').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur + 1) % marks.length);
+        });
+        document.getElementById('find-close').addEventListener('click', closeBar);
+    })();
+
+    // ── Term click → keyword search ───────────────────────────────────────────────
+    (function () {
+        document.addEventListener('click', function (e) {
+            var el = e.target.closest('em[data-term]');
+            if (!el) return;
+            e.preventDefault();
+            var term = el.getAttribute('data-term');
+            if (!term) return;
+            var form   = document.querySelector('.header-search');
+            var action = form ? form.getAttribute('action') : null;
+            if (!action) {
+                var m = window.location.pathname.match(/^\/specs\/([^/]+)/);
+                action = m ? '/specs/' + m[1] + '/search' : null;
+            }
+            if (action) window.location.href = action + '?q=' + encodeURIComponent(term) + '&tab=term';
+        });
+    })();
+    </script>
+</body>
+</html>

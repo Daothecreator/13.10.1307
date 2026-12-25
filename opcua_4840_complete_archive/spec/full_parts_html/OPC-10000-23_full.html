@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPC Unified Architecture - Part 23: Common ReferenceTypes (Full)</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/site.css?v=mRoJyOy4deBVvAp2kD0aAJP7QGindNVzPsQlPJTOBb8" />
+    <script>
+    (function () {
+        try {
+            var w = parseInt(localStorage.getItem('opc.tocWidth'), 10);
+            if (w >= 180 && w <= 900) {
+                document.documentElement.style.setProperty('--toc-w', w + 'px');
+            }
+        } catch (e) { /* private mode / storage disabled — keep the CSS default */ }
+    })();
+    </script>
+        <link rel="canonical" href="https://reference.opcfoundation.org/specs/OPC-10000-23/full" />
+        <meta property="og:url" content="https://reference.opcfoundation.org/specs/OPC-10000-23/full" />
+        <meta property="og:title" content="OPC Unified Architecture - Part 23: Common ReferenceTypes" />
+        <meta name="description" content="1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model defines common ReferenceTypes. 2 Normative references The following referenced documents are&#x2026;" />
+        <meta property="og:description" content="1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model defines common ReferenceTypes. 2 Normative references The following referenced documents are&#x2026;" />
+        <script type="application/ld&#x2B;json">{"@context":"https://schema.org","@type":"TechArticle","headline":"OPC Unified Architecture - Part 23: Common ReferenceTypes","name":"OPC Unified Architecture - Part 23: Common ReferenceTypes","description":"1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model defines common ReferenceTypes. 2 Normative references The following referenced documents are…","url":"https://reference.opcfoundation.org/specs/OPC-10000-23/full","inLanguage":"en","isPartOf":{"@type":"TechArticle","name":"OPC Unified Architecture - Part 23: Common ReferenceTypes","url":"https://reference.opcfoundation.org/specs/OPC-10000-23"}}</script>
+</head>
+<body>
+    <header b-9bvyxychcn class="site-header">
+        <div b-9bvyxychcn class="site-header-inner">
+                <button b-9bvyxychcn class="toc-toggle" aria-label="Open table of contents" aria-expanded="false" aria-controls="toc-pane">
+                    <span b-9bvyxychcn></span><span b-9bvyxychcn></span><span b-9bvyxychcn></span>
+                </button>
+            <a b-9bvyxychcn href="/" aria-label="OPC Foundation home">
+                <img src="/images/opclogo.png" class="site-logo" alt="OPC Foundation" />
+            </a>
+                <span b-9bvyxychcn class="site-header-spec">OPC Unified Architecture - Part 23: Common ReferenceTypes</span>
+                <form class="header-search" action="/specs/OPC-10000-23/search" method="get" role="search">
+                    <input b-9bvyxychcn type="search" name="q" placeholder="Search…" aria-label="Search this specification" />
+                    <button b-9bvyxychcn type="submit">Go</button>
+                </form>
+            <a b-9bvyxychcn class="header-report" href="mailto:webmaster@opcfoundation.org?subject=Online%20Reference%20Problem%20Report&amp;body=Current%20page%3A%20https%3A%2F%2Freference.opcfoundation.org%2Fspecs%2FOPC-10000-23%2Ffull" title="Report Problem" aria-label="Report Problem">
+                <svg b-9bvyxychcn viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                    <path b-9bvyxychcn fill="currentColor" d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+        <div b-9bvyxychcn class="spec-layout">
+            <nav b-9bvyxychcn id="toc-pane" class="toc-pane" aria-label="Table of contents">
+                        <a b-9bvyxychcn class="version-badge" href="/specs/OPC-10000-23">v1.05.02</a>
+                <ul class="toc-list"><li><a href="#1"><span class="toc-num">1</span><span class="toc-title">Scope</span></a></li><li><a href="#2"><span class="toc-num">2</span><span class="toc-title">Normative references</span></a></li><li><a href="#3"><span class="toc-num">3</span><span class="toc-title">Terms, definitions, abbreviated terms, and conventions</span></a><ul><li><a href="#3.1"><span class="toc-num">3.1</span><span class="toc-title">Terms and definitions</span></a></li><li><a href="#3.2"><span class="toc-num">3.2</span><span class="toc-title">Abbreviated terms</span></a></li></ul></li><li><a href="#4"><span class="toc-num">4</span><span class="toc-title">OPC UA ReferenceTypes</span></a><ul><li><a href="#4.1"><span class="toc-num">4.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.2"><span class="toc-num">4.2</span><span class="toc-title">IsExecutableOn</span></a><ul><li><a href="#4.2.1"><span class="toc-num">4.2.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.2.2"><span class="toc-num">4.2.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.3"><span class="toc-num">4.3</span><span class="toc-title">IsExecutingOn</span></a><ul><li><a href="#4.3.1"><span class="toc-num">4.3.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.3.2"><span class="toc-num">4.3.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.4"><span class="toc-num">4.4</span><span class="toc-title">Controls</span></a><ul><li><a href="#4.4.1"><span class="toc-num">4.4.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.4.2"><span class="toc-num">4.4.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.5"><span class="toc-num">4.5</span><span class="toc-title">Utilizes</span></a><ul><li><a href="#4.5.1"><span class="toc-num">4.5.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.5.2"><span class="toc-num">4.5.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.6"><span class="toc-num">4.6</span><span class="toc-title">Requires</span></a><ul><li><a href="#4.6.1"><span class="toc-num">4.6.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.6.2"><span class="toc-num">4.6.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.7"><span class="toc-num">4.7</span><span class="toc-title">IsPhysicallyConnectedTo</span></a><ul><li><a href="#4.7.1"><span class="toc-num">4.7.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.7.2"><span class="toc-num">4.7.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.8"><span class="toc-num">4.8</span><span class="toc-title">RepresentsSameEntityAs</span></a><ul><li><a href="#4.8.1"><span class="toc-num">4.8.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.8.2"><span class="toc-num">4.8.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.9"><span class="toc-num">4.9</span><span class="toc-title">RepresentsSameHardwareAs</span></a><ul><li><a href="#4.9.1"><span class="toc-num">4.9.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.9.2"><span class="toc-num">4.9.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.10"><span class="toc-num">4.10</span><span class="toc-title">RepresentsSameFunctionalityAs</span></a><ul><li><a href="#4.10.1"><span class="toc-num">4.10.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.10.2"><span class="toc-num">4.10.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.11"><span class="toc-num">4.11</span><span class="toc-title">IsHostedBy</span></a><ul><li><a href="#4.11.1"><span class="toc-num">4.11.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.11.2"><span class="toc-num">4.11.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.12"><span class="toc-num">4.12</span><span class="toc-title">HasPhysicalComponent</span></a><ul><li><a href="#4.12.1"><span class="toc-num">4.12.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.12.2"><span class="toc-num">4.12.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.13"><span class="toc-num">4.13</span><span class="toc-title">HasContainedComponent</span></a><ul><li><a href="#4.13.1"><span class="toc-num">4.13.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.13.2"><span class="toc-num">4.13.2</span><span class="toc-title">Definition</span></a></li></ul></li><li><a href="#4.14"><span class="toc-num">4.14</span><span class="toc-title">HasAttachedComponent</span></a><ul><li><a href="#4.14.1"><span class="toc-num">4.14.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.14.2"><span class="toc-num">4.14.2</span><span class="toc-title">Definition</span></a></li></ul></li></ul></li><li><a href="#5"><span class="toc-num">5</span><span class="toc-title">Reference Description</span></a><ul><li><a href="#5.1"><span class="toc-num">5.1</span><span class="toc-title">Overview</span></a></li><li><a href="#5.2"><span class="toc-num">5.2</span><span class="toc-title">Reference Refinement</span></a></li><li><a href="#5.3"><span class="toc-num">5.3</span><span class="toc-title">OPC UA VariableTypes</span></a><ul><li><a href="#5.3.1"><span class="toc-num">5.3.1</span><span class="toc-title">ReferenceDescriptionVariableType</span></a></li></ul></li><li><a href="#5.4"><span class="toc-num">5.4</span><span class="toc-title">OPC UA ReferenceTypes</span></a><ul><li><a href="#5.4.1"><span class="toc-num">5.4.1</span><span class="toc-title">HasReferenceDescription</span></a></li></ul></li><li><a href="#5.5"><span class="toc-num">5.5</span><span class="toc-title">OPC UA DataTypes</span></a><ul><li><a href="#5.5.1"><span class="toc-num">5.5.1</span><span class="toc-title">ReferenceDescriptionDataType</span></a></li><li><a href="#5.5.2"><span class="toc-num">5.5.2</span><span class="toc-title">ReferenceListEntryDataType</span></a></li></ul></li></ul></li><li><a href="#annex-a"><span class="toc-num">Annex A</span><span class="toc-title">ReferenceDescription Design Decisions (Informative)</span></a><ul><li><a href="#a-1"><span class="toc-num">A.1</span><span class="toc-title">Overview</span></a></li><li><a href="#a-2"><span class="toc-num">A.2</span><span class="toc-title">Alternative Approach: Intermediate Object</span></a></li></ul></li><li><a href="#bibliography"><span class="toc-title">Bibliography</span></a></li></ul>
+            </nav>
+            <div b-9bvyxychcn id="toc-resizer" class="toc-resizer" role="separator" aria-orientation="vertical"
+                 aria-controls="toc-pane" aria-label="Resize table of contents" tabindex="0"
+                 aria-valuemin="180" aria-valuemax="900"
+                 title="Drag to resize · double-click to reset"></div>
+            <div b-9bvyxychcn class="toc-backdrop" aria-hidden="true"></div>
+            <main b-9bvyxychcn id="content" class="content-pane" role="main">
+                <article class="full-document">
+    <section id="1"><h2><span class="sec-number">1</span> Scope</h2><p>This part of the OPC Unified Architecture defines an Information Model. The Information Model defines common ReferenceTypes.</p></section><section id="2"><h2><span class="sec-number">2</span> Normative references</h2><p>The following referenced documents are indispensable for the application of this OPC UA part. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments and errata) applies.</p><p id="ref_uapart3">OPC 10000-1, <em data-term="opc unified architecture - part 1: overview and concepts" id="t-1">OPC Unified Architecture - Part 1: Overview and Concepts</em></p><p>
+        <span class="std-ref">OPC 10000-1</span>
+      </p><p>OPC 10000-3, <em data-term="opc unified architecture - part 3: address space model" id="t-2">OPC Unified Architecture - Part 3: Address Space Model</em></p><p>
+        <span class="std-ref">OPC 10000-3</span>
+      </p><p id="ref_uapart5">OPC 10000-5, <em data-term="opc unified architecture - part 5: information model" id="t-3">OPC Unified Architecture - Part 5: Information Model</em></p><p>
+        <span class="std-ref">OPC 10000-5</span>
+      </p></section><section id="3"><h2><span class="sec-number">3</span> Terms, definitions, abbreviated terms, and conventions</h2></section><section id="3.1"><h3><span class="sec-number">3.1</span> Terms and definitions</h3><p>For the purposes of this document, the terms and definitions given in OPC 10000-1, OPC 10000-3, and OPC 10000-5 apply. </p><p>All used terms are <em data-term="italicized" id="t-1">italicized</em> in this document.</p></section><section id="3.2"><h3><span class="sec-number">3.2</span> Abbreviated terms</h3><figure class="table-wrap"><table><tbody><tr><td>CPU</td><td>Central Processing Unit</td></tr><tr><td>IO</td><td>Input/Output</td></tr><tr><td>IP</td><td>Internet Protocol</td></tr><tr><td>PC</td><td>Personal Computer</td></tr><tr><td>PCI</td><td>Peripheral Component Interconnect</td></tr><tr><td>PHY</td><td>Physical Layer</td></tr><tr><td>PLC</td><td>Programmable Logic Controller</td></tr><tr><td>RFID</td><td>Radio Frequency Identification</td></tr></tbody></table></figure></section><section id="4"><h2><span class="sec-number">4</span> OPC UA ReferenceTypes</h2></section><section id="4.1"><h3><span class="sec-number">4.1</span> Overview</h3><p>The following <a class="xref" data-section-id="9ec464ae-c1c2-40e8-86a4-c6223ebd50d1" data-anchor="fig_1_overview-of-referencetypes" data-rid="fig_1_overview-of-referencetypes" href="/specs/OPC-10000-23/4.1#fig_1_overview-of-referencetypes">Figure 1</a> gives an overview of the <em data-term="referencetypes" id="t-1">ReferenceTypes</em> defined in the following subsections.</p><figure id="fig_1_overview-of-referencetypes"><img class="figure-img" src="/img/b9130ab2e1d6281fc116bd23bc8a8128dbd168340072f2b184f82bbf6d248349.png" alt="" /><figcaption>Figure 1 - Overview of ReferenceTypes</figcaption></figure></section><section id="4.2"><h3><span class="sec-number">4.2</span> IsExecutableOn</h3></section><section id="4.2.1"><h4><span class="sec-number">4.2.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between a software component and its execution environment. For example, it can be used to expose which firmware (including its version) is available on a field device.</p></section><section id="4.2.2"><h4><span class="sec-number">4.2.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="isexecutableon" id="t-1">IsExecutableOn </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="nonhierarchicalreferences" id="t-3">NonHierarchicalReferences</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate a software component to its execution environment that the software needs to run (e.g. Hardware component, Task or Thread). The relationship shows that the execution environment the reference points to, is able to execute the software component. This does not imply that the software component is currently being executed or running. To show that the software is running in an environment, <em data-term="isexecutingon" id="t-5">IsExecutingOn</em> should be used.</p><p>The <em data-term="sourcenode" id="t-6">SourceNode</em> of <em data-term="references" id="t-7">References</em> of this <em data-term="referencetype" id="t-8">ReferenceType</em> shall be an <em data-term="object" id="t-9">Object</em> or <em data-term="objecttype" id="t-10">ObjectType</em> representing a software component. </p><p>The <em data-term="targetnode" id="t-11">TargetNode</em> of <em data-term="references" id="t-12">References</em> of this <em data-term="referencetype" id="t-13">ReferenceType</em> shall be an <em data-term="object" id="t-14">Object</em> or <em data-term="objecttype" id="t-15">ObjectType</em> representing an execution environment for a software component, which might be a piece of hardware (e.g. Device) or some other environment like a task, thread or software execution framework.</p><p>
+            <em data-term="isexecutableon" id="t-16">IsExecutableOn </em>is formally defined in <a class="xref" data-section-id="495dad93-2655-429a-bfc9-1c0709888be6" data-anchor="tbl_1_isexecutableon-definition" data-rid="tbl_1_isexecutableon-definition" href="/specs/OPC-10000-23/4.2.2#tbl_1_isexecutableon-definition">Table 1</a>.</p><figure class="table-wrap" id="tbl_1_isexecutableon-definition"><figcaption>
+              Table 1 - IsExecutableOn Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">IsExecutableOn</td></tr><tr><td>InverseName</td><td colspan="3">CanExecute</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of NonHierarchicalReferences defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info IsExecutableOn</td></tr></tbody></table></figure></section><section id="4.3"><h3><span class="sec-number">4.3</span> IsExecutingOn</h3></section><section id="4.3.1"><h4><span class="sec-number">4.3.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between a software component and its execution environment it is currently executing on. <em data-term="references" id="t-2">References</em> of this <em data-term="referencetype" id="t-3">ReferenceType</em> might be very dynamic and need to disappear as soon, as the software component is not being executed anymore. For example, it can be used to expose that a PLC program is currently running on a specific task of a PLC.</p></section><section id="4.3.2"><h4><span class="sec-number">4.3.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="isexecutingon" id="t-1">IsExecutingOn </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="utilizes" id="t-3">Utilizes</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate a software component to its execution environment it is currently executing on (e.g. Hardware component, Task or Thread). References of this ReferenceType shall only be used when the software component is currently executed / running.</p><p>The <em data-term="sourcenode" id="t-5">SourceNode</em> of <em data-term="references" id="t-6">References</em> of this <em data-term="referencetype" id="t-7">ReferenceType</em> shall be an <em data-term="object" id="t-8">Object</em> or <em data-term="objecttype" id="t-9">ObjectType</em> representing a software component.</p><p>The <em data-term="targetnode" id="t-10">TargetNode</em> of <em data-term="references" id="t-11">References</em> of this <em data-term="referencetype" id="t-12">ReferenceType</em> shall be an <em data-term="object" id="t-13">Object</em> or <em data-term="objecttype" id="t-14">ObjectType</em> representing an execution environment for a software component, which might be a piece of hardware (e.g. Device) or some other environment like a task, thread or software execution framework.</p><p>
+            <em data-term="isexecutingon" id="t-15">IsExecutingOn </em>is formally defined in <a class="xref" data-section-id="ead598cb-abb4-485a-8c24-f96624ac8079" data-anchor="tbl_2_isexecutingon-definition" data-rid="tbl_2_isexecutingon-definition" href="/specs/OPC-10000-23/4.3.2#tbl_2_isexecutingon-definition">Table 2</a>.</p><figure class="table-wrap" id="tbl_2_isexecutingon-definition"><figcaption>
+              Table 2 - IsExecutingOn Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">IsExecutingOn</td></tr><tr><td>InverseName</td><td colspan="3">Executes</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of Utilizes defined in <a class="xref" data-section-id="0671332f-b750-41ee-84ec-8fdc909f7629" data-rid="sec_4-5_utilizes" href="/specs/OPC-10000-23/4.5">4.5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info IsExecutingOn</td></tr></tbody></table></figure></section><section id="4.4"><h3><span class="sec-number">4.4</span> Controls</h3></section><section id="4.4.1"><h4><span class="sec-number">4.4.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between an object controlling other objects and the controlled objects. For example, it can be used to relate a PLC to the field devices or machine-modules controlled by the PLC or a software component to the hardware components controlled by the software component.</p></section><section id="4.4.2"><h4><span class="sec-number">4.4.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="controls" id="t-1">Controls </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="hierarchicalreferences" id="t-3">HierarchicalReferences</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate the controlling component to the components controlled by the controlling component.</p><p>The <em data-term="sourcenode" id="t-5">SourceNode</em> of <em data-term="references" id="t-6">References</em> of this <em data-term="referencetype" id="t-7">ReferenceType</em> shall be an <em data-term="object" id="t-8">Object</em> or <em data-term="objecttype" id="t-9">ObjectType</em> representing the controlling component, as for example a PLC or a software component.</p><p>The <em data-term="targetnode" id="t-10">TargetNode</em> of <em data-term="references" id="t-11">References</em> of this <em data-term="referencetype" id="t-12">ReferenceType</em> shall be an <em data-term="object" id="t-13">Object</em> representing a component that is controlled by the <em data-term="targetnode" id="t-14">TargetNode</em>. </p><p>
+            <em data-term="controls" id="t-15">Controls </em>is formally defined in <a class="xref" data-section-id="e0f19ff6-8e7d-4edb-9462-c1852104c812" data-anchor="tbl_3_controls-definition" data-rid="tbl_3_controls-definition" href="/specs/OPC-10000-23/4.4.2#tbl_3_controls-definition">Table 3</a>.</p><figure class="table-wrap" id="tbl_3_controls-definition"><figcaption>
+              Table 3 - Controls Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">Controls</td></tr><tr><td>InverseName</td><td colspan="3">IsControlledBy</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of HierarchicalReferences defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info Controls</td></tr></tbody></table></figure></section><section id="4.5"><h3><span class="sec-number">4.5</span> Utilizes</h3></section><section id="4.5.1"><h4><span class="sec-number">4.5.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between a component to other components, that the component needs in order to work. In contrast to the <em data-term="requires" id="t-2">Requires</em> <em data-term="referencetype" id="t-3">ReferenceType</em>, this non-hierarchical <em data-term="referencetype" id="t-4">ReferenceType</em> allows loops, e.g. both components need each other in order to work. In that case, there would be two <em data-term="references" id="t-5">References</em>, the first one pointing from one component to the other, and the second one vice versa. For example, a fan in a PC needs the power supply in order to work and the power supply needs the cooling from the fan, that it is not overheating. An example of a non-looping usage is that a robot utilizes a vision system in order to get the position where to grab something.</p></section><section id="4.5.2"><h4><span class="sec-number">4.5.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="utilizes" id="t-1">Utilizes </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="nonhierarchicalreferences" id="t-3">NonHierarchicalReferences</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate a component to other components that are needed by the component in order to work.</p><p>The <em data-term="sourcenode" id="t-5">SourceNode</em> of <em data-term="references" id="t-6">References</em> of this <em data-term="referencetype" id="t-7">ReferenceType</em> shall be an <em data-term="object" id="t-8">Object</em> or <em data-term="objecttype" id="t-9">ObjectType</em> representing a component that utilizes the <em data-term="targetnode" id="t-10">TargetNode</em> in order to work. </p><p>The <em data-term="targetnode" id="t-11">TargetNode</em> of <em data-term="references" id="t-12">References</em> of this <em data-term="referencetype" id="t-13">ReferenceType</em> shall be an <em data-term="object" id="t-14">Object</em> or ObjectType representing the required component.</p><p>
+            <em data-term="requires" id="t-15">Requires </em>is formally defined in <a class="xref" data-section-id="b934168d-965e-459d-8d7b-a37a3f2d6a8d" data-anchor="tbl_4_utilizes-definition" data-rid="tbl_4_utilizes-definition" href="/specs/OPC-10000-23/4.5.2#tbl_4_utilizes-definition">Table 4</a>.</p><figure class="table-wrap" id="tbl_4_utilizes-definition"><figcaption>
+              Table 4 - Utilizes Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">Utilizes</td></tr><tr><td>InverseName</td><td colspan="3">IsUtilizedBy</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of NonHierarchicalReferences defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info Utilizes</td></tr></tbody></table></figure></section><section id="4.6"><h3><span class="sec-number">4.6</span> Requires</h3></section><section id="4.6.1"><h4><span class="sec-number">4.6.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between a component to other components, that the component requires in order to work. In contrast to the <em data-term="hascomponent" id="t-2">HasComponent</em> <em data-term="referencetype" id="t-3">ReferenceType</em>, the related components are not considered to be subcomponents of the component. In contrast to the <em data-term="utilizes" id="t-4">Utilizes</em> <em data-term="referencetype" id="t-5">ReferenceType</em>, this hierarchical <em data-term="referencetype" id="t-6">ReferenceType</em> exposes a non-looping hierarchy of dependencies.</p><p>For example, it can be used to relate an axis of a motion device to its required powertrains or a software component to other software components required to execute the software component, like for example libraries.</p></section><section id="4.6.2"><h4><span class="sec-number">4.6.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="requires" id="t-1">Requires </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="hierarchicalreferences" id="t-3">HierarchicalReferences</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate a component to other components it requires in order to work.</p><p>The <em data-term="sourcenode" id="t-5">SourceNode</em> of <em data-term="references" id="t-6">References</em> of this <em data-term="referencetype" id="t-7">ReferenceType</em> shall be an <em data-term="object" id="t-8">Object</em> or <em data-term="objecttype" id="t-9">ObjectType</em> representing a component that requires the <em data-term="targetnode" id="t-10">TargetNode</em> in order to work.</p><p>The <em data-term="targetnode" id="t-11">TargetNode</em> of <em data-term="references" id="t-12">References</em> of this <em data-term="referencetype" id="t-13">ReferenceType</em> shall be an <em data-term="object" id="t-14">Object</em> representing the required component used by the <em data-term="sourcenode" id="t-15">SourceNode</em>.</p><p>
+            <em data-term="requires" id="t-16">Requires</em> <em data-term="references" id="t-17">References</em> shall not lead to loops, that is, starting from <em data-term="node" id="t-18">Node </em>&quot;A&quot; and only following <em data-term="references" id="t-19">References </em>of <em data-term="referencetype requires" id="t-20">ReferenceType Requires</em> or subtypes it shall never be possible to return to &quot;A&quot;. But it is allowed that following the <em data-term="references" id="t-21">References </em>there may be more than one path leading to another <em data-term="node" id="t-22">Node </em>&quot;B&quot;.</p><p>
+            <em data-term="requires" id="t-23">Requires </em>is formally defined in <a class="xref" data-section-id="3442920e-833e-4d13-b769-bf1bb3755b23" data-anchor="tbl_5_requires-definition" data-rid="tbl_5_requires-definition" href="/specs/OPC-10000-23/4.6.2#tbl_5_requires-definition">Table 5</a>.</p><figure class="table-wrap" id="tbl_5_requires-definition"><figcaption>
+              Table 5 - Requires Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">Requires</td></tr><tr><td>InverseName</td><td colspan="3">IsRequiredBy</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of HierarchicalReferences defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info Requires</td></tr></tbody></table></figure></section><section id="4.7"><h3><span class="sec-number">4.7</span> IsPhysicallyConnectedTo</h3></section><section id="4.7.1"><h4><span class="sec-number">4.7.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between two hardware components which are mounted or mechanically linked or connected to each other, without one component being a subcomponent of the other component. If one component is considered to be a subcomponent, the <em data-term="hasattachedcomponent" id="t-2">HasAttachedComponent</em> <em data-term="referencetype" id="t-3">ReferenceType</em> should be used. For example, it can be used to relate a motor to a gear.</p></section><section id="4.7.2"><h4><span class="sec-number">4.7.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="isphysicallyconnectedto" id="t-1">IsPhysicallyConnectedTo </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="nonhierarchicalreferences" id="t-3">NonHierarchicalReferences</em>. It is a symmetric <em data-term="reference" id="t-4">Reference</em>, that is, it provides the same semantic in both directions.</p><p>The semantic of this <em data-term="referencetype" id="t-5">ReferenceType</em> is to connect two hard components that are physically connected, without one being a subcomponent of the other.</p><p>The <em data-term="sourcenode" id="t-6">SourceNode</em> of <em data-term="references" id="t-7">References</em> of this type shall be an <em data-term="object" id="t-8">Object</em> or <em data-term="objecttype" id="t-9">ObjectType</em> representing a piece of hardware.</p><p>The <em data-term="targetnode" id="t-10">TargetNode</em> of this <em data-term="referencetype" id="t-11">ReferenceType</em> shall be an <em data-term="object" id="t-12">Object</em> representing a piece of hardware.</p><p>
+            <em data-term="isphysicallyconnectedto" id="t-13">IsPhysicallyConnectedTo </em>is formally defined in <a class="xref" data-section-id="122df425-5363-4559-bfa7-82b332349029" data-anchor="tbl_6_isphysicallyconnectedto-definition" data-rid="tbl_6_isphysicallyconnectedto-definition" href="/specs/OPC-10000-23/4.7.2#tbl_6_isphysicallyconnectedto-definition">Table 6</a>.</p><figure class="table-wrap" id="tbl_6_isphysicallyconnectedto-definition"><figcaption>
+              Table 6 - IsPhysicallyConnectedTo Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">IsPhysicallyConnectedTo</td></tr><tr><td>InverseName</td><td colspan="3">-</td></tr><tr><td>Symmetric</td><td colspan="3">TRUE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of NonHierarchicalReferences defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info IsPhysicallyConnectedTo</td></tr></tbody></table></figure></section><section id="4.8"><h3><span class="sec-number">4.8</span> RepresentsSameEntityAs</h3></section><section id="4.8.1"><h4><span class="sec-number">4.8.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose that two different <em data-term="nodes" id="t-2">Nodes</em> in the <em data-term="addressspace" id="t-3">AddressSpace</em> representing the same entity in the real world. Both <em data-term="nodes" id="t-4">Nodes</em> might represent different aspects of the same entity in the same world, or model the same aspect in different ways, for example defined in different companion specifications. For example, an ethernet port of a network module might be represented as an <em data-term="object" id="t-5">Object</em> of an <em data-term="objecttype" id="t-6">ObjectType</em> defined by one companion specification focusing on the PROFINET relevant information for such a port and by another <em data-term="object" id="t-7">Object</em> providing a more generic Ethernet and IP focused view on the port defined by an <em data-term="objecttype" id="t-8">ObjectType</em> in another companion specification. Both <em data-term="objects" id="t-9">Objects</em> may have distinguished information, but also provide some common information like the IP address, potentially in different data formats.</p><p>If a <em data-term="server" id="t-10">Server</em> exposes more than two <em data-term="nodes" id="t-11">Nodes</em> representing the same entity, it is recommended that all of the <em data-term="nodes" id="t-12">Nodes</em> reference each other. A <em data-term="client" id="t-13">Client</em> should not rely on all <em data-term="nodes" id="t-14">Nodes</em> being mutually referenced to each other; i.e., the <em data-term="client" id="t-15">Client</em> should browse each of the <em data-term="nodes" id="t-16">Nodes</em> checking for additional <em data-term="representssameentityas" id="t-17">RepresentsSameEntityAs</em> <em data-term="references" id="t-18">References</em>.</p></section><section id="4.8.2"><h4><span class="sec-number">4.8.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="representssameentityas" id="t-1">RepresentsSameEntityAs </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="nonhierarchicalreferences" id="t-3">NonHierarchicalReferences</em>. It is a symmetric <em data-term="reference" id="t-4">Reference</em>, that is, it provides the same semantic in both directions.</p><p>The semantic of this <em data-term="referencetype" id="t-5">ReferenceType</em> is to relate two <em data-term="nodes" id="t-6">Nodes</em> that represent the same entity in the real world.</p><p>The <em data-term="sourcenode" id="t-7">SourceNode</em> of <em data-term="references" id="t-8">References</em> of this <em data-term="referencetype" id="t-9">ReferenceType</em> can be of any <em data-term="nodeclass" id="t-10">NodeClass</em>.</p><p>The <em data-term="targetnode" id="t-11">TargetNode</em> of <em data-term="references" id="t-12">References</em> of this <em data-term="referencetype" id="t-13">ReferenceType</em> can be of any <em data-term="nodeclass" id="t-14">NodeClass</em>.</p><p>Both, <em data-term="sourcenode" id="t-15">SourceNode</em> and <em data-term="targetnode" id="t-16">TargetNode</em> shall represent the same entity in the real world. </p><p>
+            <em data-term="representssameentityas" id="t-17">RepresentsSameEntityAs </em>is formally defined in <a class="xref" data-section-id="3705c8c3-17b5-420d-911e-44e4d389de2a" data-anchor="tbl_7_representssameentityas-definition" data-rid="tbl_7_representssameentityas-definition" href="/specs/OPC-10000-23/4.8.2#tbl_7_representssameentityas-definition">Table 7</a>.</p><figure class="table-wrap" id="tbl_7_representssameentityas-definition"><figcaption>
+              Table 7 - RepresentsSameEntityAs Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">RepresentsSameEntityAs</td></tr><tr><td>InverseName</td><td colspan="3">-</td></tr><tr><td>Symmetric</td><td colspan="3">TRUE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of NonHierarchicalReferences defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info RepresentsSameEntityAs</td></tr></tbody></table></figure></section><section id="4.9"><h3><span class="sec-number">4.9</span> RepresentsSameHardwareAs</h3></section><section id="4.9.1"><h4><span class="sec-number">4.9.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose that two different <em data-term="nodes" id="t-2">Nodes</em> in the <em data-term="addressspace" id="t-3">AddressSpace</em> representing the same hardware. It refines the <em data-term="representssameentityas referencetype" id="t-4">RepresentsSameEntityAs ReferenceType</em> and defines that the same entity in the real world shall be a piece of hardware. For example, it can be used to relate an <em data-term="object" id="t-5">Object</em> representing a RFID reader based on the AutoID companion specification [1] with an <em data-term="object" id="t-6">Object</em> representing the same RFID reader based on the IO-Link companion specification [2].</p><p>Note: The example given above is special since both specification use OPC UA Part 100 Devices [3] as base. In this case, the preferred modelling approach is provided in an annex of Part 100, where a composition approach is used.</p></section><section id="4.9.2"><h4><span class="sec-number">4.9.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="representssamehardwareas" id="t-1">RepresentsSameHardwareAs </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="hierarchicalreferences" id="t-3">HierarchicalReferences</em>. It is a symmetric <em data-term="reference" id="t-4">Reference</em>, that is, it provides the same semantic in both directions</p><p>The semantic of this <em data-term="referencetype" id="t-5">ReferenceType</em> is to relate two <em data-term="nodes" id="t-6">Nodes</em> that represent the same hardware.</p><p>The <em data-term="sourcenode" id="t-7">SourceNode</em> of <em data-term="references" id="t-8">References</em> of this <em data-term="referencetype" id="t-9">ReferenceType</em> can be of any <em data-term="nodeclass" id="t-10">NodeClass</em>.</p><p>The <em data-term="targetnode" id="t-11">TargetNode</em> of <em data-term="references" id="t-12">References</em> of this <em data-term="referencetype" id="t-13">ReferenceType</em> can be of any <em data-term="nodeclass" id="t-14">NodeClass</em>.</p><p>Both, <em data-term="sourcenode" id="t-15">SourceNode</em> and <em data-term="targetnode" id="t-16">TargetNode</em> shall represent the same entity in the real world. </p><p>
+            <em data-term="representssamehardwareas" id="t-17">RepresentsSameHardwareAs </em>is formally defined in <a class="xref" data-section-id="1793975a-f231-421e-9bc4-e5a765c6ebe3" data-anchor="tbl_8_representssamehardwareas-definition" data-rid="tbl_8_representssamehardwareas-definition" href="/specs/OPC-10000-23/4.9.2#tbl_8_representssamehardwareas-definition">Table 8</a>.</p><figure class="table-wrap" id="tbl_8_representssamehardwareas-definition"><figcaption>
+              Table 8 - RepresentsSameHardwareAs<em data-term="" id="t-18"> </em>Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">RepresentsSameHardwareAs</td></tr><tr><td>InverseName</td><td colspan="3">-</td></tr><tr><td>Symmetric</td><td colspan="3">TRUE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of <em data-term="representssameentityas" id="t-19">RepresentsSameEntityAs </em>defined in <a class="xref" data-section-id="fc6bf8dd-fadb-4115-a44d-1751b697db7c" data-rid="sec_4-8_representssameentityas" href="/specs/OPC-10000-23/4.8">4.8</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info RepresentsSameHardwareAs</td></tr></tbody></table></figure></section><section id="4.10"><h3><span class="sec-number">4.10</span> RepresentsSameFunctionalityAs</h3></section><section id="4.10.1"><h4><span class="sec-number">4.10.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose that two different <em data-term="nodes" id="t-2">Nodes</em> in the <em data-term="addressspace" id="t-3">AddressSpace</em> representing the same functionality. It refines the <em data-term="representssameentityas referencetype" id="t-4">RepresentsSameEntityAs ReferenceType</em> and defines that the same entity in the real world shall be a functionality. For example, the functionality to move an axis might be provided by an <em data-term="object" id="t-5">Object</em> representing a function block of a PLC with that functionality, but also be an <em data-term="object" id="t-6">Object</em> representing the functionality of a drive. The <em data-term="referencetype" id="t-7">ReferenceType</em> can be used to related both <em data-term="objects" id="t-8">Objects</em>.</p></section><section id="4.10.2"><h4><span class="sec-number">4.10.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="representssamefunctionalityas" id="t-1">RepresentsSameFunctionalityAs </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="hierarchicalreferences" id="t-3">HierarchicalReferences</em>. It is a symmetric <em data-term="reference" id="t-4">Reference</em>, that is, it provides the same semantic in both directions.</p><p>The semantic of this <em data-term="referencetype" id="t-5">ReferenceType</em> is to relate two <em data-term="nodes" id="t-6">Nodes</em> that represent the same functionality.</p><p>The <em data-term="sourcenode" id="t-7">SourceNode</em> of <em data-term="references" id="t-8">References</em> of this <em data-term="referencetype" id="t-9">ReferenceType</em> can be of any <em data-term="nodeclass" id="t-10">NodeClass</em>.</p><p>The <em data-term="targetnode" id="t-11">TargetNode</em> of <em data-term="references" id="t-12">References</em> of this <em data-term="referencetype" id="t-13">ReferenceType</em> can be of any <em data-term="nodeclass" id="t-14">NodeClass</em>.</p><p>Both, <em data-term="sourcenode" id="t-15">SourceNode</em> and <em data-term="targetnode" id="t-16">TargetNode</em> shall represent the same functionality.</p><p>
+            <em data-term="representssamefunctionalityas" id="t-17">RepresentsSameFunctionalityAs </em>is formally defined in <a class="xref" data-section-id="a2c5d923-94ed-4a98-b76a-c4d62aff75ef" data-anchor="tbl_9_representssamefunctionalityas-definition" data-rid="tbl_9_representssamefunctionalityas-definition" href="/specs/OPC-10000-23/4.10.2#tbl_9_representssamefunctionalityas-definition">Table 9</a>.</p><figure class="table-wrap" id="tbl_9_representssamefunctionalityas-definition"><figcaption>
+              Table 9 - RepresentsSameFunctionalityAs Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">RepresentsSameFunctionalityAs</td></tr><tr><td>InverseName</td><td colspan="3">-</td></tr><tr><td>Symmetric</td><td colspan="3">TRUE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of RepresentsSameEntityAs defined in <a class="xref" data-section-id="fc6bf8dd-fadb-4115-a44d-1751b697db7c" data-rid="sec_4-8_representssameentityas" href="/specs/OPC-10000-23/4.8">4.8</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info RepresentsSameFunctionalityAs</td></tr></tbody></table></figure></section><section id="4.11"><h3><span class="sec-number">4.11</span> IsHostedBy</h3></section><section id="4.11.1"><h4><span class="sec-number">4.11.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between an <em data-term="object" id="t-2">Object</em> representing some functionality and an <em data-term="object" id="t-3">Object</em> representing some environment (e.g. hard- or software) which is necessary to execute and run the functionality. This implies that a malfunction in a referred environment or a missing related environment results in a non-functional functionality. A functionality <em data-term="object" id="t-4">Object</em> might relate to several environment <em data-term="objects" id="t-5">Objects</em>, in that case all environment Objects are necessary to execute and run the functionality. An environment <em data-term="object" id="t-6">Object</em> might be referenced by several functionality <em data-term="objects" id="t-7">Objects</em>.</p><p>For example, the functionality to move an axis is hosted by the drive moving the axis. Another example is some analog input functionality, which is related to the IO-module and the related firmware.</p></section><section id="4.11.2"><h4><span class="sec-number">4.11.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="ishostedby" id="t-1">IsHostedBy </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="utilizes" id="t-3">Utilizes</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate functionality represented by an OPC UA <em data-term="node" id="t-5">Node</em> to the hard- and software needed to provide the functionality.</p><p>The <em data-term="sourcenode" id="t-6">SourceNode</em> of <em data-term="references" id="t-7">References</em> of this <em data-term="referencetype" id="t-8">ReferenceType</em> shall be an <em data-term="object" id="t-9">Object</em> or <em data-term="objecttype" id="t-10">ObjectType</em> representing some functionality.</p><p>The <em data-term="targetnode" id="t-11">TargetNode</em> of <em data-term="references" id="t-12">References</em> of this <em data-term="referencetype" id="t-13">ReferenceType</em> shall be an <em data-term="object" id="t-14">Object</em> or <em data-term="objecttype" id="t-15">ObjectType</em> representing some hard- or software.</p><p>
+            <em data-term="ishostedby" id="t-16">IsHostedBy </em>is formally defined in <a class="xref" data-section-id="f08c0419-54f8-4a2a-b0e2-1165927e5174" data-anchor="tbl_10_ishostedby-definition" data-rid="tbl_10_ishostedby-definition" href="/specs/OPC-10000-23/4.11.2#tbl_10_ishostedby-definition">Table 10</a>.</p><figure class="table-wrap" id="tbl_10_ishostedby-definition"><figcaption>
+              Table 10 - IsHostedBy Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">IsHostedBy</td></tr><tr><td>InverseName</td><td colspan="3">Hosts</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of Utilizes defined in <a class="xref" data-section-id="0671332f-b750-41ee-84ec-8fdc909f7629" data-rid="sec_4-5_utilizes" href="/specs/OPC-10000-23/4.5">4.5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info IsHostedBy</td></tr></tbody></table></figure></section><section id="4.12"><h3><span class="sec-number">4.12</span> HasPhysicalComponent</h3></section><section id="4.12.1"><h4><span class="sec-number">4.12.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between a hardware component and its subcomponent. An example for this reference is a modular IO-Station which is composed out of a device head and multiple IO-Modules or it can be used to relate a PC to a PCI board plugged inside the PC.</p></section><section id="4.12.2"><h4><span class="sec-number">4.12.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="hasphysicalcomponent" id="t-1">HasPhysicalComponent </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="hascomponent" id="t-3">HasComponent</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate a hardware component to its subcomponent, which is also a hardware component.</p><p>The <em data-term="sourcenode" id="t-5">SourceNode</em> of <em data-term="references" id="t-6">References</em> of this <em data-term="referencetype" id="t-7">ReferenceType</em> shall be an <em data-term="object" id="t-8">Object</em> or <em data-term="objecttype" id="t-9">ObjectType</em> representing a piece of hardware.</p><p>The <em data-term="targetnode" id="t-10">TargetNode</em> of <em data-term="references" id="t-11">References</em> of this <em data-term="referencetype" id="t-12">ReferenceType</em> shall be an <em data-term="object" id="t-13">Object</em> representing a piece of hardware that is a component of the <em data-term="sourcenode" id="t-14">SourceNode</em>.</p><p>
+            <em data-term="hasphysicalcomponent" id="t-15">HasPhysicalComponent </em>is formally defined in <a class="xref" data-section-id="6be0cfc1-cc0c-4d5a-a117-a4e050e4a1ab" data-anchor="tbl_11_hasphysicalcomponent-definition" data-rid="tbl_11_hasphysicalcomponent-definition" href="/specs/OPC-10000-23/4.12.2#tbl_11_hasphysicalcomponent-definition">Table 11</a>.</p><figure class="table-wrap" id="tbl_11_hasphysicalcomponent-definition"><figcaption>
+              Table 11 - HasPhysicalComponent Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">HasPhysicalComponent</td></tr><tr><td>InverseName</td><td colspan="3">PhysicalComponentOf</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of HasComponent defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info HasPhysicalComponent</td></tr></tbody></table></figure></section><section id="4.13"><h3><span class="sec-number">4.13</span> HasContainedComponent</h3></section><section id="4.13.1"><h4><span class="sec-number">4.13.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between a hardware component and its subcomponent. It indicates that the subcomponent is inside the component. To gain access to the subcomponent typically removing a part of the component (e.g. a hatch) is necessary. For example, it can be used to relate a PC to a PCI board plugged inside the PC. The PCI board is accessible after removing the PC housing. It can also be used to relate a PLC to its CPU, which is hard wired to the PLC, or a network module to its Ethernet PHYs.</p></section><section id="4.13.2"><h4><span class="sec-number">4.13.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="hascontainedcomponent" id="t-1">HasContainedComponent </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="hasphysicalcomponent" id="t-3">HasPhysicalComponent</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate a hardware component to its subcomponent that is inside the component.</p><p>The <em data-term="sourcenode" id="t-5">SourceNode</em> of <em data-term="references" id="t-6">References</em> of this <em data-term="referencetype" id="t-7">ReferenceType</em> shall be an <em data-term="object" id="t-8">Object</em> or <em data-term="objecttype" id="t-9">ObjectType</em> representing a piece of hardware.</p><p>The <em data-term="targetnode" id="t-10">TargetNode</em> of <em data-term="references" id="t-11">References</em> of this <em data-term="referencetype" id="t-12">ReferenceType</em> shall be an <em data-term="object" id="t-13">Object</em> representing a piece of hardware that is a component of the <em data-term="sourcenode" id="t-14">SourceNode</em>. </p><p>
+            <em data-term="hascontainedcomponent" id="t-15">HasContainedComponent </em>is formally defined in <a class="xref" data-section-id="83fb1f43-88b8-4549-b36e-7b4f5d45963d" data-anchor="tbl_12_hascontainedcomponent-definition" data-rid="tbl_12_hascontainedcomponent-definition" href="/specs/OPC-10000-23/4.13.2#tbl_12_hascontainedcomponent-definition">Table 12</a>.</p><figure class="table-wrap" id="tbl_12_hascontainedcomponent-definition"><figcaption>
+              Table 12 - HasContainedComponent Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">HasContainedComponent</td></tr><tr><td>InverseName</td><td colspan="3">ContainedComponentOf</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of HasPhysicalComponent defined in <a class="xref" data-section-id="f796402c-f847-40a3-bb81-5674433bca13" data-rid="sec_4-12_hasphysicalcomponent" href="/specs/OPC-10000-23/4.12">4.12</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info HasContainedComponent</td></tr></tbody></table></figure></section><section id="4.14"><h3><span class="sec-number">4.14</span> HasAttachedComponent</h3></section><section id="4.14.1"><h4><span class="sec-number">4.14.1</span> Overview</h4><p>This <em data-term="referencetype" id="t-1">ReferenceType</em> can be used to expose the relation between a hardware component and its subcomponent. It indicates that the subcomponent is attached to the component. That implies that the subcomponent is located in direct contact or direct vicinity of the component and is visible from the outside of the component without removing parts of the component (like a hatch). For example, it can be used to relate a drive device or a modular IO-station which is composed out of a device head and multiple IO-modules attached to the head to such an IO-module like a fieldbus interface module. Another example is a laptop having a removable battery attached to it.</p></section><section id="4.14.2"><h4><span class="sec-number">4.14.2</span> Definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="hasattachedcomponent" id="t-1">HasAttachedComponent </em>is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="hasphysicalcomponent" id="t-3">HasPhysicalComponent</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to relate a hardware component to its subcomponent that is attached to the component.</p><p>The <em data-term="sourcenode" id="t-5">SourceNode</em> of <em data-term="references" id="t-6">References</em> of this <em data-term="referencetype" id="t-7">ReferenceType</em> shall be an <em data-term="object" id="t-8">Object</em> or <em data-term="objecttype" id="t-9">ObjectType</em> representing a piece of hardware.</p><p>The <em data-term="targetnode" id="t-10">TargetNode</em> of <em data-term="references" id="t-11">References</em> of this <em data-term="referencetype" id="t-12">ReferenceType</em> shall be an <em data-term="object" id="t-13">Object</em> representing a piece of hardware that is a component of the <em data-term="sourcenode" id="t-14">SourceNode</em>. </p><p>
+            <em data-term="hasattachedcomponent" id="t-15">HasAttachedComponent </em>is formally defined in <a class="xref" data-section-id="2d48ecf4-5c17-4ecd-a8ae-52da898a5312" data-anchor="tbl_13_hasattachedcomponent-definition" data-rid="tbl_13_hasattachedcomponent-definition" href="/specs/OPC-10000-23/4.14.2#tbl_13_hasattachedcomponent-definition">Table 13</a>.</p><figure class="table-wrap" id="tbl_13_hasattachedcomponent-definition"><figcaption>
+              Table 13 - HasAttachedComponent Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">HasAttachedComponent</td></tr><tr><td>InverseName</td><td colspan="3">AttachedComponentOf</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of HasPhysicalComponent defined in <a class="xref" data-section-id="f796402c-f847-40a3-bb81-5674433bca13" data-rid="sec_4-12_hasphysicalcomponent" href="/specs/OPC-10000-23/4.12">4.12</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info HasAttachedComponent</td></tr></tbody></table></figure></section><section id="5"><h2><span class="sec-number">5</span> Reference Description</h2></section><section id="5.1"><h3><span class="sec-number">5.1</span> Overview</h3><p>OPC UA relates <em data-term="nodes" id="t-1">Nodes</em> using <em data-term="references" id="t-2">References</em>. This concept is intentionally a simple construct, where the only information of a <em data-term="reference" id="t-3">Reference</em> is the <em data-term="sourcenode" id="t-4">SourceNode</em>, the <em data-term="targetnode" id="t-5">TargetNode</em>, the <em data-term="referencetype" id="t-6">ReferenceType</em> and for asymmetric <em data-term="referencetypes" id="t-7">ReferenceTypes</em> the direction (forward or inverse).</p><p>Sometimes, it is desirable to add more information to such a <em data-term="reference" id="t-8">Reference</em>. The concept of a <em data-term="referencedescription" id="t-9">ReferenceDescription</em> keeps the simple <em data-term="reference" id="t-10">Reference</em> unchanged, and creates a <em data-term="variable" id="t-11">Variable</em> which is used to add more information about the <em data-term="reference" id="t-12">Reference</em>. Such a <em data-term="variable" id="t-13">Variable</em> can be referenced from the <em data-term="sourcenode" id="t-14">SourceNode</em> and / or the <em data-term="targetnode" id="t-15">TargetNode</em> of such a <em data-term="reference" id="t-16">Reference</em>. Potentially, it can also be referenced by other <em data-term="nodes" id="t-17">Nodes</em> to provide additional information (see also <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-rid="sec_5-2_reference-refinement" href="/specs/OPC-10000-23/5.2">5.2</a>). As <em data-term="nodes" id="t-18">Nodes</em> can have several <em data-term="references" id="t-19">References</em>, each <em data-term="referencedescription" id="t-20">ReferenceDescription</em> <em data-term="variable" id="t-21">Variable</em> contains the unique definition of one <em data-term="reference" id="t-22">Reference</em>. An example is given in <a class="xref" data-section-id="abda2e77-b362-4142-9072-9d9a43fd5621" data-anchor="fig_2_example-of-referencedescriptions" data-rid="fig_2_example-of-referencedescriptions" href="/specs/OPC-10000-23/5.1#fig_2_example-of-referencedescriptions">Figure 2</a>. ObjectA references ObjectB and ObjectC, each using the <em data-term="referencetype" id="t-23">ReferenceType</em> SomeReferenceType. Both <em data-term="references" id="t-24">References</em> are described by a <em data-term="referencedescription" id="t-25">ReferenceDescription</em>, that is, the <em data-term="variables" id="t-26">Variables</em> SomeReferenceType1 and SomeReferenceType2. The <em data-term="values" id="t-27">Values</em> of those <em data-term="variables" id="t-28">Variables</em> uniquely identify the <em data-term="references" id="t-29">References</em> by providing <em data-term="sourcenode" id="t-30">SourceNode</em>, <em data-term="targetnode" id="t-31">TargetNode</em>, <em data-term="referencetype" id="t-32">ReferenceType</em> and direction. In the example, both <em data-term="referencedescriptions" id="t-33">ReferenceDescriptions</em> have a <em data-term="property" id="t-34">Property</em> with additional information, one called AdditionalInformationABC and the other AdditionalInformationXYZ.</p><figure id="fig_2_example-of-referencedescriptions"><img class="figure-img" src="/img/2cbba415aa3e283b2d146dd5c7ede6e12300765f906dff2c80a6db31a7335b45.png" alt="" /><figcaption>Figure 2 - Example of ReferenceDescriptions</figcaption></figure><p>The following rules apply for using a <em data-term="referencedescription" id="t-35">ReferenceDescription</em>.</p><p>A <em data-term="referencedescription" id="t-36">ReferenceDescription</em> <em data-term="variable" id="t-37">Variable</em> shall be of <em data-term="variabletype" id="t-38">VariableType</em> <em data-term="referencedescriptionvariabletype" id="t-39">ReferenceDescriptionVariableType</em> (see <a class="xref" data-section-id="430f0ddf-cc19-4898-9d6c-5a8d10267538" data-rid="sec_5-3-1_referencedescriptionvariabletype" href="/specs/OPC-10000-23/5.3.1">5.3.1</a>) or a subtype.</p><p>The <em data-term="referencedescription" id="t-40">ReferenceDescription</em> <em data-term="variable" id="t-41">Variable</em> shall exist only in addition to the <em data-term="reference" id="t-42">Reference</em> it describes.</p><p>The <em data-term="server" id="t-43">Server</em> shall expose the <em data-term="reference" id="t-44">Reference</em> in the direction described in the <em data-term="referencedescription" id="t-45">ReferenceDescription</em>, i.e. if it is described as inverse, the inverse Path shall be browsable.</p><p>The <em data-term="sourcenode" id="t-46">SourceNode</em> defined in the <em data-term="value" id="t-47">Value</em> shall reference the <em data-term="referencedescription" id="t-48">ReferenceDescription</em> <em data-term="variable" id="t-49">Variable</em> using the <em data-term="hasreferencedescription" id="t-50">HasReferenceDescription</em> <em data-term="referencetype" id="t-51">ReferenceType</em> (see <a class="xref" data-section-id="32d6a878-70c7-4b7e-a864-a3768e70c35b" data-rid="sec_5-4-1_hasreferencedescription" href="/specs/OPC-10000-23/5.4.1">5.4.1</a>) or a subtype. The <em data-term="targetnode" id="t-52">TargetNode</em> and potentially other <em data-term="nodes" id="t-53">Nodes</em> might reference the <em data-term="referencedescription" id="t-54">ReferenceDescription</em> <em data-term="variable" id="t-55">Variable</em> using the <em data-term="hasreferencedescription" id="t-56">HasReferenceDescription</em> <em data-term="referencetype" id="t-57">ReferenceType</em>.</p><p>The <em data-term="browsename" id="t-58">BrowseName</em> of a <em data-term="referencedescription" id="t-59">ReferenceDescription</em> <em data-term="variable" id="t-60">Variable</em> should be the <em data-term="browsename" id="t-61">BrowseName</em> of the <em data-term="referencetype" id="t-62">ReferenceType</em>, or in case of ambiguities, prefixed with the <em data-term="browsename" id="t-63">BrowseName</em> of the <em data-term="referencetype" id="t-64">ReferenceType</em> followed by a suffix making the <em data-term="browsename" id="t-65">BrowseName</em> unique in that context. In case of an inverse <em data-term="reference" id="t-66">Reference</em> (<em data-term="isforward" id="t-67">IsForward</em> set to FALSE), the <em data-term="browsename" id="t-68">BrowseName</em> should be prefixed with the <em data-term="browsename" id="t-69">BrowseName</em> of the <em data-term="referencetype" id="t-70">ReferenceType</em>, followed by &quot;Inverse&quot;, and potentially followed by a suffix making the <em data-term="browsename" id="t-71">BrowseName</em> unique in that context. <em data-term="clients" id="t-72">Clients</em> shall not make assumptions about the <em data-term="browsename" id="t-73">BrowseName</em> and therefore should use for the <em data-term="referencetype" id="t-74">ReferenceType</em> and/or <em data-term="variabletype" id="t-75">VariableType</em> to receive <em data-term="referencedescription" id="t-76">ReferenceDescription</em> <em data-term="variables" id="t-77">Variables</em>, not the <em data-term="browsename" id="t-78">BrowseName</em>.</p><p>For each unique <em data-term="reference" id="t-79">Reference</em> (<em data-term="sourcenode" id="t-80">SourceNode</em>, <em data-term="referencetype" id="t-81">ReferenceType</em>, <em data-term="isforward" id="t-82">IsForward</em>, <em data-term="targetnode" id="t-83">TargetNode</em>) there shall be at most one <em data-term="referencedescription" id="t-84">ReferenceDescription</em> <em data-term="variable" id="t-85">Variable</em>. The same <em data-term="reference" id="t-86">Reference</em> might be exposed two times by switching <em data-term="sourcenode" id="t-87">SourceNode</em> and <em data-term="targetnode" id="t-88">TargetNode</em> and, in case of asymmetric <em data-term="references" id="t-89">References</em>, inverting <em data-term="isforward" id="t-90">IsForward</em>. In case of symmetric <em data-term="references" id="t-91">References</em>, the <em data-term="isforward" id="t-92">IsForward</em> is always set to TRUE.</p></section><section id="5.2"><h3><span class="sec-number">5.2</span> Reference Refinement</h3><p>Sometimes, a high-level <em data-term="reference" id="t-1">Reference</em> might be refined by more fine granular <em data-term="references" id="t-2">References</em>, including a more detailed path. For example, DeviceA controls DeviceB (see <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-anchor="fig_3_examples-of-reference-refinements" data-rid="fig_3_examples-of-reference-refinements" href="/specs/OPC-10000-23/5.2#fig_3_examples-of-reference-refinements">Figure 3</a>, A)). This might be refined, exposing what network equipment is used for the communication (see <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-anchor="fig_3_examples-of-reference-refinements" data-rid="fig_3_examples-of-reference-refinements" href="/specs/OPC-10000-23/5.2#fig_3_examples-of-reference-refinements">Figure 3</a>, B)), and further refined by exposing, which ports are used (see <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-anchor="fig_3_examples-of-reference-refinements" data-rid="fig_3_examples-of-reference-refinements" href="/specs/OPC-10000-23/5.2#fig_3_examples-of-reference-refinements">Figure 3</a>, C)). Alternatively, it might directly be refined with ports and switches (see <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-anchor="fig_3_examples-of-reference-refinements" data-rid="fig_3_examples-of-reference-refinements" href="/specs/OPC-10000-23/5.2#fig_3_examples-of-reference-refinements">Figure 3</a>, D)).</p><figure id="fig_3_examples-of-reference-refinements"><img class="figure-img" src="/img/fdddc721d4c70d5234a51ada5ba492e4d77387ba450f45f2b535b1445a5f2b0c.png" alt="" /><figcaption>Figure 3 - Examples of Reference Refinements</figcaption></figure><p>Without providing <em data-term="reference" id="t-3">Reference </em>refinement, there may be multiple paths possible (e.g., several switches, see <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-anchor="fig_4_example-of-reference-refinements-with-multiple-path-options" data-rid="fig_4_example-of-reference-refinements-with-multiple-path-options" href="/specs/OPC-10000-23/5.2#fig_4_example-of-reference-refinements-with-multiple-path-options">Figure 4</a>), and thus it is not clear which path the high-level <em data-term="reference" id="t-4">Reference</em> is using at any given instance in time.</p><figure id="fig_4_example-of-reference-refinements-with-multiple-path-options"><img class="figure-img" src="/img/a244fcaaa5cb8952b6e5c870432ac4c1b787644e41eba1fc31a2608048d3bea1.png" alt="" /><figcaption>Figure 4 - Example of Reference Refinements with multiple path options</figcaption></figure><p>Therefore, the <em data-term="property referencerefinement" id="t-5">Property ReferenceRefinement</em> is defined for the <em data-term="referencedescriptionvariabletype" id="t-6">ReferenceDescriptionVariableType</em> (see <a class="xref" data-section-id="430f0ddf-cc19-4898-9d6c-5a8d10267538" data-rid="sec_5-3-1_referencedescriptionvariabletype" href="/specs/OPC-10000-23/5.3.1">5.3.1</a>) allowing to make the refined <em data-term="references" id="t-7">References</em> explicit. In <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-anchor="fig_5_example-of-how-to-use-reference-refinements" data-rid="fig_5_example-of-how-to-use-reference-refinements" href="/specs/OPC-10000-23/5.2#fig_5_example-of-how-to-use-reference-refinements">Figure 5</a>, an example is given. The <em data-term="referencedescription variable" id="t-8">ReferenceDescription Variable</em> containing the refinement can be referenced by any <em data-term="node" id="t-9">Node</em> in the refinement path using the <em data-term="hasreferencedescription" id="t-10">HasReferenceDescription</em> <em data-term="referencetype" id="t-11">ReferenceType</em> to expose the information (see <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-anchor="fig_5_example-of-how-to-use-reference-refinements" data-rid="fig_5_example-of-how-to-use-reference-refinements" href="/specs/OPC-10000-23/5.2#fig_5_example-of-how-to-use-reference-refinements">Figure 5</a>)<em data-term="." id="t-12">.</em></p><figure id="fig_5_example-of-how-to-use-reference-refinements"><img class="figure-img" src="/img/01c0e3817eda492502ef5096f0c53febe4f7af557a294327b3adceb35ec858ff.png" alt="" /><figcaption>Figure 5 - Example of how to use Reference Refinements</figcaption></figure><p>When multiple levels are addressed, each <em data-term="referencedescription" id="t-13">ReferenceDescription</em> <em data-term="variable" id="t-14">Variable</em> only contains one level, as shown in <a class="xref" data-section-id="e9cd0a90-77ab-4976-aee9-d2936deeb3c4" data-anchor="fig_6_example-of-how-to-use-reference-refinements-with-two-levels" data-rid="fig_6_example-of-how-to-use-reference-refinements-with-two-levels" href="/specs/OPC-10000-23/5.2#fig_6_example-of-how-to-use-reference-refinements-with-two-levels">Figure 6</a>. The &quot;Controls&quot; <em data-term="variable" id="t-15">Variable</em> only contains the first level, via the Switch. The &quot;ConnectedTo1&quot; and &quot;ConnectedTo2&quot; <em data-term="variables" id="t-16">Variables</em> further refine the <em data-term="references" id="t-17">References</em> used in the first refinement level. Both contain multiple hops in one refinement. In the example, the <em data-term="nodes" id="t-18">Nodes</em> used in the refinement of &quot;ConnectsTo1&quot; do reference the <em data-term="referencedescription" id="t-19">ReferenceDescription</em> <em data-term="variable" id="t-20">Variable</em>, whereas for &quot;ConnectsTo2&quot; they do not. Both options are allowed.</p><figure id="fig_6_example-of-how-to-use-reference-refinements-with-two-levels"><img class="figure-img" src="/img/18d55397250ce77948bf40855e6f99c50d565f8b174b8f07d3bb35c88dc526f0.png" alt="" /><figcaption>Figure 6 - Example of how to use Reference Refinements with two Levels and Multiple Hops</figcaption></figure><p>Note that the <em data-term="referencerefinement" id="t-21">ReferenceRefinement</em> intentionally only defines one refinement path (of potentially many possible paths between the <em data-term="nodes" id="t-22">Nodes</em>). If the path used changes, the <em data-term="referencerefinement" id="t-23">ReferenceRefinement</em> needs to change.</p></section><section id="5.3"><h3><span class="sec-number">5.3</span> OPC UA VariableTypes</h3></section><section id="5.3.1"><h4><span class="sec-number">5.3.1</span> ReferenceDescriptionVariableType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="referencedescriptionvariabletype" id="t-1">ReferenceDescriptionVariableType</em> is a subtype of the <em data-term="basedatavariabletype" id="t-2">BaseDataVariableType</em>. It is used as container to expose additional information of a <em data-term="reference" id="t-3">Reference</em>. The <em data-term="value" id="t-4">Value</em> contains the description of the <em data-term="reference" id="t-5">Reference</em> the <em data-term="variable" id="t-6">Variable</em> represents. </p><p>The <em data-term="reference" id="t-7">Reference</em> as defined in the <em data-term="value" id="t-8">Value</em> shall be exposed in the OPC UA Server containing the <em data-term="variable" id="t-9">Variable</em>. The <em data-term="isforward" id="t-10">IsForward</em> field in the <em data-term="value" id="t-11">Value</em> indicates the browsable direction of the <em data-term="reference" id="t-12">Reference</em>. It is not required that the opposite direction is browsable.  The <em data-term="variabletype" id="t-13">VariableType</em> is formally defined in <a class="xref" data-section-id="430f0ddf-cc19-4898-9d6c-5a8d10267538" data-anchor="tbl_14_referencedescriptionvariabletype-definition" data-rid="tbl_14_referencedescriptionvariabletype-definition" href="/specs/OPC-10000-23/5.3.1#tbl_14_referencedescriptionvariabletype-definition">Table 14</a>.</p><figure class="table-wrap" id="tbl_14_referencedescriptionvariabletype-definition"><figcaption>
+              Table 14 - ReferenceDescriptionVariableType Definition
+            </figcaption><table><tbody><tr><td colspan="2">
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">ReferenceDescriptionVariableType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">FALSE</td></tr><tr><td colspan="2">ValueRank</td><td colspan="5">-1 (-1 = Scalar)</td></tr><tr><td colspan="2">DataType</td><td colspan="5">ReferenceDescriptionDataType</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th colspan="2">
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of the BaseDataVariableType defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td>HasProperty</td><td colspan="2">Variable</td><td>ReferenceRefinement</td><td>ReferenceListEntryDataType[]</td><td>PropertyType</td><td>O</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Base Info ReferenceDescription</td></tr></tbody></table></figure><p>The optional <em data-term="property" id="t-14">Property</em> <em data-term="referencerefinement" id="t-15">ReferenceRefinement</em> contains an array of <em data-term="references" id="t-16">References</em> refining the original <em data-term="reference" id="t-17">Reference</em> represented by an instance of <em data-term="referencedescriptionvariabletype" id="t-18">ReferenceDescriptionVariableType</em>. Each entry in the array contains the <em data-term="referencetype" id="t-19">ReferenceType</em>, direction and <em data-term="targetnode" id="t-20">TargetNode</em>. The <em data-term="sourcenode" id="t-21">SourceNode</em> of the first entry in the array is the <em data-term="sourcenode" id="t-22">SourceNode</em> of the <em data-term="value" id="t-23">Value</em> of the instance of <em data-term="referencedescriptionvariabletype" id="t-24">ReferenceDescriptionVariableType</em>. The <em data-term="sourcenode" id="t-25">SourceNode</em> of all other entries is the <em data-term="targetnode" id="t-26">TargetNode</em> of the previous entry. The <em data-term="targetnode" id="t-27">TargetNode</em> of the last entry shall be the <em data-term="targetnode" id="t-28">TargetNode</em> of the instance of <em data-term="referencedescriptionvariabletype" id="t-29">ReferenceDescriptionVariableType</em>.</p></section><section id="5.4"><h3><span class="sec-number">5.4</span> OPC UA ReferenceTypes</h3></section><section id="5.4.1"><h4><span class="sec-number">5.4.1</span> HasReferenceDescription</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The <em data-term="hasreferencedescription" id="t-1">HasReferenceDescription</em> is a concrete <em data-term="referencetype" id="t-2">ReferenceType</em> and can be used directly. It is a subtype of <em data-term="haschild" id="t-3">HasChild</em>.</p><p>The semantic of this <em data-term="referencetype" id="t-4">ReferenceType</em> is to link to a <em data-term="referencedescription" id="t-5">ReferenceDescription</em> either from a <em data-term="node" id="t-6">Node</em> directly participating in the <em data-term="reference" id="t-7">Reference</em> that is described in the <em data-term="referencedescription" id="t-8">ReferenceDescription</em> (as <em data-term="sourcenode" id="t-9">SourceNode</em> or <em data-term="targetnode" id="t-10">TargetNode</em>), or from a <em data-term="node" id="t-11">Node</em> somehow related to the <em data-term="reference" id="t-12">Reference</em> that is described (e.g. in the refinement of the <em data-term="reference" id="t-13">Reference</em> (being part of the refinement path)).</p><p>The <em data-term="sourcenode" id="t-14">SourceNode</em> of <em data-term="references" id="t-15">References</em> of this type can be of any <em data-term="nodeclass" id="t-16">NodeClass</em>.</p><p>The <em data-term="targetnode" id="t-17">TargetNode</em> of this <em data-term="referencetype" id="t-18">ReferenceType</em> shall be a <em data-term="variable" id="t-19">Variable</em> of <em data-term="variabletype" id="t-20">VariableType</em> <em data-term="referencedescriptionvariabletype" id="t-21">ReferenceDescriptionVariableType</em> or one of its subtypes.</p><p>The <em data-term="hasreferencedescription" id="t-22">HasReferenceDescription</em> is formally defined in <a class="xref" data-section-id="32d6a878-70c7-4b7e-a864-a3768e70c35b" data-anchor="tbl_15_hasreferencedescription-definition" data-rid="tbl_15_hasreferencedescription-definition" href="/specs/OPC-10000-23/5.4.1#tbl_15_hasreferencedescription-definition">Table 15</a>.</p><figure class="table-wrap" id="tbl_15_hasreferencedescription-definition"><figcaption>
+              Table 15 - HasReferenceDescription Definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attributes</strong>
+                  </td><td colspan="3">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="3">HasReferenceDescription</td></tr><tr><td>InverseName</td><td colspan="3">ReferenceDescriptionOf</td></tr><tr><td>Symmetric</td><td colspan="3">FALSE</td></tr><tr><td>IsAbstract</td><td colspan="3">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>Comment</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Subtype of HasChild defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="4">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="4">Base Info ReferenceDescription</td></tr></tbody></table></figure></section><section id="5.5"><h3><span class="sec-number">5.5</span> OPC UA DataTypes</h3></section><section id="5.5.1"><h4><span class="sec-number">5.5.1</span> ReferenceDescriptionDataType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure contains the description of a <em data-term="reference" id="t-1">Reference</em>. The structure is defined in <a class="xref" data-section-id="cd5cd56d-4bde-4a1e-a851-9a141e356287" data-anchor="tbl_16_referencedescriptiondatatype-structure" data-rid="tbl_16_referencedescriptiondatatype-structure" href="/specs/OPC-10000-23/5.5.1#tbl_16_referencedescriptiondatatype-structure">Table 16</a>.</p><figure class="table-wrap" id="tbl_16_referencedescriptiondatatype-structure"><figcaption>
+              Table 16 - ReferenceDescriptionDataType Structure
+            </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>ReferenceDescriptionDataType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">SourceNode</p></td><td>NodeId</td><td>The SourceNode of the Reference.</td></tr><tr><td><p class="indent-1">ReferenceType</p></td><td>NodeId</td><td>The ReferenceType of the Reference.</td></tr><tr><td><p class="indent-1">IsForward</p></td><td>Boolean</td><td>The direction of the Reference. If TRUE in forward direction, if FALSE in inverse direction. For symmetric References it shall always be set to TRUE.</td></tr><tr><td><p class="indent-1">TargetNode</p></td><td>ExpandedNodeId</td><td>The TargetNode of the Reference.</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-2">AddressSpace</em> is defined in <a class="xref" data-section-id="cd5cd56d-4bde-4a1e-a851-9a141e356287" data-anchor="tbl_17_referencedescriptiondatatype-definition" data-rid="tbl_17_referencedescriptiondatatype-definition" href="/specs/OPC-10000-23/5.5.1#tbl_17_referencedescriptiondatatype-definition">Table 17</a>.</p><figure class="table-wrap" id="tbl_17_referencedescriptiondatatype-definition"><figcaption>
+              Table 17 - ReferenceDescriptionDataType Definition
+            </figcaption><table><tbody><tr><td colspan="2">
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">ReferenceDescriptionDataType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th colspan="2">
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of Structure defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Base Info ReferenceDescription</td></tr></tbody></table></figure></section><section id="5.5.2"><h4><span class="sec-number">5.5.2</span> ReferenceListEntryDataType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure contains the description of a <em data-term="reference" id="t-1">Reference</em> without <em data-term="sourcenode" id="t-2">SourceNode</em>. It can be used to list a path of <em data-term="references" id="t-3">References</em> without repeating the <em data-term="sourcenode" id="t-4">SourceNode</em>, like in the <em data-term="referencerefinement" id="t-5">ReferenceRefinement</em> <em data-term="property" id="t-6">Property</em> in <a class="xref" data-section-id="430f0ddf-cc19-4898-9d6c-5a8d10267538" data-rid="sec_5-3-1_referencedescriptionvariabletype" href="/specs/OPC-10000-23/5.3.1">5.3.1</a>. The structure is defined in <a class="xref" data-section-id="a18556e4-70b9-45c0-bce8-930666a0f10f" data-anchor="tbl_18_referencelistentrydatatype-structure" data-rid="tbl_18_referencelistentrydatatype-structure" href="/specs/OPC-10000-23/5.5.2#tbl_18_referencelistentrydatatype-structure">Table 18</a>.</p><figure class="table-wrap" id="tbl_18_referencelistentrydatatype-structure"><figcaption>
+              Table 18 - ReferenceListEntryDataType Structure
+            </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>ReferenceListEntryDataType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">ReferenceType</p></td><td>NodeId</td><td>The Node Id of the ReferenceType used as Reference.</td></tr><tr><td><p class="indent-1">IsForward</p></td><td>Boolean</td><td>The direction of the Reference, if TRUE in forward direction, if FALSE, in inverse direction. For symmetric references it shall always be set to TRUE.</td></tr><tr><td><p class="indent-1">TargetNode</p></td><td>ExpandedNodeId</td><td>The TargetNode of the Reference.</td></tr></tbody></table></figure><p id="toc_34394297">Its representation in the <em data-term="addressspace" id="t-7">AddressSpace</em> is defined in <a class="xref" data-section-id="a18556e4-70b9-45c0-bce8-930666a0f10f" data-anchor="tbl_19_referencelistentrydatatype-definition" data-rid="tbl_19_referencelistentrydatatype-definition" href="/specs/OPC-10000-23/5.5.2#tbl_19_referencelistentrydatatype-definition">Table 19</a>.</p><figure class="table-wrap" id="tbl_19_referencelistentrydatatype-definition"><figcaption>
+              Table 19 - ReferenceListEntryDataType Definition
+            </figcaption><table><tbody><tr><td colspan="2">
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">ReferenceListEntryDataType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">FALSE</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th colspan="2">
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of Structure defined in <a class="xref" data-section-id="031e0241-1827-4a08-b4f6-c21ea1965046" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-23/2#ref_uapart5">OPC 10000-5</a></td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Base Info ReferenceDescription</td></tr></tbody></table></figure></section><section id="annex-a"><h2><span class="sec-number">Annex A</span> ReferenceDescription Design Decisions (Informative)</h2></section><section id="a-1"><h3><span class="sec-number">A.1</span> Overview</h3><p>The ReferenceDescription defined in <a class="xref xref-broken" data-rid="ref_80775070" href="#">0</a> keeps the simple construct of a <em data-term="reference" id="t-1">Reference</em> and adds a <em data-term="variable" id="t-2">Variable</em> to provide additional information. This approach allows to handle the <em data-term="references" id="t-3">References</em> natively without the need to access the additional information. An alternative approach is described in the next section.</p></section><section id="a-2"><h3><span class="sec-number">A.2</span> Alternative Approach: Intermediate Object</h3><p>One modelling construct to add information to <em data-term="references" id="t-1">References</em>, is to provide an intermediate <em data-term="object" id="t-2">Object</em> as proxy with additional information (see <a class="xref" data-section-id="4cf47989-df98-4c6e-8271-f8c98d5e76a6" data-anchor="fig_1_refinement-of-references-by-proxy-object" data-rid="fig_1_refinement-of-references-by-proxy-object" href="/specs/OPC-10000-23/a-2#fig_1_refinement-of-references-by-proxy-object">Figure A.1</a>). The approach often makes sense. For example, to provide information about the physical cable connecting two devices represented as <em data-term="nodes" id="t-3">Nodes</em>, another <em data-term="node" id="t-4">Node</em> is added representing the cable, and both device <em data-term="nodes" id="t-5">Nodes</em> are connected to the cable <em data-term="node" id="t-6">Node</em>. The disadvantage of the approach is, that a <em data-term="client" id="t-7">Client</em> cannot natively follow the <em data-term="reference" id="t-8">Reference</em> to the target directly, but always gets to the intermediate <em data-term="object" id="t-9">Object</em> first and from there to the original target.  Therefore, the <em data-term="referencedescription" id="t-10">ReferenceDescription</em> uses an approach, where the <em data-term="reference" id="t-11">Reference</em> directly connects both <em data-term="nodes" id="t-12">Nodes</em> without the need to deal with an intermediate <em data-term="object" id="t-13">Object</em>.</p><figure id="fig_1_refinement-of-references-by-proxy-object"><img class="figure-img" src="/img/9020bf813102aa1f267fb73ff309be07ee6a2ba2a3cfa80169a39f672cfb5dad.png" alt="" /><figcaption>Figure A.1 - Refinement of References by Proxy Object</figcaption></figure></section><section id="bibliography"><h2>Bibliography</h2><div class="ref-entry" id="ref_1"><div class="ref-citation"><span class="label">[1]</span> [1] OPC 30010, OPC UA for AutoId Devices</div></div><div class="ref-entry" id="ref_2"><div class="ref-citation"><span class="label">[2]</span> [2] OPC 30120, OPC UA for IO-Link Devices and IO-Link Masters</div></div><div class="ref-entry" id="ref_3"><div class="ref-citation"><span class="label">[3]</span> [3] OPC 10000-100, OPC Unified Architecture - Part 100: Devices</div></div><div class="ref-entry" id="ref_4"><div class="ref-citation"><span class="label">[4]</span> _____________</div></div></section><section id="agreement-of-use"><h2>Agreement of Use</h2><p>COPYRIGHT RESTRICTIONS</p><p>Any unauthorized use of this specification may violate copyright laws, trademark laws, and communications regulations and statutes. This document contains information which is protected by copyright. All Rights Reserved. No part of this work covered by copyright herein may be reproduced or used in any form or by any means--graphic, electronic, or mechanical, including photocopying, recording, taping, or information storage and retrieval systems--without permission of the copyright owner.</p><p>OPC Foundation members and non-members are prohibited from copying and redistributing this specification. All copies must be obtained on an individual basis, directly from the OPC Foundation Web site<br /><a class="ext-link" href="http://www.opcfoundation.org/" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org</a>.</p><p>PATENTS</p><p>The attention of adopters is directed to the possibility that compliance with or adoption of OPC specifications may require use of an invention covered by patent rights. OPC shall not be responsible for identifying patents for which a license may be required by any OPC specification, or for conducting legal inquiries into the legal validity or scope of those patents that are brought to its attention. OPC specifications are prospective and advisory only. Prospective users are responsible for protecting themselves against liability for infringement of patents.</p><p>WARRANTY AND LIABILITY DISCLAIMERS</p><p>WHILE THIS PUBLICATION IS BELIEVED TO BE ACCURATE, IT IS PROVIDED &quot;AS IS&quot; AND MAY CONTAIN ERRORS OR MISPRINTS. THE OPC FOUDATION MAKES NO WARRANTY OF ANY KIND, EXPRESSED OR IMPLIED, WITH REGARD TO THIS PUBLICATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTY OF TITLE OR OWNERSHIP, IMPLIED WARRANTY OF MERCHANTABILITY OR WARRANTY OF FITNESS FOR A PARTICULAR PURPOSE OR USE. IN NO EVENT SHALL THE OPC FOUNDATION BE LIABLE FOR ERRORS CONTAINED HEREIN OR FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, RELIANCE OR COVER DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA OR USE, INCURRED BY ANY USER OR ANY THIRD PARTY IN CONNECTION WITH THE FURNISHING, PERFORMANCE, OR USE OF THIS MATERIAL, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p><p>The entire risk as to the quality and performance of software developed using this specification is borne by you. </p><p>RESTRICTED RIGHTS LEGEND</p><p>This Specification is provided with Restricted Rights. Use, duplication or disclosure by the U.S. government is subject to restrictions as set forth in (a) this Agreement pursuant to DFARs 227.7202-3(a); (b) subparagraph (c)(1)(i) of the Rights in Technical Data and Computer Software clause at DFARs 252.227-7013; or (c) the Commercial Computer Software Restricted Rights clause at FAR 52.227-19 subdivision (c)(1) and (2), as applicable. Contractor / manufacturer are the OPC Foundation, 16101 N. 82nd Street, Suite 3B, Scottsdale, AZ, 85260-1830</p><p>COMPLIANCE</p><p>The OPC Foundation shall at all times be the sole entity that may authorize developers, suppliers and sellers of hardware and software to use certification marks, trademarks or other special designations to indicate compliance with these materials. Products developed using this specification may claim compliance or conformance with this specification if and only if the software satisfactorily meets the certification requirements set by the OPC Foundation. Products that do not meet these requirements may claim only that the product was based on this specification and must not claim compliance or conformance with this specification. </p><p>Trademarks</p><p>Most computer and software brand names have trademarks or registered trademarks. The individual trademarks have not been listed here.</p><p>GENERAL PROVISIONS</p><p>Should any provision of this Agreement be held to be void, invalid, unenforceable or illegal by a court, the validity and enforceability of the other provisions shall not be affected thereby. </p><p>This Agreement shall be governed by and construed under the laws of the State of Minnesota, excluding its choice or law rules.</p><p>This Agreement embodies the entire understanding between the parties with respect to, and supersedes any prior understanding or agreement (oral or written) relating to, this specification. </p><p>ISSUE REPORTING</p><p>The OPC Foundation strives to maintain the highest quality standards for its published specifications; hence they undergo constant review and refinement. Readers are encouraged to report any issues and view any existing errata here: <a class="ext-link" href="http://www.opcfoundation.org/errata" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/errata</a></p><p id="toc_329699254">Revision 1.05.02 Highlights</p><p>The following table includes the Mantis issues resolved with this revision.</p><figure class="table-wrap"><table><tbody><tr><td>
+                  <strong>Mantis ID</strong>
+                </td><td>
+                  <strong>Scope</strong>
+                </td><td>
+                  <strong>Summary</strong>
+                </td><td>
+                  <strong>Resolution</strong>
+                </td></tr><tr><td>
+                  <a class="ext-link" href="https://mantis.opcfoundation.org/view.php?id=8048" target="_blank" rel="noopener noreferrer">8048</a>
+                </td><td>Feature</td><td>Add capability to add information to references and allow refining references</td><td>Added section <a class="xref xref-broken" data-rid="ref_98393780" href="#">0</a></td></tr></tbody></table></figure></section>
+</article>
+
+            </main>
+        </div>
+
+    
+
+    <!-- In-page find bar (Ctrl+F) -->
+    <div b-9bvyxychcn id="find-bar" class="find-bar" hidden aria-label="Find on page">
+        <input b-9bvyxychcn id="find-input" type="text" placeholder="Find on page…" autocomplete="off" spellcheck="false" aria-label="Search text" />
+        <span b-9bvyxychcn id="find-count" class="find-count" aria-live="polite"></span>
+        <button b-9bvyxychcn id="find-prev" class="find-btn" title="Previous (Shift+Enter)">&#x2191;</button>
+        <button b-9bvyxychcn id="find-next" class="find-btn" title="Next (Enter)">&#x2193;</button>
+        <button b-9bvyxychcn id="find-close" class="find-btn find-close-btn" title="Close (Escape)" aria-label="Close">&#x2715;</button>
+    </div>
+
+    <script>
+    // ── ToC mobile drawer ────────────────────────────────────────────────────────
+    (function () {
+        var b = document.body;
+        function closeToc() {
+            b.classList.remove('toc-open');
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('.toc-toggle')) {
+                var open = b.classList.toggle('toc-open');
+                var btn = e.target.closest('.toc-toggle');
+                btn.setAttribute('aria-expanded', String(open));
+            } else if (e.target.closest('.toc-backdrop') || e.target.closest('.toc-list a')) {
+                closeToc();
+            }
+        });
+    })();
+
+    // ── ToC pane resizer ─────────────────────────────────────────────────────────
+    // Writes --toc-w on <html> and persists it; the <head> script above replays it on
+    // the next page, so the width survives normal server-rendered navigation.
+    (function () {
+        var DEFAULT = 300, MIN = 180, KEY = 'opc.tocWidth';
+        var handle = document.getElementById('toc-resizer');
+        var layout = document.querySelector('.spec-layout');
+        if (!handle || !layout) return;
+
+        // Never let the ToC squeeze the content pane below a readable width.
+        function maxWidth() { return Math.max(MIN, Math.min(900, window.innerWidth - 320)); }
+
+        function current() {
+            var v = parseInt(getComputedStyle(document.documentElement)
+                             .getPropertyValue('--toc-w'), 10);
+            return isNaN(v) ? DEFAULT : v;
+        }
+
+        // The width the user asked for, before clamping — kept so a temporarily narrow
+        // window does not permanently shrink their preference.
+        var desired = current();
+
+        function apply(px, persist) {
+            var w = Math.round(Math.max(MIN, Math.min(maxWidth(), px)));
+            document.documentElement.style.setProperty('--toc-w', w + 'px');
+            handle.setAttribute('aria-valuenow', String(w));
+            if (persist) {
+                desired = w;
+                try { localStorage.setItem(KEY, String(w)); } catch (e) { }
+            }
+            return w;
+        }
+
+        handle.setAttribute('aria-valuenow', String(desired));
+
+        handle.addEventListener('pointerdown', function (e) {
+            if (e.button !== 0) return;
+            e.preventDefault();
+            handle.setPointerCapture(e.pointerId);
+            document.body.classList.add('toc-resizing');
+            var originX = layout.getBoundingClientRect().left;
+
+            function onMove(ev) { apply(ev.clientX - originX, false); }
+            function onUp(ev) {
+                handle.removeEventListener('pointermove', onMove);
+                handle.removeEventListener('pointerup', onUp);
+                handle.removeEventListener('pointercancel', onUp);
+                document.body.classList.remove('toc-resizing');
+                apply(ev.type === 'pointercancel' ? current() : ev.clientX - originX, true);
+            }
+            handle.addEventListener('pointermove', onMove);
+            handle.addEventListener('pointerup', onUp);
+            handle.addEventListener('pointercancel', onUp);
+        });
+
+        handle.addEventListener('dblclick', function () {
+            apply(DEFAULT, true);
+        });
+
+        handle.addEventListener('keydown', function (e) {
+            var step = e.shiftKey ? 50 : 10;
+            if (e.key === 'ArrowLeft')       { apply(current() - step, true); }
+            else if (e.key === 'ArrowRight') { apply(current() + step, true); }
+            else if (e.key === 'Home')       { apply(DEFAULT, true); }
+            else return;
+            e.preventDefault();
+        });
+
+        // A narrowed window can invalidate the stored width; re-clamp the *preference*
+        // (not the clamped value) so the chosen width returns when the window grows.
+        // Below the breakpoint the ToC is an overlay drawer sized by the stylesheet
+        // (min(--toc-w, 85vw)) — leave it alone rather than clamping against a viewport
+        // the drawer does not share with the content.
+        var narrow = window.matchMedia('(max-width: 768px)');
+        function sync() { if (!narrow.matches) { apply(desired, false); } }
+        window.addEventListener('resize', sync);
+        sync();
+    })();
+
+    // ── Scroll active ToC item into view on load ─────────────────────────────────
+    (function () {
+        var pane   = document.getElementById('toc-pane');
+        var active = pane && pane.querySelector('.toc-list a.active');
+        if (active) active.scrollIntoView({ block: 'center' });
+    })();
+
+    // ── In-page find bar (Ctrl/Cmd+F) ────────────────────────────────────────────
+    (function () {
+        var bar   = document.getElementById('find-bar');
+        var input = document.getElementById('find-input');
+        var count = document.getElementById('find-count');
+        var marks = [];
+        var cur   = -1;
+        var tocHits = [];   // ToC anchors holding a match — declipped while the find bar is open
+
+        // Content first, then the ToC: reading matches come before navigational ones.
+        function getPanes() {
+            var content = document.getElementById('content') ||
+                          document.querySelector('.content-pane') ||
+                          document.querySelector('main');
+            var toc = document.getElementById('toc-pane');
+            return [content, toc].filter(Boolean);
+        }
+
+        function clearMarks() {
+            marks.forEach(function (m) {
+                if (!m.parentNode) return;
+                m.parentNode.replaceChild(document.createTextNode(m.textContent), m);
+            });
+            getPanes().forEach(function (p) { p.normalize(); });
+            tocHits.forEach(function (a) { a.classList.remove('find-hit'); });
+            tocHits = [];
+            marks = [];
+            cur   = -1;
+        }
+
+        function highlightIn(pane, query) {
+            var lq = query.toLowerCase();
+            var walker = document.createTreeWalker(pane, NodeFilter.SHOW_TEXT, {
+                acceptNode: function (node) {
+                    var tag = node.parentElement && node.parentElement.tagName;
+                    return (tag === 'SCRIPT' || tag === 'STYLE')
+                        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+                }
+            });
+            var nodes = [];
+            var node;
+            while ((node = walker.nextNode())) nodes.push(node);
+            nodes.forEach(function (textNode) {
+                var text = textNode.textContent;
+                var lt   = text.toLowerCase();
+                var pos  = 0;
+                var frags = [];
+                var found = false;
+                while (pos < text.length) {
+                    var idx = lt.indexOf(lq, pos);
+                    if (idx < 0) { frags.push(document.createTextNode(text.slice(pos))); break; }
+                    found = true;
+                    if (idx > pos) frags.push(document.createTextNode(text.slice(pos, idx)));
+                    var m = document.createElement('mark');
+                    m.textContent = text.slice(idx, idx + query.length);
+                    frags.push(m);
+                    marks.push(m);
+                    pos = idx + lq.length;
+                }
+                if (!found) return;
+                var parent = textNode.parentNode;
+                var ref    = textNode.nextSibling;
+                // ToC titles are ellipsised to one line, so a match in the middle of a long
+                // title would be invisible — declip the entry that holds it.
+                var anchor = parent.closest ? parent.closest('.toc-list a') : null;
+                if (anchor && !anchor.classList.contains('find-hit')) {
+                    anchor.classList.add('find-hit');
+                    tocHits.push(anchor);
+                }
+                parent.removeChild(textNode);
+                frags.forEach(function (f) { parent.insertBefore(f, ref); });
+            });
+        }
+
+        function highlight(query) {
+            clearMarks();
+            count.textContent = '';
+            if (!query) return;
+            getPanes().forEach(function (pane) { highlightIn(pane, query); });
+            if (marks.length > 0) { scrollToMark(0); }
+            else { count.textContent = 'No results'; }
+        }
+
+        function inToc(m) {
+            return !!(m.closest && m.closest('#toc-pane'));
+        }
+
+        var tocOpenedByFind = false;
+        function setDrawer(open) {
+            document.body.classList.toggle('toc-open', open);
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', String(open));
+        }
+
+        function scrollToMark(idx) {
+            if (!marks.length) return;
+            marks.forEach(function (m, i) { m.className = i === idx ? 'find-current' : ''; });
+            var m = marks[idx];
+            // On mobile the ToC is an off-screen drawer — open it before scrolling into it,
+            // and put it back when the walk returns to the content pane.
+            if (window.matchMedia('(max-width: 768px)').matches) {
+                if (inToc(m)) { setDrawer(true); tocOpenedByFind = true; }
+                else if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            }
+            m.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            cur = idx;
+            count.textContent = (cur + 1) + ' of ' + marks.length + (inToc(m) ? ' · contents' : '');
+        }
+
+        function openBar() { bar.hidden = false; input.focus(); input.select(); }
+        function closeBar() {
+            clearMarks();
+            if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            bar.hidden = true; input.value = ''; count.textContent = '';
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'f') { e.preventDefault(); openBar(); }
+            if (e.key === 'Escape' && !bar.hidden) closeBar();
+        });
+        input.addEventListener('input', function () { highlight(input.value); });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                if (marks.length) scrollToMark(e.shiftKey
+                    ? (cur - 1 + marks.length) % marks.length
+                    : (cur + 1) % marks.length);
+            }
+        });
+        document.getElementById('find-prev').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur - 1 + marks.length) % marks.length);
+        });
+        document.getElementById('find-next').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur + 1) % marks.length);
+        });
+        document.getElementById('find-close').addEventListener('click', closeBar);
+    })();
+
+    // ── Term click → keyword search ───────────────────────────────────────────────
+    (function () {
+        document.addEventListener('click', function (e) {
+            var el = e.target.closest('em[data-term]');
+            if (!el) return;
+            e.preventDefault();
+            var term = el.getAttribute('data-term');
+            if (!term) return;
+            var form   = document.querySelector('.header-search');
+            var action = form ? form.getAttribute('action') : null;
+            if (!action) {
+                var m = window.location.pathname.match(/^\/specs\/([^/]+)/);
+                action = m ? '/specs/' + m[1] + '/search' : null;
+            }
+            if (action) window.location.href = action + '?q=' + encodeURIComponent(term) + '&tab=term';
+        });
+    })();
+    </script>
+</body>
+</html>

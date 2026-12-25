@@ -1,0 +1,5 @@
+Service Name,Port Number,Transport Protocol,Description,Assignee,Contact,Registration Date,Modification Date,Reference,Service Code,Unauthorized Use Reported,Assignment Notes
+opcua-tcp,4840,tcp,OPC UA Connection Protocol,[OPC_Foundation],[Randy_Armstrong],,2018-01-04,,,,
+opcua-udp,4840,udp,OPC UA Multicast Datagram Protocol,[OPC_Foundation],[Randy_Armstrong],2006-09,2018-01-04,,,,
+opcua-tls,4843,tcp,OPC UA TCP Protocol over TLS/SSL,[OPC_Foundation],[Randy_Armstrong],2006-09,2017-05-23,,,,
+opcua-tls,4843,udp,OPC UA TCP Protocol over TLS/SSL,[OPC_Foundation],[Randy_Armstrong],2006-09,,,,,

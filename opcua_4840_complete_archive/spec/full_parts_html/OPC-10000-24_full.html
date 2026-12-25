@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPC Unified Architecture - Part 24: Scheduler (Full)</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/site.css?v=mRoJyOy4deBVvAp2kD0aAJP7QGindNVzPsQlPJTOBb8" />
+    <script>
+    (function () {
+        try {
+            var w = parseInt(localStorage.getItem('opc.tocWidth'), 10);
+            if (w >= 180 && w <= 900) {
+                document.documentElement.style.setProperty('--toc-w', w + 'px');
+            }
+        } catch (e) { /* private mode / storage disabled — keep the CSS default */ }
+    })();
+    </script>
+        <link rel="canonical" href="https://reference.opcfoundation.org/specs/OPC-10000-24/full" />
+        <meta property="og:url" content="https://reference.opcfoundation.org/specs/OPC-10000-24/full" />
+        <meta property="og:title" content="OPC Unified Architecture - Part 24: Scheduler" />
+        <meta name="description" content="1 Scope This document specifies an OPC UA information model to expose information, at what dates and times specific actions are executed by the OPC UA Server . Those schedules can optionally also be&#x2026;" />
+        <meta property="og:description" content="1 Scope This document specifies an OPC UA information model to expose information, at what dates and times specific actions are executed by the OPC UA Server . Those schedules can optionally also be&#x2026;" />
+        <script type="application/ld&#x2B;json">{"@context":"https://schema.org","@type":"TechArticle","headline":"OPC Unified Architecture - Part 24: Scheduler","name":"OPC Unified Architecture - Part 24: Scheduler","description":"1 Scope This document specifies an OPC UA information model to expose information, at what dates and times specific actions are executed by the OPC UA Server . Those schedules can optionally also be…","url":"https://reference.opcfoundation.org/specs/OPC-10000-24/full","inLanguage":"en","isPartOf":{"@type":"TechArticle","name":"OPC Unified Architecture - Part 24: Scheduler","url":"https://reference.opcfoundation.org/specs/OPC-10000-24"}}</script>
+</head>
+<body>
+    <header b-9bvyxychcn class="site-header">
+        <div b-9bvyxychcn class="site-header-inner">
+                <button b-9bvyxychcn class="toc-toggle" aria-label="Open table of contents" aria-expanded="false" aria-controls="toc-pane">
+                    <span b-9bvyxychcn></span><span b-9bvyxychcn></span><span b-9bvyxychcn></span>
+                </button>
+            <a b-9bvyxychcn href="/" aria-label="OPC Foundation home">
+                <img src="/images/opclogo.png" class="site-logo" alt="OPC Foundation" />
+            </a>
+                <span b-9bvyxychcn class="site-header-spec">OPC Unified Architecture - Part 24: Scheduler</span>
+                <form class="header-search" action="/specs/OPC-10000-24/search" method="get" role="search">
+                    <input b-9bvyxychcn type="search" name="q" placeholder="Search…" aria-label="Search this specification" />
+                    <button b-9bvyxychcn type="submit">Go</button>
+                </form>
+            <a b-9bvyxychcn class="header-report" href="mailto:webmaster@opcfoundation.org?subject=Online%20Reference%20Problem%20Report&amp;body=Current%20page%3A%20https%3A%2F%2Freference.opcfoundation.org%2Fspecs%2FOPC-10000-24%2Ffull" title="Report Problem" aria-label="Report Problem">
+                <svg b-9bvyxychcn viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                    <path b-9bvyxychcn fill="currentColor" d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+        <div b-9bvyxychcn class="spec-layout">
+            <nav b-9bvyxychcn id="toc-pane" class="toc-pane" aria-label="Table of contents">
+                        <a b-9bvyxychcn class="version-badge" href="/specs/OPC-10000-24">v1.05.02</a>
+                <ul class="toc-list"><li><a href="#1"><span class="toc-num">1</span><span class="toc-title">Scope</span></a></li><li><a href="#2"><span class="toc-num">2</span><span class="toc-title">Normative references</span></a></li><li><a href="#3"><span class="toc-num">3</span><span class="toc-title">Terms, abbreviated terms and conventions</span></a><ul><li><a href="#3.1"><span class="toc-num">3.1</span><span class="toc-title">Overview</span></a></li><li><a href="#3.2"><span class="toc-num">3.2</span><span class="toc-title">Abbreviated terms</span></a></li></ul></li><li><a href="#4"><span class="toc-num">4</span><span class="toc-title">General information to Scheduler</span></a></li><li><a href="#5"><span class="toc-num">5</span><span class="toc-title">Use cases</span></a><ul><li><a href="#5.1"><span class="toc-num">5.1</span><span class="toc-title">UC01: Scheduling actions on specific times on each weekday</span></a></li><li><a href="#5.2"><span class="toc-num">5.2</span><span class="toc-title">UC02: Scheduling actions on special dates</span></a><ul><li><a href="#5.2.1"><span class="toc-num">5.2.1</span><span class="toc-title">Overview</span></a></li><li><a href="#5.2.2"><span class="toc-num">5.2.2</span><span class="toc-title">UC002.1: Schedule actions at a specific date</span></a></li><li><a href="#5.2.3"><span class="toc-num">5.2.3</span><span class="toc-title">UC002.2: Schedule actions at an interval from a specific date to a specific date</span></a></li><li><a href="#5.2.4"><span class="toc-num">5.2.4</span><span class="toc-title">UC002.3 Schedule actions at a recurring interval</span></a></li><li><a href="#5.2.5"><span class="toc-num">5.2.5</span><span class="toc-title">UC002.4 Schedule actions at specific dates defined globally</span></a></li></ul></li></ul></li><li><a href="#6"><span class="toc-num">6</span><span class="toc-title">Scheduler Information Model overview</span></a><ul><li><a href="#6.1"><span class="toc-num">6.1</span><span class="toc-title">Overview</span></a></li><li><a href="#6.2"><span class="toc-num">6.2</span><span class="toc-title">Scheduling Times and Priorities</span></a></li><li><a href="#6.3"><span class="toc-num">6.3</span><span class="toc-title">Start-up of Schedules</span></a></li></ul></li><li><a href="#7"><span class="toc-num">7</span><span class="toc-title">OPC UA ObjectTypes</span></a><ul><li><a href="#7.1"><span class="toc-num">7.1</span><span class="toc-title">CalendarType</span></a><ul><li><a href="#7.1.1"><span class="toc-num">7.1.1</span><span class="toc-title">Overview</span></a></li><li><a href="#7.1.2"><span class="toc-num">7.1.2</span><span class="toc-title">ObjectType definition</span></a></li><li><a href="#7.1.3"><span class="toc-num">7.1.3</span><span class="toc-title">Method AddDateListElements</span></a></li><li><a href="#7.1.4"><span class="toc-num">7.1.4</span><span class="toc-title">Method RemoveDateListElements</span></a></li></ul></li><li><a href="#7.2"><span class="toc-num">7.2</span><span class="toc-title">ScheduleType definition</span></a><ul><li><a href="#7.2.1"><span class="toc-num">7.2.1</span><span class="toc-title">Overview</span></a></li><li><a href="#7.2.2"><span class="toc-num">7.2.2</span><span class="toc-title">ObjectType definition</span></a></li><li><a href="#7.2.3"><span class="toc-num">7.2.3</span><span class="toc-title">Method AddExceptionScheduleElements</span></a></li><li><a href="#7.2.4"><span class="toc-num">7.2.4</span><span class="toc-title">Method RemoveExceptionScheduleElements</span></a></li></ul></li></ul></li><li><a href="#8"><span class="toc-num">8</span><span class="toc-title">OPC UA DataTypes</span></a><ul><li><a href="#8.1"><span class="toc-num">8.1</span><span class="toc-title">SpecialEventType</span></a></li><li><a href="#8.2"><span class="toc-num">8.2</span><span class="toc-title">SpecialEventPeriodType</span></a></li><li><a href="#8.3"><span class="toc-num">8.3</span><span class="toc-title">CalendarEntryType</span></a></li><li><a href="#8.4"><span class="toc-num">8.4</span><span class="toc-title">DateType</span></a></li><li><a href="#8.5"><span class="toc-num">8.5</span><span class="toc-title">Month</span></a></li><li><a href="#8.6"><span class="toc-num">8.6</span><span class="toc-title">DayOfMonth</span></a></li><li><a href="#8.7"><span class="toc-num">8.7</span><span class="toc-title">DayOfWeek</span></a></li><li><a href="#8.8"><span class="toc-num">8.8</span><span class="toc-title">DateRangeType</span></a></li><li><a href="#8.9"><span class="toc-num">8.9</span><span class="toc-title">TimeActionsType</span></a></li><li><a href="#8.10"><span class="toc-num">8.10</span><span class="toc-title">BaseActionType</span></a></li><li><a href="#8.11"><span class="toc-num">8.11</span><span class="toc-title">WriteLocalVariableActionType</span></a></li><li><a href="#8.12"><span class="toc-num">8.12</span><span class="toc-title">CallLocalMethodActionType</span></a></li><li><a href="#8.13"><span class="toc-num">8.13</span><span class="toc-title">TimeType</span></a></li><li><a href="#8.14"><span class="toc-num">8.14</span><span class="toc-title">DailyScheduleType</span></a></li></ul></li><li><a href="#9"><span class="toc-num">9</span><span class="toc-title">Profiles and Conformance Units</span></a><ul><li><a href="#9.1"><span class="toc-num">9.1</span><span class="toc-title">Conformance Units</span></a></li><li><a href="#9.2"><span class="toc-num">9.2</span><span class="toc-title">Profiles</span></a><ul><li><a href="#9.2.1"><span class="toc-num">9.2.1</span><span class="toc-title">Profile list</span></a></li><li><a href="#9.2.2"><span class="toc-num">9.2.2</span><span class="toc-title">Server Facets</span></a><ul><li><a href="#9.2.2.1"><span class="toc-num">9.2.2.1</span><span class="toc-title">Overview</span></a></li><li><a href="#9.2.2.2"><span class="toc-num">9.2.2.2</span><span class="toc-title">Scheduler Base Server Facet</span></a></li><li><a href="#9.2.2.3"><span class="toc-num">9.2.2.3</span><span class="toc-title">Scheduler Configuration Server Facet</span></a></li></ul></li><li><a href="#9.2.3"><span class="toc-num">9.2.3</span><span class="toc-title">Client Facets</span></a><ul><li><a href="#9.2.3.1"><span class="toc-num">9.2.3.1</span><span class="toc-title">Overview</span></a></li><li><a href="#9.2.3.2"><span class="toc-num">9.2.3.2</span><span class="toc-title">Scheduler Configuration Client Facet</span></a></li></ul></li></ul></li></ul></li><li><a href="#10"><span class="toc-num">10</span><span class="toc-title">Namespaces</span></a><ul><li><a href="#10.1"><span class="toc-num">10.1</span><span class="toc-title">Namespace Metadata</span></a></li><li><a href="#10.2"><span class="toc-num">10.2</span><span class="toc-title">Handling of OPC UA Namespaces</span></a></li></ul></li><li><a href="#annex-a"><span class="toc-num">Annex A</span><span class="toc-title">Scheduler Namespace and Identifiers (Normative)</span></a><ul><li><a href="#a-1"><span class="toc-num">A.1</span><span class="toc-title">Namespace and Identifiers for the Scheduler Information Model</span></a></li></ul></li></ul>
+            </nav>
+            <div b-9bvyxychcn id="toc-resizer" class="toc-resizer" role="separator" aria-orientation="vertical"
+                 aria-controls="toc-pane" aria-label="Resize table of contents" tabindex="0"
+                 aria-valuemin="180" aria-valuemax="900"
+                 title="Drag to resize · double-click to reset"></div>
+            <div b-9bvyxychcn class="toc-backdrop" aria-hidden="true"></div>
+            <main b-9bvyxychcn id="content" class="content-pane" role="main">
+                <article class="full-document">
+    <section id="1"><h2><span class="sec-number">1</span> Scope</h2><p>This document specifies an OPC UA information model to expose information, at what dates and times specific actions are executed by the OPC UA <em data-term="server" id="t-1">Server</em>. Those schedules can optionally also be manipulated via the information model. </p><p>The schedule defines on which dates they are active, and can also reference global calendars representing specific dates, for example public holidays. In addition, the schedule defines times and actions that should be executed at that time. The model defines writing <em data-term="variables" id="t-2">Variables</em> and calling <em data-term="methods" id="t-3">Methods</em>, but can be extended to other actions as well.</p></section><section id="2"><h2><span class="sec-number">2</span> Normative references</h2><p>The following referenced documents are indispensable for the application of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments and errata) applies.</p><p id="ref_uapart1">OPC 10000-1, <em data-term="opc unified architecture - part 1: overview and concepts" id="t-1">OPC Unified Architecture - Part 1: Overview and Concepts</em></p><p>
+        <span class="std-ref">OPC 10000-1</span>
+      </p><p id="ref_uapart3">OPC 10000-3, <em data-term="opc unified architecture - part 3: address space model" id="t-2">OPC Unified Architecture - Part 3: Address Space Model</em></p><p>
+        <span class="std-ref">OPC 10000-3</span>
+      </p><p id="ref_uapart4">OPC 10000-4, <em data-term="opc unified architecture - part 4: services" id="t-3">OPC Unified Architecture - Part 4: Services</em></p><p>
+        <span class="std-ref">OPC 10000-4</span>
+      </p><p id="ref_uapart5">OPC 10000-5, <em data-term="opc unified architecture - part 5: information model" id="t-4">OPC Unified Architecture - Part 5: Information Model</em></p><p>
+        <span class="std-ref">OPC 10000-5</span>
+      </p><p id="ref_uapart6">OPC 10000-6, <em data-term="opc unified architecture - part 6: mappings" id="t-5">OPC Unified Architecture - Part 6: Mappings</em></p><p>
+        <span class="std-ref">OPC 10000-6</span>
+      </p><p id="ref_uapart7">OPC 10000-7, <em data-term="opc unified architecture - part 7: profiles" id="t-6">OPC Unified Architecture - Part 7: Profiles</em></p><p>
+        <span class="std-ref">OPC 10000-7</span>
+      </p></section><section id="3"><h2><span class="sec-number">3</span> Terms, abbreviated terms and conventions</h2></section><section id="3.1"><h3><span class="sec-number">3.1</span> Overview</h3><p>It is assumed that basic concepts of OPC UA information modelling are understood in this document. This document will use these concepts to describe the Scheduler Information Model. For the purposes of this document, the terms and definitions given in OPC 10000-1, OPC 10000-3, OPC 10000-4, OPC 10000-5, OPC 10000-7 as well as the following apply. </p><p>Note that OPC UA terms and terms defined in this document are <em data-term="italicized" id="t-1">italicized</em> in the document.</p></section><section id="3.2"><h3><span class="sec-number">3.2</span> Abbreviated terms</h3><figure class="table-wrap"><table><tbody><tr><td>HTTP</td><td>Hypertext Transfer Protocol</td></tr><tr><td>PMS</td><td>Production Management System</td></tr><tr><td>URI</td><td>Uniform Resource Identifier</td></tr><tr><td>XML</td><td>Extensible Markup Language</td></tr></tbody></table></figure></section><section id="4"><h2><span class="sec-number">4</span> General information to Scheduler</h2><p>Schedulers allow to define per day of the week specific times at which specific actions are executed in the OPC UA <em data-term="server" id="t-1">Server</em>. </p><p>In addition, schedulers can define special dates and times at which specific actions are executed in the OPC UA <em data-term="server" id="t-2">Server</em>. If such a date occurs, the actions of the special date are executed, and the weekly schedule is ignored.</p><p>A scheduler can define the special dates by either </p><p>defining a concrete date (e.g. 2022-01-17),</p><p>defining a range of dates (e.g. 2022-01-17 until 2022-04-13)</p><p>defining repeating dates with wildcards (e.g. every 1<sup>st</sup> January)</p><p>or referencing global calendars containing for example all public holidays of a year</p><p>Per date an array of times and corresponding actions including parameterization is defined, when the action is executed. Actions can be the writing of <em data-term="variables" id="t-3">Variables</em> or calling <em data-term="methods" id="t-4">Methods</em>, but can also be extended to other actions.</p></section><section id="5"><h2><span class="sec-number">5</span> Use cases</h2></section><section id="5.1"><h3><span class="sec-number">5.1</span> UC01: Scheduling actions on specific times on each weekday</h3><p>The user wants to schedule that at specific times on each individual weekday a specific action is executed, for example the heating is set to a specific setpoint. In <a class="xref" data-section-id="9d4d71ff-e8fa-46f5-ba95-6e2e195ed66e" data-anchor="tbl_1_example-weekly-schedule" data-rid="tbl_1_example-weekly-schedule" href="/specs/OPC-10000-24/5.1#tbl_1_example-weekly-schedule">Table 1</a>, an example of such a schedule is given. It contains the schedule for the heating of a school building, that is not used over the weekend. It may be needed to disable the schedule, e.g. when it is warm outside during summer. </p><figure class="table-wrap" id="tbl_1_example-weekly-schedule"><figcaption>
+            Table 1 - Example Weekly Schedule
+          </figcaption><table><tbody><tr><td>Monday</td><td>Tuesday</td><td>Wednesday</td><td>Thursday</td><td>Friday</td><td>Saturday</td><td>Sunday</td></tr><tr><td>00:00<br />Night</td><td>07:00<br />On</td><td>07:00<br />On</td><td>07:00<br />On</td><td>07:00<br />On</td><td>00:00<br />Off</td><td>00:00<br />Off</td></tr><tr><td>07:00<br />On</td><td>16:30<br />Night</td><td>16:30<br />Night</td><td>16:30<br />Night</td><td>16:30<br />Off</td><td></td><td></td></tr><tr><td>16:30<br />Night</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></figure></section><section id="5.2"><h3><span class="sec-number">5.2</span> UC02: Scheduling actions on special dates</h3></section><section id="5.2.1"><h4><span class="sec-number">5.2.1</span> Overview</h4><p>The user wants to schedule that on special dates or date periods a specific action is executed, for example switching off the heating during public holidays. The user wants to be able to define those dates individual or reference predefined dates that can be used in several schedules. In <a class="xref" data-section-id="52d1a201-6dc7-4376-91c1-23efccf853e7" data-anchor="tbl_2_example-exception-schedule" data-rid="tbl_2_example-exception-schedule" href="/specs/OPC-10000-24/5.2.1#tbl_2_example-exception-schedule">Table 2</a>, an example is given.</p><figure class="table-wrap" id="tbl_2_example-exception-schedule"><figcaption>
+              Table 2 - Example Exception Schedule
+            </figcaption><table><tbody><tr><td colspan="4">Date</td><td>Time</td><td>Value</td><td>Priority</td></tr><tr><td>Day</td><td>
+                    <strong>Interval</strong>
+                  </td><td>
+                    <strong>Recurring</strong>
+                  </td><td>
+                    <strong>Reference</strong>
+                  </td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>Every Saturday of March 2022</td><td></td><td>05:00</td><td>On</td><td>11 <br />(School board)</td></tr><tr><td></td><td></td><td></td><td></td><td>12:00</td><td>Off</td><td></td></tr><tr><td></td><td>2022-04-03 - 2022-04-07</td><td></td><td></td><td>05:00</td><td>On</td><td>12<br />(IT user)</td></tr><tr><td></td><td></td><td></td><td></td><td>16:30</td><td>Off</td><td></td></tr><tr><td>2022-04-01</td><td></td><td></td><td></td><td>05:00</td><td>On</td><td>13<br />(facility manager)</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>CAL1<br />Variable Holidays</td><td>00:00</td><td>Off</td><td>14</td></tr><tr><td></td><td></td><td></td><td>CAL2<br />Set Holidays</td><td>00:00</td><td>Off</td><td>15</td></tr><tr><td></td><td></td><td></td><td>CAL3<br />School Vacation</td><td>00:00</td><td>Off</td><td>16</td></tr></tbody></table></figure><p>The referenced calendars are defined in <a class="xref" data-section-id="52d1a201-6dc7-4376-91c1-23efccf853e7" data-anchor="tbl_3_example-calendars" data-rid="tbl_3_example-calendars" href="/specs/OPC-10000-24/5.2.1#tbl_3_example-calendars">Table 3</a>.</p><figure class="table-wrap" id="tbl_3_example-calendars"><figcaption>
+              Table 3 - Example Calendars
+            </figcaption><table><tbody><tr><td>Day</td><td>Interval</td><td>Recurring</td><td>Note</td></tr><tr><td colspan="4">CAL1: Variable Holidays</td></tr><tr><td>2022-04-18</td><td></td><td></td><td>Easter Monday</td></tr><tr><td>2022-05-26</td><td></td><td></td><td>Ascension Day</td></tr><tr><td colspan="4">CAL2: Set Holidays</td></tr><tr><td></td><td></td><td>Jan 01.</td><td>New Year's</td></tr><tr><td></td><td></td><td>Jan 06.</td><td>Epiphany</td></tr><tr><td></td><td></td><td>Dec 24.</td><td>Christmas Eve</td></tr><tr><td></td><td></td><td>Dec 25.</td><td>Christmas Day</td></tr><tr><td></td><td></td><td>Dec 26.</td><td>Christmas Day</td></tr><tr><td colspan="4">CAL3: School Vacation</td></tr><tr><td></td><td>2022-02-21 - 2022-02-25</td><td></td><td></td></tr><tr><td></td><td>2022-07-25 - 2022-09-02</td><td></td><td></td></tr><tr><td></td><td>2022-12-23 - 2023-01-02</td><td></td><td></td></tr></tbody></table></figure><p>The example shows more detailed use cases, summarized in the following subsections.</p></section><section id="5.2.2"><h4><span class="sec-number">5.2.2</span> UC002.1: Schedule actions at a specific date</h4><p>As shown in <a class="xref" data-section-id="52d1a201-6dc7-4376-91c1-23efccf853e7" data-anchor="tbl_2_example-exception-schedule" data-rid="tbl_2_example-exception-schedule" href="/specs/OPC-10000-24/5.2.1#tbl_2_example-exception-schedule">Table 2</a> in the third entry, a special schedule on a specific date (2022-04-01) shall be applied.</p></section><section id="5.2.3"><h4><span class="sec-number">5.2.3</span> UC002.2: Schedule actions at an interval from a specific date to a specific date</h4><p>As shown in <a class="xref" data-section-id="52d1a201-6dc7-4376-91c1-23efccf853e7" data-anchor="tbl_2_example-exception-schedule" data-rid="tbl_2_example-exception-schedule" href="/specs/OPC-10000-24/5.2.1#tbl_2_example-exception-schedule">Table 2</a> in the second entry, a special schedule on a specific interval (2022-04-03 - 2022-04-07) shall be applied.</p></section><section id="5.2.4"><h4><span class="sec-number">5.2.4</span> UC002.3 Schedule actions at a recurring interval</h4><p>As shown in <a class="xref" data-section-id="52d1a201-6dc7-4376-91c1-23efccf853e7" data-anchor="tbl_2_example-exception-schedule" data-rid="tbl_2_example-exception-schedule" href="/specs/OPC-10000-24/5.2.1#tbl_2_example-exception-schedule">Table 2</a> in the first entry, a special schedule on a recurring interval (every Saturday per of March 2022) shall be applied.</p></section><section id="5.2.5"><h4><span class="sec-number">5.2.5</span> UC002.4 Schedule actions at specific dates defined globally</h4><p>As shown in <a class="xref" data-section-id="52d1a201-6dc7-4376-91c1-23efccf853e7" data-anchor="tbl_2_example-exception-schedule" data-rid="tbl_2_example-exception-schedule" href="/specs/OPC-10000-24/5.2.1#tbl_2_example-exception-schedule">Table 2</a> in the last three entries, a special schedule shall be applied on dates defined globally. The global definition shall support concrete dates (CAL1), recurring dates (CAL2) and concrete ranges (CAL3).</p></section><section id="6"><h2><span class="sec-number">6</span> Scheduler Information Model overview</h2></section><section id="6.1"><h3><span class="sec-number">6.1</span> Overview</h3><p>This specification defines two main <em data-term="objecttypes" id="t-1">ObjectTypes</em>: </p><p>an instance of <em data-term="calendartype" id="t-2">CalendarType</em> represent a globally defined set of dates that can be referenced by schedule <em data-term="objects" id="t-3">Objects</em>;</p><p>an instance of ScheduleType represent a schedule, that defines for specific dates or weekdays specific times and actions, that shall be executed at those times.</p><p>An overview is given in <a class="xref" data-section-id="d0fc6ad8-2c68-4ea1-b373-10dfee90c11a" data-anchor="fig_1_overview-scheduler-information-model" data-rid="fig_1_overview-scheduler-information-model" href="/specs/OPC-10000-24/6.1#fig_1_overview-scheduler-information-model">Figure 1</a>. Instances of <em data-term="scheduletype" id="t-4">ScheduleType</em> can have a <em data-term="weeklyschedule" id="t-5">WeeklySchedule</em>, defining per weekday specific times and per specific time a list of actions that shall be executed at that time. Optionally, the <em data-term="weeklyschedule" id="t-6">WeeklySchedule</em> can be configured by OPC UA <em data-term="clients" id="t-7">Clients</em>.</p><p>In addition, or as alternative, a schedule <em data-term="object" id="t-8">Object</em> can have a <em data-term="exceptionschedule" id="t-9">ExceptionSchedule</em>. This defines special dates (days), either by defining a concrete date, a range of dates, or recurring dates, or by referencing instances of <em data-term="calendartype" id="t-10">CalendarType</em>. The optional <em data-term="methods" id="t-11">Methods</em> <em data-term="addexceptionscheduleelements" id="t-12">AddExceptionScheduleElements</em> and <em data-term="removeexceptionscheduleelements" id="t-13">RemoveExceptionScheduleElements</em> can be used to configure the <em data-term="exceptionschedule" id="t-14">ExceptionSchedule</em> by an OPC UA <em data-term="client" id="t-15">Client</em>. </p><figure id="fig_1_overview-scheduler-information-model"><img class="figure-img" src="/img/de69a737423deb81f6267b3476db0976b5ebe0400714132e4f39b3be43afc777.png" alt="" /><figcaption>Figure 1 - Overview Scheduler Information Model </figcaption></figure><p>The <em data-term="calendartype" id="t-16">CalendarType</em> defines a <em data-term="datelist" id="t-17">DateList</em> with specific dates. The optional <em data-term="adddatelistelements" id="t-18">AddDateListElements</em> and <em data-term="removedatelistelements" id="t-19">RemoveDateListElements</em> <em data-term="methods" id="t-20">Methods</em> can be used to manipulate the <em data-term="datelist" id="t-21">DateList</em> <em data-term="property" id="t-22">Property</em> by OPC UA <em data-term="clients" id="t-23">Clients</em>.</p><p>This specification does not define any specific entry points where to find schedule or calendar <em data-term="objects" id="t-24">Objects</em>. It is expected that they are placed reasonable in the AddressSpace, for example as child <em data-term="object" id="t-25">Object</em> of an <em data-term="object" id="t-26">Object</em> that is manipulated by actions of the schedule <em data-term="object" id="t-27">Object</em>.</p><p>This specification does not define any specific mechanism how new schedule or calendar Objects are added or removed via OPC UA. Information Models using those <em data-term="objects" id="t-28">Objects</em> might define specific mechanisms like <em data-term="methods" id="t-29">Methods</em> or using the <em data-term="nodemanagement service set" id="t-30">NodeManagement Service Set</em>. </p></section><section id="6.2"><h3><span class="sec-number">6.2</span> Scheduling Times and Priorities</h3><p>A schedule <em data-term="object" id="t-1">Object</em> can contain a <em data-term="weeklyschedule" id="t-2">WeeklySchedule</em> with one entry per weekday and / or an <em data-term="exceptionschedule" id="t-3">ExceptionSchedule</em>. One of both shall be defined. The <em data-term="weeklyschedule" id="t-4">WeeklySchedule</em> contains for each day actions, that should be taken at specific times. The <em data-term="exceptionschedule" id="t-5">ExceptionSchedule</em> contains specific dates or ranges of dates, and the corresponding actions that should be taken at specific times. For example, the <em data-term="exceptionschedule" id="t-6">ExceptionSchedule</em> can contain an entry with all public holidays and another with plant holidays. Since the different entries of the <em data-term="exceptionschedule" id="t-7">ExceptionSchedule</em> might overlap, each entry contains a priority. If overlapping entries exist, the one with the highest priority is used. If both, <em data-term="weeklyschedule" id="t-8">WeeklySchedule</em> and <em data-term="exceptionschedule" id="t-9">ExceptionSchedule</em> exist, the exception schedule has priority over the <em data-term="weeklyschedule" id="t-10">WeeklySchedule</em>. That is, if the exception schedule has a matching date, the exception schedule is used, otherwise the weekly schedule.</p></section><section id="6.3"><h3><span class="sec-number">6.3</span> Start-up of Schedules</h3><p>When a Server restarts or starts the first time, and when a schedule <em data-term="object" id="t-1">Object</em> becomes active (by reaching its <em data-term="effectiveperiod" id="t-2">EffectivePeriod</em>, see <a class="xref" data-section-id="24863a66-9ed0-4b3b-92be-fe215fa9762b" data-rid="sec_7-2-2_objecttype-definition" href="/specs/OPC-10000-24/7.2.2">7.2.2</a>) there are two options how a schedule <em data-term="object" id="t-3">Object</em> shall react. </p><p>If the <em data-term="applylastafterstart" id="t-4">ApplyLastAfterStart</em> <em data-term="property" id="t-5">Property</em> is set to TRUE, the <em data-term="server" id="t-6">Server</em> shall find the last set of actions to be executed before the current time and execute those actions. The mechanism to find the last set of actions is to find the last element in the list of TimeActionsType that occurs on or before the current time, and then use that element's actions. If no such element is found, then no action is executed.</p><p>If the <em data-term="applylastafterstart" id="t-7">ApplyLastAfterStart</em> <em data-term="property" id="t-8">Property</em> is set to FALSE, the <em data-term="server" id="t-9">Server</em> does not consider any previous actions and starts executing actions according to the defined schedule defined in the future.</p></section><section id="7"><h2><span class="sec-number">7</span> OPC UA ObjectTypes</h2></section><section id="7.1"><h3><span class="sec-number">7.1</span> CalendarType</h3></section><section id="7.1.1"><h4><span class="sec-number">7.1.1</span> Overview</h4><p>The <em data-term="calendartype" id="t-1">CalendarType</em> provides a list of calendar dates. Each entry in the list describes a specific date or date pattern, or range of dates. The <em data-term="calendartype objecttype" id="t-2">CalendarType ObjectType</em> is formally defined in <a class="xref" data-section-id="68b64869-748b-4002-aba2-7ec89fff669d" data-anchor="tbl_4_calendartype-definition" data-rid="tbl_4_calendartype-definition" href="/specs/OPC-10000-24/7.1.2#tbl_4_calendartype-definition">Table 4</a>.</p></section><section id="7.1.2"><h4><span class="sec-number">7.1.2</span> ObjectType definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><figure class="table-wrap" id="tbl_4_calendartype-definition"><figcaption>
+              Table 4 - CalendarType Definition
+            </figcaption><table><tbody><tr><td colspan="2">
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">CalendarType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">Provides a list of calendar dates. Each entry in the list describes a specific date or date pattern, or range of dates</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th colspan="2">
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of the <em data-term="0:baseobjecttype" id="t-1">0:BaseObjectType</em></td></tr><tr><td>0:HasComponent</td><td colspan="2">Variable</td><td>PresentValue</td><td>0:Boolean</td><td>0:BaseDataVariableType</td><td>M</td></tr><tr><td>0:HasProperty</td><td colspan="2">Variable</td><td>DateList</td><td>CalendarEntryType[]</td><td>0:PropertyType</td><td>M</td></tr><tr><td>0:HasComponent</td><td colspan="2">Method</td><td>AddDateListElements</td><td></td><td></td><td>O</td></tr><tr><td>0:HasComponent</td><td colspan="2">Method</td><td>RemoveDateListElements</td><td></td><td></td><td>O</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Scheduler Calendar Base</td></tr></tbody></table></figure><p>This <em data-term="presentvalue" id="t-2">PresentValue</em> indicates the current value of the calendar: True if the current date is in the <em data-term="datelist" id="t-3">DateList</em> and False if it is not. For the current date that local time of the OPC UA Server shall be considered.</p><p>The <em data-term="datelist" id="t-4">DateList</em> is an array of elements of which each is either a specific date or date pattern, or range of dates.</p><p>The child <em data-term="nodes" id="t-5">Nodes</em> of the <em data-term="calendartype" id="t-6">CalendarType </em>have additional <em data-term="attribute" id="t-7">Attribute</em> values defined in <a class="xref" data-section-id="68b64869-748b-4002-aba2-7ec89fff669d" data-anchor="tbl_5_calendartype-attribute-values-for-child-nodes" data-rid="tbl_5_calendartype-attribute-values-for-child-nodes" href="/specs/OPC-10000-24/7.1.2#tbl_5_calendartype-attribute-values-for-child-nodes">Table 5</a>.</p><figure class="table-wrap" id="tbl_5_calendartype-attribute-values-for-child-nodes"><figcaption>
+              Table 5 - CalendarType Attribute values for child Nodes
+            </figcaption><table><tbody><tr><td>
+                    <strong>BrowsePath</strong>
+                  </td><td>
+                    <strong>Description Attribute</strong>
+                  </td></tr><tr><td>PresentValue</td><td>Indicates if the current date is in the DateList (true) or not (false)</td></tr><tr><td>DateList</td><td>Array of elements each defining either a specific date or date pattern, or range of dates</td></tr><tr><td>AddDateListElements</td><td>Adds elements to the DateList</td></tr><tr><td>RemoveDateListElements</td><td>Removes elements of the DateList</td></tr></tbody></table></figure></section><section id="7.1.3"><h4><span class="sec-number">7.1.3</span> Method AddDateListElements</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> adds entries to the <em data-term="datelist" id="t-2">DateList</em> <em data-term="property" id="t-3">Property</em>. Even if one entry cannot be added, the other entries are still processed and added, if possible. The signature of this <em data-term="method" id="t-4">Method</em> is specified below. <a class="xref" data-section-id="52df8892-12c9-4cc8-ab65-faf876e34b14" data-anchor="tbl_6_adddatelistelements-method-arguments" data-rid="tbl_6_adddatelistelements-method-arguments" href="/specs/OPC-10000-24/7.1.3#tbl_6_adddatelistelements-method-arguments">Table 6</a> and <a class="xref" data-section-id="52df8892-12c9-4cc8-ab65-faf876e34b14" data-anchor="tbl_7_adddatelistelements-method-addressspace-definition" data-rid="tbl_7_adddatelistelements-method-addressspace-definition" href="/specs/OPC-10000-24/7.1.3#tbl_7_adddatelistelements-method-addressspace-definition">Table 7</a> specify the <em data-term="arguments" id="t-5">Arguments</em> and <em data-term="addressspace" id="t-6">AddressSpace</em> representation, respectively.</p><p>
+            <strong>Signature</strong>
+          </p><pre><code>	AddDateListElements (
+		[in]		CalendarEntryType[]		CalendarEntries
+		[out]	0:Int32[]				EntryResults
+		);</code></pre><figure class="table-wrap" id="tbl_6_adddatelistelements-method-arguments"><figcaption>
+              Table 6 - AddDateListElements Method Arguments
+            </figcaption><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>CalendarEntries</td><td>An array of calendar entries to be added to the DateList Property.</td></tr><tr><td>EntryResults</td><td><p>An array of results, one entry per entry in CalendarEntries, indicating if the individual entry could be added. Each result &lt;&gt; 0 indicates, that adding this calendar entry was not successful.</p><p>0 - OK</p><p>-1 - Duplicate - Entry already in DateList</p><p>-2 - Invalid Format - The entry contains an invalid format, e.g. an invalid range</p><p>Values larger 0 can be used for vendor-specific errors.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>BadNodeIdUnknown</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>BadNotWritable</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>BadOutOfMemory</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><figure class="table-wrap" id="tbl_7_adddatelistelements-method-addressspace-definition"><figcaption>
+              Table 7 - AddDateListElements Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">AddDateListElements</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>0:Mandatory</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>0:OutputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>0:Mandatory</td></tr></tbody></table></figure></section><section id="7.1.4"><h4><span class="sec-number">7.1.4</span> Method RemoveDateListElements</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> removes entries from the <em data-term="datelist" id="t-2">DateList</em> <em data-term="property" id="t-3">Property</em>. Even if one entry cannot be removed, the other entries are still processed and removed, if possible. The signature of this <em data-term="method" id="t-4">Method</em> is specified below. <a class="xref" data-section-id="e488c0ab-07e4-4ec8-8efb-ffd3c01cef27" data-anchor="tbl_8_removedatelistelements-method-arguments" data-rid="tbl_8_removedatelistelements-method-arguments" href="/specs/OPC-10000-24/7.1.4#tbl_8_removedatelistelements-method-arguments">Table 8</a> and <a class="xref" data-section-id="e488c0ab-07e4-4ec8-8efb-ffd3c01cef27" data-anchor="tbl_9_removedatelistelements-method-addressspace-definition" data-rid="tbl_9_removedatelistelements-method-addressspace-definition" href="/specs/OPC-10000-24/7.1.4#tbl_9_removedatelistelements-method-addressspace-definition">Table 9</a> specify the <em data-term="arguments" id="t-5">Arguments</em> and <em data-term="addressspace" id="t-6">AddressSpace</em> representation, respectively.</p><p>
+            <strong>Signature</strong>
+          </p><pre><code>	RemoveDateListElements (
+		[in]		CalendarEntryType[]		CalendarEntries
+		[out]	0:Int32[]				EntryResults
+		);</code></pre><figure class="table-wrap" id="tbl_8_removedatelistelements-method-arguments"><figcaption>
+              Table 8 - RemoveDateListElements Method Arguments
+            </figcaption><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>CalendarEntries</td><td>An array of calendar entries to be removed from the DateList Property.</td></tr><tr><td>EntryResults</td><td><p>An array of results, one entry per entry in CalendarEntries, indicating if the individual entry could be removed. Each result &lt;&gt; 0 indicates, that removing this calendar entry was not successful.</p><p>0 - OK</p><p>-1 - Not found - Entry is not in DateList</p><p>Values larger 0 can be used for vendor-specific errors.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>BadNodeIdUnknown</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>BadNotWritable</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><figure class="table-wrap" id="tbl_9_removedatelistelements-method-addressspace-definition"><figcaption>
+              Table 9 - RemoveDateListElements Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RemoveDateListElements</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>0:Mandatory</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>0:OutputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>0:Mandatory</td></tr></tbody></table></figure></section><section id="7.2"><h3><span class="sec-number">7.2</span> ScheduleType definition</h3></section><section id="7.2.1"><h4><span class="sec-number">7.2.1</span> Overview</h4><p>The <em data-term="scheduletype" id="t-1">ScheduleType </em>defines a periodic schedule that can recur over a range of dates. The schedule may have optional exceptions at arbitrary times or dates. The basic unit of a schedule is days, which are divided into two types: normal days within a week and exception days. A priority mechanism defines which scheduled event is currently valid. The<em data-term="scheduletype" id="t-2"> ScheduleType</em> is formally defined in <a class="xref" data-section-id="24863a66-9ed0-4b3b-92be-fe215fa9762b" data-anchor="tbl_10_scheduletype-definition" data-rid="tbl_10_scheduletype-definition" href="/specs/OPC-10000-24/7.2.2#tbl_10_scheduletype-definition">Table 10</a>.</p></section><section id="7.2.2"><h4><span class="sec-number">7.2.2</span> ObjectType definition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><figure class="table-wrap" id="tbl_10_scheduletype-definition"><figcaption>
+              Table 10 - ScheduleType definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">ScheduleType</td></tr><tr><td>IsAbstract</td><td colspan="5">False</td></tr><tr><td>Description</td><td colspan="5">Defines a periodic schedule that can recur over a range of dates. The schedule may have optional exceptions at arbitrary times or dates. The basic unit of a schedule is days, which are divided into two types: normal days within a week and exception days. A priority mechanism defines which scheduled event is currently valid. The schedule includes a PresentValue Variable whose value describes the current state of the schedule, including a default value when no schedules are in effect.</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>Node Class</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Other</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Subtype of the 0:BaseObjectType</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>ExceptionSchedule</td><td>SpecialEventType[]</td><td>0:PropertyType</td><td>O</td></tr><tr><td>0:HasComponent</td><td>Method</td><td>AddExceptionScheduleElements</td><td></td><td></td><td>O</td></tr><tr><td>0:HasComponent</td><td>Method</td><td>RemoveExceptionScheduleElements</td><td></td><td></td><td>O</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>WeeklySchedule</td><td>DailyScheduleType[7]</td><td>0:PropertyType</td><td>O</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>0:LocalTime</td><td>0:TimeZoneDataType</td><td>0:PropertyType</td><td>M</td></tr><tr><td>0: HasProperty</td><td>Variable</td><td>EffectivePeriod</td><td>DateRangeType</td><td>0:PropertyType</td><td>O</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>ApplyLastAfterStart</td><td>0:Boolean</td><td>0:PropertyType</td><td>M</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Scheduler Scheduling Base</td></tr></tbody></table></figure><p>The <em data-term="exceptionschedule" id="t-1">ExceptionSchedule</em> provides an array of <em data-term="specialeventtype" id="t-2">SpecialEventType</em>. If present, each of those special events describes a sequence of schedule actions that take precedence over a normal day's behaviour on a special day or days.</p><p>The <em data-term="weeklyschedule" id="t-3">WeeklySchedule</em> provides an array of seven <em data-term="dailyscheduletype" id="t-4">DailyScheduleType</em>. Each entry represents one day of the week. The first entry in the array represents Monday, the last Sunday. Each element describes a sequence of times and a list of actions that provides a sequence of schedule actions on one day of the week when no <em data-term="exceptionschedule" id="t-5">ExceptionSchedule</em> is in effect.</p><p>At least one of the two <em data-term="properties" id="t-6">Properties</em> <em data-term="exceptionschedule" id="t-7">ExceptionSchedule</em> and <em data-term="weeklyschedule" id="t-8">WeeklySchedule</em> shall be present.</p><p>To manipulate the <em data-term="exceptionschedule" id="t-9">ExceptionSchedule</em>, the <em data-term="methods" id="t-10">Methods</em> <em data-term="addexceptionscheduleelements" id="t-11">AddExceptionScheduleElements</em> and <em data-term="removeexceptionscheduleelements" id="t-12">RemoveExceptionScheduleElements</em> should be used. This simplifies adding and removing entries of the array. As the <em data-term="weeklyschedule" id="t-13">WeeklySchedule</em> is a fixed-size array with a length of 7, there are no corresponding <em data-term="methods" id="t-14">Methods</em>. Instead, an individual entry of the array may be written by the <em data-term="client" id="t-15">Client</em> to change only the schedule of one weekday.</p><p>The 0:<em data-term="localtime" id="t-16">LocalTime</em> provides information about the local time of the schedule <em data-term="object" id="t-17">Object</em>. All scheduled times are UTC time. Clients need to consider this <em data-term="property" id="t-18">Property</em> to calculate the local time of the schedule. If this Property is changed, it is server-specific whether the times of the schedule are adjusted or not. If the <em data-term="server" id="t-19">Server</em> and the <em data-term="object" id="t-20">Object</em> the schedule is defined for are in the same local time, the <em data-term="object" id="t-21">Object</em> may reference the 0:<em data-term="localtime" id="t-22">LocalTime</em> Property of the 0:<em data-term="server" id="t-23">Server</em> <em data-term="object" id="t-24">Object</em>.</p><p>The <em data-term="effectiveperiod" id="t-25">EffectivePeriod</em> specifies the range of dates within which the schedule <em data-term="object" id="t-26">Object</em> is active. Upon entering its effective period, the object shall execute the defined actions at the defined times, otherwise it shall not execute any actions.</p><p>The <em data-term="applylastafterstart" id="t-27">ApplyLastAfterStart</em> <em data-term="property" id="t-28">Property</em> defines if the last set of actions shall be applied when starting the schedule <em data-term="object" id="t-29">Object</em> (see <a class="xref" data-section-id="e5866c5e-9e26-45ae-80ce-d63d8efc0e67" data-rid="sec_6-3_start-up-of-schedules" href="/specs/OPC-10000-24/6.3">6.3</a> for details).</p><p>The child <em data-term="nodes" id="t-30">Nodes</em> of the <em data-term="scheduletype" id="t-31">ScheduleType </em>have additional <em data-term="attribute" id="t-32">Attribute</em> values defined in <a class="xref" data-section-id="24863a66-9ed0-4b3b-92be-fe215fa9762b" data-anchor="tbl_11_scheduletype-attribute-values-for-child-nodes" data-rid="tbl_11_scheduletype-attribute-values-for-child-nodes" href="/specs/OPC-10000-24/7.2.2#tbl_11_scheduletype-attribute-values-for-child-nodes">Table 11</a>.</p><figure class="table-wrap" id="tbl_11_scheduletype-attribute-values-for-child-nodes"><figcaption>
+              Table 11 - ScheduleType Attribute values for child Nodes
+            </figcaption><table><tbody><tr><td>
+                    <strong>BrowsePath</strong>
+                  </td><td>
+                    <strong>Description Attribute</strong>
+                  </td></tr><tr><td>ExceptionSchedule</td><td>An array of special events. If present, each of those special events describes a sequence of schedule actions that take precedence over a normal day's behaviour on a special day or days.</td></tr><tr><td>AddExceptionScheduleElements</td><td>Adds elements to the ExceptionSchedule</td></tr><tr><td>RemoveExceptionScheduleElements</td><td>Removes elements from the ExceptionSchedule</td></tr><tr><td>WeeklySchedule</td><td>Each entry represents one day of the week. The first entry in the array represents Monday, the last Sunday. Each element describes a sequence of times and a list of actions that provides a sequence of schedule actions on one day of the week when no ExceptionSchedule is in effect.</td></tr><tr><td>0:LocalTime</td><td>Provides information about the local time of the schedule Object. All scheduled times are UTC time. Clients need to consider this Property to calculate the local time of the schedule. If this Property is changed, it is server-specific whether the times of the schedule are adjusted or not.</td></tr><tr><td>EffectivePeriod</td><td>Specifies the range of dates within which the schedule Object is active. Upon entering its effective period, the object shall execute the defined actions at the defined times, otherwise it shall not execute any actions.</td></tr><tr><td>ApplyLastAfterStart</td><td>The ApplyLastAfterStart Property defines if the last set of actions shall be applied when starting the schedule Object</td></tr></tbody></table></figure></section><section id="7.2.3"><h4><span class="sec-number">7.2.3</span> Method AddExceptionScheduleElements</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> adds entries to the <em data-term="exceptionschedule" id="t-2">ExceptionSchedule</em> <em data-term="property" id="t-3">Property</em>. Even if one entry cannot be added, the other entries are still processed and added, if possible. The signature of this <em data-term="method" id="t-4">Method</em> is specified below. <a class="xref" data-section-id="676d8fb3-c354-424e-8787-68986084613f" data-anchor="tbl_12_addexceptionscheduleelements-method-arguments" data-rid="tbl_12_addexceptionscheduleelements-method-arguments" href="/specs/OPC-10000-24/7.2.3#tbl_12_addexceptionscheduleelements-method-arguments">Table 12</a> and <a class="xref" data-section-id="676d8fb3-c354-424e-8787-68986084613f" data-anchor="tbl_13_addexceptionscheduleelements-method-addressspace-definition" data-rid="tbl_13_addexceptionscheduleelements-method-addressspace-definition" href="/specs/OPC-10000-24/7.2.3#tbl_13_addexceptionscheduleelements-method-addressspace-definition">Table 13</a> specify the <em data-term="arguments" id="t-5">Arguments</em> and <em data-term="addressspace" id="t-6">AddressSpace</em> representation, respectively.</p><p>
+            <strong>Signature</strong>
+          </p><pre><code>	AddExceptionScheduleElements (
+		[in]		SpecialEventType[]		SpecialEvents
+		[out]	0:Int32[]				EntryResults
+		);</code></pre><figure class="table-wrap" id="tbl_12_addexceptionscheduleelements-method-arguments"><figcaption>
+              Table 12 - AddExceptionScheduleElements Method Arguments
+            </figcaption><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>SpecialEvents</td><td>An array of special events to be added to the ExceptionSchedule Property.</td></tr><tr><td>EntryResults</td><td><p>An array of results, one entry per entry in SpecialEvents, indicating if the individual entry could be added. Each result &lt;&gt; 0 indicates, that adding this special event entry was not successful.</p><p>0 - OK</p><p>-1 - Duplicate - Entry already in ExceptionSchedule</p><p>-2 - Invalid Format - The entry contains an invalid format, e.g. an invalid range</p><p>Values larger 0 can be used for vendor-specific errors.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>BadNodeIdUnknown</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>BadNotWritable</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>BadOutOfMemory</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><figure class="table-wrap" id="tbl_13_addexceptionscheduleelements-method-addressspace-definition"><figcaption>
+              Table 13 - AddExceptionScheduleElements Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">AddExceptionScheduleElements</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>0:Mandatory</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>0:OutputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>0:Mandatory</td></tr></tbody></table></figure></section><section id="7.2.4"><h4><span class="sec-number">7.2.4</span> Method RemoveExceptionScheduleElements</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="method" id="t-1">Method</em> removes entries from the <em data-term="exceptionschedule" id="t-2">ExceptionSchedule</em> <em data-term="property" id="t-3">Property</em>. Even if one entry cannot be removed, the other entries are still processed and removed, if possible. The signature of this <em data-term="method" id="t-4">Method</em> is specified below. <a class="xref" data-section-id="9c57418b-eaf3-4d9a-b34e-7bfbaafe092c" data-anchor="tbl_14_removeexceptionscheduleelements-method-arguments" data-rid="tbl_14_removeexceptionscheduleelements-method-arguments" href="/specs/OPC-10000-24/7.2.4#tbl_14_removeexceptionscheduleelements-method-arguments">Table 14</a> and <a class="xref" data-section-id="9c57418b-eaf3-4d9a-b34e-7bfbaafe092c" data-anchor="tbl_15_removeexceptionscheduleelements-method-addressspace-definiti" data-rid="tbl_15_removeexceptionscheduleelements-method-addressspace-definiti" href="/specs/OPC-10000-24/7.2.4#tbl_15_removeexceptionscheduleelements-method-addressspace-definiti">Table 15</a> specify the <em data-term="arguments" id="t-5">Arguments</em> and <em data-term="addressspace" id="t-6">AddressSpace</em> representation, respectively.</p><p>
+            <strong>Signature</strong>
+          </p><pre><code>	RemoveExceptionScheduleElements (
+		[in]		SpecialEventType[]		SpecialEvents
+		[out]	0:Int32[]				EntryResults
+		);</code></pre><figure class="table-wrap" id="tbl_14_removeexceptionscheduleelements-method-arguments"><figcaption>
+              Table 14 - RemoveExceptionScheduleElements Method Arguments
+            </figcaption><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>SpecialEvents</td><td>An array of special events to be removed from the ExceptionSchedule Property.</td></tr><tr><td>EntryResults</td><td><p>An array of results, one entry per entry in SpecialEvents, indicating if the individual entry could be removed. Each result &lt;&gt; 0 indicates, that removing this special event entry was not successful.</p><p>0 - OK</p><p>-1 - Not found - Entry is not in ExceptionSchedule</p><p>Values larger 0 can be used for vendor-specific errors.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>BadNodeIdUnknown</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>BadNotWritable</td><td>See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-24/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><figure class="table-wrap" id="tbl_15_removeexceptionscheduleelements-method-addressspace-definiti"><figcaption>
+              Table 15 - RemoveExceptionScheduleElements Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">RemoveExceptionScheduleElements</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>0:HasProperty</td><td>Variable</td><td>0:InputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>0:Mandatory</td></tr><tr><td>0:HasProperty</td><td>Variable</td><td>0:OutputArguments</td><td>0:Argument[] </td><td>0:PropertyType</td><td>0:Mandatory</td></tr></tbody></table></figure></section><section id="8"><h2><span class="sec-number">8</span> OPC UA DataTypes</h2></section><section id="8.1"><h3><span class="sec-number">8.1</span> SpecialEventType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure contains a period, a list of time actions, and a priority. It is a means to identify moments in time over one or more days. How the priority is used is defined in section <a class="xref" data-section-id="08056d0a-bc68-4304-9318-215624210e47" data-rid="sec_6-2_scheduling-times-and-priorities" href="/specs/OPC-10000-24/6.2">6.2</a>. The structure is defined in <a class="xref" data-section-id="9170ba34-0c77-493f-a6df-0bc46ffacdf8" data-anchor="tbl_16_specialeventtype-structure" data-rid="tbl_16_specialeventtype-structure" href="/specs/OPC-10000-24/8.1#tbl_16_specialeventtype-structure">Table 16</a>.</p><figure class="table-wrap" id="tbl_16_specialeventtype-structure"><figcaption>
+            Table 16 - SpecialEventType Structure
+          </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>SpecialEventType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">Period</p></td><td>SpecialEventPeriodType</td><td>A period where the special event is active</td></tr><tr><td><p class="indent-1">ListOfTimeActions</p></td><td>TimeActionsType[]</td><td>Points in time where the special event occurs and the associated actions</td></tr><tr><td><p class="indent-1">EventPriority</p></td><td>0:Byte</td><td>Priority of this special event. The lower the number, the higher the priority.</td></tr></tbody></table></figure><p id="ref_194391093">Its representation in the <em data-term="addressspace" id="t-1">AddressSpace</em> is defined in <a class="xref" data-section-id="9170ba34-0c77-493f-a6df-0bc46ffacdf8" data-anchor="tbl_17_specialeventtype-definition" data-rid="tbl_17_specialeventtype-definition" href="/specs/OPC-10000-24/8.1#tbl_17_specialeventtype-definition">Table 17</a>.</p><figure class="table-wrap" id="tbl_17_specialeventtype-definition"><figcaption>
+            Table 17 - SpecialEventType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">SpecialEventType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This structure contains a period, a list of time values, and a priority. It is a means to identify moments in time over one or more days.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Structure</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7"></td></tr></tbody></table></figure></section><section id="8.2"><h3><span class="sec-number">8.2</span> SpecialEventPeriodType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This union contains a calendar entry or a reference to a calendar <em data-term="object" id="t-1">Object</em>. The union is defined in <a class="xref" data-section-id="70b5fc18-d0ba-4b77-8640-c25bf9945c7f" data-anchor="tbl_18_specialeventperiodtype-union" data-rid="tbl_18_specialeventperiodtype-union" href="/specs/OPC-10000-24/8.2#tbl_18_specialeventperiodtype-union">Table 18</a>.</p><figure class="table-wrap" id="tbl_18_specialeventperiodtype-union"><figcaption>
+            Table 18 - SpecialEventPeriodType Union
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Type</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>SpecialEventPeriodType</td><td>union</td><td></td></tr><tr><td><p class="indent-1">CalendarEntry</p></td><td>CalendarEntryType</td><td>A calendar entry</td></tr><tr><td><p class="indent-1">CalendarReference</p></td><td>0:NodeId</td><td>Reference to a calendar object</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-2">AddressSpace</em> is defined in <a class="xref" data-section-id="70b5fc18-d0ba-4b77-8640-c25bf9945c7f" data-anchor="tbl_19_specialeventperiodtype-definition" data-rid="tbl_19_specialeventperiodtype-definition" href="/specs/OPC-10000-24/8.2#tbl_19_specialeventperiodtype-definition">Table 19</a>.</p><figure class="table-wrap" id="tbl_19_specialeventperiodtype-definition"><figcaption>
+            Table 19 - SpecialEventPeriodType definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attributes</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">SpecialEventPeriodType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This union contains a calendar entry or a reference to a calendar object</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of 0:Union</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7"></td></tr></tbody></table></figure></section><section id="8.3"><h3><span class="sec-number">8.3</span> CalendarEntryType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This union that defines various calendar date values. The union is defined in <a class="xref" data-section-id="70b5fc18-d0ba-4b77-8640-c25bf9945c7f" data-anchor="tbl_18_specialeventperiodtype-union" data-rid="tbl_18_specialeventperiodtype-union" href="/specs/OPC-10000-24/8.2#tbl_18_specialeventperiodtype-union">Table 18</a>.</p><figure class="table-wrap" id="tbl_20_calendarentrytype-union"><figcaption>
+            Table 20 - CalendarEntryType Union
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Type</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>CalendarEntryType</td><td>union</td><td></td></tr><tr><td><p class="indent-1">Date</p></td><td>DateType</td><td>A calendar date, potentially partly defined and repeating</td></tr><tr><td><p class="indent-1">DateRange</p></td><td>DateRangeType</td><td>A range of dates</td></tr></tbody></table></figure><p>Its representation in the AddressSpace is defined in <a class="xref" data-section-id="70b5fc18-d0ba-4b77-8640-c25bf9945c7f" data-anchor="tbl_19_specialeventperiodtype-definition" data-rid="tbl_19_specialeventperiodtype-definition" href="/specs/OPC-10000-24/8.2#tbl_19_specialeventperiodtype-definition">Table 19</a>.</p><figure class="table-wrap" id="tbl_21_calendarentrytype-definition"><figcaption>
+            Table 21 - CalendarEntryType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attributes</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">CalendarEntryType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This union that defines various calendar date values</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of 0:Union</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7">Scheduler Calendar Base</td></tr></tbody></table></figure></section><section id="8.4"><h3><span class="sec-number">8.4</span> DateType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure defines a calendar date. It allows to define a concrete date, e.g. 2022-02-12. By using wildcards, it also allows to define repeating dates, like every Wednesday, every odd day of a month, every 24<sup>th</sup> of December, every last day of a month in 2023, etc. Its composition is formally defined in <a class="xref" data-section-id="96a288e8-a9f9-44ac-968e-57b66e5f7d13" data-anchor="tbl_22_datetype-structure" data-rid="tbl_22_datetype-structure" href="/specs/OPC-10000-24/8.4#tbl_22_datetype-structure">Table 22</a>.</p><figure class="table-wrap" id="tbl_22_datetype-structure"><figcaption>
+            Table 22 - DateType Structure
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Type</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>DateType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">Year</p></td><td>0:UInt16</td><td>Years based on the Gregorian calendar, 0 is used as &quot;unspecific&quot;.</td></tr><tr><td><p class="indent-1">Month</p></td><td>Month</td><td>A specific Gregorian calendar month or relative (e.g. &quot;odd&quot;, &quot;even&quot;)</td></tr><tr><td><p class="indent-1">DayOfMonth</p></td><td>DayOfMonth</td><td>A specific day of the month or relative (e.g. &quot;last day&quot;). Shall be &quot;unspecific&quot; if DayOfWeek is not &quot;unspecific&quot;. </td></tr><tr><td><p class="indent-1">DayOfWeek</p></td><td>DayOfWeek</td><td>A specific day of the week. Shall be &quot;unspecific&quot; if DayOfMonth is not &quot;unspecific&quot;.</td></tr></tbody></table></figure><p>Its representation in the AddressSpace is defined in <a class="xref" data-section-id="96a288e8-a9f9-44ac-968e-57b66e5f7d13" data-anchor="tbl_23_datetype-definition" data-rid="tbl_23_datetype-definition" href="/specs/OPC-10000-24/8.4#tbl_23_datetype-definition">Table 23</a>.</p><figure class="table-wrap" id="tbl_23_datetype-definition"><figcaption>
+            Table 23 - DateType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">DateType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This structure defines a calendar date. It allows to define a concrete date, e.g. 2022-02-12. By using wildcards, it also allows to define repeating dates, like every Wednesday, every odd day of a month, every 24<sup>th</sup> of December, every last day of a month in 2023, etc.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Structure</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7">Scheduler Calendar Base</td></tr></tbody></table></figure></section><section id="8.5"><h3><span class="sec-number">8.5</span> Month</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This enumeration indicates either a specific Gregorian calendar month, or a relative relationship (&quot;odd&quot;, &quot;even&quot;, and &quot;unspecified&quot;). The enumeration is defined in <a class="xref" data-section-id="6ca5325b-c994-4923-ab74-0d408b1b4e4c" data-anchor="tbl_24_month-values" data-rid="tbl_24_month-values" href="/specs/OPC-10000-24/8.5#tbl_24_month-values">Table 24</a>.</p><figure class="table-wrap" id="tbl_24_month-values"><figcaption>
+            Table 24 - Month Values
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Value</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>Unspecified</td><td>0</td><td></td></tr><tr><td>January</td><td>1</td><td></td></tr><tr><td>February</td><td>2</td><td></td></tr><tr><td>March</td><td>3</td><td></td></tr><tr><td>April</td><td>4</td><td></td></tr><tr><td>May</td><td>5</td><td></td></tr><tr><td>June</td><td>6</td><td></td></tr><tr><td>July</td><td>7</td><td></td></tr><tr><td>August</td><td>8</td><td></td></tr><tr><td>September</td><td>9</td><td></td></tr><tr><td>October</td><td>10</td><td></td></tr><tr><td>November</td><td>11</td><td></td></tr><tr><td>December</td><td>12</td><td></td></tr><tr><td>Odd</td><td>13</td><td></td></tr><tr><td>Even</td><td>14</td><td></td></tr></tbody></table></figure><p>Its representation in the AddressSpace is defined in <a class="xref" data-section-id="6ca5325b-c994-4923-ab74-0d408b1b4e4c" data-anchor="tbl_25_month-definition" data-rid="tbl_25_month-definition" href="/specs/OPC-10000-24/8.5#tbl_25_month-definition">Table 25</a>.</p><figure class="table-wrap" id="tbl_25_month-definition"><figcaption>
+            Table 25 - Month Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">Month</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This enumeration indicates either a specific Gregorian calendar month, or a relative relationship (&quot;odd&quot;, &quot;even&quot;, and &quot;unspecified&quot;).</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Enumeration</td></tr><tr><td>0:HasProperty</td><td colspan="2">Variable</td><td>0:EnumStrings</td><td>0:LocalizedText[]</td><td>0:PropertyType</td><td></td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7">Scheduler Calendar Base</td></tr></tbody></table></figure></section><section id="8.6"><h3><span class="sec-number">8.6</span> DayOfMonth</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This enumeration indicates specific days of the month by specific date (&quot;1&quot;, &quot;22&quot;, and so on) or by relative position (&quot;last day of month&quot;, &quot;even day of month&quot;, and so on). The enumeration is defined in <a class="xref" data-section-id="935fe381-a3d4-423d-9cc6-abb1f185d106" data-anchor="tbl_26_dayofmonth-values" data-rid="tbl_26_dayofmonth-values" href="/specs/OPC-10000-24/8.6#tbl_26_dayofmonth-values">Table 26</a>.</p><figure class="table-wrap" id="tbl_26_dayofmonth-values"><figcaption>
+            Table 26 - DayOfMonth Values
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Value</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>Unspecified</td><td>0</td><td></td></tr><tr><td>Day1</td><td>1</td><td></td></tr><tr><td>Day2</td><td>2</td><td></td></tr><tr><td>Day3</td><td>3</td><td></td></tr><tr><td>Day4</td><td>4</td><td></td></tr><tr><td>Day5</td><td>5</td><td></td></tr><tr><td>Day6</td><td>6</td><td></td></tr><tr><td>Day7</td><td>7</td><td></td></tr><tr><td>Day8</td><td>8</td><td></td></tr><tr><td>Day9</td><td>9</td><td></td></tr><tr><td>Day10</td><td>10</td><td></td></tr><tr><td>Day11</td><td>11</td><td></td></tr><tr><td>Day12</td><td>12</td><td></td></tr><tr><td>Day13</td><td>13</td><td></td></tr><tr><td>Day14</td><td>14</td><td></td></tr><tr><td>Day15</td><td>15</td><td></td></tr><tr><td>Day16</td><td>16</td><td></td></tr><tr><td>Day17</td><td>17</td><td></td></tr><tr><td>Day18</td><td>18</td><td></td></tr><tr><td>Day19</td><td>19</td><td></td></tr><tr><td>Day20</td><td>20</td><td></td></tr><tr><td>Day21</td><td>21</td><td></td></tr><tr><td>Day22</td><td>22</td><td></td></tr><tr><td>Day23</td><td>23</td><td></td></tr><tr><td>Day24</td><td>24</td><td></td></tr><tr><td>Day25</td><td>25</td><td></td></tr><tr><td>Day26</td><td>26</td><td></td></tr><tr><td>Day27</td><td>27</td><td></td></tr><tr><td>Day28</td><td>28</td><td></td></tr><tr><td>Day29</td><td>29</td><td></td></tr><tr><td>Day30</td><td>30</td><td></td></tr><tr><td>Day31</td><td>31</td><td></td></tr><tr><td>LastDayOfMonth</td><td>32</td><td></td></tr><tr><td>OddDayOfMonth</td><td>33</td><td></td></tr><tr><td>EvenDayOfMonth</td><td>34</td><td></td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-1">AddressSpace</em> is defined in <a class="xref" data-section-id="935fe381-a3d4-423d-9cc6-abb1f185d106" data-anchor="tbl_27_dayofmonth-definition" data-rid="tbl_27_dayofmonth-definition" href="/specs/OPC-10000-24/8.6#tbl_27_dayofmonth-definition">Table 27</a>.</p><figure class="table-wrap" id="tbl_27_dayofmonth-definition"><figcaption>
+            Table 27 - DayOfMonth Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">DayOfMonth</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This enumeration indicates specific days of the month by specific date (&quot;1&quot;, &quot;22&quot;, and so on) or by relative position (&quot;last day of month&quot;, &quot;even day of month&quot;, and so on).</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Enumeration</td></tr><tr><td>0:HasProperty</td><td colspan="2">Variable</td><td>0:EnumStrings</td><td>0:LocalizedText[]</td><td>0:PropertyType</td><td></td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7">Scheduler Calendar Base</td></tr></tbody></table></figure></section><section id="8.7"><h3><span class="sec-number">8.7</span> DayOfWeek</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This enumeration indicates each of the seven days of the week, or &quot;unspecified&quot;. The enumeration is defined in <a class="xref" data-section-id="bcecc7fd-be33-4ee7-ba97-a6b59c5cb834" data-anchor="tbl_28_dayofweek-values" data-rid="tbl_28_dayofweek-values" href="/specs/OPC-10000-24/8.7#tbl_28_dayofweek-values">Table 28</a>.</p><figure class="table-wrap" id="tbl_28_dayofweek-values"><figcaption>
+            Table 28 - DayOfWeek Values
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Value</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>Unspecified</td><td>0</td><td></td></tr><tr><td>Monday</td><td>1</td><td></td></tr><tr><td>Tuesday</td><td>2</td><td></td></tr><tr><td>Wednesday</td><td>3</td><td></td></tr><tr><td>Thursday</td><td>4</td><td></td></tr><tr><td>Friday</td><td>5</td><td></td></tr><tr><td>Saturday</td><td>6</td><td></td></tr><tr><td>Sunday</td><td>7</td><td></td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-1">AddressSpace</em> is defined in <a class="xref" data-section-id="bcecc7fd-be33-4ee7-ba97-a6b59c5cb834" data-anchor="tbl_29_dayofweek-definition" data-rid="tbl_29_dayofweek-definition" href="/specs/OPC-10000-24/8.7#tbl_29_dayofweek-definition">Table 29</a>.</p><figure class="table-wrap" id="tbl_29_dayofweek-definition"><figcaption>
+            Table 29 - DayOfWeek Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">DayOfWeek</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This enumeration indicates each of the seven days of the week, or &quot;unspecified&quot;.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Enumeration type defined in  <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-24/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td>0:HasProperty</td><td colspan="2">Variable</td><td>0:EnumStrings</td><td>0:LocalizedText[]</td><td>0:PropertyType</td><td></td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7">Scheduler Calendar Base</td></tr></tbody></table></figure></section><section id="8.8"><h3><span class="sec-number">8.8</span> DateRangeType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure defines a time span, with start and end dates that are either open or absolute. The structure is defined in <a class="xref" data-section-id="9e643a45-a7bc-4d09-ad94-192ef41850c8" data-anchor="tbl_30_daterangetype-structure" data-rid="tbl_30_daterangetype-structure" href="/specs/OPC-10000-24/8.8#tbl_30_daterangetype-structure">Table 30</a>. </p><p>The <em data-term="startdate" id="t-1">StartDate</em> and <em data-term="enddate" id="t-2">EndDate</em> are limited to either use specific dates, i.e., wild cards like odd months are not allowed, or unspecified dates, i.e. only use wild cards.</p><p>In case a specific date is provided, the <em data-term="year" id="t-3">Year</em> field shall not be 0; the <em data-term="month" id="t-4">Month</em> field shall be a value between 1 to 12; the <em data-term="dayofmonth" id="t-5">DayOfMonth</em> field shall be between 1 to 31 and the <em data-term="dayofweek" id="t-6">DayOfWeek</em> field shall be &quot;unspecified&quot;.</p><p>In case an unspecified date is provided, the <em data-term="year" id="t-7">Year</em> field shall be 0, the <em data-term="month" id="t-8">Month</em> field shall be &quot;unspecified&quot;, the <em data-term="dayofmonth" id="t-9">DayOfMonth</em> field shall be &quot;unspecified&quot;, and the <em data-term="dayofweek" id="t-10">DayOfWeek</em> field shall be &quot;unspecified&quot;.</p><p>No other values shall be used for <em data-term="startdate" id="t-11">StartDate</em> and <em data-term="enddate." id="t-12">EndDate.</em></p><figure class="table-wrap" id="tbl_30_daterangetype-structure"><figcaption>
+            Table 30 - DateRangeType Structure
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Type</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>DateRangeType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">StartDate</p></td><td>DateType</td><td>The start date of the date range. The start day is included in the range.</td></tr><tr><td><p class="indent-1">EndDate</p></td><td>DateType</td><td>The end date of the date range. The end day is included in the range.</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-13">AddressSpace</em> is defined in <a class="xref" data-section-id="9e643a45-a7bc-4d09-ad94-192ef41850c8" data-anchor="tbl_31_daterangetype-definition" data-rid="tbl_31_daterangetype-definition" href="/specs/OPC-10000-24/8.8#tbl_31_daterangetype-definition">Table 31</a>.</p><figure class="table-wrap" id="tbl_31_daterangetype-definition"><figcaption>
+            Table 31 - DateRangeType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">DateRangeType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This structure defines a time span, with absolute start and end dates. The StartDate and EndDate are limited to specific values, i.e., wild cards like odd months are not allowed. The Year field shall not be 0; the Month field shall be a value between 1 to 12; the DayOfMonth field shall be between 1 to 31 and the DayOfMonth field shall be &quot;unspecified&quot;.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Structure</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7">Scheduler Calendar Base</td></tr></tbody></table></figure></section><section id="8.9"><h3><span class="sec-number">8.9</span> TimeActionsType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure contains a time and an array of actions. It is used to define which actions shall be executed at a specific point in time. The structure is defined in <a class="xref" data-section-id="9170ba34-0c77-493f-a6df-0bc46ffacdf8" data-anchor="tbl_16_specialeventtype-structure" data-rid="tbl_16_specialeventtype-structure" href="/specs/OPC-10000-24/8.1#tbl_16_specialeventtype-structure">Table 16</a>.</p><figure class="table-wrap" id="tbl_32_timeactionstype-structure"><figcaption>
+            Table 32 - TimeActionsType Structure
+          </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th><th>Allow<br />Subtypes</th></tr></thead><tbody><tr><td>TimeActionsType</td><td>structure</td><td></td><td></td></tr><tr><td><p class="indent-1">Time</p></td><td>TimeType</td><td>A point in time during a day</td><td></td></tr><tr><td><p class="indent-1">Actions</p></td><td>BaseActionType[]</td><td><p>A list of actions to be executed at the defined Time</p><p>Note: Here, subtypes are allowed. The table format will be updated, once a final format is defined.</p></td><td>True</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-1">AddressSpace</em> is defined in <a class="xref" data-section-id="9170ba34-0c77-493f-a6df-0bc46ffacdf8" data-anchor="tbl_17_specialeventtype-definition" data-rid="tbl_17_specialeventtype-definition" href="/specs/OPC-10000-24/8.1#tbl_17_specialeventtype-definition">Table 17</a>.</p><figure class="table-wrap" id="tbl_33_timeactionstype-definition"><figcaption>
+            Table 33 - TimeActionsType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">TimeActionsType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This structure contains a time and an array of actions. It is used to define actions to be executed at a specific point in time.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Structure</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7"></td></tr></tbody></table></figure></section><section id="8.10"><h3><span class="sec-number">8.10</span> BaseActionType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This abstract structure defines the base of an action. The base only contains information, if the last execution of the action was successful. The structure is defined in <a class="xref" data-section-id="fb672f84-0365-4708-85d7-c38e7198bafa" data-anchor="tbl_34_baseactiontype-structure" data-rid="tbl_34_baseactiontype-structure" href="/specs/OPC-10000-24/8.10#tbl_34_baseactiontype-structure">Table 34</a>.</p><figure class="table-wrap" id="tbl_34_baseactiontype-structure"><figcaption>
+            Table 34 - BaseActionType Structure
+          </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>BaseActionType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">LastActionResult</p></td><td>0:StatusCode</td><td><p>Contains information, whether the last execution of the action was successful. Shall be Uncertain, if action was never executed or last execution not known by Server anymore, e.g., because of a restart.</p><p>Shall be a good status code when execution of action was successful, and a bad status code, when execution was not successful.</p><p>Subtypes might add additional information on execution of action, e.g. output arguments.</p></td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-1">AddressSpace</em> is defined in <a class="xref" data-section-id="fb672f84-0365-4708-85d7-c38e7198bafa" data-anchor="tbl_35_baseactiontype-definition" data-rid="tbl_35_baseactiontype-definition" href="/specs/OPC-10000-24/8.10#tbl_35_baseactiontype-definition">Table 35</a>.</p><figure class="table-wrap" id="tbl_35_baseactiontype-definition"><figcaption>
+            Table 35 - BaseActionType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">BaseActionType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">True</td></tr><tr><td colspan="2">Description</td><td colspan="5">This abstract structure defines the base of an action. The base only contains information, if the last execution of the action was successful.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Structure</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7"></td></tr></tbody></table></figure></section><section id="8.11"><h3><span class="sec-number">8.11</span> WriteLocalVariableActionType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure defines an action to write the value of a <em data-term="variable" id="t-1">Variable</em> managed in the same <em data-term="server" id="t-2">Server</em> where the action is used. The structure is defined in <a class="xref" data-section-id="af78589f-2da3-489a-9b6e-6053f5aa3ec9" data-anchor="tbl_36_writelocalvariableactiontype-structure" data-rid="tbl_36_writelocalvariableactiontype-structure" href="/specs/OPC-10000-24/8.11#tbl_36_writelocalvariableactiontype-structure">Table 36</a>.</p><figure class="table-wrap" id="tbl_36_writelocalvariableactiontype-structure"><figcaption>
+            Table 36 - WriteLocalVariableActionType Structure
+          </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>WriteLocalVariableActionType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">Variable</p></td><td>0:NodeId</td><td>The NodeId of the Variable to be written</td></tr><tr><td><p class="indent-1">Value</p></td><td>0:BaseDataType</td><td>The value to be written to the Variable</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-3">AddressSpace</em> is defined in <a class="xref" data-section-id="af78589f-2da3-489a-9b6e-6053f5aa3ec9" data-anchor="tbl_37_writelocalvariableactiontype-definition" data-rid="tbl_37_writelocalvariableactiontype-definition" href="/specs/OPC-10000-24/8.11#tbl_37_writelocalvariableactiontype-definition">Table 37</a>.</p><figure class="table-wrap" id="tbl_37_writelocalvariableactiontype-definition"><figcaption>
+            Table 37 - WriteLocalVariableActionType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">WriteLocalVariableActionType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This structure defines an action to write the value of a Variable managed in the same Server where the action is used.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the BaseActionType</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7"></td></tr></tbody></table></figure></section><section id="8.12"><h3><span class="sec-number">8.12</span> CallLocalMethodActionType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure defines an action to call a <em data-term="method" id="t-1">Method</em> of an <em data-term="object" id="t-2">Object</em> managed in the same <em data-term="server" id="t-3">Server</em> where the action is used. The structure is defined in <a class="xref" data-section-id="fc181e76-ffbc-4973-ad38-d1811a3c9526" data-anchor="tbl_38_calllocalmethodactiontype-structure" data-rid="tbl_38_calllocalmethodactiontype-structure" href="/specs/OPC-10000-24/8.12#tbl_38_calllocalmethodactiontype-structure">Table 38</a>.</p><figure class="table-wrap" id="tbl_38_calllocalmethodactiontype-structure"><figcaption>
+            Table 38 - CallLocalMethodActionType Structure
+          </figcaption><table><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>CallLocalMethodActionType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">ObjectId</p></td><td>0:NodeId</td><td>The NodeId of the Object the Method should be called on</td></tr><tr><td><p class="indent-1">MethodId</p></td><td>0:NodeId</td><td>The NodeId of the Method to be called</td></tr><tr><td><p class="indent-1">InputValues</p></td><td>0:BaseDataType[]</td><td>An array of input values to be used in the Method call</td></tr><tr><td><p class="indent-1">LastOutputValues</p></td><td>0:BaseDataType[]</td><td>An array of the output values the last time the Method was called. Shall be an empty array if no outputs arguments, the LastActionResult is a bad status code or the action was never executed or last execution is unknown.</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-4">AddressSpace</em> is defined in <a class="xref" data-section-id="fc181e76-ffbc-4973-ad38-d1811a3c9526" data-anchor="tbl_39_calllocalmethodactiontype-definition" data-rid="tbl_39_calllocalmethodactiontype-definition" href="/specs/OPC-10000-24/8.12#tbl_39_calllocalmethodactiontype-definition">Table 39</a>.</p><figure class="table-wrap" id="tbl_39_calllocalmethodactiontype-definition"><figcaption>
+            Table 39 - CallLocalMethodActionType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">CallLocalMethodActionType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This structure defines an action to call a Method of an Object managed in the same Server where the action is used.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the BaseActionType</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7"></td></tr></tbody></table></figure></section><section id="8.13"><h3><span class="sec-number">8.13</span> TimeType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure that represents a point in time during a day. The structure is defined in <a class="xref" data-section-id="a168eb02-2509-49e5-969e-5a9e99c8b098" data-anchor="tbl_40_timetype-structure" data-rid="tbl_40_timetype-structure" href="/specs/OPC-10000-24/8.13#tbl_40_timetype-structure">Table 40</a>.</p><figure class="table-wrap" id="tbl_40_timetype-structure"><figcaption>
+            Table 40 - TimeType Structure
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Type</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>TimeType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">Hour</p></td><td>0:Byte</td><td>Allowed values between 0 and 23 - 255 as unspecific</td></tr><tr><td><p class="indent-1">Minute</p></td><td>0:Byte</td><td>Allowed values between 0 and 59 - 255 as unspecific</td></tr><tr><td><p class="indent-1">Second</p></td><td>0:Byte</td><td>Allowed values between 0 and  59 - 255 as unspecific</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-1">AddressSpace</em> is defined in <a class="xref" data-section-id="a168eb02-2509-49e5-969e-5a9e99c8b098" data-anchor="tbl_41_timetype-definition" data-rid="tbl_41_timetype-definition" href="/specs/OPC-10000-24/8.13#tbl_41_timetype-definition">Table 41</a>.</p><figure class="table-wrap" id="tbl_41_timetype-definition"><figcaption>
+            Table 41 - TimeType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">TimeType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This structure that represents a point in time during a day</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Structure</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7"></td></tr></tbody></table></figure></section><section id="8.14"><h3><span class="sec-number">8.14</span> DailyScheduleType</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This structure defines a sequence of <em data-term="timeactionstype" id="t-1">TimeActionsType</em> structures. Each element in the sequence defines a time and a list of actions that shall be executed at that point in time. The structure is defined in <a class="xref" data-section-id="0607ff77-bb5f-40d5-9dfb-fff5c1e332da" data-anchor="tbl_42_dailyscheduletype-structure" data-rid="tbl_42_dailyscheduletype-structure" href="/specs/OPC-10000-24/8.14#tbl_42_dailyscheduletype-structure">Table 42</a>.</p><figure class="table-wrap" id="tbl_42_dailyscheduletype-structure"><figcaption>
+            Table 42 - DailyScheduleType Structure
+          </figcaption><table><tbody><tr><td>
+                  <strong>Name</strong>
+                </td><td>
+                  <strong>Type</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>DailyScheduleType</td><td>structure</td><td></td></tr><tr><td><p class="indent-1">DaySchedule</p></td><td>TimeActionsType[]</td><td>A sequence of time / value pairs describing the value at a given point in the day.</td></tr></tbody></table></figure><p>Its representation in the <em data-term="addressspace" id="t-2">AddressSpace</em> is defined in <a class="xref" data-section-id="0607ff77-bb5f-40d5-9dfb-fff5c1e332da" data-anchor="tbl_43_dailyscheduletype-definition" data-rid="tbl_43_dailyscheduletype-definition" href="/specs/OPC-10000-24/8.14#tbl_43_dailyscheduletype-definition">Table 43</a>.</p><figure class="table-wrap" id="tbl_43_dailyscheduletype-definition"><figcaption>
+            Table 43 - DailyScheduleType Definition
+          </figcaption><table><tbody><tr><td colspan="2">
+                  <strong>Attribute</strong>
+                </td><td colspan="5">
+                  <strong>Value</strong>
+                </td></tr><tr><td colspan="2">BrowseName</td><td colspan="5">DailyScheduleType</td></tr><tr><td colspan="2">IsAbstract</td><td colspan="5">False</td></tr><tr><td colspan="2">Description</td><td colspan="5">This structure defines a sequence of TimeActionsType structures. Each element in the sequence defines a time/actions pair that describes the actions to be executed at a given point in the day.</td></tr></tbody></table><table><thead><tr><th>
+                  <strong>References</strong>
+                </th><th colspan="2">
+                  <strong>NodeClass</strong>
+                </th><th>
+                  <strong>BrowseName</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>TypeDefinition</strong>
+                </th><th>
+                  <strong>Other</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Subtype of the 0:Structure</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                  <strong>Conformance Units</strong>
+                </th></tr></thead><tbody><tr><td colspan="7">Scheduler Scheduling Base</td></tr><tr><td colspan="7"></td></tr></tbody></table></figure></section><section id="9"><h2><span class="sec-number">9</span> Profiles and Conformance Units</h2></section><section id="9.1"><h3><span class="sec-number">9.1</span> Conformance Units</h3><p>
+          <a class="xref" data-section-id="8f21822b-24fd-48e8-852a-bff2aabbad46" data-anchor="tbl_44_conformance-units-for-scheduler" data-rid="tbl_44_conformance-units-for-scheduler" href="/specs/OPC-10000-24/9.1#tbl_44_conformance-units-for-scheduler">Table 44</a> defines the corresponding <em data-term="conformanceunits" id="t-1">ConformanceUnits</em> for the OPC UA Information Model for Scheduler.</p><figure class="table-wrap" id="tbl_44_conformance-units-for-scheduler"><figcaption>
+            Table 44 - Conformance Units for Scheduler
+          </figcaption><table><tbody><tr><td>
+                  <strong>Category</strong>
+                </td><td>
+                  <strong>Title</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>Server</td><td>Scheduler Scheduling Base</td><td><p>Exposes the ObjectType ScheduleType, the DataTypes SpecialEventType, SpecialEventPeriodType, CalendarEntryType, DateType, Month, DayOfMonth, DayOfWeek, DateRangeType, TimeActionsType, BaseActionType, WriteLocalVariableActionType, CallLocalMethodActionType, TimeType and DailyScheduleType and all their supertypes in the AddressSpace.</p><p>Supports a configuration with at least two instances of ScheduleType having at least 12 entries of DaySchedule in their WeeklySchedule (overall, not per day), and 6 entries in the ExceptionSchedule each having at least 6 entries of ListOfTimeActions.</p></td></tr><tr><td>Server</td><td>Scheduler Calendar Base</td><td><p>Exposes the ObjectType CalendarType, the DataTypes CalendarEntryType, DateType, Month, DayOfMonth, DayOfWeek, and DateRangeType and all their supertypes in the AddressSpace.</p><p>Supports a configuration with at least three instances of CalendarType, each having at least 10 entries in DateList.</p></td></tr><tr><td>Server</td><td>Scheduler Scheduling Configuration</td><td>Supports at least on instance of ScheduleType supporting the Methods AddExceptionScheduleElements and RemoveExceptionScheduleElements to change the ExceptionSchedule Property and allowing writing the WeeklySchedule Property.</td></tr><tr><td>Server</td><td>Scheduler Calendar Configuration</td><td>Supports at least on instance of CalendarType supporting the Methods AddDateListElements and RemoveDateListElements to change the DateList Property.</td></tr><tr><td>Client</td><td>Scheduler Client Configuration</td><td>The client supports the configuration of instances of ScheduleType and CalendarType, by changing the configuration of existing Objects.</td></tr></tbody></table></figure></section><section id="9.2"><h3><span class="sec-number">9.2</span> Profiles</h3></section><section id="9.2.1"><h4><span class="sec-number">9.2.1</span> Profile list</h4><p>
+            <a class="xref" data-section-id="cb14893e-cbc3-440f-a044-c59e4375587b" data-anchor="tbl_45_profile-uris-for-scheduler" data-rid="tbl_45_profile-uris-for-scheduler" href="/specs/OPC-10000-24/9.2.1#tbl_45_profile-uris-for-scheduler">Table 45</a> lists all Profiles defined in this document and defines their URIs. </p><figure class="table-wrap" id="tbl_45_profile-uris-for-scheduler"><figcaption>
+              Table 45 - Profile URIs for Scheduler
+            </figcaption><table><tbody><tr><td>
+                    <strong>Profile</strong>
+                  </td><td>
+                    <strong>URI</strong>
+                  </td></tr><tr><td>Scheduler Base Server Profile</td><td>
+                    <a class="ext-link" href="http://opcfoundation.org/UA-Profile/Scheduler/Server/Base" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA-Profile/Scheduler/Server/Base</a>
+                  </td></tr><tr><td>Scheduler Configuration Server Facet</td><td>
+                    <a class="ext-link" href="http://opcfoundation.org/UA-Profile/Scheduler/Server/Configuration" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA-Profile/Scheduler/Server/Configuration</a>
+                  </td></tr><tr><td>Scheduler Configuration Client Facet</td><td>
+                    <a class="ext-link" href="http://opcfoundation.org/UA-Profile/Scheduler/Client/Configuration" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA-Profile/Scheduler/Client/Configuration</a>
+                  </td></tr></tbody></table></figure></section><section id="9.2.2"><h4><span class="sec-number">9.2.2</span> Server Facets</h4></section><section id="9.2.2.1"><h5><span class="sec-number">9.2.2.1</span> Overview</h5><p id="toc_349863371">The following sections specify the <em data-term="facets" id="t-1">Facets</em> available for <em data-term="servers" id="t-2">Servers</em> that implement the Scheduler companion specification. Each section defines and describes a <em data-term="facet" id="t-3">Facet</em> or <em data-term="profile" id="t-4">Profile</em>.</p></section><section id="9.2.2.2"><h5><span class="sec-number">9.2.2.2</span> Scheduler Base Server Facet</h5><p>
+              <a class="xref" data-section-id="264a8c13-1ef7-4707-a573-13f33c4e247a" data-anchor="tbl_46_scheduler-base-server-facet" data-rid="tbl_46_scheduler-base-server-facet" href="/specs/OPC-10000-24/9.2.2.2#tbl_46_scheduler-base-server-facet">Table 46</a> defines a <em data-term="profile" id="t-1">Profile</em> that describes the describes the base characteristics for all OPC UA <em data-term="servers" id="t-2">Servers</em> that support exposing schedules.</p><figure class="table-wrap" id="tbl_46_scheduler-base-server-facet"><figcaption>
+                Table 46 - Scheduler Base Server Facet
+              </figcaption><table><tbody><tr><td>
+                      <strong>Group</strong>
+                    </td><td>
+                      <strong>Conformance Unit / Profile Title</strong>
+                    </td><td>
+                      <strong>Mandatory / Optional</strong>
+                    </td></tr><tr><td>Profile</td><td>0:Core 2022 Server Facet<br /><a class="ext-link" href="http://opcfoundation.org/UA-Profile/Server/Core2022Facet" target="_blank" rel="noopener noreferrer"><u>http://opcfoundation.org/UA-Profile/Server/Core2022Facet</u></a></td><td></td></tr><tr><td>Profile</td><td>0:Method 2021 Server Facet<br /><a class="ext-link" href="http://opcfoundation.org/UA-Profile/Server/Methods2021" target="_blank" rel="noopener noreferrer"><u>http://opcfoundation.org/UA-Profile/Server/Methods2021</u></a></td><td></td></tr><tr><td>Scheduler</td><td>Scheduler Scheduling Base</td><td>M</td></tr><tr><td>Scheduler</td><td>Scheduler Calendar Base</td><td>O</td></tr></tbody></table></figure></section><section id="9.2.2.3"><h5><span class="sec-number">9.2.2.3</span> Scheduler Configuration Server Facet</h5><p>
+              <a class="xref" data-section-id="a2b1b6a8-56ad-46fe-955e-4e70abd48b97" data-anchor="tbl_47_scheduler-configuration-server-facet" data-rid="tbl_47_scheduler-configuration-server-facet" href="/specs/OPC-10000-24/9.2.2.3#tbl_47_scheduler-configuration-server-facet">Table 47</a> defines a <em data-term="facet" id="t-1">Facet</em> that describes the base characteristics for all OPC UA <em data-term="servers" id="t-2">Servers</em> that support configuring schedules.</p><figure class="table-wrap" id="tbl_47_scheduler-configuration-server-facet"><figcaption>
+                Table 47 - Scheduler Configuration Server Facet
+              </figcaption><table><tbody><tr><td>
+                      <strong>Group</strong>
+                    </td><td>
+                      <strong>Conformance Unit / Profile Title</strong>
+                    </td><td>
+                      <strong>Mandatory / Optional</strong>
+                    </td></tr><tr><td>Profile</td><td>Scheduler Base Server Facet</td><td>M</td></tr><tr><td>Scheduler</td><td>Scheduler Scheduling Configuration</td><td>M</td></tr><tr><td>Scheduler</td><td>Scheduler Calendar Configuration</td><td>O</td></tr></tbody></table></figure></section><section id="9.2.3"><h4><span class="sec-number">9.2.3</span> Client Facets</h4></section><section id="9.2.3.1"><h5><span class="sec-number">9.2.3.1</span> Overview</h5><p id="toc_349863383">The following tables specify the <em data-term="facets" id="t-1">Facets</em> available for <em data-term="clients" id="t-2">Clients</em> that implement the Scheduler companion specification.</p></section><section id="9.2.3.2"><h5><span class="sec-number">9.2.3.2</span> Scheduler Configuration Client Facet</h5><p>
+              <a class="xref" data-section-id="8a56be6e-e8b2-4d48-ac0f-89fe10a3b9a3" data-anchor="tbl_48_scheduler-configuration-client-facet" data-rid="tbl_48_scheduler-configuration-client-facet" href="/specs/OPC-10000-24/9.2.3.2#tbl_48_scheduler-configuration-client-facet">Table 48</a> defines a <em data-term="facet" id="t-1">Facet</em> that describes the base characteristics for all OPC UA <em data-term="clients" id="t-2">Clients</em> that support the configuration of schedules.</p><figure class="table-wrap" id="tbl_48_scheduler-configuration-client-facet"><figcaption>
+                Table 48 - Scheduler Configuration Client Facet
+              </figcaption><table><tbody><tr><td>
+                      <strong>Group</strong>
+                    </td><td>
+                      <strong>Conformance Unit / Profile Title</strong>
+                    </td><td>
+                      <strong>Mandatory / Optional</strong>
+                    </td></tr><tr><td>Profile</td><td>0:AddressSpace Lookup Client Facet<br /><a class="ext-link" href="http://opcfoundation.org/UA-Profile/Client/AddressSpaceLookup" target="_blank" rel="noopener noreferrer"><u>http://opcfoundation.org/UA-Profile/Client/AddressSpaceLookup</u></a></td><td></td></tr><tr><td>Profile</td><td>0:DataAccess Client Facet<br /><a class="ext-link" href="http://opcfoundation.org/UA-Profile/Client/DataAccess" target="_blank" rel="noopener noreferrer"><u>http://opcfoundation.org/UA-Profile/Client/DataAccess</u></a></td><td></td></tr><tr><td>Scheduler</td><td>Scheduler Client Configuration</td><td>M</td></tr></tbody></table></figure></section><section id="10"><h2><span class="sec-number">10</span> Namespaces</h2></section><section id="10.1"><h3><span class="sec-number">10.1</span> Namespace Metadata</h3><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+          <a class="xref" data-section-id="f1de6508-6684-4b1a-8ca8-7162d1e85aaa" data-anchor="tbl_49_namespacemetadata-object-for-this-document" data-rid="tbl_49_namespacemetadata-object-for-this-document" href="/specs/OPC-10000-24/10.1#tbl_49_namespacemetadata-object-for-this-document">Table 49</a> defines the namespace metadata for this document. The <em data-term="object" id="t-1">Object</em> is used to provide version information for the namespace and an indication about static <em data-term="nodes" id="t-2">Nodes</em>. Static <em data-term="nodes" id="t-3">Nodes </em>are identical for all <em data-term="attributes" id="t-4">Attributes </em>in all <em data-term="servers" id="t-5">Servers</em>, including the <em data-term="value attribute" id="t-6">Value Attribute</em>. See <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-24/2#ref_uapart5">OPC 10000-5</a> for more details.</p><p>The information is provided as <em data-term="object" id="t-7">Object</em> of type <em data-term="namespacemetadatatype" id="t-8">NamespaceMetadataType</em>. This <em data-term="object" id="t-9">Object</em> is a component of the <em data-term="namespaces" id="t-10">Namespaces</em> <em data-term="object" id="t-11">Object</em> that is part of the <em data-term="server object" id="t-12">Server Object</em>. The <em data-term="namespacemetadatatype objecttype" id="t-13">NamespaceMetadataType ObjectType</em> and its <em data-term="properties" id="t-14">Properties</em> are defined in <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-24/2#ref_uapart5">OPC 10000-5</a>.</p><p>The version information is also provided as part of the ModelTableEntry in the UANodeSet XML file. The UANodeSet XML schema is defined in <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart6" data-rid="ref_uapart6" href="/specs/OPC-10000-24/2#ref_uapart6">OPC 10000-6</a>.</p><figure class="table-wrap" id="tbl_49_namespacemetadata-object-for-this-document"><figcaption>
+            Table 49 - NamespaceMetadata Object for this Document
+          </figcaption><table><tbody><tr><td>
+                  <strong>Attribute</strong>
+                </td><td colspan="3">
+                  <strong>Value</strong>
+                </td></tr><tr><td>BrowseName</td><td colspan="3">
+                  <a class="ext-link" href="http://opcfoundation.org/UA/Scheduler/" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/Scheduler/</a>
+                </td></tr></tbody></table><table><thead><tr><th colspan="2">
+                  <strong>Property</strong>
+                </th><th>
+                  <strong>DataType</strong>
+                </th><th>
+                  <strong>Value</strong>
+                </th></tr></thead><tbody><tr><td colspan="2">NamespaceUri</td><td>String</td><td>
+                  <a class="ext-link" href="http://opcfoundation.org/UA/Scheduler/" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/Scheduler/</a>
+                </td></tr><tr><td colspan="2">NamespaceVersion</td><td>String</td><td>1.05.02</td></tr><tr><td colspan="2">NamespacePublicationDate</td><td>DateTime</td><td>2022-10-01</td></tr><tr><td colspan="2">IsNamespaceSubset</td><td>Boolean</td><td>False</td></tr><tr><td colspan="2">StaticNodeIdTypes</td><td>IdType[]</td><td>0</td></tr><tr><td colspan="2">StaticNumericNodeIdRange</td><td>NumericRange []</td><td>-</td></tr><tr><td colspan="2">StaticStringNodeIdPattern</td><td>String</td><td>-</td></tr></tbody></table></figure><p>Note: The <em data-term="isnamespacesubset" id="t-15">IsNamespaceSubset</em> <em data-term="property" id="t-16">Property</em> is set to False as the UaNodeSet XML file contains the complete Namespace. <em data-term="servers" id="t-17">Servers</em> only exposing a subset of the Namespace need to change the value to True.</p></section><section id="10.2"><h3><span class="sec-number">10.2</span> Handling of OPC UA Namespaces</h3><p>Namespaces are used by OPC UA to create unique identifiers across different naming authorities. The <em data-term="attributes" id="t-1">Attributes</em> <em data-term="nodeid" id="t-2">NodeId</em> and <em data-term="browsename" id="t-3">BrowseName</em> are identifiers. A <em data-term="node" id="t-4">Node</em> in the UA <em data-term="addressspace" id="t-5">AddressSpace</em> is unambiguously identified using a <em data-term="nodeid" id="t-6">NodeId</em>. Unlike <em data-term="nodeids" id="t-7">NodeIds</em>, the <em data-term="browsename" id="t-8">BrowseName</em> cannot be used to unambiguously identify a <em data-term="node" id="t-9">Node</em>. Different <em data-term="nodes" id="t-10">Nodes</em> may have the same <em data-term="browsename" id="t-11">BrowseName</em>. They are used to build a browse path between two <em data-term="nodes" id="t-12">Nodes</em> or to define a standard <em data-term="property" id="t-13">Property</em>.</p><p>
+          <em data-term="servers" id="t-14">Servers</em> may often choose to use the same namespace for the <em data-term="nodeid" id="t-15">NodeId</em> and the <em data-term="browsename" id="t-16">BrowseName</em>. However, if they want to provide a standard <em data-term="property" id="t-17">Property</em>, its <em data-term="browsename" id="t-18">BrowseName</em> shall have the namespace of the standards body although the namespace of the <em data-term="nodeid" id="t-19">NodeId</em> reflects something else, for example the <em data-term="engineeringunits" id="t-20">EngineeringUnits</em> <em data-term="property" id="t-21">Property</em>. All <em data-term="nodeids" id="t-22">NodeIds</em> of <em data-term="nodes" id="t-23">Nodes</em> not defined in this document shall not use the standard namespaces.</p><p>
+          <a class="xref" data-section-id="64a8aba2-53a5-4056-abc1-b6c630b97ff7" data-anchor="tbl_50_namespaces-used-in-a-scheduler-server" data-rid="tbl_50_namespaces-used-in-a-scheduler-server" href="/specs/OPC-10000-24/10.2#tbl_50_namespaces-used-in-a-scheduler-server">Table 50</a> provides a list of namespaces typically used in a Scheduler OPC UA<em data-term="server" id="t-24"> Server</em>.</p><figure class="table-wrap" id="tbl_50_namespaces-used-in-a-scheduler-server"><figcaption>
+            Table 50 - Namespaces used in a Scheduler Server
+          </figcaption><table><tbody><tr><td>
+                  <strong>NamespaceURI</strong>
+                </td><td>
+                  <strong>Description</strong>
+                </td></tr><tr><td>
+                  <a class="ext-link" href="http://opcfoundation.org/UA/" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/</a>
+                </td><td>Namespace for <em data-term="nodeids" id="t-25">NodeIds</em> and <em data-term="browsenames" id="t-26">BrowseNames</em> defined in the OPC UA specification. This namespace shall have namespace index 0.</td></tr><tr><td>Local Server URI</td><td>Namespace for nodes defined in the local server. This namespace shall have namespace index 1.</td></tr><tr><td>
+                  <a class="ext-link" href="http://opcfoundation.org/UA/Scheduler/" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/Scheduler/</a>
+                </td><td>Namespace for <em data-term="nodeids" id="t-27">NodeIds</em> and <em data-term="browsenames" id="t-28">BrowseNames</em> defined in this document. The namespace index is <em data-term="server" id="t-29">Server</em> specific.</td></tr><tr><td>Vendor specific types</td><td>A <em data-term="server" id="t-30">Server</em> may provide vendor-specific types like types derived from <em data-term="objecttypes" id="t-31">ObjectTypes </em>defined in this document in a vendor-specific namespace.</td></tr><tr><td>Vendor specific instances</td><td><p>A <em data-term="server" id="t-32">Server</em> provides vendor-specific instances of the standard types or vendor-specific instances of vendor-specific types in a vendor-specific namespace.</p><p>It is recommended to separate vendor specific types and vendor specific instances into two or more namespaces.</p></td></tr></tbody></table></figure><p>
+          <a class="xref" data-section-id="64a8aba2-53a5-4056-abc1-b6c630b97ff7" data-anchor="tbl_51_namespaces-used-in-this-document" data-rid="tbl_51_namespaces-used-in-this-document" href="/specs/OPC-10000-24/10.2#tbl_51_namespaces-used-in-this-document">Table 51</a> provides a list of namespaces and their indices used for <em data-term="browsenames" id="t-33">BrowseNames</em> in this document. The default namespace of this document is not listed since all <em data-term="browsenames" id="t-34">BrowseNames</em> without prefix use this default namespace.</p><figure class="table-wrap" id="tbl_51_namespaces-used-in-this-document"><figcaption>
+            Table 51 - Namespaces used in this document
+          </figcaption><table><tbody><tr><td>
+                  <strong>NamespaceURI</strong>
+                </td><td>
+                  <strong>Namespace Index</strong>
+                </td><td>
+                  <strong>Example</strong>
+                </td></tr><tr><td>
+                  <a class="ext-link" href="http://opcfoundation.org/UA/" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/</a>
+                </td><td>0</td><td>0:EngineeringUnits</td></tr></tbody></table></figure></section><section id="annex-a"><h2><span class="sec-number">Annex A</span> Scheduler Namespace and Identifiers (Normative)</h2></section><section id="a-1"><h3><span class="sec-number">A.1</span> Namespace and Identifiers for the Scheduler Information Model</h3><p>This appendix defines the numeric identifiers for all of the numeric <em data-term="nodeids" id="t-1">NodeIds</em> defined in this document. The identifiers are specified in a CSV file with the following syntax:</p><pre><code>&lt;SymbolName&gt;, &lt;Identifier&gt;, &lt;NodeClass&gt;</code></pre><p>Where the <em data-term="symbolname" id="t-2">SymbolName</em> is either the <em data-term="browsename" id="t-3">BrowseName</em> of a <em data-term="type node" id="t-4">Type Node</em> or the <em data-term="browsepath" id="t-5">BrowsePath</em> for an <em data-term="instance node" id="t-6">Instance Node</em> that appears in the specification and the <em data-term="identifier" id="t-7">Identifier</em> is the numeric value for the <em data-term="nodeid" id="t-8">NodeId</em>.</p><p>The <em data-term="browsepath" id="t-9">BrowsePath</em> for an <em data-term="instance node" id="t-10">Instance Node</em> is constructed by appending the <em data-term="browsename" id="t-11">BrowseName</em> of the instance <em data-term="node" id="t-12">Node</em> to the <em data-term="browsename" id="t-13">BrowseName</em> for the containing instance or type. An underscore character is used to separate each <em data-term="browsename" id="t-14">BrowseName</em> in the path. Let's take for example, the <em data-term="scheduletype" id="t-15">ScheduleType</em> <em data-term="objecttype" id="t-16">ObjectType</em> <em data-term="node" id="t-17">Node</em> which has the <em data-term="exceptionschedule property" id="t-18">ExceptionSchedule Property</em>. The <strong>Name</strong> for the <em data-term="exceptionschedule instancedeclaration" id="t-19">ExceptionSchedule InstanceDeclaration</em> within the <em data-term="scheduletype" id="t-20">ScheduleType</em> declaration is: ScheduleType_ExceptionSchedule.</p><p>The <em data-term="namespaceuri" id="t-21">NamespaceUri</em> for all <em data-term="nodeids" id="t-22">NodeIds</em> defined here is <a class="ext-link" href="http://opcfoundation.org/UA/Scheduler/" target="_blank" rel="noopener noreferrer">http://opcfoundation.org/UA/Scheduler/</a></p><p>The CSV released with this version of the specification can be found here:</p><p>
+          <a class="ext-link" href="http://www.opcfoundation.org/UA/schemas/1.05/Opc.Ua.Scheduler.NodeIds.csv" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/schemas/1.05/Opc.Ua.Scheduler.NodeIds.csv</a>
+        </p><aside class="note"><p>NOTE    The latest CSV that is compatible with this version of the specification can be found here:</p></aside><p>
+          <a class="ext-link" href="http://www.opcfoundation.org/UA/schemas/Opc.Ua.Scheduler.NodeIds.csv" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/schemas/Opc.Ua.Scheduler.NodeIds.csv</a>
+        </p><p>A computer processible version of the complete Information Model defined in this document is also provided. It follows the XML Information Model schema syntax defined in <a class="xref" data-section-id="95295720-f24a-42cc-8aa6-1f14bc48ce8d" data-anchor="ref_uapart6" data-rid="ref_uapart6" href="/specs/OPC-10000-24/2#ref_uapart6">OPC 10000-6</a>.</p><p>The Information Model Schema for this version of the document (including any revisions, amendments or errata) can be found here:</p><p>
+          <a class="ext-link" href="http://www.opcfoundation.org/UA/schemas/Scheduler/1.0/Opc.Ua.Scheduler.NodeSet2.xml" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/schemas/1.05/Opc.Ua.Scheduler.NodeSet2.xml</a>
+        </p><aside class="note"><p>NOTE    The latest Information Model schema that is compatible with this version of the document can be found here:</p></aside><p>
+          <a class="ext-link" href="http://www.opcfoundation.org/UA/schemas/Opc.Ua.Scheduler.NodeSet2.xml" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/schemas/Opc.Ua.Scheduler.NodeSet2.xml</a>
+        </p><p>_____________</p></section><section id="agreement-of-use"><h2>Agreement of Use</h2><p>COPYRIGHT RESTRICTIONS</p><p>Any unauthorized use of this specification may violate copyright laws, trademark laws, and communications regulations and statutes. This document contains information which is protected by copyright. All Rights Reserved. No part of this work covered by copyright herein may be reproduced or used in any form or by any means--graphic, electronic, or mechanical, including photocopying, recording, taping, or information storage and retrieval systems--without permission of the copyright owner.</p><p>OPC Foundation members and non-members are prohibited from copying and redistributing this specification. All copies must be obtained on an individual basis, directly from the OPC Foundation Web site<br /><a class="ext-link" href="http://www.opcfoundation.org/" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org</a>.</p><p>PATENTS</p><p>The attention of adopters is directed to the possibility that compliance with or adoption of OPC specifications may require use of an invention covered by patent rights. OPC shall not be responsible for identifying patents for which a license may be required by any OPC specification, or for conducting legal inquiries into the legal validity or scope of those patents that are brought to its attention. OPC specifications are prospective and advisory only. Prospective users are responsible for protecting themselves against liability for infringement of patents.</p><p>WARRANTY AND LIABILITY DISCLAIMERS</p><p>WHILE THIS PUBLICATION IS BELIEVED TO BE ACCURATE, IT IS PROVIDED &quot;AS IS&quot; AND MAY CONTAIN ERRORS OR MISPRINTS. THE OPC FOUDATION MAKES NO WARRANTY OF ANY KIND, EXPRESSED OR IMPLIED, WITH REGARD TO THIS PUBLICATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTY OF TITLE OR OWNERSHIP, IMPLIED WARRANTY OF MERCHANTABILITY OR WARRANTY OF FITNESS FOR A PARTICULAR PURPOSE OR USE. IN NO EVENT SHALL THE OPC FOUNDATION BE LIABLE FOR ERRORS CONTAINED HEREIN OR FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, RELIANCE OR COVER DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA OR USE, INCURRED BY ANY USER OR ANY THIRD PARTY IN CONNECTION WITH THE FURNISHING, PERFORMANCE, OR USE OF THIS MATERIAL, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p><p>The entire risk as to the quality and performance of software developed using this specification is borne by you. </p><p>RESTRICTED RIGHTS LEGEND</p><p>This Specification is provided with Restricted Rights. Use, duplication or disclosure by the U.S. government is subject to restrictions as set forth in (a) this Agreement pursuant to DFARs 227.7202-3(a); (b) subparagraph (c)(1)(i) of the Rights in Technical Data and Computer Software clause at DFARs 252.227-7013; or (c) the Commercial Computer Software Restricted Rights clause at FAR 52.227-19 subdivision (c)(1) and (2), as applicable. Contractor / manufacturer are the OPC Foundation, 16101 N. 82nd Street, Suite 3B, Scottsdale, AZ, 85260-1830</p><p>COMPLIANCE</p><p>The OPC Foundation shall at all times be the sole entity that may authorize developers, suppliers and sellers of hardware and software to use certification marks, trademarks or other special designations to indicate compliance with these materials. Products developed using this specification may claim compliance or conformance with this specification if and only if the software satisfactorily meets the certification requirements set by the OPC Foundation. Products that do not meet these requirements may claim only that the product was based on this specification and must not claim compliance or conformance with this specification. </p><p>Trademarks</p><p>Most computer and software brand names have trademarks or registered trademarks. The individual trademarks have not been listed here.</p><p>GENERAL PROVISIONS</p><p>Should any provision of this Agreement be held to be void, invalid, unenforceable or illegal by a court, the validity and enforceability of the other provisions shall not be affected thereby. </p><p>This Agreement shall be governed by and construed under the laws of the State of Minnesota, excluding its choice or law rules.</p><p>This Agreement embodies the entire understanding between the parties with respect to, and supersedes any prior understanding or agreement (oral or written) relating to, this specification. </p><p>ISSUE REPORTING</p><p>The OPC Foundation strives to maintain the highest quality standards for its published specifications; hence they undergo constant review and refinement. Readers are encouraged to report any issues and view any existing errata here: <a class="ext-link" href="http://www.opcfoundation.org/errata" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/errata</a></p></section>
+</article>
+
+            </main>
+        </div>
+
+    
+
+    <!-- In-page find bar (Ctrl+F) -->
+    <div b-9bvyxychcn id="find-bar" class="find-bar" hidden aria-label="Find on page">
+        <input b-9bvyxychcn id="find-input" type="text" placeholder="Find on page…" autocomplete="off" spellcheck="false" aria-label="Search text" />
+        <span b-9bvyxychcn id="find-count" class="find-count" aria-live="polite"></span>
+        <button b-9bvyxychcn id="find-prev" class="find-btn" title="Previous (Shift+Enter)">&#x2191;</button>
+        <button b-9bvyxychcn id="find-next" class="find-btn" title="Next (Enter)">&#x2193;</button>
+        <button b-9bvyxychcn id="find-close" class="find-btn find-close-btn" title="Close (Escape)" aria-label="Close">&#x2715;</button>
+    </div>
+
+    <script>
+    // ── ToC mobile drawer ────────────────────────────────────────────────────────
+    (function () {
+        var b = document.body;
+        function closeToc() {
+            b.classList.remove('toc-open');
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('.toc-toggle')) {
+                var open = b.classList.toggle('toc-open');
+                var btn = e.target.closest('.toc-toggle');
+                btn.setAttribute('aria-expanded', String(open));
+            } else if (e.target.closest('.toc-backdrop') || e.target.closest('.toc-list a')) {
+                closeToc();
+            }
+        });
+    })();
+
+    // ── ToC pane resizer ─────────────────────────────────────────────────────────
+    // Writes --toc-w on <html> and persists it; the <head> script above replays it on
+    // the next page, so the width survives normal server-rendered navigation.
+    (function () {
+        var DEFAULT = 300, MIN = 180, KEY = 'opc.tocWidth';
+        var handle = document.getElementById('toc-resizer');
+        var layout = document.querySelector('.spec-layout');
+        if (!handle || !layout) return;
+
+        // Never let the ToC squeeze the content pane below a readable width.
+        function maxWidth() { return Math.max(MIN, Math.min(900, window.innerWidth - 320)); }
+
+        function current() {
+            var v = parseInt(getComputedStyle(document.documentElement)
+                             .getPropertyValue('--toc-w'), 10);
+            return isNaN(v) ? DEFAULT : v;
+        }
+
+        // The width the user asked for, before clamping — kept so a temporarily narrow
+        // window does not permanently shrink their preference.
+        var desired = current();
+
+        function apply(px, persist) {
+            var w = Math.round(Math.max(MIN, Math.min(maxWidth(), px)));
+            document.documentElement.style.setProperty('--toc-w', w + 'px');
+            handle.setAttribute('aria-valuenow', String(w));
+            if (persist) {
+                desired = w;
+                try { localStorage.setItem(KEY, String(w)); } catch (e) { }
+            }
+            return w;
+        }
+
+        handle.setAttribute('aria-valuenow', String(desired));
+
+        handle.addEventListener('pointerdown', function (e) {
+            if (e.button !== 0) return;
+            e.preventDefault();
+            handle.setPointerCapture(e.pointerId);
+            document.body.classList.add('toc-resizing');
+            var originX = layout.getBoundingClientRect().left;
+
+            function onMove(ev) { apply(ev.clientX - originX, false); }
+            function onUp(ev) {
+                handle.removeEventListener('pointermove', onMove);
+                handle.removeEventListener('pointerup', onUp);
+                handle.removeEventListener('pointercancel', onUp);
+                document.body.classList.remove('toc-resizing');
+                apply(ev.type === 'pointercancel' ? current() : ev.clientX - originX, true);
+            }
+            handle.addEventListener('pointermove', onMove);
+            handle.addEventListener('pointerup', onUp);
+            handle.addEventListener('pointercancel', onUp);
+        });
+
+        handle.addEventListener('dblclick', function () {
+            apply(DEFAULT, true);
+        });
+
+        handle.addEventListener('keydown', function (e) {
+            var step = e.shiftKey ? 50 : 10;
+            if (e.key === 'ArrowLeft')       { apply(current() - step, true); }
+            else if (e.key === 'ArrowRight') { apply(current() + step, true); }
+            else if (e.key === 'Home')       { apply(DEFAULT, true); }
+            else return;
+            e.preventDefault();
+        });
+
+        // A narrowed window can invalidate the stored width; re-clamp the *preference*
+        // (not the clamped value) so the chosen width returns when the window grows.
+        // Below the breakpoint the ToC is an overlay drawer sized by the stylesheet
+        // (min(--toc-w, 85vw)) — leave it alone rather than clamping against a viewport
+        // the drawer does not share with the content.
+        var narrow = window.matchMedia('(max-width: 768px)');
+        function sync() { if (!narrow.matches) { apply(desired, false); } }
+        window.addEventListener('resize', sync);
+        sync();
+    })();
+
+    // ── Scroll active ToC item into view on load ─────────────────────────────────
+    (function () {
+        var pane   = document.getElementById('toc-pane');
+        var active = pane && pane.querySelector('.toc-list a.active');
+        if (active) active.scrollIntoView({ block: 'center' });
+    })();
+
+    // ── In-page find bar (Ctrl/Cmd+F) ────────────────────────────────────────────
+    (function () {
+        var bar   = document.getElementById('find-bar');
+        var input = document.getElementById('find-input');
+        var count = document.getElementById('find-count');
+        var marks = [];
+        var cur   = -1;
+        var tocHits = [];   // ToC anchors holding a match — declipped while the find bar is open
+
+        // Content first, then the ToC: reading matches come before navigational ones.
+        function getPanes() {
+            var content = document.getElementById('content') ||
+                          document.querySelector('.content-pane') ||
+                          document.querySelector('main');
+            var toc = document.getElementById('toc-pane');
+            return [content, toc].filter(Boolean);
+        }
+
+        function clearMarks() {
+            marks.forEach(function (m) {
+                if (!m.parentNode) return;
+                m.parentNode.replaceChild(document.createTextNode(m.textContent), m);
+            });
+            getPanes().forEach(function (p) { p.normalize(); });
+            tocHits.forEach(function (a) { a.classList.remove('find-hit'); });
+            tocHits = [];
+            marks = [];
+            cur   = -1;
+        }
+
+        function highlightIn(pane, query) {
+            var lq = query.toLowerCase();
+            var walker = document.createTreeWalker(pane, NodeFilter.SHOW_TEXT, {
+                acceptNode: function (node) {
+                    var tag = node.parentElement && node.parentElement.tagName;
+                    return (tag === 'SCRIPT' || tag === 'STYLE')
+                        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+                }
+            });
+            var nodes = [];
+            var node;
+            while ((node = walker.nextNode())) nodes.push(node);
+            nodes.forEach(function (textNode) {
+                var text = textNode.textContent;
+                var lt   = text.toLowerCase();
+                var pos  = 0;
+                var frags = [];
+                var found = false;
+                while (pos < text.length) {
+                    var idx = lt.indexOf(lq, pos);
+                    if (idx < 0) { frags.push(document.createTextNode(text.slice(pos))); break; }
+                    found = true;
+                    if (idx > pos) frags.push(document.createTextNode(text.slice(pos, idx)));
+                    var m = document.createElement('mark');
+                    m.textContent = text.slice(idx, idx + query.length);
+                    frags.push(m);
+                    marks.push(m);
+                    pos = idx + lq.length;
+                }
+                if (!found) return;
+                var parent = textNode.parentNode;
+                var ref    = textNode.nextSibling;
+                // ToC titles are ellipsised to one line, so a match in the middle of a long
+                // title would be invisible — declip the entry that holds it.
+                var anchor = parent.closest ? parent.closest('.toc-list a') : null;
+                if (anchor && !anchor.classList.contains('find-hit')) {
+                    anchor.classList.add('find-hit');
+                    tocHits.push(anchor);
+                }
+                parent.removeChild(textNode);
+                frags.forEach(function (f) { parent.insertBefore(f, ref); });
+            });
+        }
+
+        function highlight(query) {
+            clearMarks();
+            count.textContent = '';
+            if (!query) return;
+            getPanes().forEach(function (pane) { highlightIn(pane, query); });
+            if (marks.length > 0) { scrollToMark(0); }
+            else { count.textContent = 'No results'; }
+        }
+
+        function inToc(m) {
+            return !!(m.closest && m.closest('#toc-pane'));
+        }
+
+        var tocOpenedByFind = false;
+        function setDrawer(open) {
+            document.body.classList.toggle('toc-open', open);
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', String(open));
+        }
+
+        function scrollToMark(idx) {
+            if (!marks.length) return;
+            marks.forEach(function (m, i) { m.className = i === idx ? 'find-current' : ''; });
+            var m = marks[idx];
+            // On mobile the ToC is an off-screen drawer — open it before scrolling into it,
+            // and put it back when the walk returns to the content pane.
+            if (window.matchMedia('(max-width: 768px)').matches) {
+                if (inToc(m)) { setDrawer(true); tocOpenedByFind = true; }
+                else if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            }
+            m.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            cur = idx;
+            count.textContent = (cur + 1) + ' of ' + marks.length + (inToc(m) ? ' · contents' : '');
+        }
+
+        function openBar() { bar.hidden = false; input.focus(); input.select(); }
+        function closeBar() {
+            clearMarks();
+            if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            bar.hidden = true; input.value = ''; count.textContent = '';
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'f') { e.preventDefault(); openBar(); }
+            if (e.key === 'Escape' && !bar.hidden) closeBar();
+        });
+        input.addEventListener('input', function () { highlight(input.value); });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                if (marks.length) scrollToMark(e.shiftKey
+                    ? (cur - 1 + marks.length) % marks.length
+                    : (cur + 1) % marks.length);
+            }
+        });
+        document.getElementById('find-prev').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur - 1 + marks.length) % marks.length);
+        });
+        document.getElementById('find-next').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur + 1) % marks.length);
+        });
+        document.getElementById('find-close').addEventListener('click', closeBar);
+    })();
+
+    // ── Term click → keyword search ───────────────────────────────────────────────
+    (function () {
+        document.addEventListener('click', function (e) {
+            var el = e.target.closest('em[data-term]');
+            if (!el) return;
+            e.preventDefault();
+            var term = el.getAttribute('data-term');
+            if (!term) return;
+            var form   = document.querySelector('.header-search');
+            var action = form ? form.getAttribute('action') : null;
+            if (!action) {
+                var m = window.location.pathname.match(/^\/specs\/([^/]+)/);
+                action = m ? '/specs/' + m[1] + '/search' : null;
+            }
+            if (action) window.location.href = action + '?q=' + encodeURIComponent(term) + '&tab=term';
+        });
+    })();
+    </script>
+</body>
+</html>

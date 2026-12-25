@@ -1,0 +1,31 @@
+PartNumber,DocumentId,IEC_CrossRef,PublishedStatus,HTTP_Status,ReleaseVersion,PublicationDate,OfficialTitle,PrimaryURL
+1,OPC 10000-1,IEC 62541-1,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-1 – OPC Unified Architecture - Part 1: Overview and Concepts,https://reference.opcfoundation.org/specs/OPC-10000-1
+2,OPC 10000-2,IEC 62541-2,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-2 – OPC Unified Architecture - Part 2: Security Model,https://reference.opcfoundation.org/specs/OPC-10000-2
+3,OPC 10000-3,IEC 62541-3,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-3 – OPC Unified Architecture - Part 3: Address Space Model,https://reference.opcfoundation.org/specs/OPC-10000-3
+4,OPC 10000-4,IEC 62541-4,PUBLISHED,200,1.05.07,2026-04-15,OPC-10000-4 – OPC Unified Architecture - Part 4: Services,https://reference.opcfoundation.org/specs/OPC-10000-4
+5,OPC 10000-5,IEC 62541-5,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-5 – OPC Unified Architecture - Part 5: Information Model,https://reference.opcfoundation.org/specs/OPC-10000-5
+6,OPC 10000-6,IEC 62541-6,PUBLISHED,200,1.05.07,2026-04-15,OPC-10000-6 – OPC Unified Architecture - Part 6: Mappings,https://reference.opcfoundation.org/specs/OPC-10000-6
+7,OPC 10000-7,IEC 62541-7,PUBLISHED,200,1.05.02,2022-11-01,OPC-10000-7 – OPC Unified Architecture - Part 7: Profiles,https://reference.opcfoundation.org/specs/OPC-10000-7
+8,OPC 10000-8,IEC 62541-8,PUBLISHED,200,1.05.07,2026-04-15,OPC-10000-8 – OPC Unified Architecture - Part 8: Data Access,https://reference.opcfoundation.org/specs/OPC-10000-8
+9,OPC 10000-9,IEC 62541-9,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-9 – OPC Unified Architecture - Part 9: Alarms & Conditions,https://reference.opcfoundation.org/specs/OPC-10000-9
+10,OPC 10000-10,IEC 62541-10,PUBLISHED,200,1.05.00,2021-10-15,OPC-10000-10 – OPC Unified Architecture - Part 10: Programs,https://reference.opcfoundation.org/specs/OPC-10000-10
+11,OPC 10000-11,IEC 62541-11,PUBLISHED,200,1.05.04,2024-10-15,OPC-10000-11 – OPC Unified Architecture - Part 11: Historical Access,https://reference.opcfoundation.org/specs/OPC-10000-11
+12,OPC 10000-12,IEC 62541-12,PUBLISHED,200,1.05.07,2026-04-15,OPC-10000-12 – OPC Unified Architecture - Part 12: Discovery and Global Services,https://reference.opcfoundation.org/specs/OPC-10000-12
+13,OPC 10000-13,IEC 62541-13,PUBLISHED,200,1.05.07,2026-04-15,OPC-10000-13 – OPC Unified Architecture - Part 13: Aggregates,https://reference.opcfoundation.org/specs/OPC-10000-13
+14,OPC 10000-14,IEC 62541-14,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-14 – OPC Unified Architecture - Part 14: PubSub,https://reference.opcfoundation.org/specs/OPC-10000-14
+15,OPC 10000-15,OPC 10000-15,PUBLISHED,200,1.05.04,2024-10-15,OPC-10000-15 – OPC Unified Architecture - Part 15: Safety,https://reference.opcfoundation.org/specs/OPC-10000-15
+16,OPC 10000-16,OPC 10000-16,PUBLISHED,200,1.05.04,2024-10-15,OPC-10000-16 – OPC Unified Architecture - Part 16: State Machines,https://reference.opcfoundation.org/specs/OPC-10000-16
+17,OPC 10000-17,OPC 10000-17,PUBLISHED,200,1.05.07,2026-04-15,OPC-10000-17 – OPC Unified Architecture - Part 17: Alias Names,https://reference.opcfoundation.org/specs/OPC-10000-17
+18,OPC 10000-18,OPC 10000-18,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-18 – OPC Unified Architecture - Part 18: Role-Based Security,https://reference.opcfoundation.org/specs/OPC-10000-18
+19,OPC 10000-19,OPC 10000-19,PUBLISHED,200,1.05.03,2023-12-31,OPC-10000-19 – OPC Unified Architecture - Part 19: Dictionary Reference,https://reference.opcfoundation.org/specs/OPC-10000-19
+20,OPC 10000-20,OPC 10000-20,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-20 – OPC Unified Architecture - Part 20: File Transfer,https://reference.opcfoundation.org/specs/OPC-10000-20
+21,OPC 10000-21,OPC 10000-21,PUBLISHED,200,1.05.04,2024-10-15,OPC-10000-21 – OPC Unified Architecture - Part 21: Device Onboarding,https://reference.opcfoundation.org/specs/OPC-10000-21
+22,OPC 10000-22,OPC 10000-22,PUBLISHED,200,1.05.04,2024-10-15,OPC-10000-22 – OPC Unified Architecture - Part 22: Base Network Model,https://reference.opcfoundation.org/specs/OPC-10000-22
+23,OPC 10000-23,OPC 10000-23,PUBLISHED,200,1.05.02,2022-11-01,OPC-10000-23 – OPC Unified Architecture - Part 23: Common ReferenceTypes,https://reference.opcfoundation.org/specs/OPC-10000-23
+24,OPC 10000-24,OPC 10000-24,PUBLISHED,200,1.05.02,2022-11-01,OPC-10000-24 – OPC Unified Architecture - Part 24: Scheduler,https://reference.opcfoundation.org/specs/OPC-10000-24
+25,OPC 10000-25,OPC 10000-25,PUBLISHED,200,1.05.06,2025-10-22,OPC-10000-25 – OPC Unified Architecture - Part 25: Object Serialization,https://reference.opcfoundation.org/specs/OPC-10000-25
+26,OPC 10000-26,OPC 10000-26,PUBLISHED,200,1.05.07,2026-04-15,OPC-10000-26 – Part 26: LogObject - Part 26: LogObject Model,https://reference.opcfoundation.org/specs/OPC-10000-26
+27,OPC 10000-27,OPC 10000-27,NOT_PUBLISHED_404,404,,,Not Published (HTTP 404 on reference.opcfoundation.org; OPC 10000 core numbering jumps from Part 26 to Part 80 UAFX / Part 100 Devices),https://reference.opcfoundation.org/specs/OPC-10000-27
+28,OPC 10000-28,OPC 10000-28,NOT_PUBLISHED_404,404,,,Not Published (HTTP 404 on reference.opcfoundation.org; OPC 10000 core numbering jumps from Part 26 to Part 80 UAFX / Part 100 Devices),https://reference.opcfoundation.org/specs/OPC-10000-28
+29,OPC 10000-29,OPC 10000-29,NOT_PUBLISHED_404,404,,,Not Published (HTTP 404 on reference.opcfoundation.org; OPC 10000 core numbering jumps from Part 26 to Part 80 UAFX / Part 100 Devices),https://reference.opcfoundation.org/specs/OPC-10000-29
+30,OPC 10000-30,OPC 10000-30,NOT_PUBLISHED_404,404,,,Not Published (HTTP 404 on reference.opcfoundation.org; OPC 10000 core numbering jumps from Part 26 to Part 80 UAFX / Part 100 Devices),https://reference.opcfoundation.org/specs/OPC-10000-30

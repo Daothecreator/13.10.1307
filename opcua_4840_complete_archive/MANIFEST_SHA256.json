@@ -1,0 +1,420 @@
+{
+  "files": [
+    {
+      "path": "config/opcua_extractor.conf",
+      "bytes": 807,
+      "sha256": "7aa15fdb9aee379340b45f65cb5f382ae2590779e348d9636dce45cb81c43853"
+    },
+    {
+      "path": "csv/iana_opcua_ports.csv",
+      "bytes": 599,
+      "sha256": "c705aeddf7bbdaf7839d243a8e30f6eb3ba834cbe4652e803490318cdcd85a4e"
+    },
+    {
+      "path": "csv/live_4840_tcp_extracted_values.csv",
+      "bytes": 4905,
+      "sha256": "76a6e0065506dc19a667e50abd3b087561d006cf7f4c632e5b2b291147c3ac26"
+    },
+    {
+      "path": "csv/live_4840_tcp_frames.csv",
+      "bytes": 3806,
+      "sha256": "17fdd70dea4970e75082c3899888a1b445e2920c1d19d8ba6ebbf7e8b506a98d"
+    },
+    {
+      "path": "csv/opc_10000_parts_1_to_26_clauses_complete.csv",
+      "bytes": 183721,
+      "sha256": "88c8726135f0d78bed985d526930e6ef6f803fd8cdb36f1d51b2a53bfb900863"
+    },
+    {
+      "path": "csv/opc_10000_parts_1_to_26_tables_index.csv",
+      "bytes": 342666,
+      "sha256": "56e7fb993ccbeec0ed616b977bb3a82e85967c9a2164f5de32a360013af3cedb"
+    },
+    {
+      "path": "csv/opc_10000_parts_1_to_30_registry.csv",
+      "bytes": 5890,
+      "sha256": "0fec6ea72d35ccd6450a918ad59da60dacc254031afcea20e03d6c2c17e2c334"
+    },
+    {
+      "path": "csv/opcua_attribute_ids_complete.csv",
+      "bytes": 430,
+      "sha256": "ef4ba0535924298c1ce9a6916c41d207ff38326812ab0795e5ad749132af155e"
+    },
+    {
+      "path": "csv/opcua_binary_schema_types.csv",
+      "bytes": 27346,
+      "sha256": "3b1f9cbf6d3b053b82be36a7d56e60023e3cd95abec302da002c8760483b40d5"
+    },
+    {
+      "path": "csv/opcua_nodeids_complete.csv",
+      "bytes": 1327337,
+      "sha256": "beb46640d1ba5281eee470282fd31bff8f654f20a465948f0d237ecab6880a92"
+    },
+    {
+      "path": "csv/opcua_nodeset2_core_nodes.csv",
+      "bytes": 348779,
+      "sha256": "2d5d39072840c292cf0fde38e0299c52fbb8c95f3b8972e042c5af58e65a4532"
+    },
+    {
+      "path": "csv/opcua_nodeset2_services_types.csv",
+      "bytes": 387057,
+      "sha256": "d22f7748fd7cbabc96c05081c2b985d879b04e5163bdf20a4315caf8e4b8f051"
+    },
+    {
+      "path": "csv/opcua_server_capabilities_complete.csv",
+      "bytes": 2302,
+      "sha256": "59acd9fd4fbe2e7c3455f0ad045d5126a6242193356cd760256c717297b49969"
+    },
+    {
+      "path": "csv/opcua_status_codes_complete.csv",
+      "bytes": 27897,
+      "sha256": "69912ec2b15955d9264ea5bc5c511c90c524ec59c7fe55d70e952d35777503cc"
+    },
+    {
+      "path": "csv/opcua_unece_engineering_units_complete.csv",
+      "bytes": 83492,
+      "sha256": "c231797144bda9cbd6accb4a04f2fa5d3221ef93ff130c99183bc6473126cf42"
+    },
+    {
+      "path": "db/opcua_4840_ground_truth.db",
+      "bytes": 630784,
+      "sha256": "08c5e808e676d8c12e22d1db38ac76efb72cfa78789cf4eda6ed15d9adcfc763"
+    },
+    {
+      "path": "md/OPC_UA_PARTS_1_TO_30_EXTRACTION_REPORT.md",
+      "bytes": 10024,
+      "sha256": "7c448b004b0287598765e29a801b6c85c90d25249d76c8a1592e4d27d77b71d4"
+    },
+    {
+      "path": "pcap/opcua_4840_live_wire.pcap",
+      "bytes": 1160,
+      "sha256": "0b7d194a0dbd433afb5379946e59c28700491305388cceffb780c808df10145b"
+    },
+    {
+      "path": "py/build_complete_opcua_archive.py",
+      "bytes": 31992,
+      "sha256": "b4a3391ada2a93f6fc62b898d25849b95b3ba69e6a11bf4831586eded88035b7"
+    },
+    {
+      "path": "py/ingest_full_specs_to_archive.py",
+      "bytes": 17311,
+      "sha256": "5d313fe7bb1a56bce859bc7bdb9a26250c968332969fbddde69f715920f4e297"
+    },
+    {
+      "path": "py/opcua_tcp_extractor.py",
+      "bytes": 80963,
+      "sha256": "2dde4a0ad7214a15e2cd0cbe8c07929bfe705de0579e6d4170affa0461122c0f"
+    },
+    {
+      "path": "sec/opcua_part2_part18_security_model.sec",
+      "bytes": 6866,
+      "sha256": "ca32585fb9b27a6b1e129db30489d1501fbbd2b986614ad4636ca1d1a32712e0"
+    },
+    {
+      "path": "spec/OPCBinarySchema.xsd",
+      "bytes": 5966,
+      "sha256": "0ff505e2a6f282685884e93690b0d1e3c4d1b57be61c18220bd1a5b7ac512945"
+    },
+    {
+      "path": "spec/Opc.Ua.NodeSet2.Services.xml",
+      "bytes": 4427955,
+      "sha256": "78b6337f72058810abec0bd4d4e26ad4fde17f4d08d8350afae4aa291f81fa5f"
+    },
+    {
+      "path": "spec/Opc.Ua.NodeSet2.xml",
+      "bytes": 4131690,
+      "sha256": "d29ad5eb20884935a6b7ef8f9b70a6ad72417411a3fd3e4e704dac5762d394c8"
+    },
+    {
+      "path": "spec/Opc.Ua.Types.bsd",
+      "bytes": 208815,
+      "sha256": "a75e05f4c3865e32c8414fe08b3078bae6718e090fbc2134d44170335d1537f1"
+    },
+    {
+      "path": "spec/Opc.Ua.Types.xsd",
+      "bytes": 337394,
+      "sha256": "45270d114c97e751346446d65ca1fd5fc62e5850f6ab3833587e23e06f5571ea"
+    },
+    {
+      "path": "spec/SecuredApplication.xsd",
+      "bytes": 6547,
+      "sha256": "0cff45cb8fb5e6f62f3078489feeba8a030b97d2e4ae18bbefc7b1a8a5f3242f"
+    },
+    {
+      "path": "spec/UANodeSet.xsd",
+      "bytes": 18241,
+      "sha256": "c7ac09ea7504d54174e1eb4c5a8123c0cc491040703dfcd6bfe085bf6c53f9f0"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-01_full.html",
+      "bytes": 155362,
+      "sha256": "e8aad173aa5767bb1621eff97e6f2ea78bcf5bce2f078c46bc38bab531c3c2de"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-02_full.html",
+      "bytes": 409567,
+      "sha256": "090773d992f9bbea2c4922a960573312c755a5e75045c40943f9b385b8608aa7"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-03_full.html",
+      "bytes": 803315,
+      "sha256": "8a007cc242c25ba067e52db4b5bb9a63989b9ba1eb581d952815269f3a39e88b"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-04_full.html",
+      "bytes": 1455267,
+      "sha256": "e70db91c7ddd7873584a668028798f996f01051b283ad7e605bfc7a5b427a58c"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-05_full.html",
+      "bytes": 1544381,
+      "sha256": "e3b11c5c932f8b74f6fa588823d40343aa93b7877c24437ef0f9f659317f9c8c"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-06_full.html",
+      "bytes": 739063,
+      "sha256": "42fec0322734d674a6bad3f276ba01959f516888baf920395d2b12ddbf230cef"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-07_full.html",
+      "bytes": 57323,
+      "sha256": "2dc83711dc1c7533d7a57dafa551e231a4887582ccbed237fc78668f54c619cf"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-08_full.html",
+      "bytes": 434408,
+      "sha256": "26587e28a849257b6de5937f36974369c824c8c2b0c782701a466cd37c6d81c3"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-09_full.html",
+      "bytes": 1009976,
+      "sha256": "996f17520f20333e460a8f05e3116c32b599ce3d3f71f59cb3e2b352adbc9961"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-10_full.html",
+      "bytes": 219762,
+      "sha256": "2eb43383b1d76736fe75b390980b4a6ab87f096536278404f10d53ffa29cda7e"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-11_full.html",
+      "bytes": 476398,
+      "sha256": "2f608a2cc5bcee06298697f63fe0b2f903c0f2ceba26f82f5a5c5e8965d8bd11"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-12_full.html",
+      "bytes": 1097867,
+      "sha256": "38e7aa9d5bb199feae26ceb5ea470608d929ebef4d760a8bb2439b75b82da2eb"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-13_full.html",
+      "bytes": 378731,
+      "sha256": "ac39f7047a68e50caf5ff001d65c7e06d0e1bb363238dfd403187ab3688d52da"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-14_full.html",
+      "bytes": 2383410,
+      "sha256": "a54a94f4fa20eb12bb88552ee21b65d1fe3a4c63188059f081c6715d2cb366ad"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-15_full.html",
+      "bytes": 475281,
+      "sha256": "5577abcf2b66a33d6e7939106fadb28b7c3448b954ef690b5d6bced2839c5ee8"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-16_full.html",
+      "bytes": 203503,
+      "sha256": "9b38f2f4ea08e44ee2725849817cc4f90a6a5ddbc5e934ae56695addeab79dcf"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-17_full.html",
+      "bytes": 195487,
+      "sha256": "30f9119c4b7eb35f8ccb74c36a9d115ad82702af823a8ec36c09e010acc3c510"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-18_full.html",
+      "bytes": 194341,
+      "sha256": "bad9c62c89384bf46e1766a46e26df02460c13bac3aa6842802a10cad58d2019"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-19_full.html",
+      "bytes": 66553,
+      "sha256": "886678cef565916597a3aaf064a1c4b917a9073097b50a2b45cfdecfd91a69eb"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-20_full.html",
+      "bytes": 180314,
+      "sha256": "0503647f0d7944d4831d1201c139aa5ae5ebece40295999e751a29e2edac0e4b"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-21_full.html",
+      "bytes": 379265,
+      "sha256": "bdabea39a5beafd543cb96bf385a76870236cecc58e17ce2f0e39b03b00b7438"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-22_full.html",
+      "bytes": 354572,
+      "sha256": "60006546b9370e99bc1b32573e3a6d91d685c29e6769662c2bc7435b43a36ca8"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-23_full.html",
+      "bytes": 130210,
+      "sha256": "3357c2018ac5563f4b65be6f0b80645b41d9d696468631efb98f1cce2dd4ea35"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-24_full.html",
+      "bytes": 173576,
+      "sha256": "87f258f58020181eefd51ac69f34644f14074fe9efa0e9bb95124bd86a664b9d"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-25_full.html",
+      "bytes": 175851,
+      "sha256": "c8e5639e160ea8409a9d246a7cea2d038fde6949e85c4b86c2d235809944f08e"
+    },
+    {
+      "path": "spec/full_parts_html/OPC-10000-26_full.html",
+      "bytes": 170468,
+      "sha256": "2bfd90967f54fb5f8085cb87a81e7130a143549aaccee2eebdecf3dc7ffccf70"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-01_full.md",
+      "bytes": 63528,
+      "sha256": "8051b6e3c77f23cc75af83c8c9e6160628afc1ee0489cf5d8650ef03ad6be67c"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-02_full.md",
+      "bytes": 171075,
+      "sha256": "f2dd7f5caede504ea0234aafc18315a3e638486a745363d7e9243fcb79d5eaa1"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-03_full.md",
+      "bytes": 304225,
+      "sha256": "1e643fbec48e9dd7716fcb6aa8dcda187a17c57484b4242d24133864278ab750"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-04_full.md",
+      "bytes": 556058,
+      "sha256": "70bf985ee2cfb6ed50b22e445c7820609fad9a305085ad4406fa88aa3a886893"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-05_full.md",
+      "bytes": 354164,
+      "sha256": "fbcf8cde479661ba4dfa3e54a13bbde54715ae40ae073efed515f0626bec29cb"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-06_full.md",
+      "bytes": 289180,
+      "sha256": "dd9977370288f1d86dc8eaa7cfb12f41fb060100c973cacd9f5899f6c6dedcec"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-07_full.md",
+      "bytes": 20402,
+      "sha256": "478980e8a027fe72c6aa76608feec14a462ea85d60835243a9a037ccf38ec08c"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-08_full.md",
+      "bytes": 154627,
+      "sha256": "9e44df854863e9829e40f6bdafe19eba6abfa43c95644ec1179f717f1b5ab9ad"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-09_full.md",
+      "bytes": 304243,
+      "sha256": "cbe688ea4e5f80b5c63c075ddf612e821183468f67fe1aaf205dad399620cd09"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-10_full.md",
+      "bytes": 71028,
+      "sha256": "b91fd01e90ddff8b6f25b987c6caef8213647e36bcd80ff57063ec284dbc5958"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-11_full.md",
+      "bytes": 161035,
+      "sha256": "4fb81f416c334724439f53b731745535546a70757a203d87b7a78e8329736592"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-12_full.md",
+      "bytes": 345685,
+      "sha256": "12f055d0faf3bb1872202b3883b4c5f76cc1b6c5713a15e81e2b15def200efc8"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-13_full.md",
+      "bytes": 130720,
+      "sha256": "f757c1cccc7bc75b44a45df5160c828dffdc11e12d6e9a641f2ff58ebd0ba688"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-14_full.md",
+      "bytes": 657762,
+      "sha256": "dc17585d8c5e9afec59acc282b702ec1d84a6f6d625914fa90922cfe55114da1"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-15_full.md",
+      "bytes": 180762,
+      "sha256": "2f3bb6de190be56a3a41d8c0de6670f71dee30167b0790b4edac72fbc0408d53"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-16_full.md",
+      "bytes": 57444,
+      "sha256": "48f2b7e85910f805c035a9af60fd4280a9c6f19c0349659e753f014fd17d5aae"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-17_full.md",
+      "bytes": 57273,
+      "sha256": "5a3a0ee06739531ddb56563be34954f07c5c88177ce57283516c419dcce58a66"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-18_full.md",
+      "bytes": 53280,
+      "sha256": "469fc2e7aafd6dc048e05813bc7126215385f9cd1c7c12310e80595dc15ae45e"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-19_full.md",
+      "bytes": 19909,
+      "sha256": "7e45596b4890f388e12a99c169331a6cc56a5ac17b43f01ad52344ea97e89740"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-20_full.md",
+      "bytes": 41107,
+      "sha256": "4a901050b02b66bd478054505c30e3a48516dae3c028a3308bae4356addd7a72"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-21_full.md",
+      "bytes": 99129,
+      "sha256": "71a87f4f8ca6c164d530054c8225658abc0a7b810d8e921362d394b40b4c040d"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-22_full.md",
+      "bytes": 88872,
+      "sha256": "079da211484d56138bca560de4e90a5c631f2b7f3ded855f86ef6d3231666b56"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-23_full.md",
+      "bytes": 39035,
+      "sha256": "b443a0fe50f919bb3aa89ffadd32869c17d83edd2f29c5b6e5a65db7d990284f"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-24_full.md",
+      "bytes": 54039,
+      "sha256": "76e64ce5c07bb69a561797f1c8c4635f5eb0f8738f9e184bd1bfb84d79ef5ff4"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-25_full.md",
+      "bytes": 51262,
+      "sha256": "337dd6cf34ebe8fb48cd92e1956f81ef5e5dc1e24e8398babcd9af9b61a0e08d"
+    },
+    {
+      "path": "spec/full_parts_md/OPC-10000-26_full.md",
+      "bytes": 51167,
+      "sha256": "8b7cb8b8727df22e09084f2231a0a69b0aef7234a169c7e16246a038ce7444a5"
+    },
+    {
+      "path": "spec/opc_10000_parts_1_to_26_all_tables.jsonl",
+      "bytes": 2206687,
+      "sha256": "064700b53ccdbb6d8beacabc8272dac006e164c608549dc13429924d48eca75b"
+    },
+    {
+      "path": "spec/opcua_parts_1_to_30_wire_and_model.spec",
+      "bytes": 6331,
+      "sha256": "4ff86fe71a55d6f402f3191a3d023b3cadaf8af3641d0fbc7c162b7bb6b6eb1e"
+    }
+  ],
+  "total_files": 83
+}

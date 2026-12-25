@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPC Unified Architecture - Part 20: File Transfer (Full)</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/site.css?v=mRoJyOy4deBVvAp2kD0aAJP7QGindNVzPsQlPJTOBb8" />
+    <script>
+    (function () {
+        try {
+            var w = parseInt(localStorage.getItem('opc.tocWidth'), 10);
+            if (w >= 180 && w <= 900) {
+                document.documentElement.style.setProperty('--toc-w', w + 'px');
+            }
+        } catch (e) { /* private mode / storage disabled — keep the CSS default */ }
+    })();
+    </script>
+        <link rel="canonical" href="https://reference.opcfoundation.org/specs/OPC-10000-20/full" />
+        <meta property="og:url" content="https://reference.opcfoundation.org/specs/OPC-10000-20/full" />
+        <meta property="og:title" content="OPC Unified Architecture - Part 20: File Transfer" />
+        <meta name="description" content="1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model describes the basic infrastructure to model file transfers. 2 Normative references The following&#x2026;" />
+        <meta property="og:description" content="1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model describes the basic infrastructure to model file transfers. 2 Normative references The following&#x2026;" />
+        <script type="application/ld&#x2B;json">{"@context":"https://schema.org","@type":"TechArticle","headline":"OPC Unified Architecture - Part 20: File Transfer","name":"OPC Unified Architecture - Part 20: File Transfer","description":"1 Scope This part of the OPC Unified Architecture defines an Information Model. The Information Model describes the basic infrastructure to model file transfers. 2 Normative references The following…","url":"https://reference.opcfoundation.org/specs/OPC-10000-20/full","inLanguage":"en","isPartOf":{"@type":"TechArticle","name":"OPC Unified Architecture - Part 20: File Transfer","url":"https://reference.opcfoundation.org/specs/OPC-10000-20"}}</script>
+</head>
+<body>
+    <header b-9bvyxychcn class="site-header">
+        <div b-9bvyxychcn class="site-header-inner">
+                <button b-9bvyxychcn class="toc-toggle" aria-label="Open table of contents" aria-expanded="false" aria-controls="toc-pane">
+                    <span b-9bvyxychcn></span><span b-9bvyxychcn></span><span b-9bvyxychcn></span>
+                </button>
+            <a b-9bvyxychcn href="/" aria-label="OPC Foundation home">
+                <img src="/images/opclogo.png" class="site-logo" alt="OPC Foundation" />
+            </a>
+                <span b-9bvyxychcn class="site-header-spec">OPC Unified Architecture - Part 20: File Transfer</span>
+                <form class="header-search" action="/specs/OPC-10000-20/search" method="get" role="search">
+                    <input b-9bvyxychcn type="search" name="q" placeholder="Search…" aria-label="Search this specification" />
+                    <button b-9bvyxychcn type="submit">Go</button>
+                </form>
+            <a b-9bvyxychcn class="header-report" href="mailto:webmaster@opcfoundation.org?subject=Online%20Reference%20Problem%20Report&amp;body=Current%20page%3A%20https%3A%2F%2Freference.opcfoundation.org%2Fspecs%2FOPC-10000-20%2Ffull" title="Report Problem" aria-label="Report Problem">
+                <svg b-9bvyxychcn viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+                    <path b-9bvyxychcn fill="currentColor" d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+        <div b-9bvyxychcn class="spec-layout">
+            <nav b-9bvyxychcn id="toc-pane" class="toc-pane" aria-label="Table of contents">
+                        <a b-9bvyxychcn class="version-badge" href="/specs/OPC-10000-20">v1.05.06</a>
+                <ul class="toc-list"><li><a href="#1"><span class="toc-num">1</span><span class="toc-title">Scope</span></a></li><li><a href="#2"><span class="toc-num">2</span><span class="toc-title">Normative references</span></a></li><li><a href="#3"><span class="toc-num">3</span><span class="toc-title">Terms, definitions, abbreviated terms and conventions</span></a><ul><li><a href="#3.1"><span class="toc-num">3.1</span><span class="toc-title">Terms and definitions</span></a></li></ul></li><li><a href="#4"><span class="toc-num">4</span><span class="toc-title">File Transfer Model</span></a><ul><li><a href="#4.1"><span class="toc-num">4.1</span><span class="toc-title">Overview</span></a></li><li><a href="#4.2"><span class="toc-num">4.2</span><span class="toc-title">FileType</span></a><ul><li><a href="#4.2.1"><span class="toc-num">4.2.1</span><span class="toc-title">General</span></a></li><li><a href="#4.2.2"><span class="toc-num">4.2.2</span><span class="toc-title">Open</span></a></li><li><a href="#4.2.3"><span class="toc-num">4.2.3</span><span class="toc-title">Close</span></a></li><li><a href="#4.2.4"><span class="toc-num">4.2.4</span><span class="toc-title">Read</span></a></li><li><a href="#4.2.5"><span class="toc-num">4.2.5</span><span class="toc-title">Write</span></a></li><li><a href="#4.2.6"><span class="toc-num">4.2.6</span><span class="toc-title">GetPosition</span></a></li><li><a href="#4.2.7"><span class="toc-num">4.2.7</span><span class="toc-title">SetPosition</span></a></li></ul></li><li><a href="#4.3"><span class="toc-num">4.3</span><span class="toc-title">File System</span></a><ul><li><a href="#4.3.1"><span class="toc-num">4.3.1</span><span class="toc-title">FileDirectoryType</span></a></li><li><a href="#4.3.2"><span class="toc-num">4.3.2</span><span class="toc-title">FileSystem Object</span></a></li><li><a href="#4.3.3"><span class="toc-num">4.3.3</span><span class="toc-title">CreateDirectory</span></a></li><li><a href="#4.3.4"><span class="toc-num">4.3.4</span><span class="toc-title">CreateFile</span></a></li><li><a href="#4.3.5"><span class="toc-num">4.3.5</span><span class="toc-title">Delete</span></a></li><li><a href="#4.3.6"><span class="toc-num">4.3.6</span><span class="toc-title">MoveOrCopy</span></a></li></ul></li><li><a href="#4.4"><span class="toc-num">4.4</span><span class="toc-title">Temporary file transfer</span></a><ul><li><a href="#4.4.1"><span class="toc-num">4.4.1</span><span class="toc-title">TemporaryFileTransferType</span></a></li><li><a href="#4.4.2"><span class="toc-num">4.4.2</span><span class="toc-title">File transfer sequences</span></a></li><li><a href="#4.4.3"><span class="toc-num">4.4.3</span><span class="toc-title">GenerateFileForRead</span></a></li><li><a href="#4.4.4"><span class="toc-num">4.4.4</span><span class="toc-title">GenerateFileForWrite</span></a></li><li><a href="#4.4.5"><span class="toc-num">4.4.5</span><span class="toc-title">CloseAndCommit</span></a></li><li><a href="#4.4.6"><span class="toc-num">4.4.6</span><span class="toc-title">FileTransferStateMachineType</span></a></li><li><a href="#4.4.7"><span class="toc-num">4.4.7</span><span class="toc-title">Reset</span></a></li></ul></li></ul></li></ul>
+            </nav>
+            <div b-9bvyxychcn id="toc-resizer" class="toc-resizer" role="separator" aria-orientation="vertical"
+                 aria-controls="toc-pane" aria-label="Resize table of contents" tabindex="0"
+                 aria-valuemin="180" aria-valuemax="900"
+                 title="Drag to resize · double-click to reset"></div>
+            <div b-9bvyxychcn class="toc-backdrop" aria-hidden="true"></div>
+            <main b-9bvyxychcn id="content" class="content-pane" role="main">
+                <article class="full-document">
+    <section id="1"><h2><span class="sec-number">1</span> Scope</h2><p>This part of the OPC Unified Architecture defines an Information Model. The Information Model describes the basic infrastructure to model file transfers.</p></section><section id="2"><h2><span class="sec-number">2</span> Normative references</h2><p>The following documents, in whole or in part, are normatively referenced in this document and are indispensable for its application. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments and errata) applies.</p><p id="ref_uapart1">OPC 10000-1, <em data-term="opc unified architecture - part 1: concepts" id="t-1">OPC Unified Architecture - Part 1: Concepts</em></p><div class="ref-list"><div class="ref-entry" id="ref_uapart3"><div class="ref-citation">OPC 10000-3, <em data-term="opc unified architecture - part 3: address space model" id="t-2">OPC Unified Architecture - Part 3: Address Space Model</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part3/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part3/</a></div></div><div class="ref-entry" id="ref_uapart4"><div class="ref-citation">OPC 10000-4, <em data-term="opc unified architecture - part 4: services" id="t-3">OPC Unified Architecture - Part 4: Services</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part4/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part4/</a></div></div><div class="ref-entry" id="ref_uapart5"><div class="ref-citation">OPC 10000-5, <em data-term="opc unified architecture - part 5: information model" id="t-4">OPC Unified Architecture - Part 5: Information Model</em></div><div class="ref-link"><a href="http://www.opcfoundation.org/UA/Part5/" class="ext-link" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/UA/Part5/</a></div></div></div></section><section id="3"><h2><span class="sec-number">3</span> Terms, definitions, abbreviated terms and conventions</h2></section><section id="3.1"><h3><span class="sec-number">3.1</span> Terms and definitions</h3><p>For the purposes of this document, the terms and definitions given in <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart1" data-rid="ref_uapart1" href="/specs/OPC-10000-20/2#ref_uapart1">OPC 10000-1</a>, <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart3" data-rid="ref_uapart3" href="/specs/OPC-10000-20/2#ref_uapart3">OPC 10000-3</a> and <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-20/2#ref_uapart5">OPC 10000-5</a> apply.</p></section><section id="4"><h2><span class="sec-number">4</span> File Transfer Model</h2></section><section id="4.1"><h3><span class="sec-number">4.1</span> Overview</h3><p>This document describes an information model for file transfer. Files could be modelled in OPC UA as simple Variables using ByteStrings. However, the overall message size in OPC UA is limited due to resources and security issues (denial of service attacks). Only accessing parts of the array can lead to concurrency issues if one client is reading the array while others are manipulating it. Therefore, the <em data-term="objecttype filetype" id="t-1">ObjectType FileType</em> is defined representing a file with <em data-term="methods" id="t-2">Methods</em> to access the file. The life-cycle of a file stored on a hard disk and an instance of the <em data-term="filetype" id="t-3">FileType</em> representing the file in an OPC UA <em data-term="addressspace" id="t-4">AddressSpace</em> can be independent. </p><p>In addition to representing individual files this document also defines a way to represent a whole file system or a part of a file system. This can be done using the <em data-term="filedirectorytype" id="t-5">FileDirectoryType</em> in combination with the <em data-term="filetype" id="t-6">FileType</em>. The <em data-term="filedirectorytype" id="t-7">FileDirectoryType</em> provides <em data-term="methods" id="t-8">Methods</em> to create, delete, and move files and directories. The root of a file system or part of a file system is represented by an instance of the <em data-term="filedirectorytype" id="t-9">FileDirectoryType</em> with the <em data-term="browsename" id="t-10">BrowseName</em> <em data-term="filesystem" id="t-11">FileSystem</em>. All directories below the root directory are represented by instances of the <em data-term="filedirectorytype" id="t-12">FileDirectoryType</em> or a subtype. All files below the root directory are represented by instances of the <em data-term="filetype" id="t-13">FileType</em> or a subtype.</p><p>In different situations like transfer of configuration files or firmware update, the files are temporary, and an additional handshake is necessary to create the file for reading or to apply the file after writing it to the server. This use case is covered by the <em data-term="temporaryfiletransfertype" id="t-14">TemporaryFileTransferType</em> defined in this document.</p></section><section id="4.2"><h3><span class="sec-number">4.2</span> FileType</h3></section><section id="4.2.1"><h4><span class="sec-number">4.2.1</span> General</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="objecttype" id="t-1">ObjectType</em> defines a type for files. It is formally defined in <a class="xref" data-section-id="1de7c366-1c1b-42dd-821d-20c0c6dace16" data-anchor="tbl_1_filetype" data-rid="tbl_1_filetype" href="/specs/OPC-10000-20/4.2.1#tbl_1_filetype">Table 1</a>.</p><figure class="table-wrap" id="tbl_1_filetype"><figcaption>
+              Table 1 - FileType
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="6">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="6">FileType</td></tr><tr><td>IsAbstract</td><td colspan="6">False</td></tr></tbody></table><table><thead><tr><th colspan="2">
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Modelling</strong>
+                    <br />
+                    <strong>Rule</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of the BaseObjectType defined in <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-20/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td colspan="2">HasProperty</td><td>Variable</td><td>Size</td><td>UInt64</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td colspan="2">HasProperty</td><td>Variable</td><td>Writable</td><td>Boolean</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td colspan="2">HasProperty</td><td>Variable</td><td>UserWritable</td><td>Boolean</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td colspan="2">HasProperty</td><td>Variable</td><td>OpenCount</td><td>UInt16</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td colspan="2">HasProperty</td><td>Variable</td><td>MimeType</td><td>String</td><td>PropertyType</td><td>Optional</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>Open</td><td colspan="2">Defined in <a class="xref" data-section-id="591f41a1-6320-42ff-985b-8cb0615cc506" data-rid="sec_4-2-2_open" href="/specs/OPC-10000-20/4.2.2">4.2.2</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>Close</td><td colspan="2">Defined in <a class="xref" data-section-id="195387c8-3f0d-47f8-94ec-73e49ad4d462" data-rid="sec_4-2-3_close" href="/specs/OPC-10000-20/4.2.3">4.2.3</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>Read</td><td colspan="2">Defined in <a class="xref" data-section-id="96442fad-12c8-404d-8341-49f1c31b159f" data-rid="sec_4-2-4_read" href="/specs/OPC-10000-20/4.2.4">4.2.4</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>Write</td><td colspan="2">Defined in <a class="xref" data-section-id="d4287b10-0478-4b46-888c-292c6d52a1a7" data-rid="sec_4-2-5_write" href="/specs/OPC-10000-20/4.2.5">4.2.5</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>GetPosition</td><td colspan="2">Defined in <a class="xref" data-section-id="02fb88dc-d804-4041-8221-95fbbe5acaa0" data-rid="sec_4-2-6_getposition" href="/specs/OPC-10000-20/4.2.6">4.2.6</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>SetPosition</td><td colspan="2">Defined in <a class="xref" data-section-id="e6d139c6-b512-4bcf-a1f7-15aa3900ed1a" data-rid="sec_4-2-7_setposition" href="/specs/OPC-10000-20/4.2.7">4.2.7</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasProperty</td><td>Variable</td><td>MaxByteStringLength</td><td>UInt32</td><td>PropertyType</td><td>Optional</td></tr><tr><td colspan="2">HasProperty</td><td>Variable</td><td>LastModifiedTime</td><td>DateTime</td><td>PropertyType</td><td>Optional</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Base Info FileType Base</td></tr></tbody></table></figure><p>
+            <em data-term="size" id="t-2">Size</em> defines the size of the file in Bytes. When a file is opened for write, the size might not be accurate. If the <em data-term="server" id="t-3">Server</em> can not accurately determine the size of the file, the Size <em data-term="property" id="t-4">Property</em> shall be returned to a <em data-term="client" id="t-5">Client</em> with a <em data-term="statuscode" id="t-6">StatusCode</em> of <em data-term="bad_notsupported" id="t-7">Bad_NotSupported</em>.</p><p>
+            <em data-term="writable" id="t-8">Writable</em> indicates whether the file is writable. It does not take any user access rights into account, i.e., although the file is writable this may be restricted to a certain user / user group. The <em data-term="property" id="t-9">Property</em> does not consider whether the file is currently opened for writing by another client and thus currently locked and not writable by others.</p><p>
+            <em data-term="userwritable" id="t-10">UserWritable</em> indicates whether the file is writable taking user access rights into account. The Property does not consider whether the file is currently opened for writing by another client and thus currently locked and not writable by others.</p><p>
+            <em data-term="opencount" id="t-11">OpenCount</em> indicates the number of currently valid file handles on the file.</p><p>The optional <em data-term="property" id="t-12">Property</em> <em data-term="mimetype" id="t-13">MimeType</em> contains the media type of the file based on RFC 2046.</p><p>Note that all <em data-term="methods" id="t-14">Methods</em> on a file require a fileHandle, which is returned in the <em data-term="open" id="t-15">Open</em> <em data-term="method" id="t-16">Method</em>.</p><p>The optional <em data-term="maxbytestringlength property" id="t-17">MaxByteStringLength Property</em> indicates the maximum number of bytes of the read and write buffers. If this <em data-term="property" id="t-18">Property</em> is not present then the maximum size is defined by the <em data-term="maxbytestringlength" id="t-19">MaxByteStringLength</em> <em data-term="property" id="t-20">Property</em> of the <em data-term="servercapabilitiestype" id="t-21">ServerCapabilitiesType</em> defined in <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-20/2#ref_uapart5">OPC 10000-5</a>.</p><p>The optional <em data-term="lastmodifiedtime" id="t-22">LastModifiedTime</em> <em data-term="property" id="t-23">Property</em> indicates the time the file was last modified. The <em data-term="property" id="t-24">Property</em> shall be updated whenever the <em data-term="server" id="t-25">Server</em> detects that the file has changed.</p></section><section id="4.2.2"><h4><span class="sec-number">4.2.2</span> Open</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="open" id="t-1">Open </em>is used to open a file represented by an <em data-term="object" id="t-2">Object</em> of FileType. When a client opens a file it gets a file handle that is valid while the session is open. Clients shall use the Close <em data-term="method" id="t-3">Method</em> to release the handle when they do not need access to the file anymore. Clients can open the same file several times for read. A request to open for writing shall return Bad_NotWritable when the file is already opened. A request to open for reading shall return Bad_NotReadable when the file is already opened for writing.</p><p>Signature</p><pre><code>	Open(
+		 [in] Byte mode
+		 [out] UInt32 fileHandle
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>mode</td><td><p>Indicates whether the file should be opened only for read operations or for read and write operations and where the initial position is set. </p><p>The <em data-term="mode" id="t-4">mode</em> is an 8-bit unsigned integer used as bit mask with the structure defined in the following table:</p><p></p><table><thead><tr><th>Field</th><th>Bit</th><th>Description</th></tr></thead><tbody><tr><td>Read</td><td>0</td><td>The file is opened for reading. If this bit is not set the Read Method cannot be executed.</td></tr><tr><td>Write</td><td>1</td><td>The file is opened for writing. If this bit is not set the Write Method cannot be executed.</td></tr><tr><td>EraseExisting</td><td>2</td><td>This bit can only be set if the file is opened for writing (Write bit is set). The existing content of the file is erased and an empty file is provided.</td></tr><tr><td>Append</td><td>3</td><td>When the Append bit is set the file is opened at end of the file, otherwise at begin of the file. The SetPosition Method can be used to change the position.</td></tr><tr><td>Reserved</td><td>4:7</td><td>Reserved for future use. Shall always be zero.</td></tr></tbody></table><p></p><p></p></td></tr><tr><td>fileHandle</td><td>A handle for the file used in other method calls indicating not the file (this is done by the Object of the Method call) but the access request and thus the position in the file. The fileHandle is generated by the server and is unique for the Session. Clients cannot transfer the fileHandle to another Session but need to get a new fileHandle by calling the Open Method.</td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_NotReadable</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. File might be locked and thus not readable.</td></tr><tr><td>Bad_NotWritable</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>Bad_InvalidState</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. The file is locked and thus not writable.</td></tr><tr><td>Bad_InvalidArgument</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. Mode setting is invalid.</td></tr><tr><td>Bad_NotFound</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>Bad_UnexpectedError</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="591f41a1-6320-42ff-985b-8cb0615cc506" data-anchor="tbl_2_open-method-addressspace-definition" data-rid="tbl_2_open-method-addressspace-definition" href="/specs/OPC-10000-20/4.2.2#tbl_2_open-method-addressspace-definition">Table 2</a> specifies the <em data-term="addressspace" id="t-5">AddressSpace</em> representation for the <em data-term="open" id="t-6">Open</em> <em data-term="method" id="t-7">Method</em>.</p><figure class="table-wrap" id="tbl_2_open-method-addressspace-definition"><figcaption>
+              Table 2 - Open Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">Open</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileType Base</td></tr></tbody></table></figure></section><section id="4.2.3"><h4><span class="sec-number">4.2.3</span> Close</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="close" id="t-1">Close </em>is used to close a file represented by a FileType. When a client closes a file, the handle becomes invalid.</p><p>Signature</p><pre><code>	Close(
+		 [in] UInt32 fileHandle
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>fileHandle</td><td>A handle indicating the access request and thus indirectly the position inside the file.</td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_InvalidArgument</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. Invalid file handle in call.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="195387c8-3f0d-47f8-94ec-73e49ad4d462" data-anchor="tbl_3_close-method-addressspace-definition" data-rid="tbl_3_close-method-addressspace-definition" href="/specs/OPC-10000-20/4.2.3#tbl_3_close-method-addressspace-definition">Table 3</a> specifies the <em data-term="addressspace" id="t-2">AddressSpace</em> representation for the <em data-term="close" id="t-3">Close</em> <em data-term="method" id="t-4">Method</em>. </p><figure class="table-wrap" id="tbl_3_close-method-addressspace-definition"><figcaption>
+              Table 3 - Close Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">Close</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileType Base</td></tr></tbody></table></figure></section><section id="4.2.4"><h4><span class="sec-number">4.2.4</span> Read</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="read" id="t-1">Read </em>is used to read a part of the file starting from the current file position. The file position is advanced by the number of bytes read.</p><p>Signature</p><pre><code>	Read(
+		 [in] UInt32 fileHandle
+		 [in] Int32 length
+		 [out] ByteString data
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>fileHandle</td><td>A handle indicating the access request and thus indirectly the position inside the file.</td></tr><tr><td>Length</td><td><p>Defines the length in bytes that should be returned in data, starting from the current position of the file handle. If the end of file is reached all data until the end of the file is returned. The <em data-term="server" id="t-2">Server</em> is allowed to return less data than specified length.</p><p>Only positive values are allowed.</p></td></tr><tr><td>Data</td><td>Contains the returned data of the file. If the ByteString is empty it indicates that the end of the file is reached.</td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_InvalidArgument</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> Invalid file handle in call or non-positive length.</td></tr><tr><td>Bad_UnexpectedError</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. </td></tr><tr><td>Bad_InvalidState</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. File was not opened for read access.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="96442fad-12c8-404d-8341-49f1c31b159f" data-anchor="tbl_4_read-method-addressspace-definition" data-rid="tbl_4_read-method-addressspace-definition" href="/specs/OPC-10000-20/4.2.4#tbl_4_read-method-addressspace-definition">Table 4</a> specifies the <em data-term="addressspace" id="t-3">AddressSpace</em> representation for the <em data-term="read" id="t-4">Read</em> <em data-term="method" id="t-5">Method</em>. </p><figure class="table-wrap" id="tbl_4_read-method-addressspace-definition"><figcaption>
+              Table 4 - Read Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">Read</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileType Base</td></tr></tbody></table></figure></section><section id="4.2.5"><h4><span class="sec-number">4.2.5</span> Write</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="write" id="t-1">Write </em>is used to write a part of the file starting from the current file position. The file position is advanced by the number of bytes written.</p><p>Signature</p><pre><code>	Write(
+		 [in] UInt32 fileHandle
+		 [in] ByteString data
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>fileHandle</td><td>A handle indicating the access request and thus indirectly the position inside the file.</td></tr><tr><td>data</td><td><p>Contains the data to be written at the position of the file. It is server-dependent whether the written data are persistently stored if the session is ended without calling the Close Method with the fileHandle.</p><p>Writing an empty or null <em data-term="bytestring" id="t-2">ByteString</em> returns a Good result code without any affect on the file.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_InvalidArgument</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. Invalid file handle in call.</td></tr><tr><td>Bad_NotWritable</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. File might be locked and thus not writable.</td></tr><tr><td>Bad_InvalidState</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. File was not opened for write access.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="d4287b10-0478-4b46-888c-292c6d52a1a7" data-anchor="tbl_5_write-method-addressspace-definition" data-rid="tbl_5_write-method-addressspace-definition" href="/specs/OPC-10000-20/4.2.5#tbl_5_write-method-addressspace-definition">Table 5</a> specifies the <em data-term="addressspace" id="t-3">AddressSpace</em> representation for the <em data-term="write" id="t-4">Write</em> <em data-term="method" id="t-5">Method</em>. </p><figure class="table-wrap" id="tbl_5_write-method-addressspace-definition"><figcaption>
+              Table 5 - Write Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">Write</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileType Base</td></tr></tbody></table></figure></section><section id="4.2.6"><h4><span class="sec-number">4.2.6</span> GetPosition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="getposition" id="t-1">GetPosition </em>is used to provide the current position of the file handle.</p><p>Signature</p><pre><code>	GetPosition(
+		 [in] UInt32 fileHandle
+		 [out] UInt64 position
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>fileHandle</td><td>A handle indicating the access request and thus indirectly the position inside the file.</td></tr><tr><td>Position</td><td>The position of the fileHandle in the file. If a Read or Write is called it starts at that position.</td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_InvalidArgument</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. Invalid file handle in call.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="02fb88dc-d804-4041-8221-95fbbe5acaa0" data-anchor="tbl_6_getposition-method-addressspace-definition" data-rid="tbl_6_getposition-method-addressspace-definition" href="/specs/OPC-10000-20/4.2.6#tbl_6_getposition-method-addressspace-definition">Table 6</a> specifies the <em data-term="addressspace" id="t-2">AddressSpace</em> representation for the <em data-term="getposition" id="t-3">GetPosition</em> <em data-term="method" id="t-4">Method</em>. </p><figure class="table-wrap" id="tbl_6_getposition-method-addressspace-definition"><figcaption>
+              Table 6 - GetPosition Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">GetPosition</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileType Base</td></tr></tbody></table></figure></section><section id="4.2.7"><h4><span class="sec-number">4.2.7</span> SetPosition</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="setposition" id="t-1">SetPosition </em>is used to set the current position of the file handle. </p><p>Signature</p><pre><code>	SetPosition(
+		 [in] UInt32 fileHandle
+		 [in] UInt64 position
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>fileHandle</td><td>A handle indicating the access request and thus indirectly the position inside the file.</td></tr><tr><td>Position</td><td>The position to be set for the fileHandle in the file. If a Read or Write is called it starts at that position. If the position is higher than the file size the position is set to the end of the file.</td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_InvalidArgument</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. Invalid file handle in call.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="e6d139c6-b512-4bcf-a1f7-15aa3900ed1a" data-anchor="tbl_7_setposition-method-addressspace-definition" data-rid="tbl_7_setposition-method-addressspace-definition" href="/specs/OPC-10000-20/4.2.7#tbl_7_setposition-method-addressspace-definition">Table 7</a> specifies the <em data-term="addressspace" id="t-2">AddressSpace</em> representation for the <em data-term="setposition" id="t-3">SetPosition</em> <em data-term="method" id="t-4">Method</em>. </p><figure class="table-wrap" id="tbl_7_setposition-method-addressspace-definition"><figcaption>
+              Table 7 - SetPosition Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">SetPosition</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileType Base</td></tr></tbody></table></figure></section><section id="4.3"><h3><span class="sec-number">4.3</span> File System</h3></section><section id="4.3.1"><h4><span class="sec-number">4.3.1</span> FileDirectoryType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="objecttype" id="t-1">ObjectType</em> defines a type for the representation of file directories. It is formally defined in <a class="xref" data-section-id="9f79f10d-9200-4ce1-a206-202d4def9f9a" data-anchor="tbl_8_filedirectorytype" data-rid="tbl_8_filedirectorytype" href="/specs/OPC-10000-20/4.3.1#tbl_8_filedirectorytype">Table 8</a>.</p><p>It is expected that OPC UA <em data-term="servers" id="t-2">Servers</em> will create vendor-specific subtypes of the <em data-term="filedirectorytype" id="t-3">FileDirectoryType</em> with additional functionalities like <em data-term="methods" id="t-4">Methods</em> for creating symbolic links or setting access permissions. OPC UA <em data-term="clients" id="t-5">Clients</em> providing specialized file transfer user interfaces should be prepared to expose such additional <em data-term="methods" id="t-6">Methods</em> to the user.</p><figure class="table-wrap" id="tbl_8_filedirectorytype"><figcaption>
+              Table 8 - FileDirectoryType
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="6">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="6">FileDirectoryType</td></tr><tr><td>IsAbstract</td><td colspan="6">False</td></tr></tbody></table><table><thead><tr><th colspan="2">
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Modelling Rule</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of the FolderType defined in <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-20/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td colspan="2">Organizes</td><td>Object</td><td>&lt;FileDirectoryName&gt;</td><td></td><td>FileDirectoryType</td><td>OptionalPlaceholder</td></tr><tr><td colspan="2">Organizes</td><td>Object</td><td>&lt;FileName&gt;</td><td></td><td>FileType</td><td>OptionalPlaceholder</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>CreateDirectory</td><td colspan="2">Defined in <a class="xref" data-section-id="a3a87af2-a051-4674-89fc-901c3d4629f4" data-rid="sec_4-3-3_createdirectory" href="/specs/OPC-10000-20/4.3.3">4.3.3</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>CreateFile</td><td colspan="2">Defined in <a class="xref" data-section-id="9d862b92-fe2f-40fd-9763-49f376631a0c" data-rid="sec_4-3-4_createfile" href="/specs/OPC-10000-20/4.3.4">4.3.4</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>Delete</td><td colspan="2">Defined in <a class="xref" data-section-id="63bda1f8-0c55-44b1-92b3-13a6ce3e7e61" data-rid="sec_4-3-5_delete" href="/specs/OPC-10000-20/4.3.5">4.3.5</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>MoveOrCopy</td><td colspan="2">Defined in <a class="xref" data-section-id="a06e6d4b-5ca7-47d7-b397-f0caa32144ea" data-rid="sec_4-3-6_moveorcopy" href="/specs/OPC-10000-20/4.3.6">4.3.6</a></td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Base Info FileDirectoryType Base</td></tr></tbody></table></figure><p>Instances of the <em data-term="objecttype" id="t-7">ObjectType</em> contain a list of <em data-term="filedirectorytype" id="t-8">FileDirectoryType</em> <em data-term="objects" id="t-9">Objects</em> representing the subdirectories of the file directory represented by the instance of this <em data-term="objecttype" id="t-10">ObjectType</em>.</p><p>Instances of the <em data-term="objecttype" id="t-11">ObjectType</em> contain a list of <em data-term="filetype" id="t-12">FileType</em> <em data-term="objects" id="t-13">Objects</em> representing the files in the file directory represented by the instance of this <em data-term="objecttype" id="t-14">ObjectType</em>.</p></section><section id="4.3.2"><h4><span class="sec-number">4.3.2</span> FileSystem Object</h4><p>The support of file directory structures is declared by aggregating an instance of the <em data-term="filedirectorytype" id="t-1">FileDirectoryType</em> with the <em data-term="browsename" id="t-2">BrowseName</em> <em data-term="filesystem" id="t-3">FileSystem</em> as illustrated in <a class="xref" data-section-id="4b479dc1-1ded-41f6-9e7a-cf4d9ed794e5" data-anchor="fig_1_filesystem-example" data-rid="fig_1_filesystem-example" href="/specs/OPC-10000-20/4.3.2#fig_1_filesystem-example">Figure 1</a>.</p><figure id="fig_1_filesystem-example"><img class="figure-img" src="/img/0784d10fa8a5605dbfe982694e94a4c865115aa9b3d1fe185231f8efecc771c8.png" alt="" /><figcaption>Figure 1 - FileSystem example</figcaption></figure><p>The <em data-term="object" id="t-4">Object</em> representing the root of a file directory structure shall have the <em data-term="browsename" id="t-5">BrowseName</em> <em data-term="filesystem" id="t-6">FileSystem</em>. An OPC UA <em data-term="server" id="t-7">Server</em> may have different <em data-term="filesystem" id="t-8">FileSystem</em> <em data-term="objects" id="t-9">Objects</em> in the <em data-term="addressspace" id="t-10">AddressSpace</em>. <em data-term="hascomponent" id="t-11">HasComponent</em> is used to reference a <em data-term="filesystem" id="t-12">FileSystem</em> from aggregating <em data-term="objects" id="t-13">Objects</em> like the <em data-term="objects" id="t-14">Objects</em> <em data-term="folder" id="t-15">Folder</em> or the <em data-term="object" id="t-16">Object</em> representing a device.</p></section><section id="4.3.3"><h4><span class="sec-number">4.3.3</span> CreateDirectory</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="createdirectory" id="t-1">CreateDirectory </em>is used to create a new <em data-term="filedirectorytype object" id="t-2">FileDirectoryType Object</em> organized by this <em data-term="object" id="t-3">Object</em>.</p><p>Signature</p><pre><code>	CreateDirectory(
+		 [in] String 	directoryName
+		 [out] NodeId 	directoryNodeId
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>directoryName</td><td><p>The name of the directory to create. The name is used for the BrowseName and DisplayName of the directory object and also for the directory in the file system.</p><p>For the BrowseName, the directoryName is used for the name part of the QualifiedName. The namespace index is Server specific.</p><p>For the DisplayName, the directoryName is used for the text part of the LocalizedText. The locale part is Server specific.</p></td></tr><tr><td>directoryNodeId</td><td>The NodeId of the created directory Object.</td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_BrowseNameDuplicated</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. A directory with the name already exists.</td></tr><tr><td>Bad_UserAccessDenied</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="a3a87af2-a051-4674-89fc-901c3d4629f4" data-anchor="tbl_9_createdirectory-method-addressspace-definition" data-rid="tbl_9_createdirectory-method-addressspace-definition" href="/specs/OPC-10000-20/4.3.3#tbl_9_createdirectory-method-addressspace-definition">Table 9</a> specifies the <em data-term="addressspace" id="t-4">AddressSpace</em> representation for the <em data-term="createdirectory" id="t-5">CreateDirectory</em> <em data-term="method" id="t-6">Method</em>. </p><figure class="table-wrap" id="tbl_9_createdirectory-method-addressspace-definition"><figcaption>
+              Table 9 - CreateDirectory Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">CreateDirectory</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileDirectoryType Base</td></tr></tbody></table></figure></section><section id="4.3.4"><h4><span class="sec-number">4.3.4</span> CreateFile</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="createfile" id="t-1">CreateFile </em>is used to create a new <em data-term="filetype object" id="t-2">FileType Object</em> organized by this <em data-term="object" id="t-3">Object</em>. The created file can be written using the <em data-term="write" id="t-4">Write</em> <em data-term="method" id="t-5">Method</em> of the <em data-term="filetype" id="t-6">FileType</em>.</p><p>Signature</p><pre><code>	CreateFile(
+		 [in] String 	fileName
+		 [in] Boolean 	requestFileOpen
+		 [out] NodeId 	fileNodeId
+		 [out] UInt32 	fileHandle
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>fileName</td><td><p>The name of the file to create. The name is used for the BrowseName and DisplayName of the file object and also for the file in the file system.</p><p>For the BrowseName, the fileName is used for the name part of the QualifiedName. The namespace index is Server specific.</p><p>For the DisplayName, the fileName is used for the text part of the LocalizedText. The locale part is Server specific.</p></td></tr><tr><td>requestFileOpen</td><td>Flag indicating if the new file should be opened with the Write and Read bits set in the open mode after the creation of the file. If the flag is set to True, the file is created and opened for writing. If the flag is set to False, the file is just created.</td></tr><tr><td>fileNodeId</td><td>The NodeId of the created file Object.</td></tr><tr><td>fileHandle</td><td><p>The fileHandle is returned if the requestFileOpen is set to True.</p><p>The fileNodeId and the fileHandle can be used to access the new file through the FileType Object representing the new file.</p><p>If requestFileOpen is set to False, the returned value shall be 0 and shall be ignored by the caller.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_BrowseNameDuplicated</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. A file with the name already exists.</td></tr><tr><td>Bad_UserAccessDenied</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="9d862b92-fe2f-40fd-9763-49f376631a0c" data-anchor="tbl_10_createfile-method-addressspace-definition" data-rid="tbl_10_createfile-method-addressspace-definition" href="/specs/OPC-10000-20/4.3.4#tbl_10_createfile-method-addressspace-definition">Table 10</a> specifies the <em data-term="addressspace" id="t-7">AddressSpace</em> representation for the <em data-term="createfile" id="t-8">CreateFile</em> <em data-term="method" id="t-9">Method</em>. </p><figure class="table-wrap" id="tbl_10_createfile-method-addressspace-definition"><figcaption>
+              Table 10 - CreateFile Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">CreateFile</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileDirectoryType Base</td></tr></tbody></table></figure></section><section id="4.3.5"><h4><span class="sec-number">4.3.5</span> Delete</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="delete" id="t-1">Delete </em>is used to delete a file or directory organized by this <em data-term="object" id="t-2">Object</em>.</p><p>Signature</p><pre><code>	Delete(
+		 [in] NodeId objectToDelete
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>objectToDelete</td><td><p>The NodeId of the file or directory to delete. </p><p>In the case of a directory, all file and directory Objects below the directory to delete are deleted recursively.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_NotFound</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. A file or directory with the provided NodeId is not organized by this object.</td></tr><tr><td>Bad_InvalidState</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. The file or directory is locked and thus cannot be deleted.</td></tr><tr><td>Bad_UserAccessDenied</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="63bda1f8-0c55-44b1-92b3-13a6ce3e7e61" data-anchor="tbl_11_delete-method-addressspace-definition" data-rid="tbl_11_delete-method-addressspace-definition" href="/specs/OPC-10000-20/4.3.5#tbl_11_delete-method-addressspace-definition">Table 11</a> specifies the <em data-term="addressspace" id="t-3">AddressSpace</em> representation for the <em data-term="delete" id="t-4">Delete</em> <em data-term="method" id="t-5">Method</em>. </p><figure class="table-wrap" id="tbl_11_delete-method-addressspace-definition"><figcaption>
+              Table 11 - Delete Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">Delete</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileDirectoryType Base</td></tr></tbody></table></figure></section><section id="4.3.6"><h4><span class="sec-number">4.3.6</span> MoveOrCopy</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="moveorcopy" id="t-1">MoveOrCopy </em>is used to move or copy a file or directory organized by this <em data-term="object" id="t-2">Object</em> to another directory or to rename a file or directory.</p><p>Signature</p><pre><code>	MoveOrCopy(
+		 [in] NodeId 	objectToMoveOrCopy
+		 [in] NodeId 	targetDirectory
+		 [in] Boolean 	createCopy
+		 [in] String 	newName
+		 [out] NodeId 	newNodeId
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>objectToMoveOrCopy</td><td>The NodeId of the file or directory to move or copy.</td></tr><tr><td>targetDirectory</td><td>The NodeId of the target directory of the move or copy command. If the file or directory is just renamed, the targetDirectory matches the ObjectId passed to the method call.</td></tr><tr><td>createCopy</td><td>A flag indicating if a copy of the file or directory should be created at the target directory.</td></tr><tr><td>newName</td><td>The new name of the file or directory in the new location. If the string is empty, the name is unchanged.</td></tr><tr><td>newNodeId</td><td>The NodeId of the moved or copied object. Even if the Object is moved, the Server may return a new NodeId.</td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_BrowseNameDuplicated</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. A file or directory with the name already exists.</td></tr><tr><td>Bad_NotFound</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. A file or directory with the provided NodeId is not organized by this object.</td></tr><tr><td>Bad_InvalidState</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. The file or directory is locked and thus cannot be moved or copied.</td></tr><tr><td>Bad_UserAccessDenied</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="a06e6d4b-5ca7-47d7-b397-f0caa32144ea" data-anchor="tbl_12_moveorcopy-method-addressspace-definition" data-rid="tbl_12_moveorcopy-method-addressspace-definition" href="/specs/OPC-10000-20/4.3.6#tbl_12_moveorcopy-method-addressspace-definition">Table 12</a> specifies the <em data-term="addressspace" id="t-3">AddressSpace</em> representation for the <em data-term="moveorcopy" id="t-4">MoveOrCopy</em> <em data-term="method" id="t-5">Method</em>. </p><figure class="table-wrap" id="tbl_12_moveorcopy-method-addressspace-definition"><figcaption>
+              Table 12 - MoveOrCopy Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">MoveOrCopy</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info FileDirectoryType Base</td></tr></tbody></table></figure></section><section id="4.4"><h3><span class="sec-number">4.4</span> Temporary file transfer</h3></section><section id="4.4.1"><h4><span class="sec-number">4.4.1</span> TemporaryFileTransferType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>This <em data-term="objecttype" id="t-1">ObjectType</em> defines a type for the representation of temporary file transfers. It is formally defined in <a class="xref" data-section-id="00768f46-74e0-41e2-9206-336e450c0f77" data-anchor="tbl_13_temporaryfiletransfertype" data-rid="tbl_13_temporaryfiletransfertype" href="/specs/OPC-10000-20/4.4.1#tbl_13_temporaryfiletransfertype">Table 13</a>. The <em data-term="methods" id="t-2">Methods</em> <em data-term="generatefileforread" id="t-3">GenerateFileForRead</em> or <em data-term="generatefileforwrite" id="t-4">GenerateFileForWrite</em> generate a temporary <em data-term="filetype" id="t-5">FileType</em> <em data-term="object" id="t-6">Object</em> that is not browsable in the <em data-term="addressspace" id="t-7">AddressSpace</em> and can only be accessed with the <em data-term="nodeid" id="t-8">NodeId</em> and <em data-term="filehandle" id="t-9">FileHandle</em> returned by the <em data-term="methods" id="t-10">Methods</em> in the same <em data-term="session" id="t-11">Session</em>.<em data-term="" id="t-12"> </em>This <em data-term="object" id="t-13">Object</em> is used to transfer the temporary file between OPC UA <em data-term="client" id="t-14">Client</em> and <em data-term="server" id="t-15">Server</em>. A file may be readonly, writeonly or readable and writable.</p><figure class="table-wrap" id="tbl_13_temporaryfiletransfertype"><figcaption>
+              Table 13 - TemporaryFileTransferType
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="6">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="6">TemporaryFileTransferType</td></tr><tr><td>IsAbstract</td><td colspan="6">False</td></tr></tbody></table><table><thead><tr><th colspan="2">
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Modelling Rule</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of the BaseObjectType defined in <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart5" data-rid="ref_uapart5" href="/specs/OPC-10000-20/2#ref_uapart5">OPC 10000-5</a></td></tr><tr><td colspan="2">HasProperty</td><td>Variable</td><td>ClientProcessingTimeout</td><td>Duration</td><td>PropertyType</td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>GenerateFileForRead</td><td colspan="2">Defined in <a class="xref" data-section-id="8bbcaa0f-bb21-403a-9943-ac92c300fb81" data-rid="sec_4-4-3_generatefileforread" href="/specs/OPC-10000-20/4.4.3">4.4.3</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>GenerateFileForWrite</td><td colspan="2">Defined in <a class="xref" data-section-id="ed7c4272-af82-4e5e-8f44-3684bb507091" data-rid="sec_4-4-4_generatefileforwrite" href="/specs/OPC-10000-20/4.4.4">4.4.4</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>CloseAndCommit</td><td colspan="2">Defined in <a class="xref" data-section-id="adf58953-d0c9-473a-90c1-5c56611bc3c3" data-rid="sec_4-4-5_closeandcommit" href="/specs/OPC-10000-20/4.4.5">4.4.5</a></td><td>Mandatory</td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>&lt;TransferState&gt;</td><td></td><td>FileTransferStateMachineType</td><td>OptionalPlaceholder</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Base Info TemporaryFileTransferType Base</td></tr></tbody></table></figure><p>The <em data-term="property clientprocessingtimeout" id="t-16">Property ClientProcessingTimeout</em> defines the maximum time in milliseconds the <em data-term="server" id="t-17">Server</em> accepts between <em data-term="method" id="t-18">Method</em> calls necessary to complete a file read transfer or a file write transfer transaction. This includes the <em data-term="method" id="t-19">Method</em> calls to read or write the file content from the virtual temporary <em data-term="filetype object" id="t-20">FileType Object</em>. If the <em data-term="client" id="t-21">Client</em> exceeds the timeout between <em data-term="method" id="t-22">Method</em> calls, the <em data-term="server" id="t-23">Server</em> may close the file and cancel the corresponding transfer transaction. Any open temporary transfer file shall be deleted if the <em data-term="session" id="t-24">Session</em> used to create the file is no longer valid.</p><p>The <em data-term="transferstate objects" id="t-25">TransferState Objects</em> are used to expose the state of a transfer transaction in the case that the preparation of a file for reading or the processing of the file after writing completes asynchronous after the corresponding <em data-term="method" id="t-26">Method</em> execution. If the transactions are completed when the <em data-term="method" id="t-27">Method</em> is returned, the optional <em data-term="transferstate objects" id="t-28">TransferState Objects</em> are not available. A <em data-term="server" id="t-29">Server</em> may allow more than one parallel read transfer. A <em data-term="server" id="t-30">Server</em> may not allow more than one write transfer or a parallel read and writer transfer.</p></section><section id="4.4.2"><h4><span class="sec-number">4.4.2</span> File transfer sequences</h4><p>The sequence of <em data-term="method" id="t-1">Method</em> calls necessary to execute a read file transfer transaction is illustrated in <a class="xref" data-section-id="e4971737-7004-4dc4-9237-8f0d9d22eb0d" data-anchor="fig_2_read-file-transfer-example-sequence" data-rid="fig_2_read-file-transfer-example-sequence" href="/specs/OPC-10000-20/4.4.2#fig_2_read-file-transfer-example-sequence">Figure 2</a>.</p><figure id="fig_2_read-file-transfer-example-sequence"><img class="figure-img" src="/img/c156db92cefe3fd5aab1ddbd832fc63bfae6ca741ac31000a92e984f141dfb2d.png" alt="" /><figcaption>Figure 2 - Read file transfer example sequence</figcaption></figure><p>The read file transfer transaction is started with the Method <em data-term="generatefileforread" id="t-2">GenerateFileForRead</em> defined by the <em data-term="temporaryfiletransfertype" id="t-3">TemporaryFileTransferType</em>. After a successful call of this <em data-term="method" id="t-4">Method</em>, the <em data-term="client" id="t-5">Client</em> reads the file content by calling the <em data-term="method read" id="t-6">Method Read</em> defined by the <em data-term="filetype" id="t-7">FileType</em> until the whole file is transferred from the <em data-term="server" id="t-8">Server</em> to the <em data-term="client" id="t-9">Client</em>. The transaction is completed by calling the <em data-term="method close" id="t-10">Method Close</em> defined by the <em data-term="filetype" id="t-11">FileType</em>.</p><p>The sequence of <em data-term="method" id="t-12">Method</em> calls necessary to execute a write file transfer transaction is illustrated in <a class="xref" data-section-id="e4971737-7004-4dc4-9237-8f0d9d22eb0d" data-anchor="fig_3_write-file-transfer-example-sequence" data-rid="fig_3_write-file-transfer-example-sequence" href="/specs/OPC-10000-20/4.4.2#fig_3_write-file-transfer-example-sequence">Figure 3</a>.</p><figure id="fig_3_write-file-transfer-example-sequence"><img class="figure-img" src="/img/d620c601521cb1c0b1823058f8802052d3c0c929eabf75bb9b84c128002b51ec.png" alt="" /><figcaption>Figure 3 - Write file transfer example sequence</figcaption></figure><p>The write file transfer transaction is started with the <em data-term="method" id="t-13">Method</em> <em data-term="startwritetransfer" id="t-14">StartWriteTransfer</em> defined by the <em data-term="temporaryfiletransfertype" id="t-15">TemporaryFileTransferType</em>. After a successful call of this <em data-term="method" id="t-16">Method</em>, the <em data-term="client" id="t-17">Client</em> writes the file content by calling the <em data-term="method write" id="t-18">Method Write</em> defined by the <em data-term="filetype" id="t-19">FileType</em> until the whole file is transferred from the <em data-term="client" id="t-20">Client </em>to the <em data-term="server" id="t-21">Server</em>. The transaction is completed by calling the <em data-term="method closeandcommit" id="t-22">Method CloseAndCommit</em> defined by the <em data-term="temporaryfiletransfertype" id="t-23">TemporaryFileTransferType</em>. If the <em data-term="client" id="t-24">Client</em> wants to abort the operation it uses the <em data-term="close method" id="t-25">Close Method</em> of the temporary <em data-term="filetype object" id="t-26">FileType Object</em>.</p></section><section id="4.4.3"><h4><span class="sec-number">4.4.3</span> GenerateFileForRead</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="generatefileforread" id="t-1">GenerateFileForRead</em> is used to start the read file transaction. A successful call of this <em data-term="method" id="t-2">Method</em> creates a temporary <em data-term="filetype object" id="t-3">FileType Object</em> with the file content and returns the <em data-term="nodeid" id="t-4">NodeId</em> of this <em data-term="object" id="t-5">Object</em> and the file handle to access the <em data-term="object" id="t-6">Object</em>.</p><p>Signature</p><pre><code>	GenerateFileForRead(
+		 [in]  BaseDataType 	generateOptions
+		 [out] NodeId 		fileNodeId
+		 [out] UInt32 		fileHandle
+		 [out] NodeId 		completionStateMachine
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>generateOptions</td><td><p>The optional parameter can be used to specify server specific file generation options. To allow such options, the <em data-term="server" id="t-7">Server</em> shall specify a concrete <em data-term="datatype" id="t-8">DataType</em> in the <em data-term="argument" id="t-9">Argument</em> <em data-term="structure" id="t-10">Structure</em> for this argument in the instance of the <em data-term="method" id="t-11">Method</em>.</p><p>If the <em data-term="datatype" id="t-12">DataType</em> is <em data-term="basedatatype" id="t-13">BaseDataType</em>, the Client shall pass Null for this argument.</p><p>Examples for concrete DataTypes are</p><p>	OptionSet	Used to provide a bit mask for file content selection</p><p>	String		Can be used to provide a string filter or a regular expression</p><p>	Structure	Can be used to provide a structure with create settings e.g. to 				create a report</p><p>	Enumeration	Can be used to provide a list of options</p></td></tr><tr><td>fileNodeId</td><td>NodeId of the temporary file.</td></tr><tr><td>fileHandle</td><td><p>The fileHandle of the opened <em data-term="transferfile" id="t-14">TransferFile</em>.</p><p>The fileHandle can be used to access the <em data-term="transferfile methods" id="t-15">TransferFile Methods</em> <em data-term="read" id="t-16">Read</em> and <em data-term="close" id="t-17">Close</em>.</p></td></tr><tr><td>completionStateMachine</td><td><p>If the creation of the file is completed asynchronous, the parameter returns the NodeId of the corresponding <em data-term="filetransferstatemachinetype object" id="t-18">FileTransferStateMachineType Object</em>.</p><p>If the creation of the file is already completed, the parameter is null.</p><p>If a <em data-term="filetransferstatemachinetype" id="t-19">FileTransferStateMachineType </em>Object NodeId is returned, the <em data-term="read" id="t-20">Read</em> Method of the file fails until the <em data-term="transferstate" id="t-21">TransferState</em> changed to <em data-term="readtransfer" id="t-22">ReadTransfer</em>.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_UserAccessDenied</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>Bad_NotReadable</td><td>The temporary <em data-term="filetype" id="t-23">FileType</em> <em data-term="object" id="t-24">Object</em> is writeonly and can not be generated for read.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="8bbcaa0f-bb21-403a-9943-ac92c300fb81" data-anchor="tbl_14_generatefileforread-method-addressspace-definition" data-rid="tbl_14_generatefileforread-method-addressspace-definition" href="/specs/OPC-10000-20/4.4.3#tbl_14_generatefileforread-method-addressspace-definition">Table 14</a> specifies the <em data-term="addressspace" id="t-25">AddressSpace</em> representation for the <em data-term="generatefileforread" id="t-26">GenerateFileForRead</em> <em data-term="method" id="t-27">Method</em>.</p><figure class="table-wrap" id="tbl_14_generatefileforread-method-addressspace-definition"><figcaption>
+              Table 14 - GenerateFileForRead Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">GenerateFileForRead</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info TemporaryFileTransferType Base</td></tr></tbody></table></figure></section><section id="4.4.4"><h4><span class="sec-number">4.4.4</span> GenerateFileForWrite</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="generatefileforwrite" id="t-1">GenerateFileForWrite</em> is used to start the write file transaction. A successful call of this <em data-term="method" id="t-2">Method</em> creates a temporary <em data-term="filetype object" id="t-3">FileType Object</em> and returns the <em data-term="nodeid" id="t-4">NodeId</em> of this <em data-term="object" id="t-5">Object</em> and the file handle to access the <em data-term="object" id="t-6">Object</em>.</p><p>Signature</p><pre><code>	GenerateFileForWrite(
+	 [in] BaseDataType	generateOptions
+		 [out] NodeId 		fileNodeId
+		 [out] UInt32 		fileHandle
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>generateOptions</td><td><p>The optional parameter can be used to specify server specific file generation options. To allow such options, the <em data-term="server" id="t-7">Server</em> shall specify a concrete <em data-term="datatype" id="t-8">DataType</em> in the <em data-term="argument" id="t-9">Argument</em> <em data-term="structure" id="t-10">Structure</em> for this argument in the instance of the <em data-term="method" id="t-11">Method</em>.</p><p>If the <em data-term="datatype" id="t-12">DataType</em> is <em data-term="basedatatype" id="t-13">BaseDataType</em>, the Client shall pass Null for this argument.</p><p>Examples for concrete DataTypes are</p><p>	OptionSet	Used to provide a bit mask for file use selection</p><p>	Structure	Can be used to provide a structure with create settings e.g. 					firmware update settings</p><p>	Enumeration	Can be used to provide a list of options like file handling options</p></td></tr><tr><td>fileNodeId</td><td>NodeId of the temporary file.</td></tr><tr><td>fileHandle</td><td><p>The fileHandle of the opened <em data-term="transferfile" id="t-14">TransferFile</em>.</p><p>The fileHandle can be used to access the <em data-term="transferfile methods" id="t-15">TransferFile Methods</em> <em data-term="write" id="t-16">Write</em> and <em data-term="close" id="t-17">Close</em>.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_UserAccessDenied</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>Bad_NotWritable</td><td>The temporary <em data-term="filetype" id="t-18">FileType</em> <em data-term="object" id="t-19">Object</em> is readonly and can not be generated for wirting.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="ed7c4272-af82-4e5e-8f44-3684bb507091" data-anchor="tbl_15_generatefileforwrite-method-addressspace-definition" data-rid="tbl_15_generatefileforwrite-method-addressspace-definition" href="/specs/OPC-10000-20/4.4.4#tbl_15_generatefileforwrite-method-addressspace-definition">Table 15</a> specifies the <em data-term="addressspace" id="t-20">AddressSpace</em> representation for the <em data-term="generatefileforwrite" id="t-21">GenerateFileForWrite</em> <em data-term="method" id="t-22">Method</em>. </p><figure class="table-wrap" id="tbl_15_generatefileforwrite-method-addressspace-definition"><figcaption>
+              Table 15 - GenerateFileForWrite Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5"><p>GenerateFileForWrite</p><p></p></td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info TemporaryFileTransferType Base</td></tr></tbody></table></figure></section><section id="4.4.5"><h4><span class="sec-number">4.4.5</span> CloseAndCommit</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="closeandcommit" id="t-1">CloseAndCommit</em> is used to apply the content of the written file and to delete the temporary file after the completion of the transaction.</p><p>Signature</p><pre><code>	CloseAndCommit(
+		 [in]  UInt32 		fileHandle
+		 [out] NodeId 		completionStateMachine
+		);</code></pre><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Argument</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>fileHandle</td><td>The fileHandle used to write the file.</td></tr><tr><td>completionStateMachine</td><td><p>If the processing of the file is completed asynchronous, the parameter returns the NodeId of the corresponding <em data-term="filetransferstatemachinetype object" id="t-2">FileTransferStateMachineType Object</em>.</p><p>If the processing of the file is already completed, the parameter is null.</p><p>If a <em data-term="filetransferstatemachinetype" id="t-3">FileTransferStateMachineType </em>Object NodeId is returned, the processing is in progress until the <em data-term="transferstate" id="t-4">TransferState</em> changed to <em data-term="idle" id="t-5">Idle</em>.</p></td></tr></tbody></table></figure><p>Method Result Codes (defined in Call Service)</p><figure class="table-wrap"><table><tbody><tr><td>
+                    <strong>Result Code</strong>
+                  </td><td>
+                    <strong>Description</strong>
+                  </td></tr><tr><td>Bad_UserAccessDenied</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description.</td></tr><tr><td>Bad_InvalidArgument</td><td>See <a class="xref" data-section-id="9dd1618c-fa4e-4f9d-824e-9456b4fc0f46" data-anchor="ref_uapart4" data-rid="ref_uapart4" href="/specs/OPC-10000-20/2#ref_uapart4">OPC 10000-4</a> for a general description. Invalid file handle in call.</td></tr></tbody></table></figure><p>
+            <a class="xref" data-section-id="adf58953-d0c9-473a-90c1-5c56611bc3c3" data-anchor="tbl_16_closeandcommit-method-addressspace-definition" data-rid="tbl_16_closeandcommit-method-addressspace-definition" href="/specs/OPC-10000-20/4.4.5#tbl_16_closeandcommit-method-addressspace-definition">Table 16</a> specifies the <em data-term="addressspace" id="t-6">AddressSpace</em> representation for the <em data-term="closeandcommit" id="t-7">CloseAndCommit</em> <em data-term="method" id="t-8">Method</em>. </p><figure class="table-wrap" id="tbl_16_closeandcommit-method-addressspace-definition"><figcaption>
+              Table 16 - CloseAndCommit Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">CloseAndCommit</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td>HasProperty</td><td>Variable</td><td>InputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr><tr><td>HasProperty</td><td>Variable</td><td>OutputArguments</td><td>Argument[] </td><td>PropertyType</td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="6">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">Base Info TemporaryFileTransferType Base</td></tr></tbody></table></figure></section><section id="4.4.6"><h4><span class="sec-number">4.4.6</span> FileTransferStateMachineType</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>The states of the file transfer state machine are shown in <a class="xref" data-section-id="c2492806-10f2-49fe-a113-1fcade6cd5a8" data-anchor="fig_4_file-transfer-states" data-rid="fig_4_file-transfer-states" href="/specs/OPC-10000-20/4.4.6#fig_4_file-transfer-states">Figure 4</a>.</p><figure id="fig_4_file-transfer-states"><img class="figure-img" src="/img/a092c293f56626d48d678ccdd5a1e797c281fa8c4244337bb2558241472a15c9.png" alt="" /><figcaption>Figure 4 - File transfer States</figcaption></figure><p>The <em data-term="filetransferstatemachinetype" id="t-1">FileTransferStateMachineType</em> and the related type are illustrated in <a class="xref" data-section-id="c2492806-10f2-49fe-a113-1fcade6cd5a8" data-anchor="fig_5_filetransferstatemachinetype" data-rid="fig_5_filetransferstatemachinetype" href="/specs/OPC-10000-20/4.4.6#fig_5_filetransferstatemachinetype">Figure 5</a>.</p><figure id="fig_5_filetransferstatemachinetype"><img class="figure-img" src="/img/7893aad4328979b7b2f18d550ef7aab33f625d0fd06ee2e6cf73ec483ef8998a.png" alt="" /><figcaption>Figure 5 - FileTransferStateMachineType</figcaption></figure><p>This <em data-term="objecttype" id="t-2">ObjectType</em> defines the StateMachine for asynchronous processing of temporary file transfers. It is formally defined in <a class="xref" data-section-id="c2492806-10f2-49fe-a113-1fcade6cd5a8" data-anchor="tbl_17_filetransferstatemachinetype" data-rid="tbl_17_filetransferstatemachinetype" href="/specs/OPC-10000-20/4.4.6#tbl_17_filetransferstatemachinetype">Table 17</a>. The transitions are formally defined in <a class="xref" data-section-id="c2492806-10f2-49fe-a113-1fcade6cd5a8" data-anchor="tbl_19_filetransferstatemachinetype-additional-references" data-rid="tbl_19_filetransferstatemachinetype-additional-references" href="/specs/OPC-10000-20/4.4.6#tbl_19_filetransferstatemachinetype-additional-references">Table 19</a>.</p><figure class="table-wrap" id="tbl_17_filetransferstatemachinetype"><figcaption>
+              Table 17 - FileTransferStateMachineType
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="6">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="6">FileTransferStateMachineType</td></tr><tr><td>IsAbstract</td><td colspan="6">False</td></tr></tbody></table><table><thead><tr><th colspan="2">
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName</strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>Modelling Rule</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Subtype of the FiniteStateMachineType defined in B.4.5.</td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>Idle</td><td></td><td>InitialStateType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ReadPrepare</td><td></td><td>StateType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ReadTransfer</td><td></td><td>StateType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ApplyWrite</td><td></td><td>StateType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>Error</td><td></td><td>StateType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>IdleToReadPrepare</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ReadPrepareToReadTransfer</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ReadTransferToIdle</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>IdleToApplyWrite</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ApplyWriteToIdle</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ReadPrepareToError</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ReadTransferToError</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ApplyWriteToError</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Object</td><td>ErrorToIdle</td><td></td><td>TransitionType</td><td></td></tr><tr><td colspan="2">HasComponent</td><td>Method</td><td>Reset</td><td colspan="2">Defined in <a class="xref" data-section-id="67e1314f-87c9-4e50-8e82-2564a0b57d19" data-rid="sec_4-4-7_reset" href="/specs/OPC-10000-20/4.4.7">4.4.7</a></td><td>Mandatory</td></tr></tbody></table><table><thead><tr><th colspan="7">
+                    <strong>Conformance Units</strong>
+                  </th></tr></thead><tbody><tr><td colspan="7">Base Info TemporaryFileTransferType Base</td></tr></tbody></table></figure><p>The component <em data-term="variables" id="t-3">Variables</em> of the <em data-term="filetransferstatemachinetype" id="t-4">FileTransferStateMachineType</em> have additional <em data-term="attributes" id="t-5">Attributes</em> defined in <a class="xref" data-section-id="c2492806-10f2-49fe-a113-1fcade6cd5a8" data-anchor="tbl_18_filetransferstatemachinetype-attribute-values-for-child-node" data-rid="tbl_18_filetransferstatemachinetype-attribute-values-for-child-node" href="/specs/OPC-10000-20/4.4.6#tbl_18_filetransferstatemachinetype-attribute-values-for-child-node">Table 18</a>.</p><figure class="table-wrap" id="tbl_18_filetransferstatemachinetype-attribute-values-for-child-node"><figcaption>
+              Table 18 - FileTransferStateMachineType Attribute values for child Nodes 
+            </figcaption><table><tbody><tr><td>
+                    <strong>Source Path</strong>
+                  </td><td>
+                    <strong>Value Attribute</strong>
+                  </td></tr><tr><td><table><tbody><tr><td>Idle</td></tr><tr><td>StateNumber</td></tr></tbody></table><p></p></td><td>1</td></tr><tr><td><table><tbody><tr><td>ReadPrepare</td></tr><tr><td>StateNumber</td></tr></tbody></table><p></p></td><td>2</td></tr><tr><td><table><tbody><tr><td>ReadTransfer</td></tr><tr><td>StateNumber</td></tr></tbody></table><p></p></td><td>3</td></tr><tr><td><table><tbody><tr><td>ApplyWrite</td></tr><tr><td>StateNumber</td></tr></tbody></table><p></p></td><td>4</td></tr><tr><td><table><tbody><tr><td>Error</td></tr><tr><td>StateNumber</td></tr></tbody></table><p></p></td><td>5</td></tr><tr><td><table><tbody><tr><td>IdleToReadPrepare</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>12</td></tr><tr><td><table><tbody><tr><td>ReadPrepareToReadTransfer</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>23</td></tr><tr><td><table><tbody><tr><td>ReadTransferToIdle</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>31</td></tr><tr><td><table><tbody><tr><td>IdleToApplyWrite</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>14</td></tr><tr><td><table><tbody><tr><td>ApplyWriteToIdle</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>41</td></tr><tr><td><table><tbody><tr><td>ReadPrepareToError</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>25</td></tr><tr><td><table><tbody><tr><td>ReadTransferToError</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>35</td></tr><tr><td><table><tbody><tr><td>ApplyWriteToError</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>45</td></tr><tr><td><table><tbody><tr><td>ErrorToIdle</td></tr><tr><td>TransitionNumber</td></tr></tbody></table><p></p></td><td>51</td></tr></tbody></table></figure><figure class="table-wrap" id="tbl_19_filetransferstatemachinetype-additional-references"><figcaption>
+              Table 19 - FileTransferStateMachineType Additional References
+            </figcaption><table><tbody><tr><td>
+                    <strong>SourceBrowsePath</strong>
+                  </td><td>
+                    <strong>References</strong>
+                  </td><td>
+                    <strong>IsForward </strong>
+                  </td><td>
+                    <strong>TargetBrowsePath </strong>
+                  </td></tr><tr><td>IdleToReadPrepare</td><td>FromState</td><td>True</td><td>Idle</td></tr><tr><td></td><td>ToState</td><td>True</td><td>ReadPrepare</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr><tr><td>ReadPrepareToReadTransfer</td><td>FromState</td><td>True</td><td>ReadPrepare</td></tr><tr><td></td><td>ToState</td><td>True</td><td>ReadTransfer</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr><tr><td>ReadTransferToIdle</td><td>FromState</td><td>True</td><td>ReadTransfer</td></tr><tr><td></td><td>ToState</td><td>True</td><td>Idle</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr><tr><td>IdleToApplyWrite</td><td>FromState</td><td>True</td><td>Idle</td></tr><tr><td></td><td>ToState</td><td>True</td><td>ApplyWrite</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr><tr><td>ApplyWriteToIdle</td><td>FromState</td><td>True</td><td>ApplyWrite</td></tr><tr><td></td><td>ToState</td><td>True</td><td>Idle</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr><tr><td>ReadPrepareToError</td><td>FromState</td><td>True</td><td>ReadPrepare</td></tr><tr><td></td><td>ToState</td><td>True</td><td>Error</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr><tr><td>ReadTransferToError</td><td>FromState</td><td>True</td><td>ReadTransfer</td></tr><tr><td></td><td>ToState</td><td>True</td><td>Error</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr><tr><td>ApplyWriteToError</td><td>FromState</td><td>True</td><td>ApplyWrite</td></tr><tr><td></td><td>ToState</td><td>True</td><td>Error</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr><tr><td>ErrorToIdle</td><td>FromState</td><td>True</td><td>Error</td></tr><tr><td></td><td>ToState</td><td>True</td><td>Idle</td></tr><tr><td></td><td>HasEffect</td><td>True</td><td>TransitionEventType</td></tr></tbody></table></figure></section><section id="4.4.7"><h4><span class="sec-number">4.4.7</span> Reset</h4><div class="sts-sec-meta"><div class="sts-custom-meta-group"><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div><div class="sts-custom-meta"><div class="sts-meta-name"></div><div class="sts-meta-value"></div></div></div></div><p>
+            <em data-term="reset" id="t-1">Reset</em> is used to reset the Error state of a <em data-term="filetransferstatemachinetype object" id="t-2">FileTransferStateMachineType Object</em>.</p><p>Signature</p><pre><code>	Reset();</code></pre><p>
+            <a class="xref" data-section-id="67e1314f-87c9-4e50-8e82-2564a0b57d19" data-anchor="tbl_20_reset-method-addressspace-definition" data-rid="tbl_20_reset-method-addressspace-definition" href="/specs/OPC-10000-20/4.4.7#tbl_20_reset-method-addressspace-definition">Table 20</a> specifies the <em data-term="addressspace" id="t-3">AddressSpace</em> representation for the <em data-term="reset" id="t-4">Reset</em> <em data-term="method" id="t-5">Method</em>. </p><figure class="table-wrap" id="tbl_20_reset-method-addressspace-definition"><figcaption>
+              Table 20 - Reset Method AddressSpace definition
+            </figcaption><table><tbody><tr><td>
+                    <strong>Attribute</strong>
+                  </td><td colspan="5">
+                    <strong>Value</strong>
+                  </td></tr><tr><td>BrowseName</td><td colspan="5">Reset</td></tr></tbody></table><table><thead><tr><th>
+                    <strong>References</strong>
+                  </th><th>
+                    <strong>NodeClass</strong>
+                  </th><th>
+                    <strong>BrowseName </strong>
+                  </th><th>
+                    <strong>DataType</strong>
+                  </th><th>
+                    <strong>TypeDefinition</strong>
+                  </th><th>
+                    <strong>ModellingRule</strong>
+                  </th></tr></thead><tbody><tr><td colspan="6">
+                    <strong>Conformance Units</strong>
+                  </td></tr><tr><td colspan="6">Base Info TemporaryFileTransferType Base</td></tr></tbody></table></figure><pre><code>	</code></pre><p>_____________</p></section><section id="agreement-of-use"><h2>Agreement of Use</h2><p>COPYRIGHT RESTRICTIONS</p><p>Any unauthorized use of this specification may violate copyright laws, trademark laws, and communications regulations and statutes. This document contains information which is protected by copyright. All Rights Reserved. No part of this work covered by copyright herein may be reproduced or used in any form or by any means--graphic, electronic, or mechanical, including photocopying, recording, taping, or information storage and retrieval systems--without permission of the copyright owner.</p><p>OPC Foundation members and non-members are prohibited from copying and redistributing this specification. All copies must be obtained on an individual basis, directly from the OPC Foundation Web site <a class="ext-link" href="http://www.opcfoundation.org/" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org</a>.</p><p>PATENTS</p><p>The attention of adopters is directed to the possibility that compliance with or adoption of OPC specifications may require use of an invention covered by patent rights. OPC shall not be responsible for identifying patents for which a license may be required by any OPC specification, or for conducting legal inquiries into the legal validity or scope of those patents that are brought to its attention. OPC specifications are prospective and advisory only. Prospective users are responsible for protecting themselves against liability for infringement of patents.</p><p>WARRANTY AND LIABILITY DISCLAIMERS</p><p>WHILE THIS PUBLICATION IS BELIEVED TO BE ACCURATE, IT IS PROVIDED &quot;AS IS&quot; AND MAY CONTAIN ERRORS OR MISPRINTS. THE OPC FOUDATION MAKES NO WARRANTY OF ANY KIND, EXPRESSED OR IMPLIED, WITH REGARD TO THIS PUBLICATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTY OF TITLE OR OWNERSHIP, IMPLIED WARRANTY OF MERCHANTABILITY OR WARRANTY OF FITNESS FOR A PARTICULAR PURPOSE OR USE. IN NO EVENT SHALL THE OPC FOUNDATION BE LIABLE FOR ERRORS CONTAINED HEREIN OR FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, RELIANCE OR COVER DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA OR USE, INCURRED BY ANY USER OR ANY THIRD PARTY IN CONNECTION WITH THE FURNISHING, PERFORMANCE, OR USE OF THIS MATERIAL, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p><p>The entire risk as to the quality and performance of software developed using this specification is borne by you. </p><p>RESTRICTED RIGHTS LEGEND</p><p>This Specification is provided with Restricted Rights. Use, duplication or disclosure by the U.S. government is subject to restrictions as set forth in (a) this Agreement pursuant to DFARs 227.7202-3(a); (b) subparagraph (c)(1)(i) of the Rights in Technical Data and Computer Software clause at DFARs 252.227-7013; or (c) the Commercial Computer Software Restricted Rights clause at FAR 52.227-19 subdivision (c)(1) and (2), as applicable. Contractor / manufacturer are the OPC Foundation, 16101 N. 82nd Street, Suite 3B, Scottsdale, AZ, 85260-1830.</p><p>COMPLIANCE</p><p>The OPC Foundation shall at all times be the sole entity that may authorize developers, suppliers and sellers of hardware and software to use certification marks, trademarks or other special designations to indicate compliance with these materials. Products developed using this specification may claim compliance or conformance with this specification if and only if the software satisfactorily meets the certification requirements set by the OPC Foundation. Products that do not meet these requirements may claim only that the product was based on this specification and must not claim compliance or conformance with this specification. </p><p>Trademarks</p><p>Most computer and software brand names have trademarks or registered trademarks. The individual trademarks have not been listed here.</p><p>GENERAL PROVISIONS</p><p>Should any provision of this Agreement be held to be void, invalid, unenforceable or illegal by a court, the validity and enforceability of the other provisions shall not be affected thereby. </p><p>This Agreement shall be governed by and construed under the laws of the State of Minnesota, excluding its choice or law rules.</p><p>This Agreement embodies the entire understanding between the parties with respect to, and supersedes any prior understanding or agreement (oral or written) relating to, this specification. </p><p>ISSUE REPORTING</p><p>The OPC Foundation strives to maintain the highest quality standards for its published specifications, hence they undergo constant review and refinement. Readers are encouraged to report any issues and view any existing errata here: <a class="ext-link" href="http://www.opcfoundation.org/errata" target="_blank" rel="noopener noreferrer">http://www.opcfoundation.org/errata</a>.</p><p id="toc_329699254">Revision 1.05.06 Highlights</p><p>The following table includes the Mantis issues resolved with this revision. </p><figure class="table-wrap"><table><tbody><tr><td>
+                  <strong>Mantis ID</strong>
+                </td><td>
+                  <strong>Scope</strong>
+                </td><td>
+                  <strong>Summary</strong>
+                </td><td>
+                  <strong>Resolution</strong>
+                </td></tr><tr><td>7455</td><td>Clarification</td><td>TemporaryFileTransfer -StatusCodes for Methods</td><td>Added clarification and StatusCodes to <a class="xref" data-section-id="dc02af9a-0f04-4234-8dde-cc784caf06b8" data-rid="sec_4-4_temporary-file-transfer" href="/specs/OPC-10000-20/4.4">4.4</a></td></tr></tbody></table></figure></section>
+</article>
+
+            </main>
+        </div>
+
+    
+
+    <!-- In-page find bar (Ctrl+F) -->
+    <div b-9bvyxychcn id="find-bar" class="find-bar" hidden aria-label="Find on page">
+        <input b-9bvyxychcn id="find-input" type="text" placeholder="Find on page…" autocomplete="off" spellcheck="false" aria-label="Search text" />
+        <span b-9bvyxychcn id="find-count" class="find-count" aria-live="polite"></span>
+        <button b-9bvyxychcn id="find-prev" class="find-btn" title="Previous (Shift+Enter)">&#x2191;</button>
+        <button b-9bvyxychcn id="find-next" class="find-btn" title="Next (Enter)">&#x2193;</button>
+        <button b-9bvyxychcn id="find-close" class="find-btn find-close-btn" title="Close (Escape)" aria-label="Close">&#x2715;</button>
+    </div>
+
+    <script>
+    // ── ToC mobile drawer ────────────────────────────────────────────────────────
+    (function () {
+        var b = document.body;
+        function closeToc() {
+            b.classList.remove('toc-open');
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('.toc-toggle')) {
+                var open = b.classList.toggle('toc-open');
+                var btn = e.target.closest('.toc-toggle');
+                btn.setAttribute('aria-expanded', String(open));
+            } else if (e.target.closest('.toc-backdrop') || e.target.closest('.toc-list a')) {
+                closeToc();
+            }
+        });
+    })();
+
+    // ── ToC pane resizer ─────────────────────────────────────────────────────────
+    // Writes --toc-w on <html> and persists it; the <head> script above replays it on
+    // the next page, so the width survives normal server-rendered navigation.
+    (function () {
+        var DEFAULT = 300, MIN = 180, KEY = 'opc.tocWidth';
+        var handle = document.getElementById('toc-resizer');
+        var layout = document.querySelector('.spec-layout');
+        if (!handle || !layout) return;
+
+        // Never let the ToC squeeze the content pane below a readable width.
+        function maxWidth() { return Math.max(MIN, Math.min(900, window.innerWidth - 320)); }
+
+        function current() {
+            var v = parseInt(getComputedStyle(document.documentElement)
+                             .getPropertyValue('--toc-w'), 10);
+            return isNaN(v) ? DEFAULT : v;
+        }
+
+        // The width the user asked for, before clamping — kept so a temporarily narrow
+        // window does not permanently shrink their preference.
+        var desired = current();
+
+        function apply(px, persist) {
+            var w = Math.round(Math.max(MIN, Math.min(maxWidth(), px)));
+            document.documentElement.style.setProperty('--toc-w', w + 'px');
+            handle.setAttribute('aria-valuenow', String(w));
+            if (persist) {
+                desired = w;
+                try { localStorage.setItem(KEY, String(w)); } catch (e) { }
+            }
+            return w;
+        }
+
+        handle.setAttribute('aria-valuenow', String(desired));
+
+        handle.addEventListener('pointerdown', function (e) {
+            if (e.button !== 0) return;
+            e.preventDefault();
+            handle.setPointerCapture(e.pointerId);
+            document.body.classList.add('toc-resizing');
+            var originX = layout.getBoundingClientRect().left;
+
+            function onMove(ev) { apply(ev.clientX - originX, false); }
+            function onUp(ev) {
+                handle.removeEventListener('pointermove', onMove);
+                handle.removeEventListener('pointerup', onUp);
+                handle.removeEventListener('pointercancel', onUp);
+                document.body.classList.remove('toc-resizing');
+                apply(ev.type === 'pointercancel' ? current() : ev.clientX - originX, true);
+            }
+            handle.addEventListener('pointermove', onMove);
+            handle.addEventListener('pointerup', onUp);
+            handle.addEventListener('pointercancel', onUp);
+        });
+
+        handle.addEventListener('dblclick', function () {
+            apply(DEFAULT, true);
+        });
+
+        handle.addEventListener('keydown', function (e) {
+            var step = e.shiftKey ? 50 : 10;
+            if (e.key === 'ArrowLeft')       { apply(current() - step, true); }
+            else if (e.key === 'ArrowRight') { apply(current() + step, true); }
+            else if (e.key === 'Home')       { apply(DEFAULT, true); }
+            else return;
+            e.preventDefault();
+        });
+
+        // A narrowed window can invalidate the stored width; re-clamp the *preference*
+        // (not the clamped value) so the chosen width returns when the window grows.
+        // Below the breakpoint the ToC is an overlay drawer sized by the stylesheet
+        // (min(--toc-w, 85vw)) — leave it alone rather than clamping against a viewport
+        // the drawer does not share with the content.
+        var narrow = window.matchMedia('(max-width: 768px)');
+        function sync() { if (!narrow.matches) { apply(desired, false); } }
+        window.addEventListener('resize', sync);
+        sync();
+    })();
+
+    // ── Scroll active ToC item into view on load ─────────────────────────────────
+    (function () {
+        var pane   = document.getElementById('toc-pane');
+        var active = pane && pane.querySelector('.toc-list a.active');
+        if (active) active.scrollIntoView({ block: 'center' });
+    })();
+
+    // ── In-page find bar (Ctrl/Cmd+F) ────────────────────────────────────────────
+    (function () {
+        var bar   = document.getElementById('find-bar');
+        var input = document.getElementById('find-input');
+        var count = document.getElementById('find-count');
+        var marks = [];
+        var cur   = -1;
+        var tocHits = [];   // ToC anchors holding a match — declipped while the find bar is open
+
+        // Content first, then the ToC: reading matches come before navigational ones.
+        function getPanes() {
+            var content = document.getElementById('content') ||
+                          document.querySelector('.content-pane') ||
+                          document.querySelector('main');
+            var toc = document.getElementById('toc-pane');
+            return [content, toc].filter(Boolean);
+        }
+
+        function clearMarks() {
+            marks.forEach(function (m) {
+                if (!m.parentNode) return;
+                m.parentNode.replaceChild(document.createTextNode(m.textContent), m);
+            });
+            getPanes().forEach(function (p) { p.normalize(); });
+            tocHits.forEach(function (a) { a.classList.remove('find-hit'); });
+            tocHits = [];
+            marks = [];
+            cur   = -1;
+        }
+
+        function highlightIn(pane, query) {
+            var lq = query.toLowerCase();
+            var walker = document.createTreeWalker(pane, NodeFilter.SHOW_TEXT, {
+                acceptNode: function (node) {
+                    var tag = node.parentElement && node.parentElement.tagName;
+                    return (tag === 'SCRIPT' || tag === 'STYLE')
+                        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+                }
+            });
+            var nodes = [];
+            var node;
+            while ((node = walker.nextNode())) nodes.push(node);
+            nodes.forEach(function (textNode) {
+                var text = textNode.textContent;
+                var lt   = text.toLowerCase();
+                var pos  = 0;
+                var frags = [];
+                var found = false;
+                while (pos < text.length) {
+                    var idx = lt.indexOf(lq, pos);
+                    if (idx < 0) { frags.push(document.createTextNode(text.slice(pos))); break; }
+                    found = true;
+                    if (idx > pos) frags.push(document.createTextNode(text.slice(pos, idx)));
+                    var m = document.createElement('mark');
+                    m.textContent = text.slice(idx, idx + query.length);
+                    frags.push(m);
+                    marks.push(m);
+                    pos = idx + lq.length;
+                }
+                if (!found) return;
+                var parent = textNode.parentNode;
+                var ref    = textNode.nextSibling;
+                // ToC titles are ellipsised to one line, so a match in the middle of a long
+                // title would be invisible — declip the entry that holds it.
+                var anchor = parent.closest ? parent.closest('.toc-list a') : null;
+                if (anchor && !anchor.classList.contains('find-hit')) {
+                    anchor.classList.add('find-hit');
+                    tocHits.push(anchor);
+                }
+                parent.removeChild(textNode);
+                frags.forEach(function (f) { parent.insertBefore(f, ref); });
+            });
+        }
+
+        function highlight(query) {
+            clearMarks();
+            count.textContent = '';
+            if (!query) return;
+            getPanes().forEach(function (pane) { highlightIn(pane, query); });
+            if (marks.length > 0) { scrollToMark(0); }
+            else { count.textContent = 'No results'; }
+        }
+
+        function inToc(m) {
+            return !!(m.closest && m.closest('#toc-pane'));
+        }
+
+        var tocOpenedByFind = false;
+        function setDrawer(open) {
+            document.body.classList.toggle('toc-open', open);
+            var btn = document.querySelector('.toc-toggle');
+            if (btn) btn.setAttribute('aria-expanded', String(open));
+        }
+
+        function scrollToMark(idx) {
+            if (!marks.length) return;
+            marks.forEach(function (m, i) { m.className = i === idx ? 'find-current' : ''; });
+            var m = marks[idx];
+            // On mobile the ToC is an off-screen drawer — open it before scrolling into it,
+            // and put it back when the walk returns to the content pane.
+            if (window.matchMedia('(max-width: 768px)').matches) {
+                if (inToc(m)) { setDrawer(true); tocOpenedByFind = true; }
+                else if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            }
+            m.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            cur = idx;
+            count.textContent = (cur + 1) + ' of ' + marks.length + (inToc(m) ? ' · contents' : '');
+        }
+
+        function openBar() { bar.hidden = false; input.focus(); input.select(); }
+        function closeBar() {
+            clearMarks();
+            if (tocOpenedByFind) { setDrawer(false); tocOpenedByFind = false; }
+            bar.hidden = true; input.value = ''; count.textContent = '';
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'f') { e.preventDefault(); openBar(); }
+            if (e.key === 'Escape' && !bar.hidden) closeBar();
+        });
+        input.addEventListener('input', function () { highlight(input.value); });
+        input.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                if (marks.length) scrollToMark(e.shiftKey
+                    ? (cur - 1 + marks.length) % marks.length
+                    : (cur + 1) % marks.length);
+            }
+        });
+        document.getElementById('find-prev').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur - 1 + marks.length) % marks.length);
+        });
+        document.getElementById('find-next').addEventListener('click', function () {
+            if (marks.length) scrollToMark((cur + 1) % marks.length);
+        });
+        document.getElementById('find-close').addEventListener('click', closeBar);
+    })();
+
+    // ── Term click → keyword search ───────────────────────────────────────────────
+    (function () {
+        document.addEventListener('click', function (e) {
+            var el = e.target.closest('em[data-term]');
+            if (!el) return;
+            e.preventDefault();
+            var term = el.getAttribute('data-term');
+            if (!term) return;
+            var form   = document.querySelector('.header-search');
+            var action = form ? form.getAttribute('action') : null;
+            if (!action) {
+                var m = window.location.pathname.match(/^\/specs\/([^/]+)/);
+                action = m ? '/specs/' + m[1] + '/search' : null;
+            }
+            if (action) window.location.href = action + '?q=' + encodeURIComponent(term) + '&tab=term';
+        });
+    })();
+    </script>
+</body>
+</html>
