@@ -1,0 +1,82 @@
+[
+  {
+    "key": "dow_fy26_afr",
+    "url": "https://comptroller.war.gov/Portals/45/Documents/afr/fy2026/DoW_FY26_Agency_Financial_Report.pdf",
+    "local_path": "dow_fy2026_raw_sources/DoW_FY26_Agency_Financial_Report.pdf",
+    "sha256": "",
+    "size_bytes": 0,
+    "retrieved_utc": "2026-12-09T22:38:00.372556+00:00",
+    "citation": "DoW FY 2026 Agency Financial Report (Nov 16, 2026)",
+    "status": "UNAVAILABLE_LOCAL_OR_WAF_BLOCKED"
+  },
+  {
+    "key": "dowig_2027_032",
+    "url": "https://media.defense.gov/2026/Nov/17/2004027998/-1/-1/1/INDEPENDENT%20AUDITOR%E2%80%99S%20REPORTS%20ON%20THE%20DOW%20FY%202026%20AND%20FY%202025%20FINANCIAL%20STATEMENTS%20(REPORT%20NO.%20DOWIG-2027-032).PDF",
+    "local_path": "dow_fy2026_raw_sources/DOWIG-2027-032.pdf",
+    "sha256": "",
+    "size_bytes": 0,
+    "retrieved_utc": "2026-12-09T22:38:00.749148+00:00",
+    "citation": "DoW OIG Report No. DOWIG-2027-032 (Project D2026-D000FV-0021.000)",
+    "status": "UNAVAILABLE_LOCAL_OR_WAF_BLOCKED"
+  },
+  {
+    "key": "gao_27_108941",
+    "url": "https://www.gao.gov/assets/gao-27-108941.pdf",
+    "local_path": "dow_fy2026_raw_sources/GAO-27-108941.pdf",
+    "sha256": "75ad06b5986490eddd36782acd02f15bd472e03b1853ed02e2afaeb6b577e200",
+    "size_bytes": 2462777,
+    "retrieved_utc": "2026-12-09T22:38:00.754111+00:00",
+    "citation": "U.S. GAO Report GAO-27-108941 (Nov 30, 2026)",
+    "status": "VERIFIED_HASHED"
+  },
+  {
+    "key": "tfx_ffmia_fy27",
+    "url": "https://tfx.treasury.gov/system/files/2026-11/FFMIA%20Compliance%20Determination%20Resource_Release%20FY2027.xlsx",
+    "local_path": "dow_fy2026_raw_sources/FFMIA_Compliance_Determination_Resource_Release_FY2027.xlsx",
+    "sha256": "8103eb04e4b4d4fe0a2df418ed52d3bdb84f8f2003fbae67cf2cd7c93f49f375",
+    "size_bytes": 133943,
+    "retrieved_utc": "2026-12-09T22:38:04.473422+00:00",
+    "citation": "Treasury TFX FFMIA Compliance Determination Resource Release FY2027 (Nov 2026)",
+    "status": "VERIFIED_HASHED"
+  },
+  {
+    "key": "agency_097_discrepancies_p12",
+    "url": "https://api.usaspending.gov/api/v2/reporting/agencies/097/discrepancies/?fiscal_year=2026&fiscal_period=12",
+    "local_path": "dow_fy2026_parsed_staging/agency_097_discrepancies_p12.json",
+    "sha256": "d8f63905692e688730d49b57f6d2ac35efbd75cbfb2ab660ce15c4b8ab4805a6",
+    "size_bytes": 198,
+    "retrieved_utc": "2026-12-09T22:38:05.243475+00:00",
+    "citation": "USAspending.gov v2 REST API (Bureau of the Fiscal Service)",
+    "status": "VERIFIED_HASHED"
+  },
+  {
+    "key": "agency_097_overview_p12",
+    "url": "https://api.usaspending.gov/api/v2/reporting/agencies/097/overview/?fiscal_year=2026&fiscal_period=12",
+    "local_path": "dow_fy2026_parsed_staging/agency_097_overview_p12.json",
+    "sha256": "8d3f0dbab9d71d0371b53801c118fce1c4c0ed389eaf40be43a7b123d3ec1c40",
+    "size_bytes": 9062,
+    "retrieved_utc": "2026-12-09T22:38:05.486195+00:00",
+    "citation": "USAspending.gov v2 REST API (Bureau of the Fiscal Service)",
+    "status": "VERIFIED_HASHED"
+  },
+  {
+    "key": "agency_097_budgetary_resources",
+    "url": "https://api.usaspending.gov/api/v2/agency/097/budgetary_resources/",
+    "local_path": "dow_fy2026_parsed_staging/agency_097_budgetary_resources.json",
+    "sha256": "16fb012fcbebcf7c4a400f13f4aa863d117ef447f36dec08611e855bd4a8f6f8",
+    "size_bytes": 9404,
+    "retrieved_utc": "2026-12-09T22:38:05.777603+00:00",
+    "citation": "USAspending.gov v2 REST API (Bureau of the Fiscal Service)",
+    "status": "VERIFIED_HASHED"
+  },
+  {
+    "key": "federal_accounts_097",
+    "url": "https://api.usaspending.gov/api/v2/federal_accounts/",
+    "local_path": "dow_fy2026_parsed_staging/federal_accounts_097.json",
+    "sha256": "81328b3fad66fb6224165b140654fa35db717de1d6a5429d0f986251e43897bd",
+    "size_bytes": 31358,
+    "retrieved_utc": "2026-12-09T22:38:06.111124+00:00",
+    "citation": "USAspending.gov v2 REST API (Bureau of the Fiscal Service)",
+    "status": "VERIFIED_HASHED"
+  }
+]

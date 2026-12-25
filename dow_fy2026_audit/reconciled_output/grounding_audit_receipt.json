@@ -1,0 +1,310 @@
+{
+  "total_files_audited": 19,
+  "failures": 0,
+  "receipts": [
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.697756+00:00",
+      "line_count": 485,
+      "artifact_sha256": "cde7b3299c3f0418198345f41911b8c7ad548411f41295cebe89ea87678921d1",
+      "url_stats": {
+        "total_urls": 10,
+        "canonical_primary_urls": 1,
+        "additional_external_urls": 9
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "build_11_tables_from_primary_sources.py"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.732440+00:00",
+      "line_count": 388,
+      "artifact_sha256": "95d3fe61dcdc28210c5ad1b51683b85be91e6bc00f30f5ead1f3badd7c176fa0",
+      "url_stats": {
+        "total_urls": 9,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 9
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "extract_dow_fy2026_sources.py"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.766836+00:00",
+      "line_count": 498,
+      "artifact_sha256": "c65dc4c7f7c4d8bb088efeabccd5a118681f642f7dd67fd41e61e2ced3255229",
+      "url_stats": {
+        "total_urls": 0,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 0
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "load_and_audit_11_tables.py"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.800317+00:00",
+      "line_count": 299,
+      "artifact_sha256": "a36f61bff2f9fa62a8ec4ae5ffb9083a5b6d73775cddb9dd53eab8177b1e7a2b",
+      "url_stats": {
+        "total_urls": 0,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 0
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "dow_fy2026_audit_schema.sql"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.833298+00:00",
+      "line_count": 254,
+      "artifact_sha256": "90af5455c56719b55d87d337b52d2ef831eb2c09d27a6a61f553e5a477f1a0dc",
+      "url_stats": {
+        "total_urls": 0,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 0
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "dow_fy2026_audit_sqlite_schema.sql"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.865135+00:00",
+      "line_count": 27,
+      "artifact_sha256": "63ff30cf1db13aeb7ff50aa61c3e529ba404332c79380d4cdcf6966f2a0eb0cc",
+      "url_stats": {
+        "total_urls": 0,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 0
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "Makefile"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.897197+00:00",
+      "line_count": 29,
+      "artifact_sha256": "aea58edc8d48707fb048d0dd857b6a6be5fd173ca11f96f3eb4f3e4b67bfeb65",
+      "url_stats": {
+        "total_urls": 6,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 6
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "README.md"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.929190+00:00",
+      "line_count": 10,
+      "artifact_sha256": "948e62dafd0e6aea901cd089ec5936b870936e8bf7a91683d79517f04ccac86f",
+      "url_stats": {
+        "total_urls": 9,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 9
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/01_budget_treasury_tas.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.961460+00:00",
+      "line_count": 15,
+      "artifact_sha256": "ea3d0bd56de52b47a9beba1c9db7778b05f5d78759db6bbd66cee8a92a4c92d8",
+      "url_stats": {
+        "total_urls": 14,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 14
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/02_icfr_material_weaknesses.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:06.993467+00:00",
+      "line_count": 7,
+      "artifact_sha256": "e864c538b7ba4b3aeb54b23dc9901af0676fbf67cc4931272ec6ada7297e8e87",
+      "url_stats": {
+        "total_urls": 6,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 6
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/03_tangible_assets_property.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.025571+00:00",
+      "line_count": 7,
+      "artifact_sha256": "df8b64a9c4315d1102e0b8602df194949770da145cccf85b4b675d92143d5428",
+      "url_stats": {
+        "total_urls": 6,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 6
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/04_it_systems_ffmia_compliance.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.057434+00:00",
+      "line_count": 6,
+      "artifact_sha256": "7529ad601d6341b565cf4b3a5954084cac7afcb6859d23574e7c5c18efbd89ee",
+      "url_stats": {
+        "total_urls": 5,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 5
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/05_procurement_contracts_ai.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.089466+00:00",
+      "line_count": 7,
+      "artifact_sha256": "fb3b6374fa9b7abbf356ec39182c54468e8d035cecb07ac061bbe9fd03bae2b6",
+      "url_stats": {
+        "total_urls": 6,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 6
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/06_off_balance_sheet_distortions.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.121152+00:00",
+      "line_count": 9,
+      "artifact_sha256": "6caacff60ebbfd7bafb27776c95c30ec5a376d5ae38fde98dd7539b69c0f3ff5",
+      "url_stats": {
+        "total_urls": 8,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 8
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/07_statutory_violations_oversight.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.152650+00:00",
+      "line_count": 7,
+      "artifact_sha256": "c6ddee51ce3fd671b710c65e111c30da76aefaf6bde82b1985d4f5e5893d0ed1",
+      "url_stats": {
+        "total_urls": 6,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 6
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/08_journal_voucher_adjustments.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.184455+00:00",
+      "line_count": 14,
+      "artifact_sha256": "04f6ffd5d89f2a75c98bf804556d67f7076885be97b039b405742f2e639db973",
+      "url_stats": {
+        "total_urls": 13,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 13
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/09_component_audit_opinions.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.216659+00:00",
+      "line_count": 10,
+      "artifact_sha256": "f364956310122da656d260c2b6a887f84bd15635228b77a3b3553c181435572f",
+      "url_stats": {
+        "total_urls": 9,
+        "canonical_primary_urls": 1,
+        "additional_external_urls": 8
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/10_remediation_cap_milestones.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.248934+00:00",
+      "line_count": 18,
+      "artifact_sha256": "9f0ef749491750d6cc0c908e5457e34ae2159efc5ba182879e0ce44f494c9577",
+      "url_stats": {
+        "total_urls": 17,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 17
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "data/11_causal_accountability_graph.csv"
+    },
+    {
+      "status": "VERIFIED_PASS",
+      "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+      "policy_id": "FLA-POL-2026-ZA01",
+      "evaluated_utc": "2026-12-09T22:38:07.280797+00:00",
+      "line_count": 14,
+      "artifact_sha256": "4897609e198da62847ced594b3a3cc32b3097a5f829808aee6350b14138713e5",
+      "url_stats": {
+        "total_urls": 0,
+        "canonical_primary_urls": 0,
+        "additional_external_urls": 0
+      },
+      "violation_count": 0,
+      "violations": [],
+      "file": "reconciled_output/vw_09_master_cross_table_reconciliation.csv"
+    }
+  ]
+}

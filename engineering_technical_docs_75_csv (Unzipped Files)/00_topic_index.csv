@@ -1,0 +1,76 @@
+﻿topic_id,domain,topic_name,csv_filename,source_count,primary_url
+1,1_Systems_Wasm_OS_Hardware,C++/Rust → WebAssembly + Single-File HTML,csv_by_topic/01_cpp_rust_wasm_single_file_html.csv,5,https://www.w3.org/TR/wasm-core-2/
+2,1_Systems_Wasm_OS_Hardware,Vite + vite-plugin-singlefile + C++/Rust (Wasm),csv_by_topic/02_vite_singlefile_cpp_rust_wasm.csv,5,https://vite.dev/guide/features
+3,1_Systems_Wasm_OS_Hardware,SBCL,csv_by_topic/03_sbcl.csv,6,https://www.sbcl.org/manual/
+4,1_Systems_Wasm_OS_Hardware,.html,csv_by_topic/04_html.csv,5,https://html.spec.whatwg.org/multipage/
+5,1_Systems_Wasm_OS_Hardware,Cosmopolitan Libc (APE),csv_by_topic/05_cosmopolitan_libc_ape.csv,5,https://github.com/jart/cosmopolitan
+6,1_Systems_Wasm_OS_Hardware,MMU,csv_by_topic/06_mmu.csv,5,https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html
+7,1_Systems_Wasm_OS_Hardware,TrustZone,csv_by_topic/07_trustzone.csv,6,https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/Learn%20the%20Architecture/TrustZone%20for%20Armv8-A.pdf
+8,1_Systems_Wasm_OS_Hardware,Secure Enclave,csv_by_topic/08_secure_enclave.csv,5,https://support.apple.com/guide/security/the-secure-enclave-sec59b0b31ff/web
+9,1_Systems_Wasm_OS_Hardware,Forth,csv_by_topic/09_forth.csv,6,https://forth-standard.org/standard/intro
+10,1_Systems_Wasm_OS_Hardware,Common Lisp / Scheme,csv_by_topic/10_common_lisp_scheme.csv,5,https://www.lispworks.com/documentation/HyperSpec/Front/
+11,1_Systems_Wasm_OS_Hardware,Gforth,csv_by_topic/11_gforth.csv,6,https://gforth.org/manual/1.0/
+12,1_Systems_Wasm_OS_Hardware,ColorForth,csv_by_topic/12_colorforth.csv,5,https://colorforth.github.io/cf.htm
+13,1_Systems_Wasm_OS_Hardware,Collapse OS,csv_by_topic/13_collapse_os.csv,5,https://collapseos.org/
+14,1_Systems_Wasm_OS_Hardware,bare-metal,csv_by_topic/14_bare_metal.csv,6,https://docs.rust-embedded.org/book/
+15,1_Systems_Wasm_OS_Hardware,Squeak / Pharo Smalltalk,csv_by_topic/15_squeak_pharo_smalltalk.csv,5,http://stephane.ducasse.free.fr/FreeBooks/BlueBook/Bluebook.pdf
+16,1_Systems_Wasm_OS_Hardware,Red,csv_by_topic/16_red.csv,5,https://static.red-lang.org/red-system-specs-light.html
+17,1_Systems_Wasm_OS_Hardware,Rebol,csv_by_topic/17_rebol.csv,5,https://www.rebol.com/docs/core23/rebolcore.html
+18,1_Systems_Wasm_OS_Hardware,Zig,csv_by_topic/18_zig.csv,5,https://ziglang.org/documentation/master/
+19,1_Systems_Wasm_OS_Hardware,C,csv_by_topic/19_c_iso9899.csv,5,https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf
+20,1_Systems_Wasm_OS_Hardware,Rust,csv_by_topic/20_rust.csv,5,https://doc.rust-lang.org/reference/
+21,1_Systems_Wasm_OS_Hardware,Unikernels Cosmopolitan APE,csv_by_topic/21_unikernels_cosmopolitan_ape.csv,5,https://github.com/jart/cosmopolitan/blob/master/ape/specification.md
+22,1_Systems_Wasm_OS_Hardware,MirageOS,csv_by_topic/22_mirageos.csv,5,https://anil.recoil.org/papers/2013-asplos-mirage.pdf
+23,1_Systems_Wasm_OS_Hardware,IncludeOS,csv_by_topic/23_includeos.csv,5,https://www.researchgate.net/publication/285734407_IncludeOS_A_Minimal_Resource_Efficient_Unikernel_for_Cloud_Services
+24,1_Systems_Wasm_OS_Hardware,seL4,csv_by_topic/24_sel4.csv,5,https://sel4.systems/Info/Docs/seL4-manual-latest.pdf
+25,1_Systems_Wasm_OS_Hardware,CHERI,csv_by_topic/25_cheri.csv,5,https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-987.pdf
+26,1_Systems_Wasm_OS_Hardware,static linking,csv_by_topic/26_static_linking.csv,6,https://refspecs.linuxfoundation.org/elf/elf.pdf
+27,1_Systems_Wasm_OS_Hardware,libOS,csv_by_topic/27_libos.csv,5,https://pdos.csail.mit.edu/6.828/2008/readings/engler95exokernel.pdf
+28,1_Systems_Wasm_OS_Hardware,single-address-space,csv_by_topic/28_single_address_space.csv,5,https://homes.cs.washington.edu/~levy/opal/opal-tocs.pdf
+29,2_Array_Logic_Functional_Concatenative,"APL, J и K Массивные языки / Array Programming",csv_by_topic/29_apl_j_k_array_programming.csv,6,https://www.jsoftware.com/papers/tot.htm
+30,2_Array_Logic_Functional_Concatenative,kdb+,csv_by_topic/30_kdb_plus.csv,6,https://code.kx.com/q/
+31,2_Array_Logic_Functional_Concatenative,Prolog и Datalog,csv_by_topic/31_prolog_datalog.csv,5,https://cdn.standards.iteh.ai/samples/21413/925b73219090471c9513cd97a2db2c43/ISO-IEC-13211-1-1995.pdf
+32,2_Array_Logic_Functional_Concatenative,Haskell и Idris,csv_by_topic/32_haskell_idris.csv,5,https://www.haskell.org/definition/haskell2010.pdf
+33,2_Array_Logic_Functional_Concatenative,Forth Конкатенативное программирование,csv_by_topic/33_forth_concatenative_programming.csv,5,https://forth-standard.org/standard/intro
+34,2_Array_Logic_Functional_Concatenative,Factor,csv_by_topic/34_factor.csv,5,https://factorcode.org/littledan/dls.pdf
+35,2_Array_Logic_Functional_Concatenative,Joy,csv_by_topic/35_joy.csv,5,https://hypercubed.github.io/joy/html/j02maf.html
+36,2_Array_Logic_Functional_Concatenative,Futhark,csv_by_topic/36_futhark.csv,5,https://elsman.com/pdf/pldi17.pdf
+37,2_Array_Logic_Functional_Concatenative,q,csv_by_topic/37_q.csv,5,https://code.kx.com/q/ref/
+38,2_Array_Logic_Functional_Concatenative,OCaml,csv_by_topic/38_ocaml.csv,5,https://ocaml.org/manual
+39,2_Array_Logic_Functional_Concatenative,Mercury,csv_by_topic/39_mercury.csv,5,https://mercurylang.org/information/doc-release/reference_manual.pdf
+40,3_ZK_Formal_Crypto_HardwareRoT_Consensus,zk-SNARK / zk-STARK,csv_by_topic/40_zk_snark_zk_stark.csv,5,https://eprint.iacr.org/2016/260
+41,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Lean 4,csv_by_topic/41_lean_4.csv,5,https://lean-lang.org/doc/reference/latest/
+42,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Coq,csv_by_topic/42_coq_rocq.csv,5,https://rocq-prover.org/refman
+43,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Agda,csv_by_topic/43_agda.csv,6,https://agda.readthedocs.io/en/latest/
+44,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Idris,csv_by_topic/44_idris.csv,5,https://drops.dagstuhl.de/storage/00lipics/lipics-vol194-ecoop2021/LIPIcs.ECOOP.2021.9/LIPIcs.ECOOP.2021.9.pdf
+45,3_ZK_Formal_Crypto_HardwareRoT_Consensus,SHA-256,csv_by_topic/45_sha_256.csv,5,https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.180-4.pdf
+46,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Merkle Trees,csv_by_topic/46_merkle_trees.csv,5,https://people.eecs.berkeley.edu/~raluca/cs261-f15/readings/merkle.pdf
+47,3_ZK_Formal_Crypto_HardwareRoT_Consensus,IPFS,csv_by_topic/47_ipfs.csv,5,https://arxiv.org/abs/1407.3561
+48,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Git,csv_by_topic/48_git.csv,5,https://git-scm.com/book/en/v2/Git-Internals-Git-Objects
+49,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Silicon Root of Trust,csv_by_topic/49_silicon_root_of_trust.csv,5,https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-193.pdf
+50,3_ZK_Formal_Crypto_HardwareRoT_Consensus,PUF,csv_by_topic/50_puf.csv,5,https://people.csail.mit.edu/devadas/pubs/spuf.pdf
+51,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Fuse-биты,csv_by_topic/51_fuse_bits.csv,6,https://opentitan.org/book/hw/ip/otp_ctrl/
+52,3_ZK_Formal_Crypto_HardwareRoT_Consensus,NAND / NOR,csv_by_topic/52_nand_nor.csv,5,https://onfi.org/files/ONFI_5_2_Rev1.0.pdf
+53,3_ZK_Formal_Crypto_HardwareRoT_Consensus,BFT,csv_by_topic/53_bft.csv,5,https://lamport.azurewebsites.net/pubs/the-byz-generals.pdf
+54,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Raft,csv_by_topic/54_raft.csv,5,https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro
+55,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Paxos,csv_by_topic/55_paxos.csv,5,https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf
+56,3_ZK_Formal_Crypto_HardwareRoT_Consensus,TPM 2.0,csv_by_topic/56_tpm_2_0.csv,5,https://www.trustedcomputinggroup.org/resources/documents/tpm-library-specification
+57,3_ZK_Formal_Crypto_HardwareRoT_Consensus,remote attestation,csv_by_topic/57_remote_attestation.csv,5,https://www.rfc-editor.org/info/rfc9334/
+58,3_ZK_Formal_Crypto_HardwareRoT_Consensus,OpenTitan,csv_by_topic/58_opentitan.csv,5,https://opentitan.org/book/
+59,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Poseidon,csv_by_topic/59_poseidon.csv,5,https://www.usenix.org/conference/usenixsecurity21/presentation/grassi
+60,3_ZK_Formal_Crypto_HardwareRoT_Consensus,Z3,csv_by_topic/60_z3.csv,5,https://www.microsoft.com/en-us/research/publication/z3-an-efficient-smt-solver/
+61,3_ZK_Formal_Crypto_HardwareRoT_Consensus,HotStuff,csv_by_topic/61_hotstuff.csv,4,https://arxiv.org/abs/1803.05069
+62,3_ZK_Formal_Crypto_HardwareRoT_Consensus,DICE,csv_by_topic/62_dice.csv,6,https://www.trustedcomputinggroup.org/resources/documents/hardware-requirements-for-a-device-identifier-composition-engine
+63,4_Provenance_Distributed_Causal_Semantic,Immutable Provenance,csv_by_topic/63_immutable_provenance.csv,5,https://slsa.dev/spec/v1.0/provenance
+64,4_Provenance_Distributed_Causal_Semantic,WORM,csv_by_topic/64_worm.csv,5,https://www.sec.gov/files/rules/final/2022/34-96034.pdf
+65,4_Provenance_Distributed_Causal_Semantic,DAG,csv_by_topic/65_dag.csv,5,https://arxiv.org/abs/2105.11827
+66,4_Provenance_Distributed_Causal_Semantic,Append-Only Immutable Logs / Merkle DAG,csv_by_topic/66_append_only_immutable_logs_merkle_dag.csv,5,https://www.rfc-editor.org/info/rfc9162/
+67,4_Provenance_Distributed_Causal_Semantic,Primary Process Semantics,csv_by_topic/67_primary_process_semantics.csv,5,https://www.cs.cmu.edu/~crary/819-f09/Hoare78.pdf
+68,4_Provenance_Distributed_Causal_Semantic,Causal Root-Cause Tracing,csv_by_topic/68_causal_root_cause_tracing.csv,5,https://research.google.com/archive/papers/dapper-2010-1.pdf
+69,4_Provenance_Distributed_Causal_Semantic,Neuro-Symbolic Grounding / RAG over Verified Registries,csv_by_topic/69_neuro_symbolic_grounding_rag_verified_registries.csv,5,https://arxiv.org/abs/2005.11401
+70,4_Provenance_Distributed_Causal_Semantic,event sourcing,csv_by_topic/70_event_sourcing.csv,5,https://martinfowler.com/eaaDev/EventSourcing.html
+71,4_Provenance_Distributed_Causal_Semantic,Lamport/vector clocks,csv_by_topic/71_lamport_vector_clocks.csv,5,https://amturing.acm.org/p558-lamport.pdf
+72,4_Provenance_Distributed_Causal_Semantic,knowledge graphs,csv_by_topic/72_knowledge_graphs.csv,5,https://www.w3.org/TR/rdf11-concepts/
+73,4_Provenance_Distributed_Causal_Semantic,CRDTs,csv_by_topic/73_crdts.csv,5,https://inria.hal.science/inria-00555588
+74,4_Provenance_Distributed_Causal_Semantic,bitemporal,csv_by_topic/74_bitemporal.csv,5,https://cs.arizona.edu/~rts/tdbbook.pdf
+75,4_Provenance_Distributed_Causal_Semantic,PROV,csv_by_topic/75_prov.csv,5,https://www.w3.org/TR/prov-dm/

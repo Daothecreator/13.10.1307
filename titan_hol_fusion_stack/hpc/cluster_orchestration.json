@@ -1,0 +1,105 @@
+{
+  "schema_version": "2026.1",
+  "workload_name": "titan-hol-geoint-fusion",
+  "clusters": {
+    "sferical_one": {
+      "display_name": "Sferical AI / Sferical One",
+      "scheduler": "slurm",
+      "accelerator": "NVIDIA DGX GB300",
+      "interconnect": "InfiniBand NDR/XDR",
+      "collectives": "NCCL",
+      "storage": "Lustre/NVMe",
+      "container_runtime": "apptainer",
+      "default_partition": "gb300",
+      "gpus_per_node": 4
+    },
+    "gefion": {
+      "display_name": "Gefion (DCAI Denmark)",
+      "scheduler": "slurm",
+      "accelerator": "NVIDIA H100 SXM5 (DGX SuperPOD)",
+      "interconnect": "InfiniBand NDR",
+      "collectives": "NCCL",
+      "storage": "DDN Lustre",
+      "container_runtime": "apptainer",
+      "default_partition": "gpu",
+      "gpus_per_node": 8
+    },
+    "isambard_ai": {
+      "display_name": "Isambard-AI (Bristol)",
+      "scheduler": "slurm",
+      "accelerator": "NVIDIA GH200 Grace Hopper (HPE Cray EX2500)",
+      "interconnect": "HPE Slingshot-11",
+      "collectives": "NCCL+OFI-CXI",
+      "storage": "ClusterStor Lustre",
+      "container_runtime": "apptainer",
+      "default_partition": "workq",
+      "gpus_per_node": 4
+    },
+    "lumi": {
+      "display_name": "LUMI (CSC Finland)",
+      "scheduler": "slurm",
+      "accelerator": "AMD Instinct MI250X (HPE Cray EX)",
+      "interconnect": "HPE Slingshot-11",
+      "collectives": "RCCL+OFI-CXI",
+      "storage": "Lustre",
+      "container_runtime": "singularity",
+      "default_partition": "standard-g",
+      "gpus_per_node": 8
+    },
+    "jupiter": {
+      "display_name": "JUPITER (JSC Julich)",
+      "scheduler": "slurm",
+      "accelerator": "NVIDIA GH200 (BullSequana XH3000 Booster)",
+      "interconnect": "InfiniBand NDR200",
+      "collectives": "NCCL",
+      "storage": "GPFS/NVMe",
+      "container_runtime": "apptainer",
+      "default_partition": "booster",
+      "gpus_per_node": 4
+    },
+    "el_capitan": {
+      "display_name": "El Capitan (LLNL)",
+      "scheduler": "flux",
+      "accelerator": "AMD Instinct MI300A (HPE Cray EX)",
+      "interconnect": "HPE Slingshot-11",
+      "collectives": "RCCL+OFI-CXI",
+      "storage": "Rabbit NVMe + Lustre",
+      "container_runtime": "apptainer",
+      "default_partition": "pbatch",
+      "gpus_per_node": 4
+    },
+    "frontier": {
+      "display_name": "Frontier (ORNL)",
+      "scheduler": "slurm",
+      "accelerator": "AMD Instinct MI250X (HPE Cray EX)",
+      "interconnect": "HPE Slingshot-11",
+      "collectives": "RCCL+OFI-CXI",
+      "storage": "Orion Lustre",
+      "container_runtime": "apptainer",
+      "default_partition": "batch",
+      "gpus_per_node": 8
+    },
+    "aurora": {
+      "display_name": "Aurora (ALCF)",
+      "scheduler": "pbs",
+      "accelerator": "Intel Data Center GPU Max 1550 (HPE Cray EX)",
+      "interconnect": "HPE Slingshot-11",
+      "collectives": "oneCCL+OFI-CXI",
+      "storage": "DAOS",
+      "container_runtime": "apptainer",
+      "default_partition": "prod",
+      "gpus_per_node": 6
+    },
+    "berzelius": {
+      "display_name": "Berzelius (NSC Linkoping)",
+      "scheduler": "slurm",
+      "accelerator": "NVIDIA A100/H100 (DGX SuperPOD)",
+      "interconnect": "InfiniBand HDR/NDR",
+      "collectives": "NCCL",
+      "storage": "Lustre",
+      "container_runtime": "apptainer",
+      "default_partition": "berzelius",
+      "gpus_per_node": 8
+    }
+  }
+}
