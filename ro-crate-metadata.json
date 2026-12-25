@@ -1,0 +1,45 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "ro-crate-metadata.json",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "./",
+      "name": "VAKNAINSTARVERTHALOK Repository & Verification Corpus",
+      "description": "Public-domain dual-plane deterministic evidence-reconstruction engine (M0-M7, bitemporal WORM, DGGS, dual Ed25519+SPHINCS+ seals) and cross-layer MLS formal verification & 7-fabric HPC orchestration stack.",
+      "datePublished": "2026-12-04",
+      "license": {
+        "@id": "https://spdx.org/licenses/Unlicense"
+      },
+      "author": {
+        "@id": "https://orcid.org/0009-0001-2102-3821"
+      },
+      "hasPart": [
+        {
+          "@id": "INDEX_MANIFEST.json"
+        },
+        {
+          "@id": "CITATION.cff"
+        },
+        {
+          "@id": "codemeta.json"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0001-2102-3821",
+      "name": "Davyd Kochuhur (Zero Azimuth / Vivifactor)",
+      "email": "raresoundbox@gmail.com"
+    }
+  ]
+}

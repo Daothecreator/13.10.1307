@@ -1,0 +1,60 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "VAKNAINSTARVERTHALOK",
+  "alternateName": "Closed Reality Reconstruction Organism & Sovereign AI-HPC Verification Stack",
+  "codeRepository": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK",
+  "url": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK",
+  "license": "https://spdx.org/licenses/Unlicense",
+  "version": "2.0.0-424242-HPC",
+  "dateModified": "2026-12-04",
+  "programmingLanguage": [
+    "Python",
+    "C++20",
+    "C11",
+    "TypeScript",
+    "Solidity",
+    "SystemVerilog",
+    "Lean 4",
+    "Coq",
+    "Isabelle/HOL",
+    "C#",
+    "SQL",
+    "WebAssembly"
+  ],
+  "runtimePlatform": [
+    "Linux",
+    "Python 3.11+",
+    "WebAssembly 1.0",
+    ".NET CoreCLR",
+    "ONNX Runtime",
+    "Docker"
+  ],
+  "applicationCategory": "Formal Verification, Computational Forensics, Geospatial Analysis, High-Performance Computing",
+  "description": "Public-domain dual-plane deterministic evidence-reconstruction engine (M0-M7, bitemporal WORM, DGGS, dual Ed25519+SPHINCS+ seals) and cross-layer MLS formal verification & 7-fabric HPC orchestration stack.",
+  "identifier": "sha256:e0918fe2dc92aa203620f2a71500c5198e3a0f237a2d4221d8bfe097c7ced741",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0001-2102-3821",
+      "givenName": "Davyd",
+      "familyName": "Kochuhur",
+      "alternateName": "Zero Azimuth / Vivifactor",
+      "email": "raresoundbox@gmail.com"
+    }
+  ],
+  "keywords": [
+    "Formal Verification",
+    "Bell-LaPadula MLS",
+    "WORM Ledger",
+    "Bitemporal Database",
+    "Discrete Global Grid Systems",
+    "Uber H3",
+    "Google S2",
+    "Structural Causal Models",
+    "Post-Quantum Cryptography",
+    "SLH-DSA",
+    "W3C DID",
+    "Exascale HPC"
+  ]
+}

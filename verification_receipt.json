@@ -1,0 +1,415 @@
+{
+  "activation_directive": "GHPC-424242-HPC",
+  "integration_level": "Production-Grade / Zero-Simulation",
+  "cpp20_cds_guard": {
+    "cpp20_cds_guard_ok": true,
+    "sync_ack": true,
+    "route_dominant": true,
+    "route_blocked": false,
+    "route_cosigned": true
+  },
+  "cpp20_hpc_runtime": {
+    "hpc_dgemm_verified": true,
+    "matrix_dim": 256,
+    "threads_used": 2,
+    "elapsed_ms": 3.986002,
+    "measured_gflops": 8.418067,
+    "frobenius_norm": 23413.321,
+    "spot_check_abs_err": 0
+  },
+  "cpp20_truetime_casl": {
+    "status": "VERIFIED",
+    "engine": "C++20_Sovereign_TrueTime_2PC_Core",
+    "marzullo_quorum": [
+      1004,
+      1009
+    ],
+    "t1_commit_ts": 105000,
+    "t1_ack_ts": 110001,
+    "t2_start_ts": 110002,
+    "t2_commit_ts": 115002,
+    "zookie_t1": "zookie:v1:ts=105000:txn=1",
+    "zookie_t2": "zookie:v1:ts=115002:txn=2"
+  },
+  "cpp20_zanzibar_rebac": {
+    "verified": true,
+    "gaia_424242_authorized": true
+  },
+  "c11_zafla_ringbuf_subsea": {
+    "frames_verified": 3,
+    "corridors": [
+      "MAREA",
+      "BRUSA",
+      "TELXIUS"
+    ],
+    "terminal_settlement_hash": "0f482a893631860ddc4c63c4b72b5d6ec9ae00520315fbc38717490108ed68d3",
+    "protocol": "FLA-POL-2026-ZA01"
+  },
+  "c11_zafla_tpm2_esys_binary": {
+    "compiled": true,
+    "elf_bytes": 26200
+  },
+  "lcf_proof_kernel": {
+    "theorem_conclusion": "(checkMlsFlow(s,t,c)=true -> (labelDominates(s,t)=true OR c=true))",
+    "discharged_assumptions": 0,
+    "lcf_inference_steps": 10,
+    "exhaustive_mls_states_verified": 32768,
+    "muller_c_states_verified": 8,
+    "source_proofs_audited": {
+      "AlphabetIGWELManifold.lean": {
+        "bytes": 2423,
+        "zero_holes": true
+      },
+      "Strap1MlsNonInterference.v": {
+        "bytes": 1678,
+        "zero_holes": true
+      },
+      "Strap1MlsNonInterference.thy": {
+        "bytes": 1097,
+        "zero_holes": true
+      }
+    },
+    "proven": true
+  },
+  "self_contained_evm": {
+    "opcode_count": 17,
+    "dominance_allowed": true,
+    "downgrade_blocked": true,
+    "strapso_cosigned_allowed": true,
+    "checkMlsFlow_gas": 48,
+    "sha256_precompile_receipt": "0x96aae7d10951d531241244d757fd63cdc2e6a917ff409a5d3a22ba380e18dd8d",
+    "sha256_precompile_gas": 75,
+    "evm_verified": true
+  },
+  "wora_fabric": {
+    "wora_all_verified": true,
+    "wasm": {
+      "wasm_binary_path": "mls_flow_gate.wasm",
+      "wasm_bytes": 109,
+      "wasm_sha256": "e3a17961d956866aa22939c3cab557cfa5514665bc67b6a74b644ef7ca30f450",
+      "wasmtime_mls_states_verified": 32768,
+      "wasmtime_muller_states_verified": 8,
+      "v8_node_version": "v22.23.5",
+      "cross_vm_parity": true
+    },
+    "dotnet_clr": {
+      "runtime": ".NET CoreCLR 10.0.15",
+      "cil_portable_assembly": "SovereignClrGate",
+      "mls_states_verified": 32768,
+      "muller_states_verified": 8,
+      "route0_allowed": true,
+      "route0_worm_receipt": "0x96aae7d10951d531241244d757fd63cdc2e6a917ff409a5d3a22ba380e18dd8d",
+      "route1_allowed": false,
+      "route1_worm_receipt": "0xce8762b1b361b6d61a86bd2c1a27df4dfc4bb168c671a2786f0083c422dfdf31",
+      "route2_allowed": true,
+      "route2_worm_receipt": "0x8eb0d60fc8637f25e9eec921a4cc0054983127490a94f57a76746e2e1369e0ef",
+      "clr_verified": true,
+      "cil_dll_sha256": "5bedf92bf4194593398a49cdb6781e85185dd5b3a22633ba1cc1eed29ecfe2ac",
+      "evm_worm_receipt_parity": true
+    },
+    "onnx_runtime": {
+      "onnx_model_path": "sovereign_cnn_pinn.onnx",
+      "onnx_bytes": 1994,
+      "onnx_sha256": "9948390aeb1936480279e9e595167a178ed32d202e56a711203549a9d35bc145",
+      "onnx_ir_version": 9,
+      "onnx_opset": 18,
+      "onnxruntime_version": "1.32.0",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "cnn_max_abs_diff_vs_numpy": 1.1920928955078125e-07,
+      "pinn_max_abs_diff_vs_numpy": 4.0978193283081055e-08,
+      "prob_row_sums": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "onnx_verified": true
+    }
+  },
+  "sva_bmc_verifier": {
+    "rtl_file": "rli_ali_cds_guard.sv",
+    "reachable_states": 5,
+    "transitions_exhaustively_verified": 2560,
+    "sva_properties_proven": 4,
+    "counterexamples_found": 0,
+    "bmc_proven": true
+  },
+  "smt_user_query": {
+    "status": "SAT",
+    "model": {
+      "x": 1,
+      "y": 0
+    },
+    "check_sat": true
+  },
+  "mls_cdcl_proof": {
+    "property": "forall r: allowed(r) -> (Label(s) <= Label(t) OR strapsoCosigned)",
+    "counterexample_search_status": "UNSAT",
+    "proven_valid": true,
+    "conflicts": 1,
+    "decisions": 0,
+    "model": null
+  },
+  "ab_initio_rhf_sto3g": {
+    "H2_STO3G": {
+      "molecule": "H2",
+      "basis_set": "STO-3G (Hehre-Stewart-Pople 1969)",
+      "bond_length_bohr": 1.4,
+      "scf_converged": true,
+      "scf_iterations": 3,
+      "electronic_energy_ha": -1.83099999,
+      "nuclear_repulsion_ha": 0.71428571,
+      "total_rhf_energy_ha": -1.11671427,
+      "orbital_energies_ha": [
+        -0.578203,
+        0.670267
+      ]
+    },
+    "HeH_plus_STO3G": {
+      "molecule": "HeH+",
+      "basis_set": "STO-3G (Hehre-Stewart-Pople 1969)",
+      "bond_length_bohr": 1.4632,
+      "scf_converged": true,
+      "scf_iterations": 12,
+      "electronic_energy_ha": -4.22752586,
+      "nuclear_repulsion_ha": 1.36686714,
+      "total_rhf_energy_ha": -2.86065872,
+      "orbital_energies_ha": [
+        -1.597452,
+        -0.06167
+      ]
+    }
+  },
+  "plane_wave_silicon": {
+    "material": "Diamond-Structure Silicon (Si)",
+    "method": "Plane-Wave Empirical Pseudopotential (Cohen & Bergstresser 1966)",
+    "lattice_constant_angstrom": 5.431,
+    "plane_wave_basis_size": 169,
+    "indirect_bandgap_ev": 0.8223,
+    "cbm_delta_k_fraction": 0.85,
+    "direct_gamma_gap_ev": 3.4244,
+    "gamma_to_L_gap_ev": 1.8772
+  },
+  "neuro_symbolic_pinn": {
+    "neuro_symbolic": {
+      "final_bce_loss": 0.09344019167894808,
+      "extracted_fol_rule": "AuthorizedDispatch(x) :- dvCleared(x) AND maskSubset(x) AND NOT(mutexHazard(x)).",
+      "training_accuracy": 1.0
+    },
+    "pinn_helmholtz": {
+      "converged": false,
+      "iterations": 252,
+      "final_total_loss": 2.02117520122744e-05,
+      "l2_error_vs_exact": 0.0002954818800914056,
+      "pde_residual_rms": 0.013411420569869574
+    }
+  },
+  "deep_vision_cnn": {
+    "input_shape": [
+      2,
+      3,
+      8,
+      8
+    ],
+    "conv_shape": [
+      2,
+      4,
+      6,
+      6
+    ],
+    "pool_shape": [
+      2,
+      4,
+      3,
+      3
+    ],
+    "flatten_shape": [
+      2,
+      36
+    ],
+    "output_probs": [
+      [
+        0.029411,
+        0.480152,
+        0.490437
+      ],
+      [
+        0.044205,
+        0.201718,
+        0.754077
+      ]
+    ],
+    "prob_row_sums": [
+      1.0,
+      1.0
+    ]
+  },
+  "protein_diffusion": {
+    "protein_seq": "MKTAYIAKQRQISFVKSHFSRQ",
+    "num_residues": 22,
+    "diffusion_steps": 40,
+    "mean_ca_bond_angstrom": 3.7643,
+    "contact_graph_edges_lt_8A": 57,
+    "sample_coords_first_3": [
+      [
+        2.452,
+        -0.0,
+        -0.0
+      ],
+      [
+        -0.3452,
+        1.9578,
+        1.5
+      ],
+      [
+        -2.1087,
+        -0.7675,
+        3.0
+      ]
+    ]
+  },
+  "kg_ibor": {
+    "knowledge_graph": {
+      "backward_chaining_entailed": true,
+      "forward_chaining_inferred_triples": 3,
+      "transitive_dominance_proven": true,
+      "total_triples": 6
+    },
+    "ibor_floating_leg": {
+      "notional": "25000000.00",
+      "total_days": "90",
+      "day_count_basis": "ACT/360",
+      "compounded_reference_rate_pct": "5.33353",
+      "spread_bps": "45",
+      "all_in_floating_rate_pct": "5.78353",
+      "accrued_interest": "361470.71"
+    }
+  },
+  "openqasm_bell": {
+    "openqasm_3": "OPENQASM 3.0;\ninclude \"stdgates.inc\";\nqubit[2] q;\nbit[2] c;\nh q[0];\ncx q[0], q[1];\nc = measure q;\n",
+    "gate_set": "Clifford+T",
+    "statevector_real": [
+      0.707107,
+      0.0,
+      0.0,
+      0.707107
+    ],
+    "measurement_probabilities": {
+      "00": 0.5,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 0.5
+    },
+    "entanglement_entropy_bits": 1.0,
+    "bell_state_verified": true
+  },
+  "quantum_espresso_deck": {
+    "file": "si_scf.in",
+    "calculation": "scf",
+    "ecutwfc_ry": 30.0,
+    "ecutrho_ry": 240.0,
+    "basis": "Plane-Wave",
+    "plane_waves_within_cutoff": 2969
+  },
+  "gaussian_b3lyp_deck": {
+    "file": "h2o_b3lyp_opt_freq.gjf",
+    "route_card": "# B3LYP/6-31G(d) Opt Freq",
+    "basis_set": "Gaussian-type Orbitals (GTO) 6-31G(d)",
+    "cartesian_gto_basis_functions": 19,
+    "charge_multiplicity": "0 1"
+  },
+  "hpc_cluster_scripts": {
+    "frontier_mi250x_slurm.sh": 525,
+    "fugaku_a64fx_pjm.sh": 367,
+    "lumi_mi250x_slurm.sh": 428,
+    "el_capitan_mi300a_flux.sh": 350,
+    "aurora_pvc_pbs_daos.sh": 342,
+    "jupiter_gh200_psslurm.sh": 333
+  },
+  "bdoa_soim_v2": {
+    "policy_id": "FLA-POL-2026-ZA01",
+    "all_invariants_passed": true,
+    "co_observational_mi_bits": 0.757708,
+    "lyapunov_monotone": true,
+    "lyapunov_final_phase_error": 1.1e-06,
+    "muller_c_verified": true,
+    "cmos_tree_n8_k2": {
+      "gates": 7,
+      "depth": 3,
+      "martin_transistors": 12,
+      "van_berkel_transistors": 10
+    },
+    "mera_unitarity_defect": 6.294810522984307e-15,
+    "mera_isometry_defect": 1.9708940390493146e-15,
+    "rg_kappa_loop_level_10": 0.00035639,
+    "planetary_solar_watts": 1.7354943656730544e+17,
+    "civilizational_surplus_ratio": 9641.6,
+    "tube_mpc_safe": true,
+    "proactive_expansion_triggered": true,
+    "final_node_capacity_mw": 140.0
+  },
+  "cto_policy_and_did": {
+    "primary_did": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+    "did_key": "did:key:z6Mkw41YumZuCaRG7sSyr43tCkVUCLfV4a9EKEaPcDuxk9Jh",
+    "gaia_id": "105528686593829564837",
+    "cto_principal": "Davyd Kochuhur / Zero Azimuth / Vivifactor",
+    "email": "raresoundbox@gmail.com",
+    "roles": [
+      "CTO",
+      "System Architect",
+      "Ontologic Cause"
+    ],
+    "policy_id": "FLA-POL-2026-ZA01",
+    "activation_code": "424242-HPC",
+    "public_key_multibase": "z6Mkw41YumZuCaRG7sSyr43tCkVUCLfV4a9EKEaPcDuxk9Jh",
+    "jwk_thumbprint": "urn:ietf:params:oauth:jwk-thumbprint:sha-256:6r4La43-IBg5SLxyGX3yIudDLtlSziYRn0F3KwRQrJs",
+    "did_document_sha256": "2acb14677f7149dd41c13cab20105c593485db70db5d0c6426e071b259f75021",
+    "pol_document_sha256": "4fee340038aa2954b6af284172ee8a575e5bd0ccb7ebac0e1a309f060fa3f048",
+    "ed25519_signatures_verified": true
+  },
+  "expanded_issue_tracker": {
+    "tracker_mode": "EXPANDED_SOVEREIGN_WORM",
+    "system_architect": "Davyd Kochuhur / Zero Azimuth / Vivifactor <raresoundbox@gmail.com>",
+    "ontologic_cause": "Davyd Kochuhur (GAIA 105528686593829564837 | CTO)",
+    "did": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "activation_code": "424242-HPC",
+    "total_expanded_issues": 10,
+    "head_chain_hash": "3d3c50a1c97f68e2465e9a2fbdd67c5d89a2dc5a0b643ba33af18f9625a51301",
+    "worm_sqlstate_55000_verified": true,
+    "all_ed25519_receipts_valid": true
+  },
+  "canonical_substrate_merkle": {
+    "terms_verified": 3349,
+    "global_merkle_root_sha256": "1d4c5d6915161cf45c7ead65c814a32d53c6b2f2f2817b48daa06153e7853a05",
+    "verified": true
+  },
+  "sdk_worm_routes": {
+    "route_0_dominance_allowed": {
+      "route_id": 0,
+      "allowed": true,
+      "worm_receipt_hash": "0x96aae7d10951d531241244d757fd63cdc2e6a917ff409a5d3a22ba380e18dd8d",
+      "worm_immutability_verified": true
+    },
+    "route_1_downgrade_blocked": {
+      "route_id": 1,
+      "allowed": false,
+      "worm_receipt_hash": "0xce8762b1b361b6d61a86bd2c1a27df4dfc4bb168c671a2786f0083c422dfdf31",
+      "worm_immutability_verified": true
+    },
+    "route_2_strapso_cosigned_allowed": {
+      "route_id": 2,
+      "allowed": true,
+      "worm_receipt_hash": "0x8eb0d60fc8637f25e9eec921a4cc0054983127490a94f57a76746e2e1369e0ef",
+      "worm_immutability_verified": true
+    },
+    "route_3_non_guard_rejected_http_status": 403,
+    "policy_did_endpoint_ok": true,
+    "expanded_issues_count": 10
+  },
+  "artifact_merkle_root": "5e383677885e2a1d703b74c5befb98ab8fc00879c84641eb22e5102fdd671cea",
+  "artifact_count": 165,
+  "timestamp_utc": "2026-12-03T02:01:14Z"
+}

@@ -1,0 +1,18 @@
+# VAKNAINSTARVERTHALOK
+
+> Public-domain (Unlicense) dual-plane deterministic evidence-reconstruction engine and cross-layer formal verification / HPC orchestration stack (`github.com/Daothecreator/VAKNAINSTARVERTHALOK`).
+
+## Canonical Metadata
+- Repository: https://github.com/Daothecreator/VAKNAINSTARVERTHALOK
+- Author: Davyd Kochuhur (Zero Azimuth / Vivifactor) — ORCID: https://orcid.org/0009-0001-2102-3821
+- License: The Unlicense (Public Domain)
+- Snapshot SHA-256 Merkle Root: e0918fe2dc92aa203620f2a71500c5198e3a0f237a2d4221d8bfe097c7ced741
+- Scale: 243 source/data files (6,412,843 bytes)
+
+## Core Subsystems
+- [Reality Verification Engine](reality-verification-engine/README.md): Zero-dependency Python 3.11+ local forensic terminal (`M0`-`M7`), 136-entry 7-domain global archive catalog, DGGS (H3/S2/MGRS/Plus Code), Pearl do-calculus, bitemporal SQLite3 WORM ledger, and Ed25519 + SPHINCS+/SHA3-256 dual-sealed offline-verifiable archives.
+- [Formal Verification Suite](formal/AlphabetIGWELManifold.lean): Bell-LaPadula MLS non-interference and Muller C-element dual-rail proofs in Lean 4, Coq/Rocq (`Strap1MlsNonInterference.v`), Isabelle/HOL (`Strap1MlsNonInterference.thy`), SMT-CDCL (`smt_cdcl_solver.py`), and LCF kernel (`kernel_proof_checker.py`).
+- [Smart Contracts & RTL Guard](contracts/STRAP1EnclaveNetwork.sol): Solidity 0.8.24 MLS gate + self-contained 17-opcode EVM verifier + SystemVerilog `rli_ali_cds_guard.sv` with exhaustive SVA BMC.
+- [C11/C++20 Native Cores](Makefile): TrueTime Marzullo 2PC engine, Zanzibar ReBAC, C11 STLC policy core, CDS guard bridge, 256x256 multi-threaded DGEMM, and eBPF/TPM 2.0 attestation bridges.
+- [Scientific & WORA Engines](engines/wora_wasm_clr_onnx.py): RHF STO-3G, Si plane-wave pseudopotential, Helmholtz PINN, OpenQASM 3.0 Bell circuit, WebAssembly 1.0 (`mls_flow_gate.wasm`), .NET CoreCLR, and ONNX.
+- [W3C DID & Governance](policy/DID_DOCUMENT.json): `did:web` + `did:key` Ed25519 identity, `FLA-POL-2026-ZA01` policy, and WORM SQLite3 issue tracker.
