@@ -1,0 +1,439 @@
+{
+  "dataset": "01_swiss_legal_treaties_fedlex_cantonal",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 54,
+  "records": [
+    {
+      "citation_id": "Fedlex Linked Data",
+      "official_title": "Fedlex Data Portal (fedlex.data.admin.ch)",
+      "status_or_date": "Active",
+      "domain_category": "Federal Linked Data",
+      "key_provisions_scope": "RDF legislation metadata using JOLux (FRBR/ELI) and ELI ontologies; Akoma Ntoso XML since 2022.",
+      "source_url": "https://fedlex.data.admin.ch/"
+    },
+    {
+      "citation_id": "Fedlex SPARQL",
+      "official_title": "Fedlex SPARQL Endpoint & Retrieval Reference",
+      "status_or_date": "Active (PDF rev. 2026-03-20)",
+      "domain_category": "SPARQL / RDF",
+      "key_provisions_scope": "SPARQL endpoint https://fedlex.data.admin.ch/sparqlendpoint returning CSV/JSON/RDF and HTTP Accept content negotiation.",
+      "source_url": "https://fedlex.data.admin.ch/en-CH/home/references"
+    },
+    {
+      "citation_id": "Fedlex-JOLux",
+      "official_title": "Fedlex-JOLux Ontology Documentation",
+      "status_or_date": "Active (2026-03-20)",
+      "domain_category": "Semantic Web / JOLux",
+      "key_provisions_scope": "Documents jolux: RDF predicates, consolidation graphs, and citation queries.",
+      "source_url": "https://swiss.github.io/fedlex-jolux/"
+    },
+    {
+      "citation_id": "LexFind",
+      "official_title": "LexFind Federal & Cantonal Legal Portal",
+      "status_or_date": "Active",
+      "domain_category": "Cross-Cantonal Aggregator",
+      "key_provisions_scope": "Unified search across federal and all 26 cantonal legal collections with persistent versioned links.",
+      "source_url": "https://www.lexfind.ch/"
+    },
+    {
+      "citation_id": "GR-Lex / BR",
+      "official_title": "Bündner Rechtsbuch (BR) & Amtliche Gesetzessammlung (AGS)",
+      "status_or_date": "Active (AGS from 1803)",
+      "domain_category": "Cantonal Portal (GR)",
+      "key_provisions_scope": "Official Graubünden systematic (BR) and chronological (AGS) legal collection.",
+      "source_url": "https://www.gr.ch/DE/publikationen/gesetzgebung/Seiten/default.aspx"
+    },
+    {
+      "citation_id": "ZH-Lex",
+      "official_title": "Zürcher Gesetzessammlung (LS & OS)",
+      "status_or_date": "Active",
+      "domain_category": "Cantonal Portal (ZH)",
+      "key_provisions_scope": "Canton of Zurich Loseblattsammlung (LS, 14 binders) and Official Collection (OS).",
+      "source_url": "https://www.zh.ch/de/politik-staat/gesetze-beschluesse/gesetzessammlung.html"
+    },
+    {
+      "citation_id": "BE-Lex / BSG",
+      "official_title": "Bernische Systematische Gesetzessammlung (BSG 101.1 KV)",
+      "status_or_date": "Active",
+      "domain_category": "Cantonal Portal (BE)",
+      "key_provisions_scope": "Canton of Bern systematic law collection (BSG) and official collection (BAG), including Cantonal Constitution BSG 101.1.",
+      "source_url": "https://www.belex.sites.be.ch/app/de/texts_of_law/101.1"
+    },
+    {
+      "citation_id": "GE-Lex / rsGE",
+      "official_title": "Recueil systématique genevois (silgeneve.ch)",
+      "status_or_date": "Active (updated Nov 2026)",
+      "domain_category": "Cantonal Portal (GE)",
+      "key_provisions_scope": "Official Canton of Geneva systematic legal collection.",
+      "source_url": "https://silgeneve.ch/legis/data/rsg_i2_49.htm"
+    },
+    {
+      "citation_id": "AG-Lex / SAR",
+      "official_title": "Gesetzessammlung Kanton Aargau",
+      "status_or_date": "Active",
+      "domain_category": "Cantonal Portal (AG)",
+      "key_provisions_scope": "Official Canton of Aargau systematic legal collection.",
+      "source_url": "https://gesetzessammlungen.ag.ch/"
+    },
+    {
+      "citation_id": "SR 192.12",
+      "official_title": "Federal Act on Privileges, Immunities and Facilities (Host State Act, HSA / GSG)",
+      "status_or_date": "2007-06-22",
+      "domain_category": "Host-State Law",
+      "key_provisions_scope": "Governs diplomatic/institutional privileges, immunities, facilities, and financial subsidies for international organizations in Switzerland.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2007/860/en"
+    },
+    {
+      "citation_id": "SR 192.121",
+      "official_title": "Host State Ordinance (HSO)",
+      "status_or_date": "2007-12-07 (rev. 2019-01-01)",
+      "domain_category": "Host-State Law",
+      "key_provisions_scope": "Implementing rules for HSA: beneficiary categories, staff immunities, land acquisition, subsidies.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2007/861/en"
+    },
+    {
+      "citation_id": "SR 0.192.120.1",
+      "official_title": "UN Privileges and Immunities Agreement (Switzerland–UN)",
+      "status_or_date": "1946-07-01 (AS 1956 1092)",
+      "domain_category": "UN / Host-State",
+      "key_provisions_scope": "Establishes UN privileges, immunities, dispute resolution, and arbitration procedures in Switzerland.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1956/1092_1171_1183/de"
+    },
+    {
+      "citation_id": "SR 0.192.122.971.3",
+      "official_title": "BIS Headquarters Agreement (Federal Council–BIS)",
+      "status_or_date": "1987-02-10 (AS 1987 471)",
+      "domain_category": "BIS (Basel)",
+      "key_provisions_scope": "Recognizes BIS international legal personality, inviolability, tax exemptions (Art. 7), immunity from execution/attachment (Art. 4).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1987/471_471_471/de"
+    },
+    {
+      "citation_id": "SR 0.192.120.281",
+      "official_title": "WHO Headquarters Agreement",
+      "status_or_date": "1948-08-21",
+      "domain_category": "WHO",
+      "key_provisions_scope": "Defines legal status, privileges, and immunities of WHO in Geneva.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1956/1120_1198_1210/de"
+    },
+    {
+      "citation_id": "SR 0.192.122.632",
+      "official_title": "WTO Headquarters Agreement",
+      "status_or_date": "1995-06-02 (AS 1997 816)",
+      "domain_category": "WTO",
+      "key_provisions_scope": "Regulates legal status, privileges, and immunities of WTO in Geneva.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1997/816_816_816/de"
+    },
+    {
+      "citation_id": "RS 0.192.122.23",
+      "official_title": "WIPO Headquarters Agreement",
+      "status_or_date": "1970-12-09",
+      "domain_category": "WIPO",
+      "key_provisions_scope": "Establishes WIPO legal status, diplomatic-pouch privileges (Art. 6), social-security exemptions (Art. 19), arbitration (Art. 27).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1971/293_297_297/fr"
+    },
+    {
+      "citation_id": "SR 0.784.01",
+      "official_title": "Constitution of the International Telecommunication Union (ITU)",
+      "status_or_date": "1992-12-22 (AS 2006 4001)",
+      "domain_category": "ITU",
+      "key_provisions_scope": "Foundational treaty governing ITU headquartered in Geneva.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1996/1255_1255_1255/de"
+    },
+    {
+      "citation_id": "SR 0.192.122.42",
+      "official_title": "CERN Headquarters Agreement",
+      "status_or_date": "1955-06-11",
+      "domain_category": "CERN",
+      "key_provisions_scope": "Recognizes CERN international legal personality, immunities, freedom of assembly (Art. 5), censorship exemption (Art. 11).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1956/1078_1158_1170/de"
+    },
+    {
+      "citation_id": "SR 0.192.122.50",
+      "official_title": "ICRC Headquarters Agreement",
+      "status_or_date": "1993-03-19 (rev. 2021-01-01)",
+      "domain_category": "ICRC / Host-State",
+      "key_provisions_scope": "Recognizes ICRC international legal personality, staff immunities, Swiss non-liability (Art. 20).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1993/1504_1504_1504/de"
+    },
+    {
+      "citation_id": "SR 0.732.011",
+      "official_title": "Statute of the International Atomic Energy Agency (IAEA)",
+      "status_or_date": "1956-10-26 (AS 1958 505)",
+      "domain_category": "IAEA / Nuclear",
+      "key_provisions_scope": "Establishes IAEA and nuclear safeguards cooperation.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1958/505_527_527/de"
+    },
+    {
+      "citation_id": "SR 0.515.08",
+      "official_title": "Chemical Weapons Convention (CWÜ / OPCW)",
+      "status_or_date": "1993-01-13 (AS 1998 335)",
+      "domain_category": "OPCW / Non-Proliferation",
+      "key_provisions_scope": "Prohibits chemical weapons and establishes OPCW verification and inspection obligations.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1998/335_335_335/de"
+    },
+    {
+      "citation_id": "SR 0.312.1",
+      "official_title": "Rome Statute of the International Criminal Court (ICC)",
+      "status_or_date": "1998-07-17",
+      "domain_category": "ICC / Human Rights",
+      "key_provisions_scope": "Establishes ICC jurisdiction over genocide, crimes against humanity, and war crimes.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2002/586/de"
+    },
+    {
+      "citation_id": "SR 0.193.501",
+      "official_title": "Statute of the International Court of Justice (ICJ)",
+      "status_or_date": "1945-06-26 (upd. AS 2023 523)",
+      "domain_category": "ICJ / International Law",
+      "key_provisions_scope": "Governs ICJ composition, jurisdiction, and judicial immunities.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1948/1048_1037_1010/de"
+    },
+    {
+      "citation_id": "SR 0.193.212",
+      "official_title": "Hague Convention I of 1907 (Permanent Court of Arbitration)",
+      "status_or_date": "1907-10-18",
+      "domain_category": "Hague Conventions / PCA",
+      "key_provisions_scope": "Establishes Permanent Court of Arbitration and peaceful dispute settlement procedures.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/26/305_271_293/de"
+    },
+    {
+      "citation_id": "SR 0.172.030.4",
+      "official_title": "Hague Apostille Convention",
+      "status_or_date": "1961-10-05 (AS 1973 348)",
+      "domain_category": "Hague Conventions",
+      "key_provisions_scope": "Abolishes diplomatic legalization of foreign public documents via Apostille.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1973/348_347_349/de"
+    },
+    {
+      "citation_id": "SR 0.975.2",
+      "official_title": "ICSID Convention (Investment Disputes)",
+      "status_or_date": "1965-03-18 (AS 1968 982)",
+      "domain_category": "ICSID / ISDS",
+      "key_provisions_scope": "Establishes International Centre for Settlement of Investment Disputes and arbitral enforcement.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1968/982_1022_938/de"
+    },
+    {
+      "citation_id": "SR 0.277.12",
+      "official_title": "New York Convention on Foreign Arbitral Awards (UNCITRAL)",
+      "status_or_date": "1958-06-10 (upd. AS 2026 218)",
+      "domain_category": "UNCITRAL / Arbitration",
+      "key_provisions_scope": "Core multilateral treaty for recognition and enforcement of foreign arbitral awards.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1965/795_799_793/de"
+    },
+    {
+      "citation_id": "BBl 2024 2427",
+      "official_title": "Federal Decree on Federal Co-Financing of WEF Davos Security 2025–2027",
+      "status_or_date": "2024 (covers 2025–2027)",
+      "domain_category": "Davos / WEF Security",
+      "key_provisions_scope": "Federal cost-sharing and subsidiary armed-forces deployment for WEF Annual Meetings in Davos.",
+      "source_url": "https://www.fedlex.admin.ch/eli/fga/2024/2427/de"
+    },
+    {
+      "citation_id": "BR 613.000",
+      "official_title": "Polizeigesetz des Kantons Graubünden (PolG)",
+      "status_or_date": "Status 2026-05-01",
+      "domain_category": "GR-Lex / Davos Security",
+      "key_provisions_scope": "Cantonal statutory basis for Kantonspolizei Graubünden command and inter-cantonal security during major events (WEF Davos).",
+      "source_url": "https://www.lexfind.ch/tolv/257230/de"
+    },
+    {
+      "citation_id": "SR 101 Art. 129a",
+      "official_title": "Federal Constitution Art. 129a (AS 2023 482 — Global Minimum Tax)",
+      "status_or_date": "1999-04-18 / Decree 2022-12-16",
+      "domain_category": "OECD BEPS 2.0",
+      "key_provisions_scope": "Constitutional basis enabling OECD/G20 Pillar Two global minimum taxation in Switzerland.",
+      "source_url": "https://www.fedlex.admin.ch/eli/oc/2023/482/de"
+    },
+    {
+      "citation_id": "SR 642.161",
+      "official_title": "Minimum Taxation Ordinance (MindStV)",
+      "status_or_date": "2023-12-22 (rev. 2026-10-21, AS 2026 578)",
+      "domain_category": "OECD BEPS 2.0 / Pillar Two",
+      "key_provisions_scope": "Implements 15% OECD Pillar Two GloBE minimum tax (QDMTT/IIR) in Switzerland.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2023/841/de"
+    },
+    {
+      "citation_id": "SR 653.1",
+      "official_title": "Federal Act on International Automatic Exchange of Information in Tax Matters (AIAG)",
+      "status_or_date": "2015-12-18 (CARF in force 2026-01-01, AS 2026 48)",
+      "domain_category": "CRS / AEOI / CARF",
+      "key_provisions_scope": "Implements OECD Common Reporting Standard (CRS) and 2026 Crypto-Asset Reporting Framework (CARF).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2016/259/de"
+    },
+    {
+      "citation_id": "SR 672.933.6",
+      "official_title": "FATCA Act (Domestic Implementation) & SR 0.672.933.63 Treaty",
+      "status_or_date": "2013-09-27 / Treaty 2013-02-14",
+      "domain_category": "FATCA / Tax Transparency",
+      "key_provisions_scope": "Implements US–Switzerland FATCA Model 2 intergovernmental agreement.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2014/314/de"
+    },
+    {
+      "citation_id": "SR 955.0",
+      "official_title": "Anti-Money Laundering Act (GwG / AMLA)",
+      "status_or_date": "1997-10-10 (rev. 2026-10-01, AS 2026 322)",
+      "domain_category": "AMLA / FATF",
+      "key_provisions_scope": "Establishes KYC, beneficial-owner verification, PEP rules, and MROS suspicious-activity reporting aligned with FATF.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1998/892_892_892/de"
+    },
+    {
+      "citation_id": "SR 946.231",
+      "official_title": "Federal Act on Implementation of International Sanctions (Embargo Act, EmbA)",
+      "status_or_date": "2002-03-22 (Ukraine Ord. SR 946.231.176.72 rev. 2026-11-05)",
+      "domain_category": "Sanctions / SECO",
+      "key_provisions_scope": "Authorizes UN/OSCE/partner coercive sanctions administered by SECO.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2002/564/en"
+    },
+    {
+      "citation_id": "SR 946.202",
+      "official_title": "Goods Control Act (GCA / GKG) & Ordinance SR 946.202.1",
+      "status_or_date": "1996-12-13 (status 2023-07-01)",
+      "domain_category": "Dual-Use Export Controls",
+      "key_provisions_scope": "Implements Wassenaar Arrangement, Nuclear Suppliers Group (NSG), MTCR, and Australia Group.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1997/1697_1697_1697/en"
+    },
+    {
+      "citation_id": "SR 514.51",
+      "official_title": "War Material Act (KMG) & Ordinance SR 514.511",
+      "status_or_date": "1996-12-13 (status 2023-09-01)",
+      "domain_category": "Defense / Arms Control",
+      "key_provisions_scope": "Regulates manufacture, trade, brokerage, import, export, transit, and re-export of war materiel.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1998/794_794_794/de"
+    },
+    {
+      "citation_id": "SR 958.1",
+      "official_title": "Financial Market Infrastructure Act (FinfraG / FinMIA)",
+      "status_or_date": "2015-06-19",
+      "domain_category": "Market Infrastructure / DLT",
+      "key_provisions_scope": "Governs exchanges, CCPs, CSDs, DLT trading facilities (Art. 73a), derivatives trading, market abuse.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2015/853/de"
+    },
+    {
+      "citation_id": "SR 956.1",
+      "official_title": "Financial Market Supervision Act (FINMAG / FINMASA)",
+      "status_or_date": "2007-06-22 (status 2025-04-01)",
+      "domain_category": "Financial Supervision",
+      "key_provisions_scope": "Establishes FINMA mandate, enforcement powers, and international regulatory cooperation.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2008/736/de"
+    },
+    {
+      "citation_id": "SR 952.0",
+      "official_title": "Federal Act on Banks and Savings Banks (BankG / Banking Act)",
+      "status_or_date": "1934-11-08 (status 2026-10-01)",
+      "domain_category": "Banking / TBTF",
+      "key_provisions_scope": "Core banking statute covering licensing, Art. 47 secrecy, depositor protection, resolution, and TBTF rules.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/51/117_121_129/de"
+    },
+    {
+      "citation_id": "SR 952.03",
+      "official_title": "Capital Adequacy Ordinance (CAO / ERV)",
+      "status_or_date": "2012-06-01 (Basel III final in force 2025-01-01, AS 2024 13)",
+      "domain_category": "Basel III / Prudential Capital",
+      "key_provisions_scope": "Incorporates Basel Committee minimum standards (Art. 4a), RWA, leverage ratio, and TBTF buffers.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2012/629/en"
+    },
+    {
+      "citation_id": "AS 2021 400",
+      "official_title": "DLT Blanket Act & Ordinance (BBl 2020 7801 / AS 2021 400)",
+      "status_or_date": "In force 2021-08-01",
+      "domain_category": "DLT / Tokenization",
+      "key_provisions_scope": "Introduces ledger-based securities, crypto-asset insolvency segregation, and FinMIA DLT trading facilities.",
+      "source_url": "https://www.fedlex.admin.ch/eli/oc/2021/400/de"
+    },
+    {
+      "citation_id": "SR 235.1",
+      "official_title": "Federal Act on Data Protection (FADP / DSG) & DPO SR 235.11",
+      "status_or_date": "2020-09-25 (DPO 2022-08-31)",
+      "domain_category": "Privacy / Data Protection",
+      "key_provisions_scope": "Revised federal privacy law covering privacy-by-design, DPIAs, cross-border transfers, breach notification.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en"
+    },
+    {
+      "citation_id": "2000/518/EC",
+      "official_title": "EU Commission Adequacy Decision for Switzerland",
+      "status_or_date": "2000-07-26 (cons. 2016-12-17)",
+      "domain_category": "EU GDPR Adequacy",
+      "key_provisions_scope": "Recognizes Switzerland as providing adequate personal data protection for EEA–CH data transfers.",
+      "source_url": "https://eur-lex.europa.eu/eli/dec/2000/518/oj/eng"
+    },
+    {
+      "citation_id": "SR 0.311.43",
+      "official_title": "Budapest Convention on Cybercrime",
+      "status_or_date": "2001-11-23 (AS 2011 6297)",
+      "domain_category": "Cybercrime / MLAT",
+      "key_provisions_scope": "Harmonizes cybercrime offenses, e-evidence preservation, and 24/7 cross-border mutual legal assistance.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2011/888/de"
+    },
+    {
+      "citation_id": "SR 128",
+      "official_title": "Information Security Act (ISG / ISA)",
+      "status_or_date": "2020-12-18 (cyber reporting in force 2025-04-01, AS 2024 257)",
+      "domain_category": "Cybersecurity / Critical Infra",
+      "key_provisions_scope": "Federal information-security governance and mandatory cyberattack reporting for critical infrastructures.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2022/232/de"
+    },
+    {
+      "citation_id": "BBl 2025 20",
+      "official_title": "Federal Act on Electronic Identity (E-ID-Gesetz, BGEID)",
+      "status_or_date": "Referendum approved 2025-09-28",
+      "domain_category": "Digital Identity / SSI",
+      "key_provisions_scope": "State-operated trust infrastructure and Self-Sovereign Identity (SSI) decentralized e-ID ecosystem.",
+      "source_url": "https://www.fedlex.admin.ch/eli/fga/2025/20/de"
+    },
+    {
+      "citation_id": "SR 211.112.2",
+      "official_title": "Civil Status Ordinance (ZStV — Infostar Legal Basis)",
+      "status_or_date": "2004-04-28 (status 2025-06-01)",
+      "domain_category": "Civil Register / Infostar",
+      "key_provisions_scope": "Federal legal basis governing civil status registration and centralized electronic register Infostar / Infostar NG.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2004/362/de"
+    },
+    {
+      "citation_id": "SR 0.814.012",
+      "official_title": "Paris Agreement & Bilateral Article 6 ITMO Treaties",
+      "status_or_date": "2015-12-12 (AS 2017 5735)",
+      "domain_category": "Climate / Art. 6 ITMOs",
+      "key_provisions_scope": "Global climate treaty and basis for Swiss bilateral Article 6 ITMO agreements (e.g. SR 0.814.012.176.7).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2017/619/de"
+    },
+    {
+      "citation_id": "SR 641.71",
+      "official_title": "CO2 Act (CO2-Gesetz) & CO2 Ordinance SR 641.711",
+      "status_or_date": "2011-12-23 (rev. AS 2024 376, in force 2025)",
+      "domain_category": "Climate / Emissions Trading",
+      "key_provisions_scope": "Domestic GHG reduction targets, CO2 levy, Swiss ETS (linked to EU ETS), international certificates.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2012/855/de"
+    },
+    {
+      "citation_id": "SR 0.451.43",
+      "official_title": "Convention on Biological Diversity (CBD) & Nagoya Protocol SR 0.451.432",
+      "status_or_date": "1992-06-05 / Nagoya 2010-10-29",
+      "domain_category": "Biodiversity / ABS",
+      "key_provisions_scope": "Conservation of biodiversity and Access & Benefit-Sharing (ABS) for genetic resources (NagV).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2014/532/de"
+    },
+    {
+      "citation_id": "SR 0.814.07",
+      "official_title": "Aarhus Convention (Environmental Democracy)",
+      "status_or_date": "1998-06-25 (AS 2014 1027)",
+      "domain_category": "Environmental Governance",
+      "key_provisions_scope": "Public access to environmental information, participation in decision-making, access to justice.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2014/235/de"
+    },
+    {
+      "citation_id": "SR 0.814.06",
+      "official_title": "Espoo Convention (Transboundary EIA)",
+      "status_or_date": "1991-02-25 (AS 2003 610)",
+      "domain_category": "Transboundary EIA",
+      "key_provisions_scope": "Mandates transboundary Environmental Impact Assessments and cross-border consultations.",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2003/610/de"
+    },
+    {
+      "citation_id": "SR 0.790",
+      "official_title": "Outer Space Treaty",
+      "status_or_date": "1967-01-27 (AS 1970 87)",
+      "domain_category": "Space Governance",
+      "key_provisions_scope": "Non-appropriation of outer space (Art. II), launching-state liability (Art. VII), jurisdiction over space objects (Art. VIII).",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/1970/87_90_90/de"
+    }
+  ]
+}

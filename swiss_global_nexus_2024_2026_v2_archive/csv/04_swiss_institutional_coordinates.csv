@@ -1,0 +1,14 @@
+﻿institution,domain_tag,canton,address_and_grid,latitude_wgs84,longitude_wgs84,crs_origin,source_url
+UNOG — Palais des Nations,INST-DIPLOMACY,Geneva (GE),"Avenue de la Paix 8–14, 1211 Geneva",46.226667,6.140556,WGS84,https://en.wikipedia.org/wiki/United_Nations_Office_at_Geneva
+World Health Organization (WHO) HQ,INST-HEALTH,Geneva (GE),"Avenue Appia 20, 1211 Geneva",46.233281,6.134636,WGS84,https://www.wikidata.org/wiki/Q1188366
+World Trade Organization (WTO) — Centre William Rappard,INST-TRADE,Geneva (GE),"Rue de Lausanne 154, 1211 Geneva",46.224167,6.149444,WGS84,https://en.wikipedia.org/wiki/World_Trade_Organization
+International Telecommunication Union (ITU) HQ,INST-TELECOM,Geneva (GE),"Place des Nations, 1211 Geneva",46.221944,6.136944,WGS84,https://www.wikidata.org/wiki/Q14621831
+CERN — Meyrin Main Site,INST-SCIENCE,Geneva (GE),"Esplanade des Particules 1, 1217 Meyrin",46.2344,6.045939,WGS84,https://wiki.openstreetmap.org/wiki/CERN
+Bank for International Settlements (BIS) Tower,INST-FINANCE,Basel-Stadt (BS),"Centralbahnplatz 2, 4051 Basel",47.548069,7.591769,WGS84,https://www.wikidata.org/wiki/Q18202208
+Swiss National Bank (SNB) — Bern HQ,INST-FINANCE,Bern (BE),"Bundesplatz 1, 3011 Bern",46.947127,7.444481,WGS84,https://www.wikidata.org/wiki/Q19362507
+World Economic Forum (WEF) HQ,INST-POLICY,Geneva (GE),"Route de la Capite 91–93, 1223 Cologny",46.225273,6.189497,WGS84,https://openei.org/wiki/World_Economic_Forum
+Davos Congress Centre (WEF Annual Meeting),GR-DAVOS,Graubünden (GR),"Talstrasse 49A, 7270 Davos Platz",46.800833,9.831111,WGS84,https://www.wikidata.org/wiki/Q5242108
+Swiss National Park (Parc Naziunal Svizzer),GR-SNP,Graubünden (GR),"Zernez / Engadine, Graubünden (170.3 km²)",46.667,10.2,WGS84,https://www.bafu.admin.ch/de/ch-nationalpark
+Staatsarchiv Graubünden (KGS-Nr. 8782),GR-CHUR,Graubünden (GR),"Karlihofplatz / Reichsgasse 37, 7001 Chur (LV95: 2759800 / 1190890)",46.85111,9.53339,LV95->WGS84,https://www.gr.ch/DE/institutionen/verwaltung/ekud/afk/sag/ueberuns/Seiten/StandortundAdresse.aspx
+Cantonal Government Building Graubünden (KGS-Nr. 2926),GR-CHUR,Graubünden (GR),"Reichsgasse 35, 7001 Chur (LV95: 2759771 / 1190907)",46.85127,9.53301,LV95->WGS84,https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_von_nationaler_Bedeutung_im_Kanton_Graub%C3%BCnden
+Swiss National Bank (SNB) — Zurich HQ (KGS-Nr. 7996),INST-FINANCE,Zürich (ZH),"Börsenstrasse 15/17, 8001 Zürich (LV95: 2683240 / 1246912)",47.36795,8.54032,LV95->WGS84,https://de.wikipedia.org/wiki/Liste_der_Kulturg%C3%BCter_in_Z%C3%BCrich/Kreis_1_(West)

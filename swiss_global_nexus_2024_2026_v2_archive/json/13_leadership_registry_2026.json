@@ -1,0 +1,210 @@
+{
+  "dataset": "13_leadership_registry_2026",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 29,
+  "records": [
+    {
+      "person_name": "Guy Parmelin",
+      "role_title": "2026 President of the Swiss Confederation & Head of EAER (resigning 2026-12-31)",
+      "organization": "Swiss Federal Council",
+      "tenure_or_effective_date": "2026-01-01 to 2026-12-31",
+      "source_url": "https://www.admin.ch/en/federal-council-elections-9-december-2026"
+    },
+    {
+      "person_name": "Martin Pfister",
+      "role_title": "Federal Councillor & Head of DDPS (123rd Federal Councillor)",
+      "organization": "Swiss Federal Council",
+      "tenure_or_effective_date": "2025-04-01 – present",
+      "source_url": "https://www.admin.ch/en/federal-councillor-martin-pfister"
+    },
+    {
+      "person_name": "Martin Schlegel",
+      "role_title": "Chairman of the Governing Board",
+      "organization": "Swiss National Bank (SNB)",
+      "tenure_or_effective_date": "2024-10-01 – present",
+      "source_url": "https://www.snb.ch/en/the-snb/organisation/supervisory-management-boards"
+    },
+    {
+      "person_name": "Stefan Walter",
+      "role_title": "Chief Executive Officer",
+      "organization": "FINMA",
+      "tenure_or_effective_date": "2024-04-01 – present",
+      "source_url": "https://www.finma.ch/en/news/2024/01/20240124-mm-direktor-finma/"
+    },
+    {
+      "person_name": "Pablo Hernández de Cos",
+      "role_title": "General Manager (nominated ECB President 2026-11-26)",
+      "organization": "Bank for International Settlements (BIS)",
+      "tenure_or_effective_date": "2025-07-01 – present",
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+    },
+    {
+      "person_name": "Fabio Panetta",
+      "role_title": "Chair of the BIS Board of Directors",
+      "organization": "Bank for International Settlements (BIS)",
+      "tenure_or_effective_date": "2026-06-03 – present",
+      "source_url": "https://www.bis.org/media-releases/20260512-central-bank-governors-appointed-lead-bis-board-and-key-groups"
+    },
+    {
+      "person_name": "Andrew Bailey",
+      "role_title": "Chair",
+      "organization": "Financial Stability Board (FSB)",
+      "tenure_or_effective_date": "2025-07-01 – present",
+      "source_url": "https://www.fsb.org/2025/06/fsb-plenary-meets-in-madrid/"
+    },
+    {
+      "person_name": "Erik Thedéen",
+      "role_title": "Chair",
+      "organization": "Basel Committee on Banking Supervision (BCBS)",
+      "tenure_or_effective_date": "2024-06-11 – present",
+      "source_url": "https://www.bis.org/media-releases/20240513-erik-thedeen-appointed-chair-basel-committee-banking-supervision"
+    },
+    {
+      "person_name": "Gerry Cross",
+      "role_title": "Secretary General (under Chair Toshiyuki Miyoshi)",
+      "organization": "IAIS (Basel)",
+      "tenure_or_effective_date": "2026-06-15 – present",
+      "source_url": "https://www.iais.org/2026/04/gerry-cross-appointed-as-next-secretary-general-of-the-international-association-of-insurance-supervisors/"
+    },
+    {
+      "person_name": "Larry Fink & André Hoffmann",
+      "role_title": "Co-Chairs of the Board of Trustees (with President & CEO Alois Zwinggi)",
+      "organization": "World Economic Forum (WEF)",
+      "tenure_or_effective_date": "2025-08-15 / 2026-02-26 – present",
+      "source_url": "https://www.weforum.org/about/leadership-and-governance"
+    },
+    {
+      "person_name": "Sergio P. Ermotti",
+      "role_title": "Group CEO (with Chair Colm Kelleher)",
+      "organization": "UBS Group AG (Zurich)",
+      "tenure_or_effective_date": "2023 – present",
+      "source_url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20240531-pbm.html"
+    },
+    {
+      "person_name": "Andreas Berger",
+      "role_title": "Group CEO (with Chair Jacques de Vaucleroy)",
+      "organization": "Swiss Re (Zurich)",
+      "tenure_or_effective_date": "2024-07-01 – present",
+      "source_url": "https://www.swissre.com/media/press-release/pr-20240403-group-ceo-transition.html"
+    },
+    {
+      "person_name": "Hsiao-Wei Wang & Tomasz Stańczak",
+      "role_title": "Co-Executive Directors (with President Aya Miyaguchi)",
+      "organization": "Ethereum Foundation (Zug)",
+      "tenure_or_effective_date": "2025-03-17 – present",
+      "source_url": "https://blog.ethereum.org/2025/03/01/leadership-announcement"
+    },
+    {
+      "person_name": "Mark Thomson",
+      "role_title": "Director-General",
+      "organization": "CERN (Meyrin/Geneva)",
+      "tenure_or_effective_date": "2026-01-01 – present",
+      "source_url": "https://home.cern/cern-council-selects-mark-thomson-next-director-general-starting-2026/"
+    },
+    {
+      "person_name": "Florian Schütz",
+      "role_title": "Director",
+      "organization": "NCSC / BACS (Bern)",
+      "tenure_or_effective_date": "2024-01-01 – present",
+      "source_url": "https://www.bacs.admin.ch/en/tasks-ncsc"
+    },
+    {
+      "person_name": "Sabrina Dallafior",
+      "role_title": "Director-General (first female DG; Swiss diplomat)",
+      "organization": "OPCW",
+      "tenure_or_effective_date": "2026-07-25 – present",
+      "source_url": "https://www.armscontrol.org/act/2026-01/news-briefs/opcw-names-new-director-general"
+    },
+    {
+      "person_name": "Barham Salih",
+      "role_title": "12th UN High Commissioner for Refugees",
+      "organization": "UNHCR (Geneva)",
+      "tenure_or_effective_date": "2026-01-01 – present",
+      "source_url": "https://www.unhcr.org/news/press-releases/grandi-welcomes-election-barham-salih-un-high-commissioner-refugees"
+    },
+    {
+      "person_name": "Sania Nishtar & Helen Clark",
+      "role_title": "CEO (Mar 2024) & Board Chair (Jan 2026)",
+      "organization": "Gavi, the Vaccine Alliance (Geneva)",
+      "tenure_or_effective_date": "2024–2026 – present",
+      "source_url": "https://www.gavi.org/news/media-room/helen-clark-new-chair-gavi-board"
+    },
+    {
+      "person_name": "Ngozi Okonjo-Iweala",
+      "role_title": "Director-General (2nd term 2025–2029)",
+      "organization": "World Trade Organization (WTO, Geneva)",
+      "tenure_or_effective_date": "2025-09-01 – present",
+      "source_url": "https://www.wto.org/english/news_e/news24_e/gc_29nov24_e.htm"
+    },
+    {
+      "person_name": "Richard Holtum",
+      "role_title": "Chief Executive Officer (with Chair Jeremy Weir)",
+      "organization": "Trafigura (Geneva)",
+      "tenure_or_effective_date": "2025-01-01 – present",
+      "source_url": "https://www.trafigura.com/news-and-insights/press-releases/2024/richard-holtum-to-become-chief-executive-officer-from-1-january-2025/"
+    },
+    {
+      "person_name": "Gary Nagle",
+      "role_title": "Chief Executive Officer (with Chair Kalidas Madhavpeddi)",
+      "organization": "Glencore (Baar/Zug)",
+      "tenure_or_effective_date": "2021 – present",
+      "source_url": "https://www.glencore.com/media-and-insights/news/2026-half-year-report"
+    },
+    {
+      "person_name": "Zou Jiayi",
+      "role_title": "President & Chair of Board",
+      "organization": "AIIB",
+      "tenure_or_effective_date": "2026-01-16 – present",
+      "source_url": "https://www.aiib.org/en/news-events/news/2026/zou-jiayi-assumes-presidency-asian-infrastructure-investment-bank.html"
+    },
+    {
+      "person_name": "Giles Thomson",
+      "role_title": "President (UK Presidency 2026–2028)",
+      "organization": "FATF",
+      "tenure_or_effective_date": "2026-07-01 – present",
+      "source_url": "https://www.fatf-gafi.org/en/publications/Fatfgeneral/uk-takes-over-fatf-presidency.html"
+    },
+    {
+      "person_name": "Salim Ramji",
+      "role_title": "Chairman & CEO",
+      "organization": "The Vanguard Group",
+      "tenure_or_effective_date": "2024-07 – present",
+      "source_url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/salim-letter-to-investors-2026.html"
+    },
+    {
+      "person_name": "Valdecy Urquiza",
+      "role_title": "Secretary General",
+      "organization": "INTERPOL",
+      "tenure_or_effective_date": "2024-11-07 – present",
+      "source_url": "https://www.interpol.int/News-and-Events/News/2024/Valdecy-Urquiza-of-Brazil-elected-new-INTERPOL-Secretary-General"
+    },
+    {
+      "person_name": "Yuji Iwasawa",
+      "role_title": "President",
+      "organization": "International Court of Justice (ICJ)",
+      "tenure_or_effective_date": "2025-03 – present",
+      "source_url": "https://www.opensocietyfoundations.org/newsroom"
+    },
+    {
+      "person_name": "Heather Gerken",
+      "role_title": "11th President",
+      "organization": "Ford Foundation",
+      "tenure_or_effective_date": "2025-11 – present",
+      "source_url": "https://www.fordfoundation.org/news-and-stories/news-and-press/news/ford-foundation-announces-heather-gerken-as-new-president/"
+    },
+    {
+      "person_name": "Bernadette Meehan",
+      "role_title": "6th Chief Executive Officer",
+      "organization": "Wikimedia Foundation",
+      "tenure_or_effective_date": "2026-01 – present",
+      "source_url": "https://wikimediafoundation.org/news/2025/12/09/wikimedia-foundation-appoints-bernadette-meehan-as-chief-executive-officer/"
+    },
+    {
+      "person_name": "Anthony Enzor-DeMeo",
+      "role_title": "Chief Executive Officer",
+      "organization": "Mozilla Corporation",
+      "tenure_or_effective_date": "2025-12-16 – present",
+      "source_url": "https://www.mozilla.org/en-US/about/leadership/"
+    }
+  ]
+}

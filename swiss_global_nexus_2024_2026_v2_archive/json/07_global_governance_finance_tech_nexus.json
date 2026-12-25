@@ -1,0 +1,263 @@
+{
+  "dataset": "07_global_governance_finance_tech_nexus",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "record_count": 32,
+  "records": [
+    {
+      "entity_name": "Bank for International Settlements (BIS)",
+      "swiss_domicile": "Basel (BS)",
+      "domain": "Global Finance",
+      "legal_basis_or_id": "1930 Hague Agreements / Swiss Charter",
+      "verified_scale_and_role": "63 shareholding central banks; SDR 482.2B total assets (31 Mar 2026); SDR 428B central bank deposits; 102t own gold.",
+      "source_url": "https://www.bis.org/publications/annual-report-2026.pdf"
+    },
+    {
+      "entity_name": "Financial Stability Board (FSB)",
+      "swiss_domicile": "Basel (BS)",
+      "domain": "Global Finance",
+      "legal_basis_or_id": "G20 Charter (25 Sep 2009; rev. 2012)",
+      "verified_scale_and_role": "Coordinates national financial authorities & SSBs; publishes annual G-SIB list (2025 list 27 Nov 2025).",
+      "source_url": "https://www.fsb.org/uploads/FSB-Charter-with-revised-Annex-FINAL.pdf"
+    },
+    {
+      "entity_name": "Basel Committee on Banking Supervision (BCBS)",
+      "swiss_domicile": "Basel (BS)",
+      "domain": "Global Finance",
+      "legal_basis_or_id": "Hosted at BIS (est. late 1974)",
+      "verified_scale_and_role": "45 member institutions across 28 jurisdictions; sets Basel III global prudential banking standards.",
+      "source_url": "https://www.bis.org/committees/bcbs/governance"
+    },
+    {
+      "entity_name": "International Association of Insurance Supervisors (IAIS)",
+      "swiss_domicile": "Basel (BS)",
+      "domain": "Global Finance / Insurance",
+      "legal_basis_or_id": "Voluntary non-profit (est. 1994)",
+      "verified_scale_and_role": "Supervisors from >200 jurisdictions representing 97% of global insurance premiums; ICPs & ComFrame updated Dec 2024.",
+      "source_url": "https://www.iais.org/about-the-iais/what-we-do/"
+    },
+    {
+      "entity_name": "BIS Innovation Hub — Swiss Centre",
+      "swiss_domicile": "Basel / Zurich",
+      "domain": "CBDC / DeFi / Tokenization",
+      "legal_basis_or_id": "BIS–SNB partnership (est. 2019)",
+      "verified_scale_and_role": "Projects Helvetia I–III (SNB wCBDC pilot May 2024), Jura (2021), Mariana (DeFi AMM FX 2023), Agorá (2024–May 2026), mBridge (MVP 2024).",
+      "source_url": "https://www.bis.org/about/innovation-hub/overview"
+    },
+    {
+      "entity_name": "Swiss National Bank (SNB)",
+      "swiss_domicile": "Bern / Zurich",
+      "domain": "Central Banking",
+      "legal_basis_or_id": "Art. 99 BV / NBA SR 951.11",
+      "verified_scale_and_role": "1,040t gold reserves; CHF 759B FX investments (2025); permanent swap lines with Fed, ECB, BoE, BoJ, BoC (since 31 Oct 2013).",
+      "source_url": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/annual-report/annrep_2025_komplett/publications0_en/annrep_2025_komplett.en.pdf"
+    },
+    {
+      "entity_name": "FINMA",
+      "swiss_domicile": "Bern (BE)",
+      "domain": "Financial Supervision",
+      "legal_basis_or_id": "FINMASA SR 956.1 (op. 1 Jan 2009)",
+      "verified_scale_and_role": "Operating costs CHF 154M (2024); gross income CHF 189M (2025); CEO Stefan Walter.",
+      "source_url": "https://www.finma.ch/en/finma/organisation/financing/"
+    },
+    {
+      "entity_name": "UBS Group AG / UBS AG",
+      "swiss_domicile": "Zurich (ZH)",
+      "domain": "G-SIB Banking",
+      "legal_basis_or_id": "CHE-395.345.924 / LEI 549300SZJ9VS8SGXAN81",
+      "verified_scale_and_role": "Acquired Credit Suisse 12 Jun 2023 (USD 3.7B); FSB G-SIB Bucket 2 (1.5% CET1 surcharge); 52 BIC entities across 24 countries.",
+      "source_url": "https://www.ubs.com/content/dam/assets/cc/investor-relations/annual-report/2025/annual-report-pillar3-2025.pdf"
+    },
+    {
+      "entity_name": "Swiss Re Ltd",
+      "swiss_domicile": "Zurich (ZH)",
+      "domain": "Global Reinsurance",
+      "legal_basis_or_id": "Founded 1863 in Zurich",
+      "verified_scale_and_role": "Global reinsurer operating ~70 offices worldwide; catastrophe risk & parametric insurance leader.",
+      "source_url": "https://www.swissre.com/about-us/history/established-1863.html"
+    },
+    {
+      "entity_name": "Zug Crypto Valley (Ethereum, Web3, Diem)",
+      "swiss_domicile": "Zug (ZG) / Geneva (GE)",
+      "domain": "DLT / Web3 / Stablecoins",
+      "legal_basis_or_id": "Stiftung Ethereum CHE-292.124.800; Web3 CHE-322.596.347; Diem CHE-329.081.073",
+      "verified_scale_and_role": "Swiss foundation/association legal wrappers anchoring Ethereum (2014), Polkadot/Web3, and historical Diem/Libra stablecoin consortium.",
+      "source_url": "https://ethereum.org/privacy-policy/"
+    },
+    {
+      "entity_name": "World Economic Forum (WEF)",
+      "swiss_domicile": "Cologny (GE) / Davos (GR)",
+      "domain": "Global Policy",
+      "legal_basis_or_id": "Swiss non-profit foundation (1971)",
+      "verified_scale_and_role": "Consolidated revenue CHF 461.3M (FY25/26; CHF 468.5M FY24/25); Davos Annual Meeting; Global Risks Report 2026 (14 Jan 2026).",
+      "source_url": "https://reports.weforum.org/docs/WEF_Annual_Report_2025_2026.pdf"
+    },
+    {
+      "entity_name": "UNOG (UN Office at Geneva)",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Multilateral Diplomacy",
+      "legal_basis_or_id": "UN Secretariat Office",
+      "verified_scale_and_role": "~1,850 UNOG staff (~3,500 inside Palais des Nations); services 8,000–8,800 meetings/year.",
+      "source_url": "https://www.ungeneva.org/en/about/who-we-are"
+    },
+    {
+      "entity_name": "World Health Organization (WHO)",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Global Health",
+      "legal_basis_or_id": "Constitution in force 7 Apr 1948",
+      "verified_scale_and_role": "194 Member States; GPW14 (2025–2028) indicative envelope USD 11.13B; IHR & pandemic governance.",
+      "source_url": "https://www.who.int/about/governance/constitution"
+    },
+    {
+      "entity_name": "Gavi, the Vaccine Alliance",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Global Health / Vaccines",
+      "legal_basis_or_id": "PPP founded 2000 (Global Health Campus)",
+      "verified_scale_and_role": "Immunised >1.1B children; co-led COVAX; staff 440 after Dec 2025 restructuring (from 643).",
+      "source_url": "https://www.gavi.org/about-us/gavi-secretariat"
+    },
+    {
+      "entity_name": "CEPI",
+      "swiss_domicile": "Geneva office (HQ Oslo)",
+      "domain": "Pandemic Preparedness",
+      "legal_basis_or_id": "Launched at Davos 2017",
+      "verified_scale_and_role": "Co-led COVAX; 100 Days Mission for epidemic vaccine R&D (Ebola, Lassa, MERS, Nipah, Disease X).",
+      "source_url": "https://static.cepi.net/downloads/2025-07/CEPI%202024%20APR%20Report%20FINAL%20-%20V3.pdf"
+    },
+    {
+      "entity_name": "The Global Fund",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Global Health Financing",
+      "legal_basis_or_id": "Est. 2002 (Global Health Campus)",
+      "verified_scale_and_role": "7th Replenishment USD 15.7B (2022); 8th Replenishment Summit 21 Nov 2025 (outcome Feb 2026).",
+      "source_url": "https://www.theglobalfund.org/en/news/2026/2026-02-18-global-fund-board-welcomes-final-eighth-replenishment-outcome/"
+    },
+    {
+      "entity_name": "World Trade Organization (WTO)",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Global Trade / Arbitration",
+      "legal_basis_or_id": "Marrakesh Agreement (1 Jan 1995)",
+      "verified_scale_and_role": "166 Members; ~610 regular-budget staff; governs ~74% of global merchandise trade on MFN terms & Dispute Settlement Body.",
+      "source_url": "https://www.wto.org/english/res_e/booksp_e/anrep_e/ar25_e.pdf"
+    },
+    {
+      "entity_name": "WIPO",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Intellectual Property",
+      "legal_basis_or_id": "Stockholm Convention (14 Jul 1967)",
+      "verified_scale_and_role": "194 Member States; administers PCT, Madrid, Hague IP systems & Global Innovation Index.",
+      "source_url": "https://www.wipo.int/en/web/about-wipo"
+    },
+    {
+      "entity_name": "ITU",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Telecom / Internet / AI",
+      "legal_basis_or_id": "Founded 1865 (UN specialized agency)",
+      "verified_scale_and_role": "FY24 revenue CHF 184.7M, assets CHF 322.7M; spectrum/orbit allocation, WSIS Forum 2026, AI for Good 2025 (>11,000 delegates).",
+      "source_url": "https://www.itu.int/net4/wsis/forum/2026/en"
+    },
+    {
+      "entity_name": "ILO / UNHCR / OCHA / UNDRR",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Labour / Refugees / Humanitarian / DRR",
+      "legal_basis_or_id": "ILO 1919; UNHCR 1950; OCHA 1991; UNDRR 1999",
+      "verified_scale_and_role": "ILO 187 tripartite members; UNHCR 1951 Refugee Convention; OCHA IASC coordination; UNDRR Sendai Framework 2015–2030.",
+      "source_url": "https://www.undrr.org/implementing-sendai-framework/what-sendai-framework"
+    },
+    {
+      "entity_name": "WMO / IPCC / IUCN",
+      "swiss_domicile": "Geneva (GE) / Gland (VD)",
+      "domain": "Climate & Biodiversity",
+      "legal_basis_or_id": "IPCC 1988 (at WMO); IUCN 1948 (Gland)",
+      "verified_scale_and_role": "IPCC scientific climate baseline for UNFCCC; IUCN >1,400 members & 16,000–17,000 experts, custodian of Red List.",
+      "source_url": "https://www.ipcc.ch/site/assets/uploads/2024/04/IPCCFactSheet_WhatisIPCC.pdf"
+    },
+    {
+      "entity_name": "ISO & IEC",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Global Technical Standards",
+      "legal_basis_or_id": "ISO 1947; IEC 1906",
+      "verified_scale_and_role": "ISO >26,116 international standards; IEC global electrotechnical, smart-grid, and industrial cybersecurity (ISA/IEC 62443) standards.",
+      "source_url": "https://iec.ch/about-us"
+    },
+    {
+      "entity_name": "ICRC",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Humanitarian Law",
+      "legal_basis_or_id": "Founded Feb 1863",
+      "verified_scale_and_role": "Guardian of Geneva Conventions & IHL; 2026 budget CHF 1.8B (2024 appeal CHF 2.1B).",
+      "source_url": "https://www.icrc.org/en/report/icrc-annual-report-2025"
+    },
+    {
+      "entity_name": "Spiez Laboratory (Labor Spiez)",
+      "swiss_domicile": "Spiez (BE)",
+      "domain": "Biosecurity / CBRN / BSL-4",
+      "legal_basis_or_id": "FOCP / DDPS Federal Institute",
+      "verified_scale_and_role": "OPCW Designated Lab (1998); BSL-4 (2010); IAEA Collaborating Centre (2017); world's first WHO BioHub Facility (MoU 2021, expanded 13 Jun 2024).",
+      "source_url": "https://www.spiezlab.admin.ch/en/who-biohub-en"
+    },
+    {
+      "entity_name": "Glencore International AG / plc",
+      "swiss_domicile": "Baar (ZG)",
+      "domain": "Commodity Trading / Mining",
+      "legal_basis_or_id": "CHE-106.909.694 / CHE-404.297.634",
+      "verified_scale_and_role": ">150,000 employees & contractors; H1 2025 Marketing Adjusted EBIT USD 1.4B; global metals, minerals & energy.",
+      "source_url": "https://www.uid.admin.ch/Detail.aspx?uid_id=CHE-106.909.694&lang=en"
+    },
+    {
+      "entity_name": "Trafigura Holding Sàrl / Trading Europe",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Commodity Trading",
+      "legal_basis_or_id": "CHE-341.359.919 / LEI 54930042J0Q8P57CPW57",
+      "verified_scale_and_role": "Major European/global oil, petroleum, and metals trading hub; FY 2025 net profit USD 2.7B.",
+      "source_url": "https://www.lei-lookup.com/record/54930042J0Q8P57CPW57/"
+    },
+    {
+      "entity_name": "Vitol SA",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Commodity Trading / Energy",
+      "legal_basis_or_id": "CHE-107.746.845 / LEI LRTJ90BDKWYUKQ3QY816",
+      "verified_scale_and_role": "World's largest independent energy trader; reported FY 2025 net profit ~USD 4.5B.",
+      "source_url": "https://www.lei-lookup.com/record/LRTJ90BDKWYUKQ3QY816/"
+    },
+    {
+      "entity_name": "Cargill / ADM / Bunge (Swiss Agri-Hubs)",
+      "swiss_domicile": "Geneva (GE) / Rolle (VD)",
+      "domain": "Agri-Commodity Trading",
+      "legal_basis_or_id": "Cargill CHE-105.550.610; ADM CHE-113.903.886; Bunge Global CHE-318.451.510",
+      "verified_scale_and_role": "Global grain & oilseed trading hubs (Cargill Grand-Lancy, ADM Rolle, Bunge Global redomiciled Geneva); SECO/SIF oversight (~3.9% Swiss GDP merchanting).",
+      "source_url": "https://www.seco.admin.ch/en/commodities"
+    },
+    {
+      "entity_name": "MSC (Mediterranean Shipping Company SA)",
+      "swiss_domicile": "Geneva (GE)",
+      "domain": "Global Maritime Logistics",
+      "legal_basis_or_id": "CHE-111.954.803 / LEI 529900YG6KSURDN8CJ29",
+      "verified_scale_and_role": "Global container shipping & maritime logistics leader headquartered at Chemin Rieu 12, Geneva.",
+      "source_url": "https://www.mscgroup.com/en/our-companies/msc-mediterranean-shipping-company"
+    },
+    {
+      "entity_name": "CERN",
+      "swiss_domicile": "Meyrin (GE)",
+      "domain": "Big Science / Physics",
+      "legal_basis_or_id": "1953 Convention (in force 29 Sep 1954)",
+      "verified_scale_and_role": "25 Member States + 11 Associate Members; 27 km LHC; 111 spin-off investment deals (2008–2025).",
+      "source_url": "https://home.cern/about/who-we-are/our-stakeholders/"
+    },
+    {
+      "entity_name": "CSCS 'Alps' Supercomputer (ETH Zurich)",
+      "swiss_domicile": "Lugano (TI) / Zurich",
+      "domain": "HPC / Sovereign AI",
+      "legal_basis_or_id": "ETH Domain / HPE Cray EX",
+      "verified_scale_and_role": "Grace Hopper GH200 infrastructure supporting Swiss AI Initiative and Trusted Research Environments (TREs) with Slingshot VNI & eBPF isolation.",
+      "source_url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/c16f8204-fc52-4dc1-bcde-af8844558f79/content"
+    },
+    {
+      "entity_name": "NCSC / BACS (Federal Office for Cyber Security)",
+      "swiss_domicile": "Bern (BE)",
+      "domain": "Cyber Defense / AI Governance",
+      "legal_basis_or_id": "ISG SR 128 / National Cyberstrategy",
+      "verified_scale_and_role": "222 critical-infra cyberattack reports since 1 Apr 2025; Cyber Security Hub (>1,600 orgs, ~6,000 users); transposing CoE AI Convention (Jan 2027 consultation).",
+      "source_url": "https://www.bacs.admin.ch/en/bericht-ncs-25-en"
+    }
+  ]
+}

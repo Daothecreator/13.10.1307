@@ -1,0 +1,179 @@
+{
+  "archive_name": "swiss_global_nexus_2024_2026_v2_archive.zip",
+  "version": "2.0",
+  "coverage_cutoff_date": "2026-11-29",
+  "compiled_at_utc": "2026-11-30T03:15:00Z",
+  "file_count": 34,
+  "files": [
+    {
+      "path": "csv/01_swiss_legal_treaties_fedlex_cantonal.csv",
+      "size_bytes": 13779,
+      "sha256": "da43cbc23faf648d0e735ccc3f1e668d763620cf2631cd4f00d76ba9a6317293"
+    },
+    {
+      "path": "csv/02_bfs_stattab_cantonal_statistics.csv",
+      "size_bytes": 8169,
+      "sha256": "bbda173b262f49189d38dbae90b01624a34ca80dda660620065bd4365f6f03e2"
+    },
+    {
+      "path": "csv/03_swiss_opendata_geospatial_catalog.csv",
+      "size_bytes": 6577,
+      "sha256": "99bde01d0860fa79e4b0948ef42bc32ac16fcd965e9f756e43ea34c8ef9165e0"
+    },
+    {
+      "path": "csv/04_swiss_institutional_coordinates.csv",
+      "size_bytes": 2611,
+      "sha256": "afc92a58c36501b14bc29a959608b18c44a3a001750472b94f1b5ad68cf50cbe"
+    },
+    {
+      "path": "csv/05_hds_archives_bilderberg_chronology.csv",
+      "size_bytes": 7610,
+      "sha256": "7616ef7a100d1d80b68f976bbe0faccd82eeebcf254256bc404ffa7d6feff6a0"
+    },
+    {
+      "path": "csv/06_termdat_rumantsch_lexicography.csv",
+      "size_bytes": 4690,
+      "sha256": "f8eafdb2e927884f8bad51b305b211fe6c7adc2ee9f44b3c24daf52db0678482"
+    },
+    {
+      "path": "csv/07_global_governance_finance_tech_nexus.csv",
+      "size_bytes": 8952,
+      "sha256": "7cdc5486684273d1aa723cf4c257d2db69e97abc2f631167389ec55e148e7f01"
+    },
+    {
+      "path": "csv/08_domain_taxonomy_coverage_matrix.csv",
+      "size_bytes": 4445,
+      "sha256": "1fc795f5ca21e864925b04970567d3b6fe5dfd28c4881ed897b801f1f4789fa3"
+    },
+    {
+      "path": "csv/09_events_2024_2026_swiss_federal_cantonal.csv",
+      "size_bytes": 6620,
+      "sha256": "8436c8448219721aaced5f08273660501ead8e3c79f99b1579cc58a5bdfc63e8"
+    },
+    {
+      "path": "csv/10_events_2024_2026_finance_geneva_wef_commodities.csv",
+      "size_bytes": 9347,
+      "sha256": "1a2c93a3fd3f533baaa70bddd17f23b5f43b42e8879e3adaec17357cfedce3f8"
+    },
+    {
+      "path": "csv/11_events_2024_2026_global_forums_blocs_foundations.csv",
+      "size_bytes": 6084,
+      "sha256": "250f76e4c70af065ba36c2d05a6f3623218c9ec4a8c9e217dc88f07b9119b7a1"
+    },
+    {
+      "path": "csv/12_events_2024_2026_assets_intel_ai_pqc_rails.csv",
+      "size_bytes": 5142,
+      "sha256": "7a1753e38d70df7b10130f9e24633a60d112c743acf17b56f24e46a77b15b173"
+    },
+    {
+      "path": "csv/13_leadership_registry_2026.csv",
+      "size_bytes": 5481,
+      "sha256": "637245567a7004e5634d6aae9bccad01bd3bf68bad7ec4e8749a2ff234bbdecf"
+    },
+    {
+      "path": "database/schema.sql",
+      "size_bytes": 6624,
+      "sha256": "a9267d1d0de240616f7602833ce05efa3b363325598a58176bda172af9a2c9fc"
+    },
+    {
+      "path": "database/swiss_global_nexus_2024_2026_worm.db",
+      "size_bytes": 589824,
+      "sha256": "066ad130fc3bdf089f7177d54eb4e6b569127645457012edf231ef56e191c716"
+    },
+    {
+      "path": "documents/README_RU.md",
+      "size_bytes": 1953,
+      "sha256": "bfb77902d852ce1bd6b471fd7392847ad9e26f4afeefb4f1baa5c81ac38f57b7"
+    },
+    {
+      "path": "documents/swiss_global_nexus_2024_2026_dossier.md",
+      "size_bytes": 23911,
+      "sha256": "39cd692075d153645ed9ee8037717b6d11cd14f42b5061d12ab87837555d6c62"
+    },
+    {
+      "path": "documents/swiss_global_nexus_causal_dossier.md",
+      "size_bytes": 26955,
+      "sha256": "6043d226fc6176baab86b771d78556a77e104ae609883b663fcca1924b13efd0"
+    },
+    {
+      "path": "geojson/swiss_global_nexus_nodes.geojson",
+      "size_bytes": 7156,
+      "sha256": "eeac3c0ce221f35f58999e000f6c19208d309d855137e20b57b019169e463e1b"
+    },
+    {
+      "path": "json/01_swiss_legal_treaties_fedlex_cantonal.json",
+      "size_bytes": 23099,
+      "sha256": "91d1fe14bc7a74dc4f4a21d9858e7ac9c13e55f12fb01ef9a0930296b2c635de"
+    },
+    {
+      "path": "json/02_bfs_stattab_cantonal_statistics.json",
+      "size_bytes": 15665,
+      "sha256": "1d2ba53b9228b285cfc03c38d91d2236cf5bc1cf174e0339f5679fd0b85dd4c8"
+    },
+    {
+      "path": "json/03_swiss_opendata_geospatial_catalog.json",
+      "size_bytes": 11085,
+      "sha256": "5b7a51db2f5c423453bc14a0f187108663ee0192e8b890ae9deafbb184c8f557"
+    },
+    {
+      "path": "json/04_swiss_institutional_coordinates.json",
+      "size_bytes": 5259,
+      "sha256": "a4d7ce51dc1834253f17b696b7d8e01a2af2b180505084517b845bd6e52a8647"
+    },
+    {
+      "path": "json/05_hds_archives_bilderberg_chronology.json",
+      "size_bytes": 11961,
+      "sha256": "1c63ada368866e5fca59886fe570bba8dd882105e806ef3f0931b97ca16e02e4"
+    },
+    {
+      "path": "json/06_termdat_rumantsch_lexicography.json",
+      "size_bytes": 7925,
+      "sha256": "eec5e7f11a7b8574d9b91cf66ca05e1a480c4484bc349949a7f5673462bdd96f"
+    },
+    {
+      "path": "json/07_global_governance_finance_tech_nexus.json",
+      "size_bytes": 14411,
+      "sha256": "6367696e620b603e2b7437264f0d34f4eeebde3e96f295e468c6c607a691d505"
+    },
+    {
+      "path": "json/08_domain_taxonomy_coverage_matrix.json",
+      "size_bytes": 5922,
+      "sha256": "b04a50d6ccfe43de90ae1895994cadfa479c949d9ca5f7c8192bd92a1c4b55b8"
+    },
+    {
+      "path": "json/09_events_2024_2026_swiss_federal_cantonal.json",
+      "size_bytes": 9797,
+      "sha256": "bf37b9fa34ec672cf65f23cec8bfb45daf7b23505bf5cd896b8e2eeb8e4cf3b6"
+    },
+    {
+      "path": "json/10_events_2024_2026_finance_geneva_wef_commodities.json",
+      "size_bytes": 13297,
+      "sha256": "7dc2c82c10b39d8b5e68091521fcdc7b9adb151e6217dd268fdb8d1394bc600b"
+    },
+    {
+      "path": "json/11_events_2024_2026_global_forums_blocs_foundations.json",
+      "size_bytes": 8328,
+      "sha256": "b2f53bd9024a2cc572696ab183b5f70c6681a35ba72193e9e65a70d0c695ed95"
+    },
+    {
+      "path": "json/12_events_2024_2026_assets_intel_ai_pqc_rails.json",
+      "size_bytes": 6515,
+      "sha256": "b0b4196ff3c3fae422de47f7569b36cc802661ef7f78827fc06f24f5fec58063"
+    },
+    {
+      "path": "json/13_leadership_registry_2026.json",
+      "size_bytes": 9680,
+      "sha256": "859e94968aa122d634295a113ff9b7bbcdd8a07d0ee16513eaccc26ad988dc99"
+    },
+    {
+      "path": "json/swiss_global_nexus_2024_2026_master.json",
+      "size_bytes": 147291,
+      "sha256": "765afa0eeb83aa9382e7565af8645d0d7ee8a3dc3837db417e21ecaf73dae35e"
+    },
+    {
+      "path": "tables/swiss_global_nexus_2024_2026_master_workbook.xlsx",
+      "size_bytes": 99328,
+      "sha256": "16a5da05309521a512f719155bb19e87c558b578f131d2bd56564c91139a5042"
+    }
+  ]
+}
