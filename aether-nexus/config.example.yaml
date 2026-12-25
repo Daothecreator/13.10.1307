@@ -1,0 +1,27 @@
+# Aether Node Configuration
+
+listen:
+  libp2p:
+    - "/ip4/0.0.0.0/tcp/0"
+    - "/ip4/0.0.0.0/udp/0/quic-v1"
+  http: "0.0.0.0:8080"
+  websocket: "0.0.0.0:8081"
+
+bootstrap: []
+  # - "/dns4/bootstrap.aether.zeroazimuth.io/tcp/4001"
+  # - "/dns4/bootstrap.aether.zeroazimuth.io/udp/4001/quic-v1"
+
+tunings: []
+  # - name: "nova-genesis-v7"
+  #   bandwidth: 0.0
+  #   modulation: "Json"
+  #   handler: "Log"
+  # - name: "quantum-resonator"
+  #   bandwidth: 0.05
+  #   modulation: "Raw"
+  #   handler:
+  #     File: "/var/log/aether/quantum.log"
+
+relay_mode: false
+metrics: "0.0.0.0:9090"
+log_level: "info"

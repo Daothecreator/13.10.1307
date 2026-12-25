@@ -1,0 +1,19 @@
+[package]
+name = "aether-relay"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "aether-relay"
+path = "src/main.rs"
+
+[dependencies]
+aether-node = { path = "../aether-node" }
+tokio = { workspace = true, features = ["full"] }
+serde = { workspace = true }
+serde_yaml = "0.9"
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = "1.0"

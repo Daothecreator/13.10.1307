@@ -1,0 +1,35 @@
+[workspace]
+members = ["aether-core", "aether-node", "aether-cli", "aether-relay"]
+resolver = "2"
+
+[workspace.package]
+version = "0.7.0"
+edition = "2021"
+authors = ["Zero Azimuth <aether@zeroazimuth.io>"]
+license = "MIT"
+repository = "https://github.com/zeroazimuth/aether-nexus"
+
+[workspace.dependencies]
+tokio = { version = "1.40", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha3 = "0.10"
+rand = "0.8"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.10", features = ["v7", "serde"] }
+bytes = "1.7"
+base64 = "0.22"
+hex = "0.4"
+clap = { version = "4.5", features = ["derive"] }
+toml = "0.8"
+async-trait = "0.1"
+dashmap = "6.1"
+lru = "0.12"
+prometheus = "0.13"
+axum = "0.7"
+tower = "0.5"
+tower-http = { version = "0.6", features = ["trace", "cors"] }
+futures = "0.3"
