@@ -1,0 +1,11 @@
+{
+  "root": "cad0e19ce57168f832ae168929f66d27ea670d4bd13c81b60939ef9855728648",
+  "nullifier": "ee516fc23f6fe9883796f047f9a375658e6adf6396e12168b425522fe408b0d4",
+  "secret": "CLEARANCE-0003-SECRET",
+  "nonce": "NONCE-273c8dc3f27ad57e",
+  "leaf": "7b38ab7f8b8a1dbe40c6641fa6e60e9fda09eaee7e46b804f2357c8fed300904",
+  "merkle_tree_depth": 20,
+  "clearance_set_size": 8,
+  "document_sha256": "273c8dc3f27ad57efc706fcc74bea5f92c2fc84bf2b4f6064cba5e0be51f7974",
+  "document_merkle_root": "6d92db195a0bb49e5628bf40a9c31f0bdeb880c133d3a50bc8c2f16c680dea55"
+}
