@@ -1,0 +1,26 @@
+name: "2. Formal Proof, Smart Contract WORM & RTL SVA Verification"
+description: "Track formal theorems (Lean 4 / Coq CIC / Isabelle HOL / LCF / SMT-CDCL), EVM gates, or SystemVerilog SVA properties"
+title: "[FORMAL-WORM-SVA]: "
+labels: ["layer:formal-verification", "layer:solidity-worm-gate", "layer:rtl-sva-guard", "role:system-architect"]
+assignees: ["Daothecreator"]
+body:
+  - type: dropdown
+    id: verification_domain
+    attributes:
+      label: "Verification Engine"
+      options:
+        - "Lean 4 Dependent Type Theory / LCF TrustedKernel"
+        - "Coq Calculus of Inductive Constructions (CIC)"
+        - "Isabelle/Pure Higher-Order Logic (HOL)"
+        - "DIMACS / SMT-LIB DPLL / CDCL Solver"
+        - "Solidity STRAP1EnclaveNetwork & AlphabetIGWELManifold EVM"
+        - "SystemVerilog RTL rli_ali_cds_guard.sv SVA Bounded Model Check"
+    validations:
+      required: true
+  - type: textarea
+    id: invariant_spec
+    attributes:
+      label: "Formal Theorem / SVA Invariant Specification"
+      placeholder: "forall route r, allowed(r) => (Label(s) <= Label(t) || strapsoCosigned == true)"
+    validations:
+      required: true

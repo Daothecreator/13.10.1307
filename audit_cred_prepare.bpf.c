@@ -59,9 +59,11 @@ int BPF_PROG(audit_cred_prepare, struct cred *new, const struct cred *old, gfp_t
     bpf_ringbuf_submit(event, 0);
     return 0;
 }
-Mechanics & Verification
-• LSM Hook Signature: Uses BPF_PROG macro targeting lsm/cred_prepare. The fifth argument int ret captures return codes from prior security modules in the chain.
-• CO-RE Relocations: Reads uid.val and gid.val using BPF_CORE_READ macros against the kernel's struct cred definitions provided via vmlinux.h.
-• Ring Buffer Submission: Utilizes bpf_ringbuf_reserve and bpf_ringbuf_submit to minimize memory copies and provide atomic, ordered event delivery to userspace daemons.
-• Compilation Command:
-clang -g -O2 -target bpf -D__TARGET_ARCH_x86 -I/usr/include/x86_64-linux-gnu -c audit_cred_prepare.bpf.c -o audit_cred_prepare.bpf.o
+/*
+ * Mechanics & Verification
+ * • LSM Hook Signature: Uses BPF_PROG macro targeting lsm/cred_prepare. The fifth argument int ret captures return codes from prior security modules in the chain.
+ * • CO-RE Relocations: Reads uid.val and gid.val using BPF_CORE_READ macros against the kernel's struct cred definitions provided via vmlinux.h.
+ * • Ring Buffer Submission: Utilizes bpf_ringbuf_reserve and bpf_ringbuf_submit to minimize memory copies and provide atomic, ordered event delivery to userspace daemons.
+ * • Compilation Command:
+ *   clang -g -O2 -target bpf -D__TARGET_ARCH_x86 -I/usr/include/x86_64-linux-gnu -c audit_cred_prepare.bpf.c -o audit_cred_prepare.bpf.o
+ */

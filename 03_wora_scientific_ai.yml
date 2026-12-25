@@ -1,0 +1,20 @@
+name: "3. WORA Portable Runtime (Wasm / .NET CLR / ONNX) & AI Engine"
+description: "Track cross-platform WORA parity across WebAssembly, .NET CoreCLR CIL, and ONNX Runtime Opset 18"
+title: "[WORA-AI]: "
+labels: ["layer:wora-wasm-clr-onnx", "layer:scientific-ai-dft", "role:cto"]
+assignees: ["Daothecreator"]
+body:
+  - type: checkboxes
+    id: wora_targets
+    attributes:
+      label: "Target Portable Runtimes"
+      options:
+        - label: "WebAssembly 1.0 Binary (Wasmtime + V8 WebAssembly)"
+        - label: ".NET Common Language Runtime (ECMA-335 CIL / CoreCLR 10.0)"
+        - label: "ONNX Runtime (IR v9 / Opset 18 Tensor Contraction & PINN)"
+  - type: textarea
+    id: parity_criteria
+    attributes:
+      label: "Cross-Runtime Determinism & Parity Acceptance Criteria"
+    validations:
+      required: true

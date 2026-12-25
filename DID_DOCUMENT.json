@@ -1,0 +1,96 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/ed25519-2020/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+  "alsoKnownAs": [
+    "did:key:z6Mkw41YumZuCaRG7sSyr43tCkVUCLfV4a9EKEaPcDuxk9Jh",
+    "urn:gaia:id:105528686593829564837",
+    "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "mailto:raresoundbox@gmail.com",
+    "urn:ietf:params:oauth:jwk-thumbprint:sha-256:6r4La43-IBg5SLxyGX3yIudDLtlSziYRn0F3KwRQrJs"
+  ],
+  "controller": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+  "sovereignArchitect": {
+    "fullName": "Davyd Kochuhur",
+    "designation": "Zero Azimuth / Vivifactor",
+    "email": "raresoundbox@gmail.com",
+    "gaiaId": "105528686593829564837",
+    "roles": [
+      "Chief Technology Officer (CTO)",
+      "System Architect",
+      "Ontologic Cause"
+    ],
+    "policyBinding": "FLA-POL-2026-ZA01",
+    "activationDirective": {
+      "code": "424242-HPC",
+      "approvingBody": "Galactic Hyperspace Planning Council",
+      "mode": "FULL_FUNCTION_ACTIVATION_ZERO_SIMULATION"
+    }
+  },
+  "verificationMethod": [
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-1",
+      "type": "Ed25519VerificationKey2020",
+      "controller": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+      "publicKeyMultibase": "z6Mkw41YumZuCaRG7sSyr43tCkVUCLfV4a9EKEaPcDuxk9Jh"
+    },
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-jwk-1",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK",
+      "publicKeyJwk": {
+        "crv": "Ed25519",
+        "kty": "OKP",
+        "x": "9qHuHybEjHrOn1XYHQKA4rqNIfdO6G7M1J9GrQIB40o"
+      }
+    }
+  ],
+  "authentication": [
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-1",
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-jwk-1"
+  ],
+  "assertionMethod": [
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-1",
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-jwk-1"
+  ],
+  "capabilityInvocation": [
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-1"
+  ],
+  "capabilityDelegation": [
+    "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-1"
+  ],
+  "service": [
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#cto-policy-pol",
+      "type": "SovereignGovernancePolicy",
+      "serviceEndpoint": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK/blob/main/policy/FLA_POL_2026_ZA01_CTO_POLICY.json"
+    },
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#expanded-issue-tracker",
+      "type": "ExpandedSovereignIssueTracker",
+      "serviceEndpoint": "https://github.com/Daothecreator/VAKNAINSTARVERTHALOK/issues"
+    },
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#strap1-enclave-worm-gate",
+      "type": "OnChainLiabilityGateWORM",
+      "serviceEndpoint": "urn:hpc:424242:strap1-enclave-network"
+    },
+    {
+      "id": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#wora-execution-fabric",
+      "type": "PlatformIndependentWoraRuntime",
+      "serviceEndpoint": "urn:wora:wasm-dotnetclr-onnx:v1"
+    }
+  ],
+  "proof": {
+    "created": "2026-12-02T00:00:00Z",
+    "proofPurpose": "assertionMethod",
+    "type": "Ed25519Signature2020",
+    "verificationMethod": "did:web:github.com:Daothecreator:VAKNAINSTARVERTHALOK#key-ed25519-1",
+    "proofValue": "z3QHYPgxNiBK77nNW5Bq4JubouEwAfR4AUoj5Eo7X3RDns2N8PiZvHoUCXBu1HMkhg7FdbrN4fccgUm4aK3wb8FWA",
+    "jwsDetachedB64Url": "eB1AZOV1TNNqhb7o65jI78YdraVcaBVxIU_kmqMQBZi6woXM-Gyqpnj41AnOdWOw3IXfqsp2-bQ9_A2DkJrSCw",
+    "documentSha256": "2acb14677f7149dd41c13cab20105c593485db70db5d0c6426e071b259f75021"
+  }
+}
