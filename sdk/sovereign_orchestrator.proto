@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+package sovereign.orchestrator.v1;
+
+service SovereignOrchestratorSDK {
+  rpc RouteCrossDomain (CrossDomainRouteRequest) returns (CrossDomainRouteResponse);
+  rpc VerifySmtConstraint (SmtRequest) returns (SmtResponse);
+  rpc VerifyBdoaAlignment (BdoaRequest) returns (BdoaResponse);
+}
+
+message CrossDomainRouteRequest {
+  string caller_guard = 1;
+  string subject_enclave = 2;
+  string target_resource = 3;
+  bool strapso_cosigned = 4;
+  string payload_hash_hex = 5;
+}
+
+message CrossDomainRouteResponse {
+  uint64 route_id = 1;
+  bool allowed = 2;
+  string worm_receipt_hash_hex = 3;
+  bool worm_immutability_verified = 4;
+}
+
+message SmtRequest {
+  string smt_lib_script = 1;
+}
+
+message SmtResponse {
+  string status = 1;
+  map<string, int64> model = 2;
+}
+
+message BdoaRequest {
+  string policy_id = 1;
+}
+
+message BdoaResponse {
+  bool all_invariants_passed = 1;
+  double co_observational_mi_bits = 2;
+  double mera_max_defect = 3;
+  bool tube_mpc_safe = 4;
+}
