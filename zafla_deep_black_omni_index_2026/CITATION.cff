@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use or cite the daothecreator/deep-black forensic corpus or omni-index,
+  cite it using these metadata.
+type: dataset
+title: 'daothecreator/deep-black: Sovereign Governance, Financial Clearing, Infrastructure
+  & Biosecurity Forensic Corpus'
+version: 7c57ed44c88e
+commit: 7c57ed44c88e009a36a5727bb60efac0231c1671
+date-released: '2026-11-28'
+license: GPL-3.0-or-later
+repository-code: https://github.com/daothecreator/deep-black
+url: https://www.zeroisthe.one
+authors:
+- family-names: Kochuhur
+  given-names: Davyd
+  alias: Zero Azimuth
+  email: raresoundbox@gmail.com
+  orcid: https://orcid.org/0009-0001-2102-3821
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.23047989
+  description: Zenodo Zero_Azimuth_Vivifactor cluster
+- type: doi
+  value: 10.5281/zenodo.22521582
+  description: Zenodo Zero_Azimuth_Vivifactor cluster
+- type: doi
+  value: 10.5281/zenodo.22163685
+  description: Zenodo Zero_Azimuth_Vivifactor cluster
+- type: doi
+  value: 10.5281/zenodo.22172493
+  description: Zenodo Zero_Azimuth_Vivifactor cluster
+- type: doi
+  value: 10.5281/zenodo.23669859
+  description: Zenodo Zero_Azimuth_Vivifactor cluster
+- type: doi
+  value: 10.5281/zenodo.24053313
+  description: Zenodo Zero_Azimuth_Vivifactor cluster
+keywords:
+- forensic-audit
+- SIFMU
+- DTCC
+- antitrust
+- NC3
+- biosecurity
+- offshore-finance
+- FLA-POL-2026-ZA01

@@ -1,0 +1,116 @@
+{
+  "policy_envelope": "FLA-POL-2026-ZA01",
+  "author": {
+    "name": "Davyd Kochuhur",
+    "orcid": "https://orcid.org/0009-0001-2102-3821",
+    "email": "raresoundbox@gmail.com"
+  },
+  "osf_project": {
+    "title": "ZAFLA Deep-Black Sovereign Forensic Corpus (2026)",
+    "category": "data",
+    "license": "GNU General Public License (GPL) 3.0",
+    "public": true,
+    "tags": [
+      "forensic-audit",
+      "sifmu",
+      "antitrust",
+      "biosecurity",
+      "nc3",
+      "offshore-finance",
+      "constitutional-law"
+    ],
+    "source_repo": "https://github.com/daothecreator/deep-black/tree/7c57ed44c88e009a36a5727bb60efac0231c1671"
+  },
+  "ssrn_lawarxiv_submissions": [
+    {
+      "file_index": 2,
+      "filename": "Alphabet_Global_Ecosystem_Governance_Antitrust_Causal_Dossier_2026 (2).pdf",
+      "title": "PRIMARY-REGISTRY SYSTEMIC, FINANCIAL, CONTRACTUAL & JUDICIAL DOSSIER — Systemic-Infrastructural Architecture, — Documented Strategic Intent, Real-World Traces,",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "ecfe3e4e81ca877e99027916ff13c6f239462327b6bc438be695a20ec1ad8efc",
+      "decision_domain": "Antitrust Litigation & Hyperscaler Governance",
+      "epistemic_status": "CONFIRMED_EVOLVED"
+    },
+    {
+      "file_index": 4,
+      "filename": "DOGE Infrastructure, Telemetry, and Regulatory Forensic Audit (2025–2026)-1.pdf",
+      "title": "FLA-POL-2026-ZA01 — DEPARTMENT OF GOVERNMENT EFFICIENCY (DOGE) — Technical Infrastructure, Regulatory Conflict, and Telemetry Forensic Whitepaper Audit (2025–2026)",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "6fc3066cd1e1f3ab48f702117e06a07f7732c5b558c3cd6150fb7f70ba170a1f",
+      "decision_domain": "Federal IT Telemetry & Administrative Law",
+      "epistemic_status": "CONFIRMED_EVOLVED"
+    },
+    {
+      "file_index": 7,
+      "filename": "Forensic Audit and Architectural Analysis of the US Constitution-1.pdf",
+      "title": "FLA-POL-2026-ZA01 — A Forensic Audit of the United States — Constitution: Foundational Architecture,",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "34fc04fd5db7c71b067e1e3ffa03dc1e53c7f4d5efe2e939f2a642deb70ba114",
+      "decision_domain": "Constitutional Architecture & Legal History",
+      "epistemic_status": "HISTORICAL_VERIFIED"
+    },
+    {
+      "file_index": 9,
+      "filename": "Gang_of_Eight_2026_and_G7_Systemic_Statutory_Dossier.pdf",
+      "title": "STATUTORY, ADMINISTRATIVE, AND FINANCIAL REGISTRY DOSSIER // 2026 EDITION — The U.S. Congressional “Gang of Eight” — (2026), Institutional Eight-Node Governance",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "d2c60ba8708eb9648165eafc0df575b534d5ca1602acb8203ec0b305f1ca0af5",
+      "decision_domain": "Intelligence Oversight Statutes & G7 Governance",
+      "epistemic_status": "CONFIRMED_ACTIVE"
+    },
+    {
+      "file_index": 10,
+      "filename": "Genocide.pdf",
+      "title": "Historical Dynamics of Mass — Extermination, State Mercantilism, — Minoritarian Demographics, and",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "135100b790c055daf83e50c63336fdb1a12f1cc5b0bdbec8695edadcc58d0ebc",
+      "decision_domain": "International Humanitarian Law & Historical Atrocity Forensics",
+      "epistemic_status": "HISTORICAL_VERIFIED"
+    },
+    {
+      "file_index": 11,
+      "filename": "Global Adult Digital Infrastructure.pdf",
+      "title": "FLA-POL-2026-ZA01 — The Global Adult Digital Infrastructure — and Capital Cartel: A Causal and",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "c7eaeeaa9f5eb990bd297debbf38fd64e3745e24f746daeb7bf025447892457f",
+      "decision_domain": "Digital Payment Chokepoints & Platform Liability",
+      "epistemic_status": "CONFIRMED_EVOLVED"
+    },
+    {
+      "file_index": 18,
+      "filename": "OPM_Evidence_Capture_Architecture (3).pdf",
+      "title": "ZERO TRUST ESCROW PROTOCOL V2.1 — OPM Evidence Capture Architecture — Hardware-Telemetry Extraction Pipeline for Federal Personnel",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "fbd86fbd066437dab66788701f0b1e4d52df3d814c5f77e293f4c5d886dac3dd",
+      "decision_domain": "Forensic E-Discovery & Federal Personnel Telemetry",
+      "epistemic_status": "CONFIRMED_EVOLVED"
+    },
+    {
+      "file_index": 22,
+      "filename": "Securities Clearing And SIFMU Audit (Complete Merged Master Edition)-3.pdf",
+      "title": "ZAFLA — Forensic Technical Audit: Structural Architecture and Cryptographic Telemetry Verification of U.S. — Tier-1 Securities Clearing Pipelines",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "226c67296260ddc2bd27d99a739cf7a1cadbef3f9a56f485f5dc3fa137887c5c",
+      "decision_domain": "Securities Clearing & SIFMU Systemic Risk",
+      "epistemic_status": "CONFIRMED_EVOLVED"
+    },
+    {
+      "file_index": 24,
+      "filename": "State_Corporate_Crime_Economy_Dossier_2026-10-10-2.pdf",
+      "title": "FLA-POL-2026-ZA01 — ​ — ​State-Corporate Enforcement Economy: Structural Interlocks,",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "81650b008ab494044ec7ba4dd2ac704f37126a1ded7045a1fc980a4af7d68d36",
+      "decision_domain": "State-Corporate Enforcement Economy & Illicit Finance",
+      "epistemic_status": "CONFIRMED_ACTIVE"
+    },
+    {
+      "file_index": 27,
+      "filename": "Three-Chokepoint Sovereign & Corporate Nexus.pdf",
+      "title": "1. Executive Topological Architecture: The Three-Chokepoint Sovereign & Corporate Nexus — United States and cross-border corporate operations rely on three interlocking institutional layers that govern legal existence, n",
+      "target_network": "SSRN Legal Scholarship Network / LawArXiv",
+      "sha256": "f36427b0f58b63c27551e165965ec0c5b9522f219320ebe0f03f766d675dd8e6",
+      "decision_domain": "Three-Chokepoint Sovereign & Corporate Nexus",
+      "epistemic_status": "CONFIRMED_EVOLVED"
+    }
+  ]
+}

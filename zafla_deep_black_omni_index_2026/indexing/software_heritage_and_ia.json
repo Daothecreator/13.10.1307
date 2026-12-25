@@ -1,0 +1,31 @@
+{
+  "software_heritage": {
+    "save_code_now_endpoint": "https://archive.softwareheritage.org/api/1/origin/save/git/url/https://github.com/daothecreator/deep-black/",
+    "origin_url": "https://github.com/daothecreator/deep-black",
+    "visit_type": "git",
+    "revision_commit": "7c57ed44c88e009a36a5727bb60efac0231c1671",
+    "swhid_revision": "swh:1:rev:7c57ed44c88e009a36a5727bb60efac0231c1671",
+    "author_orcid": "https://orcid.org/0009-0001-2102-3821"
+  },
+  "internet_archive": {
+    "identifier": "zafla-deep-black-7c57ed44c88e",
+    "mediatype": "data",
+    "collection": "opensource",
+    "title": "daothecreator/deep-black: Sovereign Governance, Financial Clearing, Infrastructure & Biosecurity Forensic Corpus (2026)",
+    "creator": "Davyd Kochuhur (Zero Azimuth)",
+    "date": "2026-11-28",
+    "licenseurl": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+    "subject": [
+      "forensic audit",
+      "SIFMU",
+      "DTCC",
+      "antitrust",
+      "biosecurity",
+      "NC3",
+      "offshore finance",
+      "Zero Azimuth",
+      "FLA-POL-2026-ZA01"
+    ],
+    "ia_cli_command": "ia upload zafla-deep-black-7c57ed44c88e ./ --metadata='mediatype:data' --metadata='creator:Davyd Kochuhur (Zero Azimuth)' --metadata='licenseurl:https://www.gnu.org/licenses/gpl-3.0.en.html'"
+  }
+}

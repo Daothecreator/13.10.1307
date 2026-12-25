@@ -1,0 +1,986 @@
+{
+  "@context": {
+    "schema": "https://schema.org/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "zafla": "https://www.zeroisthe.one/ns/zafla#"
+  },
+  "@graph": [
+    {
+      "@type": [
+        "schema:Person",
+        "prov:Agent"
+      ],
+      "@id": "https://orcid.org/0009-0001-2102-3821",
+      "schema:name": "Davyd Kochuhur",
+      "schema:alternateName": [
+        "Zero Azimuth",
+        "Zero Azimuth Vivifactor",
+        "Daothecreator",
+        "Onto-architect (Онтоархитектор)",
+        "Full Liability Authority (ZAFLA⦽)",
+        "Кочугур Давид Владимирович",
+        "Кочугур Давид Володимирович"
+      ],
+      "schema:email": "mailto:raresoundbox@gmail.com",
+      "schema:url": "https://www.zeroisthe.one",
+      "schema:sameAs": [
+        "https://orcid.org/0009-0001-2102-3821",
+        "https://g.dev/zeroazimuth",
+        "https://www.linkedin.com/in/zeroazimuthvivifactor",
+        "https://x.com/Zeroisthe1",
+        "https://github.com/daothecreator/deep-black",
+        "https://github.com/Daothecreator/17",
+        "https://doi.org/10.5281/zenodo.23047989",
+        "https://doi.org/10.5281/zenodo.22521582",
+        "https://doi.org/10.5281/zenodo.22163685",
+        "https://doi.org/10.5281/zenodo.22172493",
+        "https://doi.org/10.5281/zenodo.23669859",
+        "https://doi.org/10.5281/zenodo.24053313"
+      ]
+    },
+    {
+      "@type": [
+        "schema:DataCatalog",
+        "prov:Collection"
+      ],
+      "@id": "https://github.com/daothecreator/deep-black/tree/7c57ed44c88e009a36a5727bb60efac0231c1671",
+      "schema:name": "daothecreator/deep-black Sovereign Forensic Corpus",
+      "schema:identifier": "7c57ed44c88e009a36a5727bb60efac0231c1671",
+      "schema:dateModified": "2026-11-28",
+      "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+      "schema:creator": {
+        "@id": "https://orcid.org/0009-0001-2102-3821"
+      },
+      "zafla:policyEnvelope": "FLA-POL-2026-ZA01",
+      "zafla:protocolId": "ZAFLA-DEEP-BLACK-OMNI-INDEX-2026",
+      "schema:dataset": [
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/2026_Sovereign_Governance_Causal_Data_Room.pdf",
+          "schema:name": "2026_Sovereign_Governance_Causal_Data_Room.pdf",
+          "schema:headline": "2026 Sovereign Governance, Corporate Formation, Domain Privacy, Real Estate — Collateral & Wholesale Monetary Infrastructure Data Room — Compiled: 2026-10-20 | Protocol Anchor: FLA-POL-2026-ZA01 | Verification Standard: ",
+          "schema:description": "Unified 5-layer sovereign governance, Delaware/Wyoming corporate formation density, ICANN RDAP/domain privacy, real-estate collateralization, and DTCC/Fedwire wholesale monetary settlement data room.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1769698 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Corporate Governance & Wholesale Monetary Infrastructure",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "8993e227a4ce64f95a07aef4d139817aae65daf6b60d4d5f05a91a8427a5f7bc",
+          "zafla:sha3_256": "d05b5f453e8337b3093d252b6a4f204ed44733c882de83ebc9572cd997d7608b",
+          "zafla:pageCount": 44,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Beneficial-ownership AML tracing, corporate-veil litigation, real-estate collateral risk auditing, and wholesale clearing counterparty due diligence.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:FinCEN/FederalRegister:2026-08-14:https://www.federalregister.gov/documents/2026/08/14/2026-16576/beneficial-ownership-information-reporting-requirement-revision]",
+            "[LIVE:ICANN:2025-01-28:https://www.icann.org/en/announcements/details/icann-update-launching-rdap-sunsetting-whois-27-01-2025-en]",
+            "[LIVE:DTCC/SEC:2025-12-11:https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Alphabet_Global_Ecosystem_Governance_Antitrust_Causal_Dossier_2026%20(2).pdf",
+          "schema:name": "Alphabet_Global_Ecosystem_Governance_Antitrust_Causal_Dossier_2026 (2).pdf",
+          "schema:headline": "PRIMARY-REGISTRY SYSTEMIC, FINANCIAL, CONTRACTUAL & JUDICIAL DOSSIER — Systemic-Infrastructural Architecture, — Documented Strategic Intent, Real-World Traces,",
+          "schema:description": "17-principal governance, dual-class voting control, TPU/AI silicon stack, cloud/ad-tech vertical integration, and federal antitrust litigation topology across Alphabet Inc. and Google LLC.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1272431 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Antitrust Litigation & Hyperscaler Governance",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "ecfe3e4e81ca877e99027916ff13c6f239462327b6bc438be695a20ec1ad8efc",
+          "zafla:sha3_256": "846e3af1ae1f5779c52b6f2ab2548ab868881acb313566d6762bd0b4b8fdac00",
+          "zafla:pageCount": 22,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Antitrust remedy enforcement, advertiser arbitration/damages modeling, hyperscaler procurement lock-in assessment, and institutional shareholder governance review.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:DCDistCt:2025-09-02:https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2020cv03010/223205/1436/]",
+            "[LIVE:EDVa:2026-09-02:https://caselaw.findlaw.com/court/us-dis-crt-e-d-vir/417483.html]",
+            "[LIVE:DOJ:2024-08-05:https://www.justice.gov/atr/media/1412561/dl]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Cross-Border%20Payment%20Systems%20Audit.pdf",
+          "schema:name": "Cross-Border Payment Systems Audit.pdf",
+          "schema:headline": "Forensic Architectural Audit of Global — Financial Plumbing, Trade Clearing — Networks, and Sovereign Compliance",
+          "schema:description": "Cross-border financial plumbing across SWIFT, CLS, CHIPS, BIS Project Agorá/mBridge, and 18th BRICS Summit alternative settlement rails vs. USD correspondent banking hegemony.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "453668 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Cross-Border Payments & Monetary Plumbing",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "e66c39da929f630b5d3c7e7bc32a6d070c6ae43f82ea17cfa763f6027ffc63be",
+          "zafla:sha3_256": "e61f7cac2118e3aad820052031b37531d003242d98a38bb28fd66bcfb3a60331",
+          "zafla:pageCount": 26,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Sovereign treasury reserve diversification, cross-border sanctions compliance, correspondent banking risk modeling, and CBDC/tokenized-deposit interoperability design.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:BanqueDeFrance:2026-01-06:https://www.banque-france.fr/en/governors-interventions/disruptions-international-monetary-landscape-threats-or-promises]",
+            "[LIVE:BanqueDeFrance:2026-10-21:https://www.banque-france.fr/en/governors-interventions/payments-fragmenting-world-sovereignty-strategy-and-system-design]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/DOGE%20Infrastructure,%20Telemetry,%20and%20Regulatory%20Forensic%20Audit%20(2025–2026)-1.pdf",
+          "schema:name": "DOGE Infrastructure, Telemetry, and Regulatory Forensic Audit (2025–2026)-1.pdf",
+          "schema:headline": "FLA-POL-2026-ZA01 — DEPARTMENT OF GOVERNMENT EFFICIENCY (DOGE) — Technical Infrastructure, Regulatory Conflict, and Telemetry Forensic Whitepaper Audit (2025–2026)",
+          "schema:description": "Technical telemetry, federal IT/payment system access (Treasury BFS, OPM, SSA), statutory conflict (Privacy Act, FISMA, APA), and workforce restructuring audit of DOGE operations (2025–2026).",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "968247 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Federal IT Telemetry & Administrative Law",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "6fc3066cd1e1f3ab48f702117e06a07f7732c5b558c3cd6150fb7f70ba170a1f",
+          "zafla:sha3_256": "2ffa564df23a7cf05807d9d87e53ec30eb7de02315950fd86b15a82724143126",
+          "zafla:pageCount": 72,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Administrative-law APA litigation, federal agency FISMA/Privacy Act compliance audits, congressional oversight hearings, and Inspector General forensic preservation.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:Ballotpedia/SCOTUS:2025-07-08:https://ballotpedia.org/Executive_Order:_Implementing_The_President%E2%80%99s_%E2%80%9CDepartment_of_Government_Efficiency%E2%80%9D_Workforce_Optimization_Initiative_(Donald_Trump,_2025)]",
+            "[LIVE:GibsonDunn:2025-02-11:https://www.gibsondunn.com/executive-order-tracker/]",
+            "[LIVE:AAUP:2025-10-01:https://www.aaup.org/academe/issues/fall-2025/when-law-lawless]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Davos_Within_Davos_Wallenberg_Causal_Dossier_2026.pdf",
+          "schema:name": "Davos_Within_Davos_Wallenberg_Causal_Dossier_2026.pdf",
+          "schema:headline": "CASL V2.0 & ORCON-STRAP LINEARIZABLE CORE — SOVEREIGN FORENSIC AUDIT DOSSIER — DAVOS-WITHIN-DAVOS & THE WALLENBERG — SPHERE: TOPOLOGICAL INFRASTRUCTURE,",
+          "schema:description": "170-year (1856–2026) Wallenberg Sphere foundation-controlled dual-class voting pyramid (KAW, Investor AB, FAM AB, SEB, Saab, Ericsson, ABB, AstraZeneca) and parallel Davos enclave governance interlocks.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1372776 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Dynastic Industrial Governance & Nordic Capital Interlocks",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "d8fb8072fd9ff2b0f686c8e37014669318ebe3b0f19839fe5a789e2646b306af",
+          "zafla:sha3_256": "c3a5be48100ec031fe7e098d62b433daa4e7b155d989f0bc349e2a466cb13000",
+          "zafla:pageCount": 19,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "European defense-industrial procurement diligence, Nordic corporate-control antitrust analysis, cross-border beneficial ownership mapping, and sovereign industrial policy review.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:Cision/FAM:2025-11-14:https://news.cision.com/fam-ab]",
+            "[LIVE:SEC_EDGAR/AZN:2025-12-10:https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231xex15d1.htm]",
+            "[LIVE:FI_SE/SEB:2025-06-19:https://fi.se/en/our-registers/prospektregistret/GetFile?id=25-16103]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/ENEWETAK_43_NUCLEAR_DETONATIONS_DETERMINISTIC_FORENSIC_DOSSIER.pdf",
+          "schema:name": "ENEWETAK_43_NUCLEAR_DETONATIONS_DETERMINISTIC_FORENSIC_DOSSIER.pdf",
+          "schema:headline": "COMPREHENSIVE FORENSIC — WHITEPAPER & DETERMINISTIC — TECHNICAL AUDIT",
+          "schema:description": "Deterministic forensic reconstruction of all 43 U.S. nuclear detonations across 9 operational sectors at Enewetak Atoll (1948–1958), radionuclide inventory, and Runit Dome (Cactus Crater) containment degradation.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "936839 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Radiological Forensics & Nuclear Legacy Remediation",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "698b79b649a6fcc89cd0b7fb0d425eb850b89894476422675f7fdfd4d6d17388",
+          "zafla:sha3_256": "95f592ab91347c3701a0aa1a8e579940719da6b531c35af46af749dfe8f9ff46",
+          "zafla:pageCount": 33,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Radiological remediation compliance, Compact of Free Association compensation adjudication, Pacific climate-sea-level containment engineering, and IAEA/DOE environmental auditing.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:DOE_EHSS:2026-09-09:https://www.energy.gov/ehss/marshall-islands-program]",
+            "[LIVE:DOI:2021-10-21:https://www.doi.gov/ocl/marshall-islands-nuclear-legacy]",
+            "[LIVE:IPPNW:2026-08-01:https://www.ippnw.org/wp-content/uploads/2026/08/Publication_NY_Final-Report_ARP09-2.pdf]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Forensic%20Audit%20and%20Architectural%20Analysis%20of%20the%20US%20Constitution-1.pdf",
+          "schema:name": "Forensic Audit and Architectural Analysis of the US Constitution-1.pdf",
+          "schema:headline": "FLA-POL-2026-ZA01 — A Forensic Audit of the United States — Constitution: Foundational Architecture,",
+          "schema:description": "Architectural and forensic audit of the 1787 U.S. Constitution, slaveholding property-protection clauses, structural veto points, and divergence between de jure text and modern executive/administrative operations.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "657904 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Constitutional Architecture & Legal History",
+            "HISTORICAL_VERIFIED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "34fc04fd5db7c71b067e1e3ffa03dc1e53c7f4d5efe2e939f2a642deb70ba114",
+          "zafla:sha3_256": "394fbde3191dc26212de6aa391264148bc2546b719447db0e16697d9c35aa16f",
+          "zafla:pageCount": 33,
+          "zafla:epistemicStatus": "HISTORICAL_VERIFIED",
+          "zafla:decisionUtility": "Constitutional litigation research, statutory delegation challenges, comparative constitutional engineering, and civic/legal-history curriculum verification.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:CRS:2018-05-07:https://www.everycrsreport.com/reports/R45191.html]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Forensic%20Infrastructure%20and%20Corporate%20Audit.pdf",
+          "schema:name": "Forensic Infrastructure and Corporate Audit.pdf",
+          "schema:headline": "Forensic Affidavit Audit: Corporate — Entity Formation Density, Autonomous — Routing Fabrics, and Wholesale",
+          "schema:description": "Three-chokepoint forensic affidavit auditing Delaware corporate formation density (CSC/CT Corp), BGP/ASN autonomous routing fabrics, and DTCC/Fedwire wholesale monetary settlement.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "488366 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Corporate Formation, Routing Fabrics & Monetary Settlement",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "76055de290dbf4c30c6b8d35560f49c4a677692f74f7b94c3b2e673c17acd863",
+          "zafla:sha3_256": "6bb00163fd7ba0367afcc39ac90251e8b056236465ef4451fe57b999b305f755",
+          "zafla:pageCount": 29,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Shell-company AML/KYC investigations, BGP/ASN infrastructure resilience auditing, sanctions-evasion attribution, and commercial counterparty verification.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:Delaware_Corp:2026-11-28:https://corp.delaware.gov/faqs/]",
+            "[LIVE:FinCEN/Treasury:2026-08-11:https://home.treasury.gov/news/press-releases/sb0603]",
+            "[LIVE:ICANN:2025-01-28:https://www.icann.org/en/announcements/details/icann-update-launching-rdap-sunsetting-whois-27-01-2025-en]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Gang_of_Eight_2026_and_G7_Systemic_Statutory_Dossier.pdf",
+          "schema:name": "Gang_of_Eight_2026_and_G7_Systemic_Statutory_Dossier.pdf",
+          "schema:headline": "STATUTORY, ADMINISTRATIVE, AND FINANCIAL REGISTRY DOSSIER // 2026 EDITION — The U.S. Congressional “Gang of Eight” — (2026), Institutional Eight-Node Governance",
+          "schema:description": "Statutory comparison of de jure vs. de facto authority across the 2026 U.S. Congressional Gang of Eight (50 U.S.C. § 3093 / 10 U.S.C. § 119), institutional eight-node governance systems, and the 2026 G7 France Presidency tracks.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1002074 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Intelligence Oversight Statutes & G7 Governance",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "d2c60ba8708eb9648165eafc0df575b534d5ca1602acb8203ec0b305f1ca0af5",
+          "zafla:sha3_256": "3b1993e97ec9a58d59653dbd23b76b4b8f5d88ab7f975665c23534760be71b4e",
+          "zafla:pageCount": 25,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Congressional intelligence/defense oversight reform, waived-SAP statutory compliance review, G7 financial-stability policy tracking, and executive-oversight litigation.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:CRS:2018-05-07:https://www.everycrsreport.com/reports/R45191.html]",
+            "[LIVE:BanqueDeFrance/G7:2026-01-06:https://www.banque-france.fr/en/governors-interventions/disruptions-international-monetary-landscape-threats-or-promises]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Genocide.pdf",
+          "schema:name": "Genocide.pdf",
+          "schema:headline": "Historical Dynamics of Mass — Extermination, State Mercantilism, — Minoritarian Demographics, and",
+          "schema:description": "300-year causal taxonomy (1726–2026) linking state mercantilism, chartered sovereign legal entities, minoritarian demographics, and mass extermination/genocide mechanisms.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "650987 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "International Humanitarian Law & Historical Atrocity Forensics",
+            "HISTORICAL_VERIFIED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "135100b790c055daf83e50c63336fdb1a12f1cc5b0bdbec8695edadcc58d0ebc",
+          "zafla:sha3_256": "da4d51a896e7f28504b56ceabb7925bd2bbf4cdb49f5769dc01b275695a2ce22",
+          "zafla:pageCount": 39,
+          "zafla:epistemicStatus": "HISTORICAL_VERIFIED",
+          "zafla:decisionUtility": "International humanitarian law (IHL) prosecution research, atrocity-prevention early-warning modeling, corporate complicity due diligence, and historical reparations accounting.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:IPPNW:2026-08-01:https://www.ippnw.org/wp-content/uploads/2026/08/Publication_NY_Final-Report_ARP09-2.pdf]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Global%20Adult%20Digital%20Infrastructure.pdf",
+          "schema:name": "Global Adult Digital Infrastructure.pdf",
+          "schema:headline": "FLA-POL-2026-ZA01 — The Global Adult Digital Infrastructure — and Capital Cartel: A Causal and",
+          "schema:description": "Market consolidation, payment-processor chokepoints (Visa/Mastercard), offshore holding structures (MindGeek -> Aylo / Ethical Capital Partners), and CDN/ad-network monetization of global adult digital infrastructure.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "693878 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Digital Payment Chokepoints & Platform Liability",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "c7eaeeaa9f5eb990bd297debbf38fd64e3745e24f746daeb7bf025447892457f",
+          "zafla:sha3_256": "6b18ab1d31c5211b18bdb2a0a14020305001e4548c268db2423f030d88712526",
+          "zafla:pageCount": 48,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Payment-network AML/CFT and trafficking liability compliance, online age-verification/DSA regulatory enforcement, private-equity beneficial-ownership audits, and civil victim-redress litigation.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:CourthouseNews:2025-04-24:https://www.courthousenews.com/judge-tentatively-dismisses-visa-from-pornhub-sex-trafficking-lawsuits/]",
+            "[LIVE:TheLogic:2025-03-20:https://thelogic.co/news/pornhub-mindgeek-ownership-aylo/]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Global%20Finance.pdf",
+          "schema:name": "Global Finance.pdf",
+          "schema:headline": "Forensic Architecture of Global Finance, — Sovereign Authority, Corporate Control, — and Non-Destructive Human Progress",
+          "schema:description": "Ontological mechanics of statutory debt, endogenous commercial-bank credit creation, asset-manager concentration (BlackRock/Vanguard/State Street), and sovereign monetary control.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1343884 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Macroprudential Finance & Monetary Architecture",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "61ada61d1bf5e400b3086c8974a82b1241f23c325a7c816b3a978de6728c7fdb",
+          "zafla:sha3_256": "917ad07b08256fafc95d8fd28f6d61af9197e934e925220cffec15a007b9762c",
+          "zafla:pageCount": 25,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Macroprudential systemic-risk modeling, central-bank collateral policy analysis, sovereign debt restructuring, and post-scarcity resource-allocation modeling.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:DTCC:2026-10-28:https://www.dtcc.com/news/2022/june/02/dtccs-nscc-receives-sec-approval-to-provide-central-clearing-of-securities-financing-transactions]",
+            "[LIVE:BanqueDeFrance:2026-11-05:https://www.banque-france.fr/en/governors-interventions/competitiveness-and-resilience-financial-sector-oxymoron-or-complementarity]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Global%20Nc3%20Early%20Warning%20And%20Strategic%20Deterrence%20Master%20Dossier.pdf",
+          "schema:name": "Global Nc3 Early Warning And Strategic Deterrence Master Dossier.pdf",
+          "schema:headline": "Global Nuclear Command, Control, Communications (NC3), Early Warning, Cryptographic Custody, and Strategic — Deterrence Architectures: Complete Forensic Engineering & Causal Dossier (217 Entities) — Scope: Exhaustive fac",
+          "schema:description": "217-entity forensic engineering dossier of global Nuclear Command, Control, and Communications (NC3), early-warning sensors, cryptographic custody (PAL/EAM), and triad modernization bottlenecks.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "8365831 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Nuclear Command Control (NC3) & Strategic Deterrence",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "bd28556a4693d7519fe5868617450d10d8daa0beb58ac6a42fc2663e8007a659",
+          "zafla:sha3_256": "a3447995584c83bd860984bb9473905a2963aad876e4dd9484e5d4567972e43a",
+          "zafla:pageCount": 153,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Strategic deterrence stability analysis, NC3 software/SATCOM acquisition oversight, arms-control verification, and nuclear crisis-escalation risk assessment.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:GAO/Diamondback:2026-08-12:https://diamondback-solutions.com/2026/08/12/nuclear-deterrence-is-a-network-not-just-a-triad/]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Global%20Think%20Tanks%20Causal%20Dossier%20(1).pdf",
+          "schema:name": "Global Think Tanks Causal Dossier (1).pdf",
+          "schema:headline": "FLA-POL-2026-ZA01 — GLOBAL POLICY, STRATEGIC & ECONOMIC RESEARCH INSTITUTIONS: AUDITOR-VERIFIABLE CAUSAL, TECHNICAL & — GOVERNANCE DOSSIER (76 ENTITIES)",
+          "schema:description": "76-entity auditor-verifiable causal, financial (24 EINs, 53 docket/registry refs), and governance interlock map of global policy and economic think tanks shaping state legislation and defense posture.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "3181376 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Policy Think Tanks & Institutional Funding Interlocks",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "d17c8a0e7c8226a243af235bc45e26d2a1ff1dbd0569adf3caa8edc2b0acb4e2",
+          "zafla:sha3_256": "29a54856029a0beaa26868c10b3569cb3bee4e1ea9f4cbac68cbbf48de9a1199",
+          "zafla:pageCount": 51,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Foreign-agent (FARA) & lobbying disclosure auditing, nonprofit Form 990 conflict-of-interest screening, policy-capture investigations, and philanthropic grant diligence.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:WEF/SRF:2026-01-23:https://www.srf.ch/news/international/weltwirtschaftsforum-davos-das-erste-mal-ohne-klaus-schwab]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Global_Subterranean_Infrastructure_Technical_Audit.pdf",
+          "schema:name": "Global_Subterranean_Infrastructure_Technical_Audit.pdf",
+          "schema:headline": "GLOBAL SUBTERRANEAN & HARDENED INFRASTRUCTURE: — TECHNICAL, ARCHITECTURAL & INSTITUTIONAL AUDIT — Comprehensive Engineering Classification, Geotechnical Specifications, Equipment Inventories, Statutory Ownership & Custod",
+          "schema:description": "Geotechnical, engineering, equipment-inventory, and statutory-custody technical audit of global hardened subterranean command complexes and deep tunnel infrastructure.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "2012409 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Hardened Subterranean & Continuity-of-Government Infrastructure",
+            "PARTIALLY_CORROBORATED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "66e1047810321c1f4ab7f4323b1dc5c9e2e63982f59d06394e4d853f5b52503b",
+          "zafla:sha3_256": "b3586e274ac4115d39be2ef6d20c7c0e1c789696eb607a39871bb36ba183eac5",
+          "zafla:pageCount": 33,
+          "zafla:epistemicStatus": "PARTIALLY_CORROBORATED",
+          "zafla:decisionUtility": "Continuity-of-government (COG) resilience analysis, geotechnical/TBM infrastructure engineering, civil-defense shelter planning, and defense construction auditing.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:GAO/NC3:2026-08-12:https://diamondback-solutions.com/2026/08/12/nuclear-deterrence-is-a-network-not-just-a-triad/]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Inexhaustible%20Energy%20Sources.pdf",
+          "schema:name": "Inexhaustible Energy Sources.pdf",
+          "schema:headline": "Inexhaustible Energy Sources and — Material Resources: Ontological Status — as of July 2026",
+          "schema:description": "Thermodynamic and planetary-scale physics audit proving energy and closed-loop baryonic material abundance (9,508:1 solar surplus ratio, millimeter-wave deep geothermal, elemental recycling).",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "406655 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Planetary Energy Physics & Post-Scarcity Engineering",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "8f026ec40343335a24e37d8988c1c8fe015514ae71612d4c3401e7debc36164d",
+          "zafla:sha3_256": "392592969e4a59a7e7845af743c2a9a05841bfce441172842c6a5bfe65c468ee",
+          "zafla:pageCount": 15,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Sovereign energy-transition capital allocation, baseload deep-geothermal R&D funding, grid-abundance architecture, and raw-material circularity planning.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:IEA:2026-11-19:https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf]",
+            "[LIVE:IEA:2026-01-01:https://iea.blob.core.windows.net/assets/df903e1c-49c6-4757-8cbf-6fbcfe7611a0/GlobalEnergyReview2026.pdf]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/LICENSE",
+          "schema:name": "LICENSE",
+          "schema:headline": "GNU GENERAL PUBLIC LICENSE — Version 3, 29 June 2007 — Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>",
+          "schema:description": "Legal copyleft envelope (GNU GPLv3, 35,149 B) binding the entire 31-file corpus to open, non-enclosable public inspection and attribution.",
+          "schema:encodingFormat": "text/plain",
+          "schema:contentSize": "35149 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Open-Source Licensing & Public Verifiability",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "zafla:sha3_256": "edb0016d9f8bafb54540da34f05a8d510de8114488f23916276bdead05509a53",
+          "zafla:pageCount": 1,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Open-source legal compliance, academic/journalistic republication clearance, dataset redistribution licensing, and AI training-corpus provenance.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:FSF/GPLv3:2007-06-29:https://www.gnu.org/licenses/gpl-3.0.txt]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/OPM_Evidence_Capture_Architecture%20(3).pdf",
+          "schema:name": "OPM_Evidence_Capture_Architecture (3).pdf",
+          "schema:headline": "ZERO TRUST ESCROW PROTOCOL V2.1 — OPM Evidence Capture Architecture — Hardware-Telemetry Extraction Pipeline for Federal Personnel",
+          "schema:description": "Zero Trust Escrow Protocol v2.1 hardware-telemetry evidence-capture architecture for OPM federal personnel database transactions under Schedule Policy/Career mass reclassification (FRE 901/902/1002 admissibility).",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "842403 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Forensic E-Discovery & Federal Personnel Telemetry",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "fbd86fbd066437dab66788701f0b1e4d52df3d814c5f77e293f4c5d886dac3dd",
+          "zafla:sha3_256": "06948136bce0f6161ea62e21d2b459cb5eef01b2d4615ab378a74f79f3ad08df",
+          "zafla:pageCount": 18,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Federal civil-service litigation e-discovery, MSPB/APA evidentiary preservation, cryptographic chain-of-custody deployment, and Inspector General database auditing.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:AAUP:2025-10-01:https://www.aaup.org/academe/issues/fall-2025/when-law-lawless]",
+            "[LIVE:GibsonDunn:2025-02-11:https://www.gibsondunn.com/executive-order-tracker/]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Offshore%20Network%20Forensic%20Audit-1.pdf",
+          "schema:name": "Offshore Network Forensic Audit-1.pdf",
+          "schema:headline": "FLA-POL-2026-ZA01 — Offshore Financial Architectures, — Intermediated Corporate Governance, and",
+          "schema:description": "Forensic audit of offshore corporate-governance conduits (Cayman, BVI, Delaware, Switzerland, Liechtenstein) and extraterritorial maritime flag-of-convenience registries (Marshall Islands IRI, Liberia LISCR).",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1214423 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Offshore Financial Conduits & Maritime Registries",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "3cedac3c44d45a581c15db7c80ff4ce24b1b5f3bd0acea1c4580caba0d4538f1",
+          "zafla:sha3_256": "ab790f025864b9f78101368fad3bb6b5a6b78efbb22930e6a42a8f8153d0a738",
+          "zafla:pageCount": 60,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Cross-border AML/sanctions enforcement, maritime shadow-fleet interdiction, tax-havens beneficial-ownership tracing, and asset-recovery litigation.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:FinCEN/FederalRegister:2026-08-14:https://www.federalregister.gov/documents/2026/08/14/2026-16576/beneficial-ownership-information-reporting-requirement-revision]",
+            "[LIVE:FinCEN/Treasury:2026-08-11:https://home.treasury.gov/news/press-releases/sb0603]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/README.md",
+          "schema:name": "README.md",
+          "schema:headline": "README.md (Repository Root Entry-Point — 360 B, Unretrieved in Offline VM)",
+          "schema:description": "Repository root index and entry-point README (360 bytes; exact text unretrieved due to offline VM constraint and flagged transparently without fabrication).",
+          "schema:encodingFormat": "text/plain",
+          "schema:contentSize": "360 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Repository Entry-Point & Documentation",
+            "UNVERIFIED_EXTERNAL_GAP",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "UNVERIFIED_EXTERNAL_GAP_OFFLINE_VM",
+          "zafla:sha3_256": "UNVERIFIED_EXTERNAL_GAP_OFFLINE_VM",
+          "zafla:pageCount": 1,
+          "zafla:epistemicStatus": "UNVERIFIED_EXTERNAL_GAP",
+          "zafla:decisionUtility": "Repository onboarding, automated GitHub/Software Heritage metadata harvesting, and citation entry-point routing.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:GitHub:2026-11-28:https://github.com/daothecreator/deep-black]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Scottish%20Rite%20Global%20Infrastructure%20Audit-4.pdf",
+          "schema:name": "Scottish Rite Global Infrastructure Audit-4.pdf",
+          "schema:headline": "FLA-POL-2026-ZA01 — Structural Evaluation of the Global — Scottish Rite Apparatus (2022–2026)",
+          "schema:description": "Structural, property-asset, and nonprofit-entity (EIN/Form 990) evaluation of the Ancient and Accepted Scottish Rite (AASR) global infrastructure realignment (2022–2026).",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1626133 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Fraternal Nonprofit Infrastructure & Endowment Audits",
+            "PARTIALLY_CORROBORATED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "286815c16e84fb617571ee66d55d88e4cd7a4f663fa544657a4d61d044ae6454",
+          "zafla:sha3_256": "54d77136eb782367054689c16754ae216a0c45cfb28050a30d5808d84dc05a39",
+          "zafla:pageCount": 76,
+          "zafla:epistemicStatus": "PARTIALLY_CORROBORATED",
+          "zafla:decisionUtility": "Charitable-trust/501(c) real-estate asset auditing, fraternal-organization endowment governance review, and institutional-network historical mapping.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:IRS_990/Corpus:2026-11-28:https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Scottish%20Rite%20Global%20Infrastructure%20Audit-4.pdf]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Securities%20Clearing%20And%20SIFMU%20Audit%20(Complete%20Merged%20Master%20Edition)-3.pdf",
+          "schema:name": "Securities Clearing And SIFMU Audit (Complete Merged Master Edition)-3.pdf",
+          "schema:headline": "ZAFLA — Forensic Technical Audit: Structural Architecture and Cryptographic Telemetry Verification of U.S. — Tier-1 Securities Clearing Pipelines",
+          "schema:description": "84-page master technical audit of U.S. Tier-1 SIFMU securities clearing (DTCC, DTC/Cede & Co., NSCC, FICC), Dodd-Frank Title VIII systemic-risk waterfalls, T+1/SFT clearing, and cryptographic telemetry verification.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1692870 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Securities Clearing & SIFMU Systemic Risk",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "226c67296260ddc2bd27d99a739cf7a1cadbef3f9a56f485f5dc3fa137887c5c",
+          "zafla:sha3_256": "cf4353527d32d959a275fb635a4b033d360801dd0df81913849c13753f5ea233",
+          "zafla:pageCount": 84,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "SIFMU systemic-risk stress testing, broker-dealer clearing-fund/margin modeling, tokenized-securities legal entitlement analysis, and SEC/FSOC supervisory review.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:SEC_NAL:2025-12-11:https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf]",
+            "[LIVE:DTCC:2026-10-28:https://www.dtcc.com/news/2022/october/11/dtccs-nscc-processes-first-trade-on-new-sft-clearing-service]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Sovereign_Audit_STRAP_SAP_China_Major_Projects.pdf",
+          "schema:name": "Sovereign_Audit_STRAP_SAP_China_Major_Projects.pdf",
+          "schema:headline": "SOVEREIGN ARCHIVAL, STATUTORY, ENGINEERING & CAUSAL AUDIT DOSSIER — Compartmented Intelligence & State Mega-Project — Architectures: UK STRAP, Canada SAP/SOI/PPBS, Australia",
+          "schema:description": "Comparative sovereign archival, statutory, and engineering audit of Five-Eyes compartmented security regimes (UK STRAP, Canada SAP/SOI, Australia TS-PA) alongside China's National S&T Major Projects.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "6236450 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Comparative Compartmented Security & State Mega-Projects",
+            "PARTIALLY_CORROBORATED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "d86b995705adf12daee3371950119b085e83365a83c6603f96192eb840a8548f",
+          "zafla:sha3_256": "6c11d2107949ff58557bd917f71f09de4ccd13998fe8add977fc9beaf032f1aa",
+          "zafla:pageCount": 71,
+          "zafla:epistemicStatus": "PARTIALLY_CORROBORATED",
+          "zafla:decisionUtility": "Allied security-clearance interoperability (AUKUS/Five Eyes), export-control/technology-transfer screening, sovereign R&D benchmarking, and defense-industrial security compliance.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:CRS:2018-05-07:https://www.everycrsreport.com/reports/R45191.html]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/State_Corporate_Crime_Economy_Dossier_2026-10-10-2.pdf",
+          "schema:name": "State_Corporate_Crime_Economy_Dossier_2026-10-10-2.pdf",
+          "schema:headline": "FLA-POL-2026-ZA01 — ​ — ​State-Corporate Enforcement Economy: Structural Interlocks,",
+          "schema:description": "Structural interlock between state enforcement agencies, asset-forfeiture/DPA settlement machinery, illicit logistics platforms, and wholesale financial clearing (2004–2026).",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "4195694 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "State-Corporate Enforcement Economy & Illicit Finance",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "81650b008ab494044ec7ba4dd2ac704f37126a1ded7045a1fc980a4af7d68d36",
+          "zafla:sha3_256": "772e2598447dec4c072ca11f0881ef1b43629b21f1495398f392227804148575",
+          "zafla:pageCount": 241,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "AML/CFT enforcement policy evaluation, corporate DPA/monitor effectiveness audits, illicit-finance investigative journalism, and sanctions-evasion network disruption.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:FinCEN/FederalRegister:2026-08-14:https://www.federalregister.gov/documents/2026/08/14/2026-16576/beneficial-ownership-information-reporting-requirement-revision]",
+            "[LIVE:DOJ/Aylo:2025-04-24:https://www.courthousenews.com/judge-tentatively-dismisses-visa-from-pornhub-sex-trafficking-lawsuits/]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Swiss%20Quantum%20Blockchain%20Vault%20Analysis.pdf",
+          "schema:name": "Swiss Quantum Blockchain Vault Analysis.pdf",
+          "schema:headline": "Системно-инженерный и — криптофизический аудит — распределённой архитектуры",
+          "schema:description": "Systems-engineering and cryptophysical audit (in Russian) of a 64 TB distributed ultra-hardened Swiss quantum-resistant blockchain vault and autonomous data-replication architecture.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "2905471 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Post-Quantum Custody & Sovereign Vault Engineering",
+            "PARTIALLY_CORROBORATED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "b527587b698a680bb0f5986f17cc91112fd45de9a19289f1bb15633374c09301",
+          "zafla:sha3_256": "176c207bb917a63eb344827c91bf19fec585c918b58a99666e3c10fce6397bce",
+          "zafla:pageCount": 35,
+          "zafla:epistemicStatus": "PARTIALLY_CORROBORATED",
+          "zafla:decisionUtility": "Post-quantum key-custody procurement, sovereign digital-archive disaster recovery, Swiss alpine cold-storage due diligence, and cryptophysical threat modeling.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:BanqueDeFrance/Quantum:2026-01-06:https://www.banque-france.fr/en/governors-interventions/disruptions-international-monetary-landscape-threats-or-promises]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Synthetic%20deficite%20and%20resource%20management.pdf",
+          "schema:name": "Synthetic deficite and resource management.pdf",
+          "schema:headline": "Transnational Architecture of Resource — Management, Cognitive Hegemony, and — Systemic Parasitism: A 2026 Forensic",
+          "schema:description": "Forensic systems analysis of engineered/synthetic scarcity, commodity-quota bottlenecks, cognitive/media hegemony, and systemic rent-extraction in global resource management.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "372009 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Resource Economics & Artificial Scarcity Analysis",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "a5ec3ccf88602f0de39c6789f8486d684fcd103bb20ce465275a2dc8a95df470",
+          "zafla:sha3_256": "82b56ea45d3af98f589a8bcd4d873442e07b20dd5cab5a796224066ca259b828",
+          "zafla:pageCount": 19,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Antitrust commodity-cartel investigations, sovereign industrial-input resilience planning, food/energy supply-chain de-risking, and macroeconomic policy reform.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:IEA:2026-11-19:https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Three-Chokepoint%20Sovereign%20&%20Corporate%20Nexus.pdf",
+          "schema:name": "Three-Chokepoint Sovereign & Corporate Nexus.pdf",
+          "schema:headline": "1. Executive Topological Architecture: The Three-Chokepoint Sovereign & Corporate Nexus — United States and cross-border corporate operations rely on three interlocking institutional layers that govern legal existence, n",
+          "schema:description": "119-page topological audit unifying the three sovereign-corporate chokepoints: (1) legal existence (Delaware/offshore registries), (2) network reachability (ICANN/BGP/ASN), and (3) monetary finality (DTCC/Fedwire/SWIFT).",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1746089 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Three-Chokepoint Sovereign & Corporate Nexus",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "f36427b0f58b63c27551e165965ec0c5b9522f219320ebe0f03f766d675dd8e6",
+          "zafla:sha3_256": "56bbae8f87e1720db41da8a43433b8f24cd6f20dd399ec9fcdd9e50edcac3cb2",
+          "zafla:pageCount": 119,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Systemic counterparty risk modeling, sanctions/de-platforming resilience engineering, sovereign digital-sovereignty architecture, and cross-border legal discovery.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:Delaware_Corp:2026-11-28:https://corp.delaware.gov/agents/]",
+            "[LIVE:ICANN:2025-01-28:https://www.icann.org/en/announcements/details/icann-update-launching-rdap-sunsetting-whois-27-01-2025-en]",
+            "[LIVE:SEC_NAL:2025-12-11:https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/US_National_Security_Enclave_SAP_SCIF_Engineering_and_Causal_Audit%20(1).pdf",
+          "schema:name": "US_National_Security_Enclave_SAP_SCIF_Engineering_and_Causal_Audit (1).pdf",
+          "schema:headline": "U.S. NATIONAL SECURITY ENCLAVE, SPECIAL ACCESS — PROGRAM (SAP), SCIF/TEMPEST, CRYPTOGRAPHIC & — FORENSIC ENGINEERING ARCHITECTURE",
+          "schema:description": "Primary-source statutory (9 U.S.C. citations), ICD 705 SCIF/TEMPEST engineering, cryptographic custody, and causal-dependency audit of U.S. National Security Enclaves and Special Access Programs (SAP/WUSAP).",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1182175 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "National Security Enclaves, SAP & SCIF/TEMPEST Engineering",
+            "CONFIRMED_ACTIVE",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "d7e86ce995453071f7b169ab0b8e2f34b42e1006941ce07f5f17b908fb8f5e08",
+          "zafla:sha3_256": "41eaa3aa610001ea6854b65c3115a4f1fca6a8cc7f926a536818feee0a248fec",
+          "zafla:pageCount": 21,
+          "zafla:epistemicStatus": "CONFIRMED_ACTIVE",
+          "zafla:decisionUtility": "Defense-contractor SCIF/TEMPEST accreditation, DoD SAP oversight compliance, zero-trust enclave engineering, and congressional intelligence/armed-services auditing.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:CRS:2018-05-07:https://www.everycrsreport.com/reports/R45191.html]",
+            "[LIVE:GAO/NC3:2026-08-12:https://diamondback-solutions.com/2026/08/12/nuclear-deterrence-is-a-network-not-just-a-triad/]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/Virological%20and%20Patogen.pdf",
+          "schema:name": "Virological and Patogen.pdf",
+          "schema:headline": "Forensic Verification Affidavit and — Biosecurity Audit: Regulatory, — Engineering, Virological, and",
+          "schema:description": "Forensic verification affidavit and biosecurity audit of high-containment (BSL-3/BSL-4) pathogen research, DURC/PEPP/P3CO regulatory gaps, 42 C.F.R. Part 73 Select Agent baselines, and federal grant/contract chains.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "671775 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "High-Containment Biosecurity & Pathogen Governance",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "46c191fbbd2f0ff7112805263aa57197345b284d82928b1df2d2873c6e7b1efe",
+          "zafla:sha3_256": "aff6b6a525f75150d3bae059ade75d8b3b91d5fb53552fb3be954b4e29a4a927",
+          "zafla:pageCount": 45,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Biosafety/DURC institutional compliance (IBC/IRE), federal biosecurity grant auditing, pandemic-preparedness oversight, and international BWC/WHO verification.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:GAO:2026-02-10:https://www.gao.gov/assets/890/888232.pdf]",
+            "[LIVE:PMC/NIH:2025-06-01:https://pmc.ncbi.nlm.nih.gov/articles/PMC12179360/]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/WEF_Davos_Governance_Causal_Dossier_2026.pdf",
+          "schema:name": "WEF_Davos_Governance_Causal_Dossier_2026.pdf",
+          "schema:headline": "PRIMARY-SOURCE INSTITUTIONAL & CAUSAL INVESTIGATION DOSSIER — Systemic Architecture, Command Hierarchies, and — Causal Transmission Mechanisms of the World",
+          "schema:description": "Institutional and causal investigation of WEF (CHE-107.856.445, Gaststaatgesetz SR 192.12), 2025–2026 leadership transitions (Fink/Hoffmann/Zwinggi), 120-member IBC, Strategic Partners, and Liechtenstein LGT/Lightrock interlocks.",
+          "schema:encodingFormat": "application/pdf",
+          "schema:contentSize": "1130161 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Transnational Public-Private Governance (WEF / IBC)",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "ef1cb5d88ad1cfd7e76f09a5c4e5a4048d3c12d38be8ef9f748d9b7f65b96987",
+          "zafla:sha3_256": "9483412c6583c6ab654d1630b683cd644a6d0eb7f5ce64d052afd7cbd72f9baa",
+          "zafla:pageCount": 29,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "Public-private governance conflict-of-interest auditing, Swiss host-state immunity legal review, multinational ESG/policy-coordination tracking, and investigative reporting.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:SRF:2026-01-23:https://www.srf.ch/news/international/weltwirtschaftsforum-davos-das-erste-mal-ohne-klaus-schwab]",
+            "[LIVE:Wikipedia/WEF:2026-02-01:https://en.wikipedia.org/wiki/World_Economic_Forum]"
+          ]
+        },
+        {
+          "@type": [
+            "schema:Dataset",
+            "prov:Entity"
+          ],
+          "@id": "https://github.com/daothecreator/deep-black/blob/7c57ed44c88e009a36a5727bb60efac0231c1671/biodefense-revision-report.docx",
+          "schema:name": "biodefense-revision-report.docx",
+          "schema:headline": "## Body Paragraphs — # Biodefence Object Register — Technical Revision (Full Edition) — Object-by-object audit: classification · type · purpose · ownership · characteristics & equipment · accountable persons and their po",
+          "schema:description": "Structured object-by-object biodefence facility register (DOCX + structured tables) indexing classification, facility type, purpose, statutory ownership, containment equipment, and accountable officers.",
+          "schema:encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "schema:contentSize": "42051 B",
+          "schema:license": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+          "schema:keywords": [
+            "Biodefence Facility Registry & Accountability Audit",
+            "CONFIRMED_EVOLVED",
+            "FLA-POL-2026-ZA01"
+          ],
+          "zafla:sha256": "782df26ac748e35c8a05afacc62f379880d77655ede49fd740d171dca5686912",
+          "zafla:sha3_256": "522764b7629abbcf11b546ddcbc6dd0394e6618a69948e669fccd892789c5584",
+          "zafla:pageCount": 1,
+          "zafla:epistemicStatus": "CONFIRMED_EVOLVED",
+          "zafla:decisionUtility": "BSL-3/BSL-4 facility risk inspection, biological-weapons convention (BWC) confidence-building verification, municipal emergency-response zoning, and biosecurity compliance auditing.",
+          "prov:wasAttributedTo": {
+            "@id": "https://orcid.org/0009-0001-2102-3821"
+          },
+          "prov:wasDerivedFrom": [
+            "[LIVE:GAO:2026-02-10:https://www.gao.gov/assets/890/888232.pdf]",
+            "[LIVE:CASRAI:2026-08-16:https://casrai.org/guides/dual-use-research-select-agents-biosafety-oversight]"
+          ]
+        }
+      ]
+    }
+  ]
+}

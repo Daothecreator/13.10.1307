@@ -1,0 +1,48 @@
+{
+  "orcid_id": "0009-0001-2102-3821",
+  "author": "Davyd Kochuhur",
+  "works": [
+    {
+      "title": {
+        "title": {
+          "value": "daothecreator/deep-black: Sovereign Governance, Financial Clearing, Infrastructure & Biosecurity Forensic Corpus (Commit 7c57ed44)"
+        }
+      },
+      "type": "data-set",
+      "publication-date": {
+        "year": {
+          "value": "2026"
+        },
+        "month": {
+          "value": "11"
+        },
+        "day": {
+          "value": "28"
+        }
+      },
+      "external-ids": {
+        "external-id": [
+          {
+            "external-id-type": "uri",
+            "external-id-value": "https://github.com/daothecreator/deep-black/tree/7c57ed44c88e009a36a5727bb60efac0231c1671",
+            "external-id-url": {
+              "value": "https://github.com/daothecreator/deep-black/tree/7c57ed44c88e009a36a5727bb60efac0231c1671"
+            },
+            "external-id-relationship": "self"
+          },
+          {
+            "external-id-type": "doi",
+            "external-id-value": "10.5281/zenodo.23047989",
+            "external-id-url": {
+              "value": "https://doi.org/10.5281/zenodo.23047989"
+            },
+            "external-id-relationship": "part-of"
+          }
+        ]
+      },
+      "url": {
+        "value": "https://github.com/daothecreator/deep-black"
+      }
+    }
+  ]
+}
