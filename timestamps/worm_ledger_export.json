@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "ARCHIVE_INIT",
+    "payload": {
+      "policy": "FLA-POL-2026-ZA01",
+      "tables": 9,
+      "temporal_anchor": "2026-12-24"
+    },
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "entry_hash": "36d0d4dc74e783872474b1a160893319ddb83eccb8a51ca06ab29c1d09c82d7d"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "causal_chain_master.csv",
+      "row_count": 27
+    },
+    "prev_hash": "36d0d4dc74e783872474b1a160893319ddb83eccb8a51ca06ab29c1d09c82d7d",
+    "entry_hash": "6a195dc459ba7c41d43ee4bed7d020c50b4d366e6e2305a1066288b4b68672c8"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "fincen_boi_deletion_inventory.csv",
+      "row_count": 15
+    },
+    "prev_hash": "6a195dc459ba7c41d43ee4bed7d020c50b4d366e6e2305a1066288b4b68672c8",
+    "entry_hash": "97f5349bf5a606950a577fd698b46000e57e116fb850a398063e9a32a6824ecd"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "litigation_and_comments_2026.csv",
+      "row_count": 5
+    },
+    "prev_hash": "97f5349bf5a606950a577fd698b46000e57e116fb850a398063e9a32a6824ecd",
+    "entry_hash": "aa9e27668930db69b0a361ddd6210d8328df9a132b3987ec72c145d461f347e4"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "climate_central_disasters_2025_2026.csv",
+      "row_count": 13
+    },
+    "prev_hash": "aa9e27668930db69b0a361ddd6210d8328df9a132b3987ec72c145d461f347e4",
+    "entry_hash": "26a370325ae20d040a75dfa5d2aeee569f820bc19883b9dac8eceac412723efa"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "noaa_ncei_retired_datasets_canonical.csv",
+      "row_count": 7
+    },
+    "prev_hash": "26a370325ae20d040a75dfa5d2aeee569f820bc19883b9dac8eceac412723efa",
+    "entry_hash": "173f719b8840211920a4f50261a0533f08d7cad25f3daa1fe65b90557e457323"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "international_corporate_control_2026.csv",
+      "row_count": 6
+    },
+    "prev_hash": "173f719b8840211920a4f50261a0533f08d7cad25f3daa1fe65b90557e457323",
+    "entry_hash": "97e1962d066f3f2294a029326bec6b968c69d1368d29d4a315d42cf92fa2afc4"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "military_ai_and_ot_cves_2026.csv",
+      "row_count": 10
+    },
+    "prev_hash": "97e1962d066f3f2294a029326bec6b968c69d1368d29d4a315d42cf92fa2afc4",
+    "entry_hash": "5d8b78e01317fd62f5040440f7b4ce84f6027b51636a4ef2d830769d7d1f6fa4"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "decision_makers_signatories_2026.csv",
+      "row_count": 16
+    },
+    "prev_hash": "5d8b78e01317fd62f5040440f7b4ce84f6027b51636a4ef2d830769d7d1f6fa4",
+    "entry_hash": "4262b653f5c62a0fbd44e45e68c34f971967689c27bf71eee988757b7a4d4618"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "TABLE_INGEST",
+    "payload": {
+      "dataset": "unverified_gaps_register.csv",
+      "row_count": 8
+    },
+    "prev_hash": "4262b653f5c62a0fbd44e45e68c34f971967689c27bf71eee988757b7a4d4618",
+    "entry_hash": "fcbb46d8f77184197df65bb50e9cecdadcfadf9492ef3f1163a6f0187448443b"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:05:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "LINK_HYGIENE_GATE",
+    "payload": {
+      "cve_scope_flagged": "CVE-2026-9009",
+      "google_redirects": 0,
+      "icsa_mismatch_corrected": "ICSA-26-293-02->ICSA-26-335-01",
+      "placeholder_tokens": 0
+    },
+    "prev_hash": "fcbb46d8f77184197df65bb50e9cecdadcfadf9492ef3f1163a6f0187448443b",
+    "entry_hash": "6a23030400af69bcd654755ac91128dbf3b5213827d5a78fb953add6f0523fda"
+  },
+  {
+    "timestamp_utc": "2026-12-25T01:24:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "PRIMARY_CORPUS_HARVEST",
+    "payload": {
+      "files_bundled": 50,
+      "total_bytes": 16686328
+    },
+    "prev_hash": "6a23030400af69bcd654755ac91128dbf3b5213827d5a78fb953add6f0523fda",
+    "entry_hash": "52df93b0828cf5ea13fc3d16b3e349c155c71eb34c82418cfb6e041613bf00ef"
+  },
+  {
+    "timestamp_utc": "2026-12-25T02:50:00Z",
+    "originator_urn": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+    "policy_id": "FLA-POL-2026-ZA01",
+    "event_type": "FULL_CORPUS_EXECUTION_AND_FTS5_INDEX",
+    "payload": {
+      "cisa_csaf_parsed": 3,
+      "fts5_documents_indexed": 25,
+      "nca_github_files": 407,
+      "ncei_1980_2024_events": 403,
+      "nesdis_2025_notices": 14,
+      "nvd_cves_parsed": 8,
+      "pdfs_audited": 11
+    },
+    "prev_hash": "52df93b0828cf5ea13fc3d16b3e349c155c71eb34c82418cfb6e041613bf00ef",
+    "entry_hash": "13fdd8e192eaf31b0ce6b592a54ccad09ba0579e3ea84e9ea26c207af71365f8"
+  }
+]

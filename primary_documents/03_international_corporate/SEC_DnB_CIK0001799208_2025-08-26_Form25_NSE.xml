@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<notificationOfRemoval>
+
+    <schemaVersion>X0203</schemaVersion>
+
+    <exchange>
+        <cik>0000876661</cik>
+        <entityName>NEW YORK STOCK EXCHANGE LLC</entityName>
+    </exchange>
+
+    <issuer>
+        <cik>0001799208</cik>
+        <entityName>Dun &amp; Bradstreet Holdings, Inc.</entityName>
+        <fileNumber>001-39361</fileNumber>
+        <address>
+            <street1>5335 Gate Parkway</street1>
+            <city>Jacksonville</city>
+            <stateOrCountryCode>FL</stateOrCountryCode>
+            <stateOrCountry>FLORIDA</stateOrCountry>
+            <zipCode>32256</zipCode>
+        </address>
+        <telephoneNumber></telephoneNumber>
+    </issuer>
+
+    <descriptionClassSecurity>Common Stock</descriptionClassSecurity>
+
+    <ruleProvision>17 CFR 240.12d2-2(a)(3)</ruleProvision>
+
+    <signatureData>
+        <signatureName>Tyler Mastronardi</signatureName>
+        <signatureTitle>Analyst, Market Watch</signatureTitle>
+        <signatureDate>2025-08-26</signatureDate>
+    </signatureData>
+</notificationOfRemoval>

@@ -1,0 +1,2436 @@
+<!DOCTYPE html>
+<html  lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="utf-8" />
+<noscript><style>form.antibot > * { display: none !important; } form.antibot noscript { display: block !important; }</style>
+</noscript><meta name="description" content="In 2025, Bitsight&#039;s TRACE research team identified 14,220 unique internet-exposed OPC UA servers globally, part of a growing trend in ICS/OT device exposures." />
+<link rel="canonical" href="https://www.bitsight.com/blog/opc-ua-server-internet-device-exposures-in-2025" />
+<meta property="og:site_name" content="Bitsight" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.bitsight.com/blog/opc-ua-server-internet-device-exposures-in-2025" />
+<meta property="og:image" content="https://www.bitsight.com/sites/default/files/2026/01/20/OPC%20UA%20blog%20hero.png" />
+<meta property="og:image:height" content="" />
+<script type="text/javascript" src="//cdn.optimizely.com/js/26349430206.js"></script>
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BlogPosting",
+            "@id": "https://www.bitsight.com/blog/opc-ua-server-internet-device-exposures-in-2025",
+            "name": "OPC UA Exposure Snapshot: A Year in Review of Internet-Facing Devices",
+            "headline": "OPC UA Exposure Snapshot: A Year in Review of Internet-Facing Devices",
+            "description": "In 2025, Bitsight\u0027s TRACE research team identified 14,220 unique internet-exposed OPC UA servers globally, part of a growing trend in ICS/OT device exposures.",
+            "datePublished": "2026-03-03",
+            "author": {
+                "@type": "Person",
+                "@id": "https://www.bitsight.com/our-team/vasco-pinto#Person",
+                "name": "Vasco Pinto",
+                "url": "https://www.bitsight.com/our-team/vasco-pinto"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "BitSight",
+                "url": "https://www.bitsight.com/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "representativeOfPage": "False",
+                    "url": "https://www.bitsight.com/sites/default/files/2023/04/19/Bitsight%20Logo_Black_RGB.svg"
+                }
+            },
+            "mainEntityOfPage": "https://www.bitsight.com/blog/opc-ua-server-internet-device-exposures-in-2025"
+        }
+    ]
+}</script>
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" href="/sites/default/files/favicon.ico" type="image/vnd.microsoft.icon" />
+
+          <script async="async" type="text/javascript" crossorigin="" src="//consent.trustarc.com/notice?domain=bitsighttech.com&c=teconsent&js=nj&noticeType=bb&text=true&pn=1&gtm=1"></script>
+      <script>
+        (function() {
+          var s = document.createElement('script');
+          s.src = 'https://consent.trustarc.com/asset/integration-builder-v1.1.0.min.js';
+          s.onload = function() {
+            var builder = new IntegrationBuilder({
+              "consent_config": "notice_behavior",
+              "logging": true,
+              "optout_setting": "eu"
+            }).TrustArcPageReload({
+              "timeout": 500,
+              "strict_consent_only": true
+            }).build();
+          };
+          s.onerror = function() {
+            console.error('Failed to load the Integration Studio script.');
+          };
+          document.head.appendChild(s);
+        })();
+      </script>
+        <title>OPC UA Server Internet Exposures: 2025 Year in Review | Bitsight</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_CrfNEjjTLJFMc1LVxTUA1kCmyFrTd4fFXr8ESqfP1TY.css?delta=0&amp;language=en&amp;theme=bitsight_theme&amp;include=eJx9UtGSwyAI_CGtn5RBJQmtSkZI0_z9mfb6EnP34gy7OMsueFTFOuBrYcE4jJRaKW7CghWS8aRC06yDzpjReY67VXxpR6yqXM5ogBrtRjpbyjDhmZ4S-15jRohUpjN8X_NiM5b1TCTYee0GykDlsj1jJDiDhSNa6xN3sh9mqdyS6QwIQg2z9fzqGFK0I3ML85I6TF5TGzVBSFg7S8KBIF2aktVLqOS7CRUm6bC2P7vtQtve2d3Qj1yzCY8Wk3IdlDkpLeLGykUtlmjv8i8tuqdjf31Pe5bdQmnHoMTFSmg-_-zjJ9bawmhqXNHFui6QbnCHl2kGmsTji_2W5nMJQyQJx-fdccHAybxX7j6nfQuwHOLmm_XwztpRITWyi2J2HgTNk3AT935vmeOa8AeVwT53" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_EgyEB_8WUo6228m0Sc0qGUPU0ictmPG-oVs7t8pfER4.css?delta=1&amp;language=en&amp;theme=bitsight_theme&amp;include=eJx9UtGSwyAI_CGtn5RBJQmtSkZI0_z9mfb6EnP34gy7OMsueFTFOuBrYcE4jJRaKW7CghWS8aRC06yDzpjReY67VXxpR6yqXM5ogBrtRjpbyjDhmZ4S-15jRohUpjN8X_NiM5b1TCTYee0GykDlsj1jJDiDhSNa6xN3sh9mqdyS6QwIQg2z9fzqGFK0I3ML85I6TF5TGzVBSFg7S8KBIF2aktVLqOS7CRUm6bC2P7vtQtve2d3Qj1yzCY8Wk3IdlDkpLeLGykUtlmjv8i8tuqdjf31Pe5bdQmnHoMTFSmg-_-zjJ9bawmhqXNHFui6QbnCHl2kGmsTji_2W5nMJQyQJx-fdccHAybxX7j6nfQuwHOLmm_XwztpRITWyi2J2HgTNk3AT935vmeOa8AeVwT53" />
+
+    <script src="/libraries/fontawesome/js/fontawesome.min.js?v=6.4.2" defer data-auto-replace-svg="false"></script>
+<script src="/libraries/fontawesome/js/sharp-light.min.js?v=6.4.2" defer></script>
+<script src="/libraries/fontawesome/js/custom-icons.min.js?v=6.4.2" defer></script>
+<script src="/modules/custom/bitsight_common/js/fontawesome-svg-ready.js?tq8xy9" defer></script>
+
+                  <meta property="article:category" content="Bitsight Research">
+      </head>
+  <body class="path-node page-node-type-blog">
+        <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+
+
+
+
+
+<div class="layout-container">
+      <div id="block-bitsight-theme-sitewide-alerts" class="block block-bitsight-common block-sitewide-alert">
+    
+    
+          <div data-sitewide-alert aria-live="polite"></div>
+
+      </div>
+
+<div  class="ajax-webform subscribe-webform banner" data-webform-ajax="bitsight_theme_subscribe" id="block-bitsight-theme-subscribe">
+  
+  
+  <span class="banner-close">Close</span>
+  <div class="subscribe-webform__form-content container">
+    
+<div class="ajax-webform__slot"></div>
+
+  </div>
+</div>
+
+
+  
+  <header role="banner"  class="site-header bg-color--white dark-text">
+          <div class="header-top-wrapper">
+        
+
+  <div class="region region-header-top site-header-top container">
+    
+
+<div class='c-search-bar'>
+  <button class='c-search-bar__button' aria-expanded='false' aria-controls="search-bar" aria-label='toggle searchbar'>
+    <span class='c-search-bar__button-icon' aria-hidden='true' focusable='false'>
+      <svg class='open' xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewbox='0 0 32 32' fill='none'>
+        <path d='M12.6667 4C14.9652 4 17.1696 4.91309 18.7949 6.53841C20.4202 8.16372 21.3333 10.3681 21.3333 12.6667C21.3333 14.8133 20.5467 16.7867 19.2533 18.3067L19.6133 18.6667H20.6667L27.3333 25.3333L25.3333 27.3333L18.6667 20.6667V19.6133L18.3067 19.2533C16.7341 20.5957 14.7343 21.3332 12.6667 21.3333C10.3681 21.3333 8.16372 20.4202 6.53841 18.7949C4.91309 17.1696 4 14.9652 4 12.6667C4 10.3681 4.91309 8.16372 6.53841 6.53841C8.16372 4.91309 10.3681 4 12.6667 4ZM12.6667 6.66667C9.33333 6.66667 6.66667 9.33333 6.66667 12.6667C6.66667 16 9.33333 18.6667 12.6667 18.6667C16 18.6667 18.6667 16 18.6667 12.6667C18.6667 9.33333 16 6.66667 12.6667 6.66667Z' fill='black'/>
+      </svg>
+      <svg class='close' xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewbox='0 0 32 32' fill='none'>
+        <path d='M25.3333 8.54699L23.4533 6.66699L16 14.1203L8.54663 6.66699L6.66663 8.54699L14.12 16.0003L6.66663 23.4537L8.54663 25.3337L16 17.8803L23.4533 25.3337L25.3333 23.4537L17.88 16.0003L25.3333 8.54699Z' fill='black'/>
+      </svg>
+    </span>
+    <span class='c-search-bar__button-text visually-hidden'>
+      Expand Search
+    </span>
+  </button>
+  <div class='c-search-bar__content' id="search-bar" aria-hidden='true'>
+    <form class="views-exposed-form bef-exposed-form" data-drupal-selector="views-exposed-form-search-search-page" action="/search" method="get" id="views-exposed-form-search-search-page" accept-charset="UTF-8">
+  <div  class="views-exposed-form bef-exposed-form views-exposed-form--inner rounded" data-drupal-selector="views-exposed-form-search-search-page">
+      
+  <div class="js-form-item form-item form-type-textfield js-form-type-textfield form-item-search js-form-item-search">
+      <label for="edit-search--2">Search for</label>
+        
+<input class="text" placeholder="Enter search term" data-drupal-selector="edit-search" type="text" id="edit-search--2" name="search" value=""/>
+
+        </div>
+
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions--2"><input class="btn btn--primary btn--md button js-form-submit form-submit" data-drupal-selector="edit-submit-search-2" type="submit" id="edit-submit-search--2" value="Apply" />
+</div>
+
+  </div>
+
+</form>
+
+  </div>
+</div>
+<nav aria-labelledby="block-utility-menu" id="block-utility">
+            
+  <h2 class="visually-hidden" id="block-utility-menu">Utility</h2>
+  
+
+        
+              <ul class="menu menu--horizontal">
+              <li>
+        <a href="/blog" data-drupal-link-system-path="node/531">Blog</a>
+              </li>
+          <li>
+        <a href="/trace" data-drupal-link-system-path="node/13556">TRACE</a>
+              </li>
+          <li>
+        <a href="/demo/bitsight-demo" data-drupal-link-system-path="node/8866">Request Demo</a>
+              </li>
+          <li>
+        <a href="#chatnow">Chat With Us</a>
+              </li>
+          <li>
+        <a href="https://service.bitsighttech.com/">Login</a>
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+  </div>
+
+      </div>
+        <div class="header-bottom-wrapper">
+      <div class="site-header--container">
+        
+        
+  <div  id="block-sitebranding" class="site-branding">
+  
+  
+      <a class="site-logo" href="/" rel="home">
+      <img class="site-logo--primary" src="/themes/custom/bitsight_theme/logo.svg" alt="Home" fetchpriority="high" />
+        <img class="site-logo--secondary" src="https://www.bitsight.com/themes/custom/bitsight_theme/dist/images/bitsight-logo-white-text.svg" alt="Home" fetchpriority="high" />
+  
+    </a>
+      
+</div>
+
+  
+
+
+<div class="main-menu__navicon mobile-only">
+  <button class="main-menu__navicon-btn">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span class="visually-hidden">Toggle menu</span>
+  </button>
+</div>
+
+<section class="main-menu__wrapper">
+  <div class="c-search-bar__content mobile-only">
+      <div id="block-bitsight-search-mobile" class="block block-views block-views-exposed-filter-blocksearch-search-page">
+    
+    
+          <form class="views-exposed-form bef-exposed-form" data-drupal-selector="views-exposed-form-search-search-page" action="/search" method="get" id="views-exposed-form-search-search-page" accept-charset="UTF-8">
+  <div  class="views-exposed-form bef-exposed-form views-exposed-form--inner rounded" data-drupal-selector="views-exposed-form-search-search-page">
+      
+  <div class="js-form-item form-item form-type-textfield js-form-type-textfield form-item-search js-form-item-search">
+      <label for="edit-search">Search for</label>
+        
+<input class="text" placeholder="Enter search term" data-drupal-selector="edit-search" type="text" id="edit-search" name="search" value=""/>
+
+        </div>
+
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input class="btn btn--primary btn--md button js-form-submit form-submit" data-drupal-selector="edit-submit-search" type="submit" id="edit-submit-search" value="Apply" />
+</div>
+
+  </div>
+
+</form>
+
+      </div>
+
+  </div>
+  <div class="main-menu__inner">
+    <nav id="a11y-menu" class="main-menu" aria-label="Main menu">
+          <ul data-region="header_bottom" class="menu menu-level-0 menu--horizontal">
+          
+    <li class="menu-item menu-item--expanded menu-item-name--solutions for-view-mode--megamenu_panel">
+              <span>Solutions</span>
+                          
+<div class="menu__dropdown">
+  <div class="menu__dropdown-inner container">
+        
+      <ul class="menu menu-level-1">
+    
+          
+    <li class="menu-item menu-item--expanded menu-item-name--solutions">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>Solutions</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item-name--third-party-risk-management">
+              <div class="menu-title"><a href="/products/third-party-risk-management" data-drupal-link-system-path="node/8731">Third-Party Risk Management</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--exposure-management">
+              <div class="menu-title"><a href="/solutions/exposure-management" data-drupal-link-system-path="node/15421">Exposure Management</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--cyber-threat-intelligence">
+              <div class="menu-title"><a href="/products/cyber-threat-intelligence" data-drupal-link-system-path="node/15516">Cyber Threat Intelligence</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--governance--analytics">
+              <div class="menu-title"><a href="/products/governance-and-analytics" data-drupal-link-system-path="node/12571">Governance &amp; Analytics</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--professional-services">
+              <div class="menu-title"><a href="/services" data-drupal-link-system-path="node/241">Professional Services</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--view-all-solutions for-view-mode--section">
+              <div class="menu-title"><a href="/solutions/our-solutions" data-drupal-link-system-path="node/15956">View all solutions</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-section menu-dropdown menu-dropdown-2 menu-type-section">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--industries">
+              <div class="menu-title"><a href="/solutions/our-solutions#industry" data-drupal-link-system-path="node/15956">Industries</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--integrations">
+              <div class="menu-title"><a href="/solutions/our-solutions#integrations" data-drupal-link-system-path="node/15956">Integrations</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--pricing-plans">
+              <div class="menu-title"><a href="/pricing-packaging" data-drupal-link-system-path="node/19516">Pricing/Plans</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--products for-view-mode--submenu_columns">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>Products</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-submenu-columns menu-dropdown menu-dropdown-1 menu-type-submenu_columns">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item--expanded menu-item-name--for-governance--risk">
+              <div class="menu-title"><span>For Governance &amp; Risk</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+    <ul class="menu menu-level-3">
+          
+    <li class="menu-item menu-item-name--third-party-continuous-monitoring--response">
+              <div class="menu-title"><a href="/products/continuous-monitoring" data-drupal-link-system-path="node/13081">Third-Party Continuous Monitoring &amp; Response</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--vendor-risk-management">
+              <div class="menu-title"><a href="/products/vendor-risk-management" data-drupal-link-system-path="node/12471">Vendor Risk Management</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--security-posture-management for-view-mode--default">
+              <div class="menu-title"><a href="/products/security-posture-management" data-drupal-link-system-path="node/18856">Security Posture Management</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--trust-management-hub">
+              <div class="menu-title"><a href="/products/trust-management-hub" data-drupal-link-system-path="node/14176">Trust Management Hub</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--security-ratings">
+              <div class="menu-title"><a href="/security-ratings" data-drupal-link-system-path="node/8726">Security Ratings</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--for-security-operations">
+              <div class="menu-title"><span>For Security Operations</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+    <ul class="menu menu-level-3">
+          
+    <li class="menu-item menu-item-name--supply-chain-exposure-management for-view-mode--default">
+              <div class="menu-title"><a href="/products/supply-chain-exposure-management" data-drupal-link-system-path="node/19286">Supply Chain Exposure Management</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--digital-risk-protection for-view-mode--default">
+              <div class="menu-title"><div class="is-new">New</div>
+<a href="/products/digital-risk-protection" data-drupal-link-system-path="node/20676">Digital Risk Protection</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--threat-intelligence for-view-mode--submenu_circle_list">
+              <div class="menu-title"><a href="/products/cyber-threat-intelligence" data-drupal-link-system-path="node/15516">Threat Intelligence</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-submenu-circle-list menu-dropdown menu-dropdown-3 menu-type-submenu_circle_list">
+              
+    <ul class="menu menu-level-4">
+          
+    <li class="menu-item menu-item-name--identity-intelligence for-view-mode--submenu_circle_list">
+              <div class="menu-title"><a href="/products/identity-intelligence" data-drupal-link-system-path="node/16146">Identity Intelligence</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-submenu-circle-list menu-dropdown menu-dropdown-4 menu-type-submenu_circle_list">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--vulnerability-intelligence for-view-mode--submenu_circle_list">
+              <div class="menu-title"><a href="/products/vulnerability-intelligence" data-drupal-link-system-path="node/16166">Vulnerability Intelligence</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-submenu-circle-list menu-dropdown menu-dropdown-4 menu-type-submenu_circle_list">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--adversary--ransomware-intelligence for-view-mode--submenu_circle_list">
+              <div class="menu-title"><a href="/products/adversary-intelligence" data-drupal-link-system-path="node/18776">Adversary &amp; Ransomware Intelligence</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-submenu-circle-list menu-dropdown menu-dropdown-4 menu-type-submenu_circle_list">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--brand--executive--intelligence for-view-mode--submenu_circle_list">
+              <div class="menu-title"><a href="/products/brand-threat-intelligence" data-drupal-link-system-path="node/17741">Brand &amp; Executive  Intelligence</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-submenu-circle-list menu-dropdown menu-dropdown-4 menu-type-submenu_circle_list">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+      
+            <div class="field field--name-field-cta field--type-custom field--label-hidden field__item">
+                          
+  <h2 class="eyebrow field__item">Spotlight</h2>
+  <div class="cta-title field__item">Introducing Bitsight MCP and AI Mode: Cyber Risk Intelligence Built for the Agentic Era</div>
+  <div class="body-text custom-field__item field--name-text field--type-string-long field--label-hidden"><p>As teams bring AI into more of their work, the data and context behind it becomes just as important as the model itself.</p></div>
+  <div class="cta-link custom-field__item field--name-link-uri field--type-uri field--label-hidden"><a href="/blog/introducing-bitsight-mcp-and-ai-mode-cyber-risk-intelligence-built-agentic-era">View blog</a></div>
+
+              </div>
+      
+  </ul>
+
+
+
+  </div>
+  <div class="cta-secondary">
+    <div class="cta-secondary--inner container">
+      
+            <div class="field field--name-field-cta-secondary field--type-link field--label-hidden field__item">
+                          <a href="/demo/bitsight-demo" hreflang="en">Get a demo</a>
+              </div>
+      
+    </div>
+  </div>
+</div>
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--platform for-view-mode--megamenu_panel">
+              <span>Platform</span>
+                          
+<div class="menu__dropdown">
+  <div class="menu__dropdown-inner container">
+        
+      <ul class="menu menu-level-1">
+    
+            <div class="field field--name-field-description field--type-custom field--label-hidden field__item">
+                          
+  <h2 class="description-title field__item">Trust in our data</h2>
+  <div class="description-text custom-field__item field--name-text field--type-string-long field--label-hidden"><p>We combine real-time discovery of networks, assets, and vulnerabilities with our AI attribution engine and security researchers to amass one of the largest and mapped risk datasets in the world.</p></div>
+
+              </div>
+      
+          
+    <li class="menu-item menu-item--expanded menu-item-name--cyber-intelligence-platform">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>Cyber Intelligence Platform</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item-name--platform-overview for-view-mode--default">
+              <div class="menu-title"><a href="/platform" data-drupal-link-system-path="node/18276">Platform Overview</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--assets--infrastructure">
+              <div class="menu-title"><a href="/platform/enterprise-assets-and-infrastructure" data-drupal-link-system-path="node/18286">Assets &amp; Infrastructure</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--deep-dark--clear-web">
+              <div class="menu-title"><a href="/platform/cyber-threat-intelligence-data" data-drupal-link-system-path="node/18281">Deep, Dark &amp; Clear Web</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--vendor-network">
+              <div class="menu-title"><a href="/platform/vendor-network" data-drupal-link-system-path="node/18261">Vendor Network</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--preemptive-insights">
+              <div class="menu-title"><a href="/platform/cyber-risk-analytics-and-insights" data-drupal-link-system-path="node/18681">Preemptive Insights</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--mcp--api-data-delivery for-view-mode--default">
+              <div class="menu-title"><div class="is-new">New</div>
+<a href="/platform/mcp-api-data-delivery" data-drupal-link-system-path="node/20091">MCP &amp; API Data Delivery</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--data-correlation--studies">
+              <div class="menu-title"><a href="/platform/correlation-to-outcomes" data-drupal-link-system-path="node/411">Data Correlation &amp; Studies</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--explore-data">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>Explore Data</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item-name--groma-explorer-internet-software-observations">
+              <div class="menu-title"><a href="/groma-explorer" data-drupal-link-system-path="node/15696">Groma Explorer: internet software observations</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--underground-explorer-cybercrime-statistics">
+              <div class="menu-title"><div class="is-new">New</div>
+<a href="/underground" data-drupal-link-system-path="node/18606">Underground Explorer: cybercrime statistics</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+      
+            <div class="field field--name-field-cta field--type-custom field--label-hidden field__item">
+                          
+  <h2 class="eyebrow field__item">Spotlight</h2>
+  <div class="cta-title field__item">Bitsight delivered 297% ROI for security leaders</div>
+  <div class="body-text custom-field__item field--name-text field--type-string-long field--label-hidden"><p>Read the Total Economic Impact™ Of Bitsight study conducted by Forrester Consulting to see how bolstering your cyber security program with Bitsight can protect your business while improving your bottom line.&nbsp;</p></div>
+  <div class="cta-link custom-field__item field--name-link-uri field--type-uri field--label-hidden"><a href="/press-releases/bitsight-delivered-297-roi-reduced-probability-cyber-security-breach-45-across-first-and-third-parties">View study</a></div>
+
+              </div>
+      
+  </ul>
+
+
+
+  </div>
+  <div class="cta-secondary">
+    <div class="cta-secondary--inner container">
+      
+            <div class="field field--name-field-cta-secondary field--type-link field--label-hidden field__item">
+                          <a href="/demo/bitsight-demo" hreflang="en">Get a demo</a>
+              </div>
+      
+    </div>
+  </div>
+</div>
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--company for-view-mode--megamenu_panel">
+              <span>Company</span>
+                          
+<div class="menu__dropdown">
+  <div class="menu__dropdown-inner container">
+        
+      <ul class="menu menu-level-1">
+    
+          
+    <li class="menu-item menu-item--expanded menu-item-name--about-us">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>About Us</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item-name--our-story for-view-mode--default">
+              <div class="menu-title"><a href="/about/our-story" data-drupal-link-system-path="node/316">Our Story</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--why-bitsight">
+              <div class="menu-title"><a href="/about/why-bitsight" data-drupal-link-system-path="node/13121">Why Bitsight</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--our-team">
+              <div class="menu-title"><a href="/about/our-team" data-drupal-link-system-path="node/391">Our Team</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--trust-center">
+              <div class="menu-title"><a href="/about/trust-center" data-drupal-link-system-path="node/15156">Trust Center</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--belonging--inclusion">
+              <div class="menu-title"><a href="/about/diversity-and-inclusion" data-drupal-link-system-path="node/12511">Belonging &amp; Inclusion</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--awards--recognition">
+              <div class="menu-title"><a href="/about/awards-and-recognition" data-drupal-link-system-path="node/19116">Awards &amp; Recognition</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--press-releases">
+              <div class="menu-title"><a href="/press-releases" data-drupal-link-system-path="node/541">Press Releases</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--partnerships">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>Partnerships</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item-name--partner-programs">
+              <div class="menu-title"><a href="/partners" data-drupal-link-system-path="node/11371">Partner Programs</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--moodys-partnership">
+              <div class="menu-title"><a href="/partners/moodys" data-drupal-link-system-path="node/15216">Moody&#039;s Partnership</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--microsoft-partnership">
+              <div class="menu-title"><a href="/partners/microsoft" data-drupal-link-system-path="node/16761">Microsoft Partnership</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--cyber-data-for-capital-markets">
+              <div class="menu-title"><a href="/data/capital-markets" data-drupal-link-system-path="node/14161">Cyber Data for Capital Markets</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--connect-with-us">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>Connect with Us</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item--expanded menu-item-name--careers for-view-mode--submenu_circle_list">
+              <div class="menu-title"><a href="/about/careers" data-drupal-link-system-path="node/281">Careers</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-submenu-circle-list menu-dropdown menu-dropdown-2 menu-type-submenu_circle_list">
+              
+    <ul class="menu menu-level-3">
+          
+    <li class="menu-item menu-item-name--open-positions">
+              <div class="menu-title"><a href="https://bitsight.wd1.myworkdayjobs.com/Bitsight">Open Positions</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--events">
+              <div class="menu-title"><a href="/events">Events</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--in-the-news">
+              <div class="menu-title"><a href="/news" data-drupal-link-system-path="node/536">In the news</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--locations">
+              <div class="menu-title"><a href="/contact-us" data-drupal-link-system-path="node/371">Locations</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--contact-us">
+              <div class="menu-title"><a href="/contact-us" data-drupal-link-system-path="node/371">Contact Us</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+      
+            <div class="field field--name-field-cta field--type-custom field--label-hidden field__item">
+                          
+  <h2 class="eyebrow field__item">Spotlight</h2>
+  <div class="cta-title field__item">Bitsight Finds One-Third of Internet Endpoints Unready for Post-Quantum Era</div>
+  <div class="body-text custom-field__item field--name-text field--type-string-long field--label-hidden"><p>New capabilities help risk and security teams prioritize post-quantum upgrades and assess critical suppliers following urgent NSA and NIST advisories.</p></div>
+  <div class="cta-link custom-field__item field--name-link-uri field--type-uri field--label-hidden"><a href="/press-releases/bitsight-finds-one-third-internet-endpoints-unready-for-post-quantum-era">Read the release</a></div>
+
+              </div>
+      
+  </ul>
+
+
+
+  </div>
+  <div class="cta-secondary">
+    <div class="cta-secondary--inner container">
+      
+            <div class="field field--name-field-cta-secondary field--type-link field--label-hidden field__item">
+                          <a href="/demo/bitsight-demo" hreflang="en">Get a demo</a>
+              </div>
+      
+    </div>
+  </div>
+</div>
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--resources for-view-mode--megamenu_panel">
+              <span>Resources</span>
+                          
+<div class="menu__dropdown">
+  <div class="menu__dropdown-inner container">
+        
+      <ul class="menu menu-level-1">
+    
+          
+    <li class="menu-item menu-item--expanded menu-item-name--resources">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <a href="/resources" data-drupal-link-system-path="node/546">Resources</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item-name--customer-stories">
+              <div class="menu-title"><a href="/customers">Customer Stories</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--analyst-reports">
+              <div class="menu-title"><a href="/resources?field_resource_type_target_id=2161" data-drupal-link-query="{&quot;field_resource_type_target_id&quot;:&quot;2161&quot;}" data-drupal-link-system-path="node/546">Analyst Reports</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--research">
+              <div class="menu-title"><a href="/resources?field_resource_type_target_id=231" data-drupal-link-query="{&quot;field_resource_type_target_id&quot;:&quot;231&quot;}" data-drupal-link-system-path="node/546">Research</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--product-datasheets">
+              <div class="menu-title"><a href="/resources?field_resource_type_target_id=266" data-drupal-link-query="{&quot;field_resource_type_target_id&quot;:&quot;266&quot;}" data-drupal-link-system-path="node/546">Product datasheets</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--guides">
+              <div class="menu-title"><a href="/resources?field_resource_type_target_id=2156" data-drupal-link-query="{&quot;field_resource_type_target_id&quot;:&quot;2156&quot;}" data-drupal-link-system-path="node/546">Guides</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--webinars">
+              <div class="menu-title"><a href="/resources?field_resource_type_target_id=256" data-drupal-link-query="{&quot;field_resource_type_target_id&quot;:&quot;256&quot;}" data-drupal-link-system-path="node/546">Webinars</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--videos">
+              <div class="menu-title"><a href="/resources?field_resource_type_target_id=241" data-drupal-link-query="{&quot;field_resource_type_target_id&quot;:&quot;241&quot;}" data-drupal-link-system-path="node/546">Videos</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--all-resources">
+              <div class="menu-title"><a href="/resources" data-drupal-link-system-path="node/546">All Resources</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--bitsight-trace">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>Bitsight TRACE</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item--expanded menu-item-name--latest-security-research for-view-mode--submenu_circle_list">
+              <div class="menu-title"><a href="/trace" data-drupal-link-system-path="node/13556">Latest Security Research</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-submenu-circle-list menu-dropdown menu-dropdown-2 menu-type-submenu_circle_list">
+              
+    <ul class="menu menu-level-3">
+          
+    <li class="menu-item menu-item-name--_026-state-of-the-underground for-view-mode--default">
+              <div class="menu-title"><a href="/report/state-of-the-underground-2026" data-drupal-link-system-path="node/19581">2026 State of the Underground</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--the-evolution-of-ai-abuse for-view-mode--default">
+              <div class="menu-title"><div class="is-new">New</div>
+<a href="/resources/jailbreaks-to-agentic-attacks-the-evolution-of-ai-abuse" data-drupal-link-system-path="node/20011">The Evolution of AI Abuse</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-3 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--meet-the-trace-team">
+              <div class="menu-title"><a href="/trace/about" data-drupal-link-system-path="node/13821">Meet the TRACE team</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item--expanded menu-item-name--learn">
+              <div class="menu-title">
+            <div class="field field--name-field-icon field--type-fontawesome-icon field--label-hidden field__item">
+                          <div class="fontawesome-icon">
+  <i class="fa-kit fa-corner fa-2xs" data-fa-transform="" data-fa-mask="" style=""></i>
+</div>
+
+              </div>
+      <span>Learn</span></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+    <ul class="menu menu-level-2">
+          
+    <li class="menu-item menu-item-name--blog">
+              <div class="menu-title"><a href="/blog" data-drupal-link-system-path="node/531">Blog</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--interactive-product-tours">
+              <div class="menu-title"><div class="is-new">New</div>
+<a href="/products/tours" data-drupal-link-system-path="node/16196">Interactive Product Tours</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--third-party-risk-management">
+              <div class="menu-title"><a href="/learn/tprm" data-drupal-link-system-path="node/17296">Third-Party Risk Management</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--threat-intelligence">
+              <div class="menu-title"><a href="/learn/cti" data-drupal-link-system-path="node/16286">Threat Intelligence</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--compliance">
+              <div class="menu-title"><a href="/learn/compliance" data-drupal-link-system-path="node/16291">Compliance</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--cybersecurity-glossary">
+              <div class="menu-title"><a href="/glossary" data-drupal-link-system-path="node/13276">Cybersecurity Glossary</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+        
+    <li class="menu-item menu-item-name--bitsight-knowledge-base">
+              <div class="menu-title"><a href="https://help.bitsighttech.com/hc/en-us">Bitsight Knowledge Base</a></div>
+                          
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-2 menu-type-default">
+              
+      </div>
+
+
+
+          </li>
+    </ul>
+
+
+
+      </div>
+
+
+
+          </li>
+      
+            <div class="field field--name-field-cta field--type-custom field--label-hidden field__item">
+                          
+  <h2 class="eyebrow field__item">Free Report</h2>
+  <div class="cta-title field__item">Find out which of your vendors need action</div>
+  <div class="body-text custom-field__item field--name-text field--type-string-long field--label-hidden"><p><span style="white-space:pre-wrap;">Get a custom report built from live Bitsight data. It ranks your suppliers by current exposure, flags the vulnerabilities attackers are exploiting now, and tells you exactly what to ask each vendor.</span></p></div>
+  <div class="cta-link custom-field__item field--name-link-uri field--type-uri field--label-hidden"><a href="/report/supply-chain-cyber-risk">Get your report</a></div>
+
+              </div>
+      
+  </ul>
+
+
+
+  </div>
+  <div class="cta-secondary">
+    <div class="cta-secondary--inner container">
+      
+            <div class="field field--name-field-cta-secondary field--type-link field--label-hidden field__item">
+                          <a href="/demo/bitsight-demo" hreflang="en">Get a demo</a>
+              </div>
+      
+    </div>
+  </div>
+</div>
+
+          </li>
+    </ul>
+
+    </nav>
+  </div>
+  <nav aria-labelledby="block-utility-mobile-menu" id="block-utility-mobile" class="mobile-only">
+            
+  <h2 class="visually-hidden" id="block-utility-mobile-menu">Utility (mobile)</h2>
+  
+
+        
+              <ul data-media-display="mobile" class="menu menu--horizontal">
+              <li>
+        <a href="/blog" data-drupal-link-system-path="node/531">Blog</a>
+              </li>
+          <li>
+        <a href="/trace" data-drupal-link-system-path="node/13556">TRACE</a>
+              </li>
+          <li>
+        <a href="/demo/bitsight-demo" data-drupal-link-system-path="node/8866">Request Demo</a>
+              </li>
+          <li>
+        <a href="#chatnow">Chat With Us</a>
+              </li>
+          <li>
+        <a href="https://service.bitsighttech.com/">Login</a>
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+</section>
+
+
+  <div class="main-menu__cta"><a href="/report/security-ratings-snapshot" class="btn btn--primary">Free Cyber Risk Report</a></div>
+
+
+
+              </div>
+    </div>
+  </header>
+
+  
+  
+  
+  
+  
+  
+  
+
+  <main role="main">
+    <a id="main-content" tabindex="-1"></a>    <div  class="layout-content">
+        <div>
+    <div data-drupal-messages-fallback class="hidden"></div>  <div id="block-bitsight-theme-content" class="block block-system block-system-main-block">
+    
+    
+          
+<article class="node node--type-blog node--view-mode-full">
+
+  <div class="container blog__header">
+    <div class="blog__header__content">
+      
+
+  <h1  class="heading heading__without-link">
+          OPC UA Exposure Snapshot: A Year in Review of Internet-Facing Devices
+          </h1>
+      <time class="blog__date">
+        March 03, 2026
+      </time>
+            <div class="blog__topics">
+        <h2>Tags:</h2>
+        <div id="taxonomy-term-496" class="term-topic-link">
+  
+      <a href="/blog?field_topics_target_id=496">Bitsight Research</a>
+    
+</div>
+<div id="taxonomy-term-2286" class="term-topic-link">
+  
+      <a href="/blog?field_topics_target_id=2286">Operational Technology</a>
+    
+</div>
+
+      </div>
+          </div>
+
+        <div class="blog__media image-angle">
+      
+
+<div class="media-item">
+      <div class="">
+        <picture>
+                  <source srcset="/sites/default/files/styles/thumbnail/public/2026/01/20/OPC%20UA%20blog%20hero.webp?itok=FPjIQ6K- 100w, /sites/default/files/styles/medium/public/2026/01/20/OPC%20UA%20blog%20hero.webp?itok=QHsnx20v 220w, /sites/default/files/styles/large/public/2026/01/20/OPC%20UA%20blog%20hero.webp?itok=YLfs0fGw 480w, /sites/default/files/styles/blog/public/2026/01/20/OPC%20UA%20blog%20hero.webp?itok=mVcsKzty 642w, /sites/default/files/styles/16_9_xlarge/public/2026/01/20/OPC%20UA%20blog%20hero.webp?itok=T7hbprXt 720w, /sites/default/files/styles/16_9_large_2x/public/2026/01/20/OPC%20UA%20blog%20hero.webp?itok=X553ZznK 1280w" type="image/webp" sizes="100vw" width="220" height="123"/>
+              <source srcset="/sites/default/files/styles/thumbnail/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=FPjIQ6K- 100w, /sites/default/files/styles/medium/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=QHsnx20v 220w, /sites/default/files/styles/large/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=YLfs0fGw 480w, /sites/default/files/styles/blog/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=mVcsKzty 642w, /sites/default/files/styles/16_9_xlarge/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=T7hbprXt 720w, /sites/default/files/styles/16_9_large_2x/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=X553ZznK 1280w" type="image/png" sizes="100vw" width="220" height="123"/>
+              <img loading="eager" height="405" width="720" srcset="/sites/default/files/styles/thumbnail/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=FPjIQ6K- 100w, /sites/default/files/styles/medium/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=QHsnx20v 220w, /sites/default/files/styles/large/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=YLfs0fGw 480w, /sites/default/files/styles/blog/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=mVcsKzty 642w, /sites/default/files/styles/16_9_xlarge/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=T7hbprXt 720w, /sites/default/files/styles/16_9_large_2x/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=X553ZznK 1280w" sizes="100vw" src="/sites/default/files/styles/16_9_xlarge/public/2026/01/20/OPC%20UA%20blog%20hero.png?itok=T7hbprXt" alt="OPC UA blog hero" />
+
+  </picture>
+
+    </div>
+    </div>
+    </div>
+      </div>
+
+  <div class="container blog__share">
+    <span>Share:</span>
+    
+
+<div class="social-menu">
+  <ul class="social-menu-items">
+          <li class="social-menu-item">
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.bitsight.com/blog/opc-ua-server-internet-device-exposures-in-2025" title="Facebook" class="site-footer__social-icon">
+          <span class="visually-hidden">Facebook</span>
+            <div class="icon ">
+    <svg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd"
+    d="M6.67688 2.5C4.46774 2.5 2.67688 4.29086 2.67688 6.5V23.5C2.67688 25.7091 4.46774 27.5 6.67688 27.5H13.8585V18.9472H11.1824V15.6141H13.8585V13.1561C13.8585 10.3034 15.478 8.75 17.8444 8.75C18.978 8.75 19.9516 8.8411 20.2357 8.8816V11.8632L18.5947 11.8641C17.308 11.8641 17.0591 12.5221 17.0591 13.4865V15.615H20.1279L19.7283 18.9482H17.0591V27.5H21.31C23.5191 27.5 25.31 25.7091 25.31 23.5V6.5C25.31 4.29086 23.5191 2.5 21.31 2.5H6.67688Z"
+    fill="white" />
+</svg>
+  </div>
+
+        </a>
+      </li>
+          <li class="social-menu-item">
+        <a href="https://twitter.com/intent/tweet?url=https://www.bitsight.com/blog/opc-ua-server-internet-device-exposures-in-2025" title="Twitter" class="site-footer__social-icon">
+          <span class="visually-hidden">Twitter</span>
+            <div class="icon ">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="30" viewBox="0 0 512 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>
+  </div>
+
+        </a>
+      </li>
+          <li class="social-menu-item">
+        <a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https://www.bitsight.com/blog/opc-ua-server-internet-device-exposures-in-2025" title="LinkedIn" class="site-footer__social-icon">
+          <span class="visually-hidden">LinkedIn</span>
+            <div class="icon ">
+    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M23.75 3.75C24.413 3.75 25.0489 4.01339 25.5178 4.48223C25.9866 4.95107 26.25 5.58696 26.25 6.25V23.75C26.25 24.413 25.9866 25.0489 25.5178 25.5178C25.0489 25.9866 24.413 26.25 23.75 26.25H6.25C5.58696 26.25 4.95107 25.9866 4.48223 25.5178C4.01339 25.0489 3.75 24.413 3.75 23.75V6.25C3.75 5.58696 4.01339 4.95107 4.48223 4.48223C4.95107 4.01339 5.58696 3.75 6.25 3.75H23.75ZM23.125 23.125V16.5C23.125 15.4192 22.6957 14.3828 21.9315 13.6185C21.1672 12.8543 20.1308 12.425 19.05 12.425C17.9875 12.425 16.75 13.075 16.15 14.05V12.6625H12.6625V23.125H16.15V16.9625C16.15 16 16.925 15.2125 17.8875 15.2125C18.3516 15.2125 18.7967 15.3969 19.1249 15.7251C19.4531 16.0533 19.6375 16.4984 19.6375 16.9625V23.125H23.125ZM8.6 10.7C9.15695 10.7 9.6911 10.4788 10.0849 10.0849C10.4788 9.6911 10.7 9.15695 10.7 8.6C10.7 7.4375 9.7625 6.4875 8.6 6.4875C8.03973 6.4875 7.50241 6.71007 7.10624 7.10624C6.71007 7.50241 6.4875 8.03973 6.4875 8.6C6.4875 9.7625 7.4375 10.7 8.6 10.7ZM10.3375 23.125V12.6625H6.875V23.125H10.3375Z"
+    fill="white" />
+</svg>
+  </div>
+
+        </a>
+      </li>
+      </ul>
+</div>
+  </div>
+
+  <div class="container blog__authors">
+    <address class="node node--type-profile node--view-mode-author-credit author-credit">
+      <figure class="media media--type-image media--view-mode-avatar">
+  
+    <img loading="eager" src="/sites/default/files/styles/avatar/public/2026/03/03/vasco-pinto.png?itok=XuW6Q3T1" width="57" height="57" alt="vasco-pinto" />
+
+
+
+</figure>
+
+
+  <div class="author-credit--info">
+    <span class="written-by">Written by</span> <a href="/our-team/vasco-pinto">Vasco Pinto </a>
+    
+            <div class="field field--name-field-position field--type-string field--label-hidden field__item">
+                          Senior Security Research Scientist
+              </div>
+      
+  </div>
+</address>
+
+  </div>
+
+  <div class="container content__main">
+    <div class="node__body jump-menu__content">
+      
+
+
+      <div class="layout layout--onecol">
+      
+      <div  class="layout__region layout__region--content">
+          <div class="block block-layout-builder block-inline-blocktext">
+    
+    
+          
+
+
+  
+
+<div  class="block-content block-content--type-text block-content--40061 block-content--view-mode-full text-wysiwyg">
+
+  
+  
+
+  
+      <div class="text-wysiwyg__body">
+      
+
+            <div class="body-text clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item">
+                          <p>Over the past year, Bitsight TRACE has identified <strong>14,220 unique internet-exposed Open Platform Communications Unified Architecture (OPC UA) servers</strong> globally. Given OPC UA's critical role as a communication backbone for modern industrial control systems (ICS) across numerous sectors, this level of exposure warrants a closer look. Our analysis reveals that over half (51.74%) of these devices allow unauthenticated access, while 80.26% transmit data in plaintext without encryption or integrity protection. Additionally, nearly 90% support at least one deprecated security policy with known cryptographic vulnerabilities - configurations that violate OPC UA security best practices. This is part of a larger and concerning trend of increasing exposures of all kinds of ICS/OT devices, as detailed in our previous post: <a href="https://www.bitsight.com/blog/the-growing-exposure-of-ics-ot-devices">The Growing Exposure of ICS/OT Devices</a>. This exposure, often coupled with insecure configurations, represents a substantial and frequently underestimated risk to operational technology (OT) environments, potentially impacting industrial processes, critical infrastructure, and data security.</p>
+
+<h2>Introduction: Understanding the Landscape</h2>
+
+<p>OPC UA (Open Platform Communications Unified Architecture) is a machine-to-machine communication standard crucial for industrial automation, enabling secure and reliable data exchange across diverse equipment and systems. In practice, OPC UA enables real-time data collection from production equipment - such as Programmable Logic Controllers (PLCs) - to supervisory systems like SCADA and Manufacturing Execution Systems (MES), allowing operators to monitor production lines, track equipment performance, and optimize manufacturing processes. An evolution from its predecessor, OPC Classic, it addresses earlier limitations by offering platform independence and a robust security model, making it a cornerstone for Industry 4.0 and the Industrial Internet of Things (IIoT).</p>
+
+<p>Unlike legacy industrial protocols such as Modbus, which was developed in 1979 and transmits data in plaintext with no built-in authentication or encryption, OPC UA was designed from the ground up with a comprehensive security model that includes mutual authentication, encrypted communication, and certificate-based trust.</p>
+
+<p>OPC UA's applications span numerous sectors, including manufacturing, energy, building automation, and pharmaceuticals, facilitating seamless communication between PLCs, SCADA systems, HMIs, and enterprise-level platforms. However, OPC UA servers are designed for use within trusted industrial networks and should not be directly exposed to the internet, as this may expose critical operational data and control systems to potential attackers.</p>
+
+<p>Bitsight <a href="https://www.bitsight.com/groma-explorer">continuously scans the internet</a> for exposed systems. Our specific monitoring for OPC UA began in June 2024, and this analysis covers data collected through June 2025 from <strong>85,505 exposures, corresponding to 14,220 unique devices</strong> found across <strong>99 countries</strong>.</p>
+
+<p>It's important to note that the retrieval of certain information presented in this post (such as manufacturer names, software versions and build dates) was possible because these specific servers allow reading such fields using the Anonymous Identity Token. This configuration represents a significant security risk, as it allows anyone to access server information and potentially read operational data without authentication. Of the 14,220 total exposed devices, a significant <strong>7,358 (51.74%)</strong> allowed this form of anonymous interaction - a finding that highlights the extent of insecure configurations in internet-exposed OPC UA deployments.</p>
+
+<h2>A Note on Vendor-Specific Information</h2>
+
+<p>Among the data our probe retrieves from devices that allow anonymous access are manufacturer names and product versions. We deliberately do not include this vendor-specific information in this report. Exposing an OPC UA server to the internet and allowing anonymous access is a deployment and configuration choice; securing these systems is the responsibility of the end user or asset owner, and our goal is to raise awareness about exposure and configuration risks, not to single out any manufacturer.</p>
+
+<p>In fact, major OT vendors consistently advise against direct internet exposure of OPC UA and other OT devices. For example, Schneider Electric has <a href="https://blog.se.com/digital-transformation/2025/07/22/taking-collaborative-actions-to-reduce-cyber-risks-on-exposed-ot-devices/">published guidance</a> emphasizing the importance of removing OT connections to the internet and implementing robust cybersecurity measures. Similarly, Siemens has issued <a href="https://cert-portal.siemens.com/productcert/html/ssb-104599.html">Security Bulletin SSB-104599</a> explicitly recommending that devices be disconnected or removed from networks with inadequate security levels, such as the internet. Rockwell Automation has likewise <a href="https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.SD1672.html">advised</a> users to never configure their assets to be directly connected to the public-facing internet. WAGO has also <a href="https://certvde.com/en/advisories/vde-2023-007/">recommended</a> that industrial control systems (ICS) should not be directly accessible from the Internet and should be protected using a defense-in-depth strategy. Despite this widespread industry guidance, our analysis reveals that thousands of devices remain accessible from the internet.</p>
+
+<h2>Research: Developing our OPC UA Probe</h2>
+
+<p>To accurately identify and analyze the exposed OPC UA devices presented in this report, our team undertook a dedicated research and development effort to build a custom probe that operates within the current scanning policies at Bitsight. This process was a significant team effort, beginning with a deep dive into the OPC UA specification to thoroughly understand the protocol's complex syntax and communication patterns.</p>
+
+<p>A core principle of this project was safety and non-disruption, in particular we took great care to ensure any interaction with devices would cause no change in their current operation Our approach to the sensitive nature of industrial control systems (ICS), involved utilizing <a href="https://www.bitsight.com/blog/ics-security-team-sport">our existing ICS Lab</a> to build and test our probe, augmenting it with a variety of devices that support OPC UA to create a safe testing environment. The probe was rigorously tested to be as passive and safe as possible.</p>
+
+<p>Our ongoing partnership with <a href="https://www.bitsight.com/customers/schneider-electric">Schneider Electric</a> allowed us to further enhance the probe's accuracy, reliability and safety during the research process. They provided access to some of their own OPC-UA enabled devices that allowed us to validate our probe. This collaboration has been invaluable to ensure our probe is safe and effective.</p>
+
+<p>Following this comprehensive research, development, and testing process, the finalized probe was integrated into Bitsight's global internet scanning infrastructure, enabling the large-scale data collection and analysis that form the basis of the findings in this report.</p>
+
+<figure role="group">
+<article class="media media--type-image media--view-mode-original">
+  
+      
+            <div class="field field--name-field-image field--type-image field--label-hidden field__item">
+                            <img loading="lazy" src="/sites/default/files/2026/01/20/OPC%20UA%20ICS%20Lab%20photo.png" width="850" height="478" alt="A snapshot from our internal video feed of the ICS Lab, showing two of the devices used during this research">
+
+
+              </div>
+      
+  </article>
+
+
+<figcaption><em>A snapshot from our internal video feed of the ICS Lab, showing two of the devices used during this research</em></figcaption>
+</figure>
+
+
+<p>&nbsp;</p>
+
+<h2>Key Findings: A Data-Driven Look at Exposed OPC UA</h2>
+
+<p>Our analysis reveals several key characteristics of the internet-exposed OPC UA landscape.</p>
+
+<h3>Where are these 14,220 Devices Located?</h3>
+
+<p>The 14,220 exposed OPC UA devices are globally distributed across 99 countries, though concentrations are notable in several key industrial regions. This distribution may reflect varying adoption rates of OPC UA, density of industrial activity, or regional deployment practices.</p>
+
+<article class="media media--type-image media--view-mode-original">
+  
+      
+            <div class="field field--name-field-image field--type-image field--label-hidden field__item">
+                            <img loading="lazy" src="/sites/default/files/2026/01/20/OPC%20UA%20Device%20Distribution.png" width="850" height="393" alt="OPC UA Device Distribution">
+
+
+              </div>
+      
+  </article>
+
+
+
+<p>&nbsp;</p>
+
+<p><strong>Table 1: Top 10 Countries by Exposed OPC UA Devices (June 2024 - June 2025)</strong></p>
+
+<table border="1" cellpadding="1" cellspacing="1" style="width: 100%;">
+	<thead>
+		<tr>
+			<th scope="col">Country</th>
+			<th scope="col">Unique Device Count</th>
+			<th scope="col">Percentage of Total (14,220)</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr style="background-color:transparent;">
+			<td>Germany</td>
+			<td style="text-align:center;">3,194</td>
+			<td style="text-align:center;">22.46%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>United States</td>
+			<td style="text-align:center;">1,334</td>
+			<td style="text-align:center;">9.38%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Korea, Republic of</td>
+			<td style="text-align:center;">1,289</td>
+			<td style="text-align:center;">9.06%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>China</td>
+			<td style="text-align:center;">1,105</td>
+			<td style="text-align:center;">7.77%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Australia</td>
+			<td style="text-align:center;">828</td>
+			<td style="text-align:center;">5.82%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Norway</td>
+			<td style="text-align:center;">596</td>
+			<td style="text-align:center;">4.19%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Spain</td>
+			<td style="text-align:center;">582</td>
+			<td style="text-align:center;">4.09%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Greece</td>
+			<td style="text-align:center;">534</td>
+			<td style="text-align:center;">3.76%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Italy</td>
+			<td style="text-align:center;">474</td>
+			<td style="text-align:center;">3.33%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Taiwan</td>
+			<td style="text-align:center;">373</td>
+			<td style="text-align:center;">2.62%</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<h3>Which Ports Are Used by the 14,220 Devices?</h3>
+
+<p>The vast majority of the 14,220 exposed OPC UA devices (<strong>13,766 devices or 96.81%</strong>) were found using the standard OPC UA port, 4840/TCP. This commonality simplifies discovery for broad internet scans. A small fraction utilizes alternative ports, which may represent varied configurations or, in some cases, perhaps an ineffective attempt at security through obscurity.</p>
+
+<p>&nbsp;</p>
+
+<p><strong>Table 2: Common Ports Used by Exposed OPC UA Devices</strong></p>
+
+<table border="1" cellpadding="1" cellspacing="1" style="width: 100%;">
+	<thead>
+		<tr>
+			<th scope="col">Port</th>
+			<th scope="col">Device Count</th>
+			<th scope="col">Percentage of Total (14,220)</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr style="background-color:transparent;">
+			<td>4840</td>
+			<td style="text-align:center;">13,766</td>
+			<td style="text-align:center;">96.81%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>4852</td>
+			<td style="text-align:center;">43</td>
+			<td style="text-align:center;">0.30%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>55101</td>
+			<td style="text-align:center;">35</td>
+			<td style="text-align:center;">0.25%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>4862</td>
+			<td style="text-align:center;">30</td>
+			<td style="text-align:center;">0.21%</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<h3>Age Profile of Devices</h3>
+
+<p>To understand the operational age of these exposed systems, we analyzed the reported BuildDate provided by servers that responded to unauthenticated probes. Valid build dates allowing for age calculation (relative to a fixed reference date of June 30, 2025) were found for <em>3,018 devices</em>. This group represents 41.02% of the 7,358 anonymously accessible servers and 21.22% of all 14,220 exposed OPC UA devices found. The data suggests a mix of older, potentially less maintained systems and very new deployments among these devices. These very new deployments seem to be mostly from the products <code>FreeOpcUa (Python Library)</code> and <code>open62541 (C Library)</code>, which are open-source projects and may relate to DIY projects, development, research activities, or even intentionally exposed honeypots.</p>
+
+<p><strong>1. Overall Age Distribution</strong> A majority (<strong>56.86%</strong>) of these 3,018 devices were built 5-10 years ago, with a median age of 5.57 years. However, a notable 25.38% are less than 1 year old. The average age for these devices is 4.85 years.</p>
+
+<p><strong>Table 3: Age Category Breakdown for 3,018 Dated OPC UA Devices</strong></p>
+
+<table border="1" cellpadding="1" cellspacing="1" style="width: 100%;">
+	<thead>
+		<tr>
+			<th scope="col">Age Category</th>
+			<th scope="col">Device Count</th>
+			<th scope="col">Percentage</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr style="background-color:transparent;">
+			<td>&lt; 1 year</td>
+			<td style="text-align:center;">766</td>
+			<td style="text-align:center;">25.38%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>1-2 years</td>
+			<td style="text-align:center;">183</td>
+			<td style="text-align:center;">6.06%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>2-5 years</td>
+			<td style="text-align:center;">291</td>
+			<td style="text-align:center;">9.64%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>5-10 years</td>
+			<td style="text-align:center;">1716</td>
+			<td style="text-align:center;">56.86%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>10+ years</td>
+			<td style="text-align:center;">62</td>
+			<td style="text-align:center;">2.05%</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<p><strong>2. Device Build Timeline</strong> The build years for these 3,018 devices show distinct manufacturing periods, with prominent clusters in 2019 (708 devices), 2024 (reflecting 639 devices &lt;1 year old), and 2016 (634 devices).</p>
+
+<article class="align-center media media--type-image media--view-mode-original">
+  
+      
+            <div class="field field--name-field-image field--type-image field--label-hidden field__item">
+                            <img loading="lazy" src="/sites/default/files/2026/01/20/OPC%20UA%20Build%20Timeline.png" width="850" height="343" alt="OPC UA Build Timeline">
+
+
+              </div>
+      
+  </article>
+
+
+
+<h3>Potential Honeypots and Research Deployments</h3>
+
+<p>While our analysis focuses on identifying genuine OPC UA deployments, recent research suggests that some internet-facing industrial control systems may be honeypots or research installations rather than operational devices. This is particularly relevant for two categories we identified in our data.</p>
+
+<p>Among the <strong>703</strong> devices attributed to <code>FreeOpcUa (Python Library)</code> and 101 devices running <code>open62541 (C Library)</code>, a large portion of these may represent honeypots, development environments, or research deployments rather than production industrial systems. These open-source implementations are commonly used by security researchers and honeypot operators to emulate OPC UA services for threat analysis and security research purposes. Additionally, our age analysis revealed that devices associated with these open-source libraries tend to be significantly newer (median age of 0.78 years and 0.34 years for FreeOpcUa instances and open62541 instances, respectively), which aligns with patterns observed in research deployments and honeypot infrastructure.</p>
+
+<p>However, distinguishing between legitimate industrial deployments and research/honeypot installations requires deeper analysis beyond the scope of this study.</p>
+
+<h3>Security Posture: Observed Communication Configurations</h3>
+
+<p>The way these devices are configured to communicate reveals further insights into their security posture.</p>
+
+<p><strong>1. Anonymous Access Impact</strong> The fact that <strong>51.74% (7,358) of all 14,220 exposed devices</strong> allowed unauthenticated access is a foundational security observation, as it means server nodes can be read without credentials.</p>
+
+<p><strong>2. Prevalence of Insecure Security Modes</strong> <code>SecurityMode=None</code> effectively disables OPC UA's transport security features, transmitting data in plaintext and leaving it vulnerable to eavesdropping and modification. Our analysis of the 11,206 devices that provided a list of supported security modes reveals that a striking <strong>8,994 (80.26%) support SecurityMode=None</strong>. Furthermore, <strong>3,229 of these devices (28.81% of those providing security modes, or 22.71% of all 14,220 exposed devices) only support this insecure 'None' mode.</strong></p>
+
+<p><strong>3. Prevalence of Weak/Deprecated Security Policies</strong> Security Policies like <code>Basic128Rsa15</code> or <code>Basic256</code> (which often rely on SHA-1) are considered cryptographically weak and do not meet current security standards, making communication vulnerable. The None policy URI similarly offers no protection. Of the 11,206 devices providing security policy information, an alarming <strong>9,971 devices (88.98%) support at least one weak or deprecated policy</strong> such as<br>
+<code>http://opcfoundation.org/UA/SecurityPolicy#Basic128Rsa15</code>,<br>
+<code>http://opcfoundation.org/UA/SecurityPolicy#Basic256</code>, or<br>
+<code>http://opcfoundation.org/UA/SecurityPolicy#None</code>.</p>
+
+<p>Critically, <strong>8,297 devices (74.04% of those providing policies, or 58.35% of all 14,220 exposed devices) only offer these outdated or insecure policies</strong>.</p>
+
+<p><strong>4. Auditing Status</strong> The OPC UA specification includes provisions for generating audit trails for security-related events such as session attempts, user authentications, and configuration changes, which are crucial for monitoring and incident response. Regarding this feature, of the 7,358 devices that don't require authentication, a large majority (<strong>4,513 devices or 61.33%</strong>) reported their OPC UA auditing feature as 'Disabled'. Only <strong>375 devices</strong> (<strong>5.10%</strong>) reported it as 'Enabled'. For <strong>2,470 devices</strong> (<strong>33.57%</strong>), this status was 'Not Provided' (field was NULL/empty).</p>
+
+<p><strong>Table 4: Auditing Status of 7,358 Anonymously Accessible OPC UA Servers</strong></p>
+
+<table border="1" cellpadding="1" cellspacing="1" style="width: 100%;">
+	<thead>
+		<tr>
+			<th>Auditing Status</th>
+			<th>Device Count</th>
+			<th>Percentage of Anonymously Accessible (7,358)</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr style="background-color:transparent;">
+			<td>Disabled</td>
+			<td style="text-align:center;">4,513</td>
+			<td style="text-align:center;">61.33%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Not Provided</td>
+			<td style="text-align:center;">2,470</td>
+			<td style="text-align:center;">33.57%</td>
+		</tr>
+		<tr style="background-color:transparent;">
+			<td>Enabled</td>
+			<td style="text-align:center;">375</td>
+			<td style="text-align:center;">5.10%</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<h2>Conclusion: The Visible OPC UA Landscape</h2>
+
+<p>Our year-long analysis identified <strong>14,220 internet-exposed OPC UA devices</strong>. A significant majority, <strong>51.74% (7,358 devices)</strong>, allowed anonymous interaction. Many of the systems with parseable build dates (3,018 devices from this group) have a median operational age of <strong>5.57 years</strong>, indicating a mix of both legacy and newer systems accessible online.</p>
+
+<p>The security posture of many exposed devices raises concerns. Of the 11,206 devices that reported supported security configurations, <strong>80.26% (8,994 devices)</strong> support <code>SecurityMode=None</code>, with <strong>22.71%</strong> of all 14,220 exposed devices (<strong>3,229 instances</strong>) only supporting this insecure mode. Similarly, <strong>88.98%</strong> of those 11,206 devices (<strong>9,971 instances</strong>) support at least one weak or deprecated security policy, with <strong>58.35%</strong> of all exposed devices (<strong>8,297 instances</strong>) only offering such policies.</p>
+
+<p>This data provides a quantitative snapshot of the internet-facing OPC UA landscape, highlighting the scale of exposure, the types of operational details publicly revealed without authentication, the age profile of these systems, and the prevalence of insecure configurations. These observations underscore the visible characteristics of critical industrial components on the public internet.</p>
+<style type="text/css">figcaption {padding-top:5px;}
+</style>
+
+              </div>
+      
+    </div>
+  </div>
+
+      </div>
+
+      </div>
+    </div>
+  
+
+    </div>
+    <div class="sidebar">
+      
+      
+<div class="block jump-menu__container rounded padded" data-jump-menu-target-selector=".jump-menu__content h2" data-jump-menu-title="On this page"></div>
+
+            <div class="blog__promo">
+                  <a href="/resources/slicing-through-cisas-kev-catalog-v2"><article class="media media--type-image media--view-mode-cta">
+  
+      
+            <div class="field field--name-field-image field--type-image field--label-hidden field__item">
+                            <img loading="lazy" src="/sites/default/files/2024/09/20/KEV-research-white-paper-ad.svg" width="375" height="169" alt="A global view of the CISA KEV catalog: Prevalence and Remediation" />
+
+
+              </div>
+      
+  </article>
+
+</a>
+              </div>
+          </div>
+  </div>
+</article>
+
+      </div>
+  <div id="block-bitsight-theme-views-block-related-blogs" class="block block-views block-views-blockrelated-blogs-related-blog">
+    
+    
+          
+<div class="views-element-container"><div class="grid-cols-3 bg-color--charcoal view view-related-blogs view-id-related_blogs view-display-id-related_blog js-view-dom-id-c971c162c618ec28b05d64857a0b5c44720d5a15a2756aa607c006240687ce51">
+          
+        
+          <div class="view-header">
+        <div class="container text-color--text-light">
+<h2>Explore more about this topic</h2>
+<a href="/blog" class="btn btn--primary" aria-label>View all blogs</a>
+</div>
+      </div>
+            
+          <div class="view-content">
+            <div class="views-row">
+
+<article  class="rounded card-with-image bg-color--white">
+            <div class="card-with-image__media">
+          
+            <div class="field field--name-field-image field--type-image field--label-hidden field__item">
+                            <img loading="lazy" src="/sites/default/files/styles/4_3_small/public/2026/12/15/The%20Rise%20of%20Local%20LLMs-%20Finding%20a%20Pre-Auth%20Overflow%20with%20a%20Laptop%20hero%20banner.png.webp?itok=wMMyuntn" width="338" height="254" alt="The Rise of Local LLMs- Finding a Pre-Auth Overflow with a Laptop hero banner" />
+
+
+
+              </div>
+      
+
+      </div>
+      
+  <div class="card-with-image__content">
+          <div class="authored-date">
+        <span >December 17, 2026</span>
+      </div>
+    
+          
+<div class="card-tags">
+  <span class="card__flag">
+    Bitsight Research
+  </span>
+  </div>
+    
+        <div class='card-with-image__heading-wrapper'>
+      
+
+  <h2  class="heading card-with-image__title heading__with-link">
+          <a href="/blog/local-llm-vs-frontier-model-for-vulnerability-research" class="heading--link">
+<span>The Rise of Local LLMs: Finding a Pre-Auth Overflow with a Laptop</span>
+</a>
+          </h2>
+    </div>
+          
+  <div class="body-text">
+              Bitsight compares a laptop-based, local LLM with a frontier model for router firmware vulnerability research, measuring speed, accuracy, and human oversight.
+        </div>
+              
+  <a href="/blog/local-llm-vs-frontier-model-for-vulnerability-research"  aria-label="The Rise of Local LLMs: Finding a Pre-Auth Overflow with a Laptop" class="link link--primary">
+    Read blog post
+  </a>
+      </div>
+</article>
+</div>
+    <div class="views-row">
+
+<article  class="rounded card-with-image bg-color--white">
+            <div class="card-with-image__media">
+          
+            <div class="field field--name-field-image field--type-image field--label-hidden field__item">
+                            <img loading="lazy" src="/sites/default/files/styles/4_3_small/public/2026/12/08/Grand%20Theft%20Torrent-%20First%20Days%20of%20the%20GTA%206%20Leak%20banner.png.webp?itok=_hsBBcV7" width="338" height="254" alt="Grand Theft Torrent- First Days of the GTA 6 Leak banner" />
+
+
+
+              </div>
+      
+
+      </div>
+      
+  <div class="card-with-image__content">
+          <div class="authored-date">
+        <span >December 10, 2026</span>
+      </div>
+    
+          
+<div class="card-tags">
+  <span class="card__flag">
+    Bitsight Research
+  </span>
+  </div>
+    
+        <div class='card-with-image__heading-wrapper'>
+      
+
+  <h2  class="heading card-with-image__title heading__with-link">
+          <a href="/blog/gta-6-leak-bittorrent-analysis" class="heading--link">
+<span>Grand Theft Torrent: First Days of the GTA 6 Leak</span>
+</a>
+          </h2>
+    </div>
+          
+  <div class="body-text">
+              Bitsight analyzes the GTA 6 leak across 11 days of BitTorrent activity, revealing nearly 150,000 IP addresses and insights into organizational exposure.
+        </div>
+              
+  <a href="/blog/gta-6-leak-bittorrent-analysis"  aria-label="Grand Theft Torrent: First Days of the GTA 6 Leak" class="link link--primary">
+    Read blog post
+  </a>
+      </div>
+</article>
+</div>
+    <div class="views-row">
+
+<article  class="rounded card-with-image bg-color--white">
+            <div class="card-with-image__media">
+          
+            <div class="field field--name-field-image field--type-image field--label-hidden field__item">
+                            <img loading="lazy" src="/sites/default/files/styles/4_3_small/public/2026/11/16/AdobeStock_2203613999_3_26.jpeg.webp?itok=4lUTybBI" width="338" height="254" alt="AdobeStock_2203613999" />
+
+
+
+              </div>
+      
+
+      </div>
+      
+  <div class="card-with-image__content">
+          <div class="authored-date">
+        <span >November 17, 2026</span>
+      </div>
+    
+          
+<div class="card-tags">
+  <span class="card__flag">
+    Bitsight Research
+  </span>
+  </div>
+    
+        <div class='card-with-image__heading-wrapper'>
+      
+
+  <h2  class="heading card-with-image__title heading__with-link">
+          <a href="/blog/negative-day-vulnerability-agentic-ai-detection" class="heading--link">
+<span>Hunting Negative Days With Agentic AI Before They Become CVEs</span>
+</a>
+          </h2>
+    </div>
+          
+  <div class="body-text">
+              A negative day vulnerability can hide in a silent patch. See how Bitsight uses agentic AI to uncover exposed software and detect flaws before CVE disclosure.
+        </div>
+              
+  <a href="/blog/negative-day-vulnerability-agentic-ai-detection"  aria-label="Hunting Negative Days With Agentic AI Before They Become CVEs" class="link link--primary">
+    Read blog post
+  </a>
+      </div>
+</article>
+</div>
+
+      </div>
+    
+                      </div>
+</div>
+
+      </div>
+
+  </div>
+
+
+          </div>  </main>
+
+  
+      <footer role="contentinfo" class="site-footer footer">
+      <div class="site-footer__inner container">
+        <div class="site-footer__logo">
+                    <a href="/">
+            <img src="/themes/custom/bitsight_theme/dist/images/bitsight-logo-white-text.svg" alt="Bitsight" />
+          </a>
+          <div class="site-footer__text">
+            
+
+  <div class="region region-footer-left site-footer__text">
+      <div id="block-site-information" class="block block-config-pages block-config-pages-block">
+    
+    
+          <div class="config_pages config_pages--type--bitsight-information config_pages--view-mode--full config_pages--bitsight-information--full">
+  
+            <div class="clearfix text-formatted field field--name-field-business-address field--type-text-long field--label-hidden field__item">
+                          <p>BitSight Technologies, Inc.<br>
+111 Huntington Ave, Suite 400<br>
+Boston, MA 02199<br>
+United States of America</p>
+
+<p><a href="tel:+16172450469">+1-617-245-0469</a></p>
+
+<p align="left"><br>
+<a href="https://app.termscout.com/certify/bitsight-certified-contract"><img alt="TermScout logo" src="/sites/default/files/2024/10/10/Favorable_TermScout.svg" width="95"> </a></p>
+
+              </div>
+      
+</div>
+
+      </div>
+
+  </div>
+
+          </div>
+        </div>
+
+        
+  
+  <div id="block-reports" class="block block-system block-system-menu-blockreports site-footer__reports">
+          <div class="site-footer__menu-title">
+        Free Cyber Security Reports
+      </div>
+    
+          
+      <ul class="menu menu--vertical">
+    
+          <li>
+        <a href="/report/security-ratings-snapshot" data-drupal-link-system-path="node/356">Security Ratings Snapshot</a>
+              </li>
+          <li>
+        <a href="https://www.bitsight.com/report/state-of-the-underground-2026">2026 State Of The Underground Report</a>
+              </li>
+          <li>
+        <a href="/resources/the-marsh-mclennan-cyber-risk-analytics-center-study-finds-statistically-significant-correlation-between-bitsight-analytics-and-cybersecurity-incidents" data-drupal-link-system-path="node/10956">Marsh McLennan Cyber Risk Report</a>
+              </li>
+          <li>
+        <a href="/report/supply-chain-cyber-risk" data-drupal-link-system-path="node/20226">Custom Supply Chain Report</a>
+              </li>
+          <li>
+        <a href="/demo/bitsight-demo" data-drupal-link-system-path="node/8866">Get A Free Demo</a>
+              </li>
+        
+  </ul>
+  
+
+
+      </div>
+<div id="block-footer" class="block block-system block-system-menu-blockfooter site-footer__menus">
+  
+    
+      
+      <ul class="menu menu--vertical">
+    
+          <li>
+        <a href="https://academy.bitsight.com">Bitsight Academy</a>
+              </li>
+          <li>
+        <a href="https://help.bitsighttech.com/hc/en-us">Bitsight Knowledge Base</a>
+              </li>
+          <li>
+        <a href="/privacy-policy" data-drupal-link-system-path="node/216">Privacy Statement</a>
+              </li>
+          <li>
+        <a href="/corporate-social-responsibility-statement" data-drupal-link-system-path="node/11196">Corporate Social Responsibility Statement</a>
+              </li>
+          <li>
+        <a href="https://www.bitsight.com/sites/default/files/2025-09/BitSight%20Technologies%20Inc%20UK%20Modern%20Slavery%20Act%20Statement.pdf">UK Modern Slavery Act Statement</a>
+              </li>
+          <li>
+        <a href="/security" data-drupal-link-system-path="node/226">Security</a>
+              </li>
+          <li>
+        <a href="/cyber-risk-data-access-terms" data-drupal-link-system-path="node/20256">Cyber Risk Data Access Terms</a>
+              </li>
+          <li>
+        <a href="/terms-of-use" data-drupal-link-system-path="node/10286">Website Terms Of Use</a>
+              </li>
+          <li>
+        <a href="/compare" data-drupal-link-system-path="node/15896">Compare Bitsight</a>
+              </li>
+          <li>
+        <a href="/glossary" data-drupal-link-system-path="node/13276">Cybersecurity Glossary</a>
+              </li>
+          <li>
+        <a href="https://submit-irm.trustarc.com/services/validation/313077aa-ba94-46d5-8cdb-1eec02a3553a">Do Not Sell or Share My Personal Information</a>
+              </li>
+          <li>
+        <a href="https://www.bitsight.com/bitsight-order-fulfillment-policy">Order Fulfillment Policy</a>
+              </li>
+          <li class="menu-item menu_item--consent">
+    <div id="teconsent"></div>
+  </li>
+
+  </ul>
+  
+
+
+  </div>
+
+
+        
+
+  <div class="region region-footer-right site-footer__text">
+      <div id="block-config-pages" class="block block-config-pages block-config-pages-block">
+    
+    
+          <div class="config_pages config_pages--type--bitsight-footer-cta config_pages--view-mode--full config_pages--bitsight-footer-cta--full">
+  
+            <div class="clearfix text-formatted field field--name-field-footer-cta field--type-text-long field--label-hidden field__item">
+                          <a href="/contact-us" class="btn btn--neutral">Contact Us</a>
+              </div>
+      
+</div>
+
+      </div>
+
+  </div>
+
+      </div>
+
+      
+
+  <div class="region region-addendum site-footer__addendum">
+    <div class="site-footer__inner container">
+      
+  <div id="block-copyright" class="block block-config-pages block-config-pages-block site-footer__copyright">
+          <div class="config_pages config_pages--type--copyright config_pages--view-mode--full config_pages--copyright--full">
+  
+            <div class="field field--name-field-copyright field--type-string-long field--label-hidden field__item">&copy; 2026 BitSight Technologies, Inc. and its Affiliates. All Rights Reserved.</div>
+      
+</div>
+
+      </div>
+
+  <div id="block-social" class="block block-system block-system-menu-blocksocial site-footer__social-menu">
+          
+
+
+<div class="social-menu">
+  <ul class="social-menu-items">
+          <li class="social-menu-item">
+        <a href="https://www.facebook.com/BitSight" title="Facebook" class="site-footer__social-icon">
+          <span class="visually-hidden">Facebook</span>
+            <div class="icon ">
+    <svg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd"
+    d="M6.67688 2.5C4.46774 2.5 2.67688 4.29086 2.67688 6.5V23.5C2.67688 25.7091 4.46774 27.5 6.67688 27.5H13.8585V18.9472H11.1824V15.6141H13.8585V13.1561C13.8585 10.3034 15.478 8.75 17.8444 8.75C18.978 8.75 19.9516 8.8411 20.2357 8.8816V11.8632L18.5947 11.8641C17.308 11.8641 17.0591 12.5221 17.0591 13.4865V15.615H20.1279L19.7283 18.9482H17.0591V27.5H21.31C23.5191 27.5 25.31 25.7091 25.31 23.5V6.5C25.31 4.29086 23.5191 2.5 21.31 2.5H6.67688Z"
+    fill="white" />
+</svg>
+  </div>
+
+        </a>
+      </li>
+          <li class="social-menu-item">
+        <a href="https://www.instagram.com/bitsight/" title="Instagram" class="site-footer__social-icon">
+          <span class="visually-hidden">Instagram</span>
+            <div class="icon ">
+    <svg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd"
+    d="M13.8224 2.5C10.749 2.5 10.3643 2.51458 9.15717 2.575C5.04737 2.78333 2.76331 5.30208 2.5747 9.84583C2.51906 11.1802 2.50586 11.6052 2.50586 15C2.50586 18.3948 2.51906 18.8208 2.57376 20.1542C2.76237 24.6938 5.04265 27.2167 9.15622 27.425C10.3643 27.4854 10.749 27.5 13.8224 27.5C16.8958 27.5 17.2815 27.4854 18.4886 27.425C22.5946 27.2167 24.8844 24.6979 25.0701 20.1542C25.1258 18.8208 25.139 18.3948 25.139 15C25.139 11.6052 25.1258 11.1802 25.0711 9.84688C24.8862 5.31146 22.6031 2.78438 18.4896 2.57604C17.2815 2.51458 16.8958 2.5 13.8224 2.5ZM13.8224 8.58125C10.6132 8.58125 8.01137 11.4552 8.01137 15C8.01137 18.5448 10.6132 21.4198 13.8224 21.4198C17.0316 21.4198 19.6335 18.5458 19.6335 15C19.6335 11.4552 17.0316 8.58125 13.8224 8.58125ZM13.8224 19.1667C11.7392 19.1667 10.0502 17.3021 10.0502 15C10.0502 12.699 11.7392 10.8333 13.8224 10.8333C15.9056 10.8333 17.5946 12.699 17.5946 15C17.5946 17.3021 15.9056 19.1667 13.8224 19.1667ZM19.8636 6.82812C19.1129 6.82812 18.5046 7.5 18.5046 8.32812C18.5046 9.15625 19.1129 9.82812 19.8636 9.82812C20.6133 9.82812 21.2206 9.15625 21.2206 8.32812C21.2206 7.5 20.6133 6.82812 19.8636 6.82812Z"
+    fill="white" />
+</svg>
+  </div>
+
+        </a>
+      </li>
+          <li class="social-menu-item">
+        <a href="https://www.linkedin.com/company/bitsight/" title="Linkedin" class="site-footer__social-icon">
+          <span class="visually-hidden">Linkedin</span>
+            <div class="icon ">
+    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path
+    d="M23.75 3.75C24.413 3.75 25.0489 4.01339 25.5178 4.48223C25.9866 4.95107 26.25 5.58696 26.25 6.25V23.75C26.25 24.413 25.9866 25.0489 25.5178 25.5178C25.0489 25.9866 24.413 26.25 23.75 26.25H6.25C5.58696 26.25 4.95107 25.9866 4.48223 25.5178C4.01339 25.0489 3.75 24.413 3.75 23.75V6.25C3.75 5.58696 4.01339 4.95107 4.48223 4.48223C4.95107 4.01339 5.58696 3.75 6.25 3.75H23.75ZM23.125 23.125V16.5C23.125 15.4192 22.6957 14.3828 21.9315 13.6185C21.1672 12.8543 20.1308 12.425 19.05 12.425C17.9875 12.425 16.75 13.075 16.15 14.05V12.6625H12.6625V23.125H16.15V16.9625C16.15 16 16.925 15.2125 17.8875 15.2125C18.3516 15.2125 18.7967 15.3969 19.1249 15.7251C19.4531 16.0533 19.6375 16.4984 19.6375 16.9625V23.125H23.125ZM8.6 10.7C9.15695 10.7 9.6911 10.4788 10.0849 10.0849C10.4788 9.6911 10.7 9.15695 10.7 8.6C10.7 7.4375 9.7625 6.4875 8.6 6.4875C8.03973 6.4875 7.50241 6.71007 7.10624 7.10624C6.71007 7.50241 6.4875 8.03973 6.4875 8.6C6.4875 9.7625 7.4375 10.7 8.6 10.7ZM10.3375 23.125V12.6625H6.875V23.125H10.3375Z"
+    fill="white" />
+</svg>
+  </div>
+
+        </a>
+      </li>
+          <li class="social-menu-item">
+        <a href="https://twitter.com/BitSight" title="Twitter" class="site-footer__social-icon">
+          <span class="visually-hidden">Twitter</span>
+            <div class="icon ">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="30" viewBox="0 0 512 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>
+  </div>
+
+        </a>
+      </li>
+          <li class="social-menu-item">
+        <a href="https://www.youtube.com/channel/UCQK4819a_k18f2GGC3Fkv8g" title="YouTube" class="site-footer__social-icon">
+          <span class="visually-hidden">YouTube</span>
+            <div class="icon ">
+    <svg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path fill-rule="evenodd" clip-rule="evenodd"
+    d="M21.517 6.4418C18.1183 6.18555 10.5484 6.18659 7.15442 6.4418C3.47937 6.71888 3.04651 9.17096 3.01917 15.6251C3.04651 22.0678 3.4756 24.5303 7.15442 24.8085C10.5494 25.0637 18.1183 25.0647 21.517 24.8085C25.1921 24.5314 25.6249 22.0793 25.6523 15.6251C25.6249 9.18242 25.1959 6.71992 21.517 6.4418ZM11.5066 19.7918V11.4585L19.051 15.6178L11.5066 19.7918Z"
+    fill="white" />
+</svg>
+  </div>
+
+        </a>
+      </li>
+      </ul>
+</div>
+
+      </div>
+
+    </div>
+  </div>
+
+      
+
+    </footer>
+  
+</div>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/18646","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx9U-2O4yAMfKFQHgkZcBJ3AUfYacrbH2l3tbqSuz9InrHwjD88qmJ1-NxYMLqZUg_FLliwQpr8NS2YMKiDlFzhgpMnFVpWdYFz5mJnLgoHCmd08lhcRYhtyLrveXMZy_7L6IoZrefYjOJTB2JX5fKJBqjRHKSroQwLftJLYn9a-RtduyQqyyd8ajJXmhI03gdBGahcpmeMBJ9g4YjG-MRD2TezVe4dHgwIQg2r8fwcGFI0M3MfyiV1mrymDuoFIWEdLAkHgnRpSnYvoZIfFCosMmB9fuZoQkcb7B7oZ675F_4GLNzh-RNM4as3Ubk6ZU5Km9i59sUyWKK5y39p0ZbO6Y45_dmagdJXRYmLkdC78M88fmCtvVVX1V4ZXUf32Wt92Vj3DdLtO5zeC-MiSTh_abYfSuA0vTbDvi_pFmA7VUw_I3GvkVgqpJM0UczWg-D0IDzEvt5b5rgn_ANtoXhM","theme":"bitsight_theme","theme_token":null},"ajaxTrustedUrl":{"\/search":true},"clientside_validation_jquery":{"validate_all_ajax_forms":1,"force_validate_on_blur":false,"force_html5_validation":false,"messages":{"required":"This field is required.","remote":"Please fix this field.","email":"Please enter a valid email address.","url":"Please enter a valid URL.","date":"Please enter a valid date.","dateISO":"Please enter a valid date (ISO).","number":"Please enter a valid number.","digits":"Please enter only digits.","equalTo":"Please enter the same value again.","maxlength":"Please enter no more than {0} characters.","minlength":"Please enter at least {0} characters.","rangelength":"Please enter a value between {0} and {1} characters long.","range":"Please enter a value between {0} and {1}.","max":"Please enter a value less than or equal to {0}.","min":"Please enter a value greater than or equal to {0}.","step":"Please enter a multiple of {0}."}},"data":{"extlink":{"extTarget":true,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"(opens in a new window)","extTargetNoOverride":false,"extNofollow":true,"extTitleNoOverride":false,"extNoreferrer":true,"extFollowNoOverride":false,"extClass":"0","extLabel":"(link is external)","extImgClass":false,"extSubdomains":true,"extExclude":"embed\/iframe","extInclude":"\\.pdf","extCssExclude":"","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"0","telClass":"","mailtoLabel":"(link sends email)","telLabel":"(link is a phone number)","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"ckeditor_tooltips":{"followCursor":false,"interactive":1,"allowHTML":1,"maxWidth":500,"trigger":"mouseenter","offset":[0,15],"animation":"scale","inertia":true},"bitsightWebformAjax":{"bitsight_theme_subscribe":{"url":"\/bitsight-webform\/ajax\/subscribe\/bitsight_theme_subscribe","selector":"[data-webform-ajax=\u0022bitsight_theme_subscribe\u0022] .ajax-webform__slot"}},"sitewideAlert":{"refreshInterval":15000,"automaticRefresh":false,"showCount":false,"serverSideRender":false},"user":{"uid":0,"permissionsHash":"c535bda93943027e202a2715e248f5661f781dbfdd824996a2cfd00df842e244"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script src="/sites/default/files/js/js_wK34ZS4qzFJgIgLNMXXp3LS_6q9QRUa4MQWuvIOeEIc.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=bitsight_theme&amp;include=eJxtkOGKwzAMg1-ouTxScBK1dZfYJXGv3dtfOTYGa_8YpE8YpAgztIBj1Y4cRi6n7H6CoFEZ4j3uKEgWqJQgKhgiW-dptpC0VhU_qhjt6FoR-u8UGig_L6llq2uokO1DbEaFj5uZyrdbicXdxTuopdlFPS6EDTtnOCpodqGamMr9yy321DjiG-yIo7b6sV-Gp4WOtxjSA5lNWzDVYrx2P7ZzEgfJbuk3-Dzr8yQ4rLA8fG7bSuXnJYd3j_Dfw7Ow_QEAua99"></script>
+
+  </body>
+</html>

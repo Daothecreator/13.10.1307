@@ -1,0 +1,8 @@
+disaster_type,event_count,total_cpi_cost_millions_usd,total_deaths
+Flooding,45,0.0,765
+Tropical Cyclone,67,0.0,7211
+Drought,32,0.0,4658
+Freeze,9,0.0,162
+Severe Storm,203,0.0,2145
+Winter Storm,24,0.0,1463
+Wildfire,23,0.0,537

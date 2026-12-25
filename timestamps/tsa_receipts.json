@@ -1,0 +1,12 @@
+{
+  "SHA256SUMS.txt": {
+    "tsr_bytes": 4650,
+    "openssl_verify_rc": 0,
+    "openssl_verify_out": "Verification: OK\nUsing configuration from /usr/lib/ssl/openssl.cnf\nWarning: certificate from '/working_dir/c_f6411afc3f1aa54d/artifacts/file_generation/ttl=63d/intermediate/full_archive_stage/timestamps/freetsa_tsa.crt' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert"
+  },
+  "worm_ledger_export.json": {
+    "tsr_bytes": 4652,
+    "openssl_verify_rc": 0,
+    "openssl_verify_out": "Verification: OK\nUsing configuration from /usr/lib/ssl/openssl.cnf\nWarning: certificate from '/working_dir/c_f6411afc3f1aa54d/artifacts/file_generation/ttl=63d/intermediate/full_archive_stage/timestamps/freetsa_tsa.crt' with subject '/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern' is not a CA cert"
+  }
+}
