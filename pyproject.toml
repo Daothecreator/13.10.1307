@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "global-ipld-scitt-causal-fabric"
+version = "1.0.0"
+description = "Global IPLD/SCITT Cross-Registry Graph Indexer and Automated Tarantola-Valette Cross-Modal Discrepancy Solver (Sentinel-5P, Tanager, AIS/SAR, EIA-930)"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Davyd Kochuhur (Zero Azimuth)" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+accelerated = [
+  "cryptography>=42.0.0",
+  "h3>=4.1.0",
+]
+
+[project.scripts]
+scitt-causal-fabric = "service.cli:main"

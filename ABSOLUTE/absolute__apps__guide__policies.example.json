@@ -1,0 +1,6 @@
+﻿
+rules                                                                                                                  
+-----                                                                                                                  
+{@{effect=allow; capability=filesystem:read; scope_prefix=path:/workspace/ABSOLUTE}, @{effect=deny; capability=files...
+
+

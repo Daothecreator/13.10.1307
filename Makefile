@@ -1,67 +1,23 @@
-CXX := g++
-CC := gcc
-CXXFLAGS := -std=c++20 -O3 -Wall -Wextra -Werror
-CFLAGS := -std=c11 -O3 -Wall -Wextra
-SQLITE_LIB := -lsqlite3
+PYTHON ?= python3
+RUNTIME_DIR ?= runtime
+PORT ?= 8790
 
-.PHONY: all binaries gateway terminal test clean
+.PHONY: test pipeline verify serve container apptainer
 
-all: binaries
+test:
+	$(PYTHON) -m unittest discover -s tests -p "test_*.py" -v
 
-binaries: \
-	build/igwel_edam_gateway \
-	build/sovereign_truetime_casl_engine \
-	build/logos_interpreted_logic \
-	build/cds_guard_bridge \
-	build/cpp_hpc_runtime \
-	build/zafla_ringbuf_bridge \
-	build/zafla_attestation_engine \
-	build/absolute_stlc_core
+pipeline:
+	$(PYTHON) service/cli.py pipeline-live --runtime-dir $(RUNTIME_DIR)
 
-gateway: build/igwel_edam_gateway
+verify:
+	$(PYTHON) service/cli.py verify --db $(RUNTIME_DIR)/global_scitt_causal_fabric.sqlite3
 
-build/igwel_edam_gateway: gateway/igwel_edam_gateway.cpp
-	@mkdir -p build
-	$(CXX) $(CXXFLAGS) $< -o $@ -lssl -lcrypto $(SQLITE_LIB)
+serve:
+	$(PYTHON) service/cli.py serve --db $(RUNTIME_DIR)/global_scitt_causal_fabric.sqlite3 --host 127.0.0.1 --port $(PORT)
 
-build/sovereign_truetime_casl_engine: core/sovereign_truetime_casl_engine.cpp
-	@mkdir -p build
-	$(CXX) $(CXXFLAGS) -pthread $< -o $@
+container:
+	docker build --platform linux/amd64 -t zero-azimuth/global-ipld-scitt-fabric:1.0.0 .
 
-build/logos_interpreted_logic: core/logos_interpreted_logic.cpp
-	@mkdir -p build
-	$(CXX) $(CXXFLAGS) $< -o $@
-
-build/cds_guard_bridge: sdk/cpp/cds_guard_bridge.cpp
-	@mkdir -p build
-	$(CXX) $(CXXFLAGS) $< -o $@
-
-build/cpp_hpc_runtime: hpc/cpp_hpc_runtime.cpp
-	@mkdir -p build
-	$(CXX) $(CXXFLAGS) -pthread $< -o $@
-
-build/zafla_ringbuf_bridge: attestation/zafla_ringbuf_bridge.c
-	@mkdir -p build
-	$(CC) $(CFLAGS) $< -o $@ -lssl -lcrypto -lcurl
-
-build/zafla_attestation_engine: attestation/zafla_attestation_engine.c
-	@mkdir -p build
-	$(CC) $(CFLAGS) $< -o $@ -lssl -lcrypto -lcurl -ltss2-esys -ltss2-mu -ltss2-rc
-
-build/absolute_stlc_core: vendor_repos/absolute/c_core/test_core.c vendor_repos/absolute/c_core/core/stlc_policy_engine.c vendor_repos/absolute/c_core/utils/crypto_utils.c vendor_repos/absolute/c_core/utils/hash_table.c vendor_repos/absolute/c_core/utils/ring_buffer.c
-	@mkdir -p build
-	$(CC) $(CFLAGS) -Wno-unused-parameter -Werror -Ivendor_repos/absolute/c_core $^ -o $@ -lssl -lcrypto -lpthread
-
-terminal: build/absolute_stlc_core
-	python3 reality_terminal.py
-
-test: binaries
-	./build/igwel_edam_gateway --self-test /tmp/igwel_worm_selftest.db
-	./build/absolute_stlc_core
-	python3 tests/run_full_verification.py
-	python3 run_full_stack_verification.py
-	python3 tests/run_reality_organism_verification.py
-	python3 reality-verification-engine/tests/test_suite.py
-
-clean:
-	rm -rf build /tmp/igwel_worm_selftest.db sdk/cpp/cds_guard_bridge hpc/cpp_hpc_runtime
+apptainer:
+	apptainer build apptainer_scitt_fabric.sif apptainer_scitt_fabric.def

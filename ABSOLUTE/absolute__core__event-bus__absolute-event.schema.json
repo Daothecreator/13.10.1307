@@ -1,0 +1,13 @@
+﻿
+
+$schema              : https://json-schema.org/draft/2020-12/schema
+$id                  : https://absolute.local/schemas/absolute-event.schema.json
+title                : ABSOLUTE Unified Security Event
+description          : Cross-platform event contract emitted by Linux/macOS/Windows/Android/iOS monitors.
+type                 : object
+additionalProperties : False
+required             : {id, timestamp, platform, event_type...}
+properties           : @{id=; timestamp=; platform=; event_type=; process=; target=; policy_decision=; evidence=}
+
+
+

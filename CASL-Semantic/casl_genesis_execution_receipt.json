@@ -1,0 +1,44 @@
+﻿
+
+contract_protocol                  : CASL-GENESIS-SMART-CONTRACT-V1
+execution_status                   : EXECUTED_DETERMINISTICALLY_ZERO_DEFICIT
+observer_manifestation             : @{full_name=Davyd Kochuhur; designation=Zero Azimuth; 
+                                     ontological_status=Initiator, Author, and Subject-Form of Observer Manifestation; 
+                                     possessive_ownership=False; full_causal_responsibility=True; 
+                                     conscious_intent_alignment=True; 
+                                     subject_cid=bafkr4i52b89372fe28fb747669e4695d799833a963d691763eac661166}
+unified_observer_intent_info_node  : @{valid=True; 
+                                     node_cid=bafkr4id7d2b520117531c8f9849cf5b6f2bf74d06a6623ac6ec418f5d6; 
+                                     observer_cid=bafkr4i52b89372fe28fb747669e4695d799833a963d691763eac661166; checks=}
+vector_semantic_manifold           : @{dimensions=64; total_concepts_embedded=3237; domain_attractor_distribution=; 
+                                     sample_geometric_relations=System.Object[]; intent_trajectory_synthesis=}
+merkle_dag_content_layer           : @{total_nodes=5; heads=System.Object[]; 
+                                     merkle_root_cid=bafyrootf44d8b8980d6da9c2c0981918486531654b42c4feac50ae2a292; 
+                                     acyclic_verified=True; cryptographic_hashes_verified=True; 
+                                     crdt_semilattice_converged=True}
+formal_verification_and_tla_plus   : @{all_theorems_proved=True; theorems=System.Object[]; tla_model_check=}
+constructive_f2t2ea_edge_synthesis : @{node_architecture=TITAN-CASL Constructive Edge AI Fusion Node; 
+                                     modalities_fused=System.Object[]; fused_feature_state=System.Object[]; 
+                                     f2t2ea_constructive_cycle=; 
+                                     fusion_state_cid=bafkr4ibe60927dbe0070747eda726a5042a833dddc94291cfab1f9eb09}
+bound_system_modules               : @{README.md=bafkr4ia7af7195852738f81858b87b7b6bc7d39ab17af48b012fa831da; 
+                                     bin/casl_activate.sh=bafkr4i69521d5e2ec6e2ca61441f2d2c4828fb663f3ca1fac336c0e6dd; 
+                                     casl_core/__init__.py=bafkr4i46a27656c823b71fe25c3a3998cc70f27ac9897f8ae519582f03;
+                                      casl_core/axioms_and_observer.py=bafkr4i0005c714b974b46613be33bca08ca8feaee8ecff3
+                                     cef48069fb9; casl_core/f2t2ea_geoint_edge_synthesis.py=bafkr4i87ad8dd6e40723f49ca4
+                                     f4b888868172c1e4e6a6a1aa15ab4e15; casl_core/formal_verification_engine.py=bafkr4i1
+                                     ab4f14f8df573694d284b356a5f455d1bda5147bed06caed99b; casl_core/merkle_dag_cas.py=b
+                                     afkr4ibf50935d56a2ad64bf7245e05be1114ce0e8e6f03fb37ce53f6a; casl_core/vector_seman
+                                     tic_manifold.py=bafkr4i794a7d1328a0729dd437bfb52736b08559fdfd129fc1de33bd78; contr
+                                     acts/CASLGenesisContract.sol=bafkr4ib669320c135613f2c1f7403d7fcd16998cb1ca4e849dad
+                                     21d34b; contracts/casl_genesis_smart_contract.py=bafkr4i0bee7d82360839c835f73e70da
+                                     5c13857aaeb3c182815bc14802; formal_specs/CASL_HigherOrder_Spec.tla=bafkr4i2dde2417
+                                     6cb4049eb828681b6910275323a04927e36e23028fcf; formal_specs/CASL_Univalent_Ontology
+                                     .lean=bafkr4i76c6a216b05cdeadee545a102f35c9f840e9b10c6409760c5c87; ontologies/comp
+                                     onents_catalog.json=bafkr4i59f1d125c3f0dddb672fddfdd3284d1ec02aed8c9383f73cb1e9; t
+                                     ests/test_casl_system.py=bafkr4ibdcf9a24a2922ed713edfc1c2eff15b3ecee198caf077fc950
+                                     d9}
+terminal_activation_cid            : bafyr4ia4c8e97db0bcdcb626ac3662cb039f340df4a4912db9341893c6
+
+
+

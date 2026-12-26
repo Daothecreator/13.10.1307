@@ -1,0 +1,210 @@
+﻿# IL6 eBPF admission control package
+# Scope:
+# - Gatekeeper validates bpfd.dev/v1alpha1 and bpfman.io/v1alpha1 CRD intent, scope, and digest discipline.
+# - Kyverno verifies the signed images of the privileged workloads that actually execute in-cluster.
+# Rollout guidance:
+# 1) Stage Gatekeeper in dryrun and Kyverno in Audit on a non-production cluster.
+# 2) Confirm private-registry CA trust and credentials for Kyverno verifyImages.
+# 3) Promote to deny/enforce after violations and exception handling are clean.
+---
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: k8sbpfdcontrols
+spec:
+  crd:
+    spec:
+      names:
+        kind: K8sBpfdControls
+      validation:
+        openAPIV3Schema:
+          type: object
+          properties:
+            allowedNamespaces:
+              type: array
+              items:
+                type: string
+            allowedRepoPrefixes:
+              type: array
+              items:
+                type: string
+            requiredVerificationAnnotation:
+              type: string
+            requiredVerificationValue:
+              type: string
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package k8sbpfdcontrols
+
+        allowed_namespace(ns, namespaces) {
+          some i
+          ns == namespaces[i]
+        }
+
+        allowed_repo(image, prefixes) {
+          some i
+          startswith(image, prefixes[i])
+        }
+
+        image_url(obj) = image {
+          image := object.get(
+            object.get(
+              object.get(obj.spec, "bytecode", {}),
+              "image",
+              {}
+            ),
+            "url",
+            ""
+          )
+        }
+
+        annotation_value(obj, key) = value {
+          anns := object.get(obj.metadata, "annotations", {})
+          value := object.get(anns, key, "")
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          not allowed_namespace(obj.metadata.namespace, input.parameters.allowedNamespaces)
+          msg := sprintf("namespace %q is not approved for bpfd/bpfman programs", [obj.metadata.namespace])
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          image := image_url(obj)
+          image == ""
+          msg := "spec.bytecode.image.url must be set"
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          image := image_url(obj)
+          image != ""
+          not allowed_repo(image, input.parameters.allowedRepoPrefixes)
+          msg := sprintf("bytecode image %q is not from an approved internal registry prefix", [image])
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          image := image_url(obj)
+          image != ""
+          not contains(image, "@sha256:")
+          msg := "bytecode image must be digest-pinned (@sha256:...)"
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          key := input.parameters.requiredVerificationAnnotation
+          expected := input.parameters.requiredVerificationValue
+          annotation_value(obj, key) != expected
+          msg := sprintf("required verification annotation %q=%q is missing", [key, expected])
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          object.get(obj.spec, "nodeselector", null) == null
+          msg := "spec.nodeselector must be present"
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          obj.kind == "XdpProgram"
+          object.get(obj.spec, "interfaceselector", null) == null
+          msg := "XdpProgram must set spec.interfaceselector"
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          obj.kind == "TcProgram"
+          object.get(obj.spec, "interfaceselector", null) == null
+          msg := "TcProgram must set spec.interfaceselector"
+        }
+
+        violation[{"msg": msg}] {
+          obj := input.review.object
+          obj.kind == "UprobeProgram"
+          pid := object.get(obj.spec, "pid", 0)
+          pid <= 0
+          msg := "UprobeProgram must set spec.pid > 0 to constrain blast radius"
+        }
+---
+apiVersion: constraints.gatekeeper.sh/v1beta1
+kind: K8sBpfdControls
+metadata:
+  name: enforce-il6-bpfd-controls
+spec:
+  enforcementAction: deny
+  match:
+    kinds:
+      - apiGroups: ["bpfd.dev", "bpfman.io"]
+        kinds:
+          - "XdpProgram"
+          - "TcProgram"
+          - "TracepointProgram"
+          - "KprobeProgram"
+          - "UprobeProgram"
+  parameters:
+    allowedNamespaces:
+      - "vdms-observability"
+    allowedRepoPrefixes:
+      - "registry.internal.gdc.mil/diagnostic/"
+    requiredVerificationAnnotation: "security.il6.mil/bytecode-verified"
+    requiredVerificationValue: "true"
+---
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: il6-privileged-telemetry-image-verification
+spec:
+  validationFailureAction: Enforce
+  background: true
+  rules:
+    - name: restrict-privileged-telemetry-registries
+      match:
+        any:
+          - resources:
+              kinds:
+                - Pod
+              namespaces:
+                - vdms-observability
+              selector:
+                matchLabels:
+                  security.il6.mil/privileged-telemetry: "true"
+      validate:
+        message: "Privileged telemetry images must come from the approved internal registry."
+        pattern:
+          spec:
+            =(initContainers):
+              - image: "registry.internal.gdc.mil/*"
+            containers:
+              - image: "registry.internal.gdc.mil/*"
+            =(ephemeralContainers):
+              - image: "registry.internal.gdc.mil/*"
+
+    - name: verify-privileged-telemetry-signatures
+      match:
+        any:
+          - resources:
+              kinds:
+                - Pod
+              namespaces:
+                - vdms-observability
+              selector:
+                matchLabels:
+                  security.il6.mil/privileged-telemetry: "true"
+      verifyImages:
+        - imageReferences:
+            - "registry.internal.gdc.mil/diagnostic/*"
+          required: true
+          mutateDigest: true
+          verifyDigest: true
+          attestors:
+            - count: 1
+              entries:
+                - keys:
+                    publicKeys: |-
+                      -----BEGIN PUBLIC KEY-----
+                      REPLACE_WITH_IL6_APPROVED_COSIGN_PUBLIC_KEY
+                      -----END PUBLIC KEY-----
+

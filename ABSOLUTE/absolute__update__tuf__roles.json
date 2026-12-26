@@ -1,0 +1,7 @@
+﻿
+spec_version description                                           roles                                     delegation
+                                                                                                             s         
+------------ -----------                                           -----                                     ----------
+1.0.31       Initial TUF role policy for ABSOLUTE update framework @{root=; targets=; snapshot=; timestamp=} @{platf...
+
+

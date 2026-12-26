@@ -1,0 +1,6 @@
+﻿
+version namespace capabilities                                                                                         
+------- --------- ------------                                                                                         
+0.1.0   absolute  {@{name=camera:read; description=Read camera sensor stream metadata/events; scope_format=device:<c...
+
+

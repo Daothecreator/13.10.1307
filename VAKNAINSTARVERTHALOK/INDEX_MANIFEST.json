@@ -1,0 +1,21 @@
+﻿
+
+schema             : vaknainstarverthalok-content-addressed-index-v1
+repository         : https://github.com/Daothecreator/VAKNAINSTARVERTHALOK
+snapshot_id        : be95d3b1b0c8b9fc36bdc0b8324bbb48ba910551ba37f3105c5d4c02d1a962bb
+indexed_at_utc     : 2026-12-04T23:59:00Z
+license            : Unlicense
+total_files        : 243
+total_bytes        : 6412843
+merkle_root_sha256 : e0918fe2dc92aa203620f2a71500c5198e3a0f237a2d4221d8bfe097c7ced741
+files              : {@{path=.github/CODEOWNERS; bytes=631; 
+                     sha256=631232e85da3c61d7b6b0d5549b89024697e5d991ebad9b2f577259fbbe4d971}, 
+                     @{path=.github/ISSUE_TEMPLATE/01_exascale_hpc_dispatch.yml; bytes=2113; 
+                     sha256=a2b2b219c68c74fc99bc9a4ef11d9efcb51d55f8dee254de137af3eb82eb8368}, 
+                     @{path=.github/ISSUE_TEMPLATE/02_formal_verification_proof.yml; bytes=1149; 
+                     sha256=b449459a6ab42917ca383e3282efb837456cf21175a6577c556b207152f00290}, 
+                     @{path=.github/ISSUE_TEMPLATE/03_wora_scientific_ai.yml; bytes=819; 
+                     sha256=26d831327d121adbac44363bf6c1dddc207b0c23472709b5f2693c9a42e5afe4}...}
+
+
+

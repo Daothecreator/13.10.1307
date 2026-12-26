@@ -1,9 +1,4 @@
-# Mode B Production Dependencies (Mode A runs with zero external packages on Python 3.11+ stdlib)
-cryptography>=38.0.4
-argon2-cffi>=23.1.0
-duckdb>=1.1.0
-pyarrow>=18.0.0
-h3>=4.1.0
-s2sphere>=0.2.5
-numpy>=1.26.0
-scipy>=1.13.0
+# Zero-dependency Mode A runs purely on Python 3.11+ standard library.
+# Optional C/Rust cryptographic & H3 v4 spatial index acceleration for container/HPC deployments:
+cryptography==44.0.0
+h3==4.1.2
