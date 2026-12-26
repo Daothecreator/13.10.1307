@@ -1,0 +1,139 @@
+/*
+ * ZAFLA Sovereign Intelligence Platform v4
+ * Global Stylesheet
+ * Classification: SOVEREIGN — FULL LIABILITY
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0a0f18;
+    color: #ffffff;
+    font-family: 'Caladea', 'Cambria', 'Georgia', 'Noto Serif CJK SC', serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #1a2332;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #c9a84c;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e0be5e;
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: #c9a84c;
+    color: #1a2332;
+  }
+
+  /* Focus rings */
+  *:focus-visible {
+    outline: 2px solid #c9a84c;
+    outline-offset: 2px;
+  }
+
+  /* Headings */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Caladea', 'Cambria', 'Georgia', 'Noto Serif CJK SC', serif;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+
+  /* Input overrides */
+  input, textarea, select {
+    font-family: 'Caladea', 'Cambria', 'Georgia', 'Noto Serif CJK SC', serif;
+  }
+}
+
+@layer components {
+  .zafla-border-gold {
+    border: 1px solid #c9a84c;
+  }
+
+  .zafla-border-gold-double {
+    border: 2px solid #c9a84c;
+    position: relative;
+  }
+
+  .zafla-border-gold-double::after {
+    content: '';
+    position: absolute;
+    inset: 2px;
+    border: 1px solid #c9a84c;
+    pointer-events: none;
+  }
+
+  .zafla-card {
+    background-color: #F5F0E8;
+    border: 1px solid #c9a84c;
+    color: #1a1a1a;
+  }
+
+  .zafla-text-gold {
+    color: #c9a84c;
+  }
+
+  .zafla-btn-primary {
+    background-color: #c9a84c;
+    color: #1a2332;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: all 0.2s ease;
+  }
+
+  .zafla-btn-primary:hover {
+    background-color: #ffffff;
+    color: #1a2332;
+  }
+
+  .zafla-input {
+    background-color: #0a0f18;
+    border: 1px solid #c9a84c;
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+  }
+
+  .zafla-input:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 1px #c9a84c;
+  }
+
+  .zafla-terminal-bg {
+    background-color: #000000;
+  }
+
+  .zafla-terminal-text {
+    color: #c9a84c;
+    font-family: 'Fira Code', 'Cascadia Mono', 'Consolas', monospace;
+  }
+}
+
+@layer utilities {
+  .text-shadow-gold {
+    text-shadow: 0 1px 2px rgba(201, 168, 76, 0.3);
+  }
+}

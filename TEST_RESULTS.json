@@ -1,0 +1,23 @@
+{
+  "timestamp": 1781865226.2659364,
+  "checks": {
+    "fastapi": "missing: No module named 'fastapi'",
+    "uvicorn": "missing: No module named 'uvicorn'",
+    "pydantic": "missing: No module named 'pydantic'",
+    "pydantic_settings": "missing: No module named 'pydantic-settings'",
+    "python_docx": "missing: No module named 'python-docx'",
+    "sqlalchemy": "missing: No module named 'sqlalchemy'",
+    "jose": "missing: No module named 'jose'",
+    "passlib": "missing: No module named 'passlib'",
+    "httpx": "missing: No module named 'httpx'",
+    "redis": "missing: No module named 'redis'",
+    "alembic": "missing: No module named 'alembic'",
+    "numpy": "available"
+  },
+  "modules": {
+    "bica_engine": "FAIL: [Errno 2] No such file or directory: '/tmp/bica_attractor.bin'",
+    "zafla_attest": "FAIL: [Errno 2] No such file or directory: '/tmp/bica_attractor.bin'",
+    "legal_generator": "FAIL: [Errno 2] No such file or directory: '/tmp/bica_attractor.bin'"
+  },
+  "indictment_signature": "error: name 'legal_generator' is not defined"
+}

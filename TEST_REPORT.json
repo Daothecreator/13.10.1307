@@ -1,0 +1,54 @@
+{
+  "timestamp": 1781865408.777074,
+  "syntax_checks": {
+    "backend\\app\\api_routes.py": "OK",
+    "backend\\app\\audit_trail.py": "OK",
+    "backend\\app\\auth_gateway.py": "OK",
+    "backend\\app\\bica_engine.py": "OK",
+    "backend\\app\\config.py": "OK",
+    "backend\\app\\intel_agents.py": "OK",
+    "backend\\app\\legal_generator.py": "OK",
+    "backend\\app\\main.py": "OK",
+    "backend\\app\\notification.py": "OK",
+    "backend\\app\\zafla_attest.py": "OK",
+    "backend\\app\\__init__.py": "OK"
+  },
+  "imports": {
+    "bica_engine": "FAIL: name 'sys' is not defined"
+  },
+  "bica_tests": {
+    "error": "Traceback (most recent call last):\n  File \"C:\\Users\\rares\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\agents\\main\\code\\python-run\\6c4ee297-0df7-4fa4-b436-bb721935b0c7\\script.py\", line 35, in <module>\n    engine = bica_engine.EmergentAbsolute()\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Database\\ZAFLA_SIP_v4\\backend\\app\\bica_engine.py\", line 1337, in __init__\n    self.stellar = StellarEOrchestrator()\n                   ^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Database\\ZAFLA_SIP_v4\\backend\\app\\bica_engine.py\", line 901, in __init__\n    self.environment = EnvironmentCollapse()\n                       ^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Database\\ZAFLA_SIP_v4\\backend\\app\\bica_engine.py\", line 277, in __init__\n    self.detected_env = self._measure_environment()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Database\\ZAFLA_SIP_v4\\backend\\app\\bica_engine.py\", line 286, in _measure_environment\n    if hasattr(sys, \"implementation\") and sys.implementation.name == \"cpython\":\n               ^^^\nNameError: name 'sys' is not defined. Did you forget to import 'sys'\n"
+  },
+  "legal_tests": {
+    "syntax": "OK"
+  },
+  "frontend_files": {
+    "package.json": "EXISTS",
+    "index.html": "EXISTS",
+    "src/main.tsx": "EXISTS",
+    "src/App.tsx": "EXISTS",
+    "src/components/Layout.tsx": "EXISTS",
+    "src/components/AuthScreen.tsx": "EXISTS",
+    "src/components/Dashboard.tsx": "EXISTS",
+    "src/components/Terminal.tsx": "EXISTS",
+    "src/components/LegalWorkbench.tsx": "EXISTS",
+    "src/components/Archive.tsx": "EXISTS",
+    "src/index.css": "EXISTS",
+    "tailwind.config.js": "EXISTS",
+    "vite.config.ts": "EXISTS"
+  },
+  "infra_files": {
+    "docker-compose.yml": "EXISTS",
+    "database/migrations/001_initial_schema.sql": "EXISTS",
+    "nginx/nginx.conf": "EXISTS",
+    "scripts/setup.sh": "EXISTS",
+    "scripts/setup.ps1": "EXISTS",
+    "README.md": "EXISTS",
+    "legal_templates/indictment_base.py": "EXISTS",
+    "legal_templates/arrest_warrant_base.py": "EXISTS"
+  },
+  "docx_outputs": {
+    "legal_templates/test_indictment.docx": 42994,
+    "legal_templates/test_warrant.docx": 39364
+  }
+}
