@@ -1,0 +1,4 @@
+# Zero-dependency Mode A runs purely on Python 3.11+ standard library.
+# Optional C/Rust cryptographic & H3 v4 spatial index acceleration for container/HPC deployments:
+cryptography==44.0.0
+h3==4.1.2

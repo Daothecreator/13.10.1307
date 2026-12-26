@@ -1,0 +1,620 @@
+{
+  "cold_tar_shard": {
+    "ipld_block_count": 39,
+    "scitt_statement_count": 16,
+    "sha256": "a4cf17c5bcb3811be7d61ebfd4b06a29f0139a5d6e5a50eb825aeac390918df6",
+    "size_bytes": 204800,
+    "tar_path": "runtime\\global_scitt_causal_shard.tar",
+    "verdict_count": 2
+  },
+  "ebpf_policy_entries": {
+    "4102": 2,
+    "5201": 1
+  },
+  "ebpf_policy_snapshot": "runtime\\ebpf_lsm_smt_policy_map.json",
+  "ingestion_summary": {
+    "committed_stac_items": 14,
+    "http_receipts": [
+      {
+        "byte_length": 13052,
+        "error": null,
+        "fetched_at_utc": "2026-12-16T13:20:46.989Z",
+        "http_status": 200,
+        "latency_ms": 876.916,
+        "method": "GET",
+        "raw_cidv1": "bafkreic6ul36n3nnoan2gq6gue4aebsqxz264r2hwnfsg5falizj34zh6u",
+        "raw_sha256_hex": "5ea2f7e6edad701ba343c6a138020650be75ee4747b34b2374a05a329df327f5",
+        "stream_id": "sentinel5p_cdse_odata",
+        "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-5P%27+and+contains%28Name%2C%27L2__CH4___%27%29+and+ContentDate%2FStart+gt+2026-12-04T00%3A00%3A00.000Z+and+OData.CSC.Intersects%28area%3Dgeography%27SRID%3D4326%3BPOLYGON%28%28-104.5+30.8%2C-101.0+30.8%2C-101.0+32.8%2C-104.5+32.8%2C-104.5+30.8%29%29%27%29&%24orderby=ContentDate%2FStart+desc&%24top=3"
+      },
+      {
+        "byte_length": 8138,
+        "error": null,
+        "fetched_at_utc": "2026-12-16T13:20:48.273Z",
+        "http_status": 200,
+        "latency_ms": 1281.657,
+        "method": "POST",
+        "raw_cidv1": "bafkreib2g63fiy2vlvtwkawdtuusan352rw2wgzznwx7c24klwb2cpuj3u",
+        "raw_sha256_hex": "3a37b65463555d676502c39d2920377dd46dab1b396daff16b8a5d83a13e89dd",
+        "stream_id": "sentinel5p_planetary_computer_stac",
+        "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search"
+      },
+      {
+        "byte_length": 13141,
+        "error": null,
+        "fetched_at_utc": "2026-12-16T13:20:48.928Z",
+        "http_status": 200,
+        "latency_ms": 480.736,
+        "method": "GET",
+        "raw_cidv1": "bafkreieeybx7lhhsmradynitorejdssnozty3rd3ubp4tbdco7uhf2bvwq",
+        "raw_sha256_hex": "84c06ff59cf264403c3513744891ca4d76678dc47ba05fc9846277e872e835b4",
+        "stream_id": "tanager_carbon_mapper_api",
+        "url": "https://api.carbonmapper.org/api/v1/catalog/plumes/annotated?instrument=tan&limit=3&offset=0&bbox=-104.5&bbox=30.8&bbox=-101.0&bbox=32.8"
+      },
+      {
+        "byte_length": 16757,
+        "error": null,
+        "fetched_at_utc": "2026-12-16T13:20:49.096Z",
+        "http_status": 200,
+        "latency_ms": 167.924,
+        "method": "GET",
+        "raw_cidv1": "bafkreicaobet775zhcqqegj6bqgk4fwnpuqzbutxpcgoftyyqojum2pwfi",
+        "raw_sha256_hex": "4070493fffb938a102193e0c0cae16cd7d2190d277788ce2cf1883934669f62a",
+        "stream_id": "tanager_geotiff_tan20261115t172009c86s4004-A",
+        "url": "https://catalog.carbonmapper.org/l3a-ime-ch4-mfa-v3g/2026/11/15/tan20261115t172009c86s4004-A/tan20261115t172009c86s4004-A_l3a-ime-ch4-mfa-v3g_ime-cmf-concentrations.tif?c=12204070493fffb938a102193e0c0cae16cd7d2190d277788ce2cf1883934669f62a&Expires=1797430848&Signature=e8T1y6Y1cImKD9yQAToHI8Hwj9wKhnyTMPpCNbyCScpisXM4i2Sqsr-IvyTl0aka9THfSn0UvZzyC~AZqKbBRNbk1EbD2fSZG3tiy9QYlTXxeDSgKvF4k9qM3~vmsMnSqPMnKDhv1pqXt3A0BJfaKzo6qc7L1Fepy9Tt37W6UF25brqPZG4a6zUnl0Eh-SjhnjRvpv24bv85UyursFkBP6BWI0DeKBDcIGHFvHxwlA0CX8eutt1fRnkoFP2JUKPMlSQLH9chiP1tV3pnv-nsecCU7zaOkE4EAVcNuwC7P2~qAin28siUp~ssIu5ylf0N5FNGWAHZdRZqcXyiwnivCw__&Key-Pair-Id=K1ZO5DZQBTMNGZ"
+      },
+      {
+        "byte_length": 255152,
+        "error": null,
+        "fetched_at_utc": "2026-12-16T13:20:49.816Z",
+        "http_status": 200,
+        "latency_ms": 594.001,
+        "method": "GET",
+        "raw_cidv1": "bafkreicbyujrq34zo5kdso4sbfth6ttejvlgkmamibopdavemsiyfsi7mu",
+        "raw_sha256_hex": "41c513186f997754393b9209667f4e644d5665300c405cf182a4649182c91f65",
+        "stream_id": "ais_digitraffic_live",
+        "url": "https://meri.digitraffic.fi/api/ais/v1/locations?from=1797426649222"
+      },
+      {
+        "byte_length": 16073,
+        "error": null,
+        "fetched_at_utc": "2026-12-16T13:20:50.045Z",
+        "http_status": 200,
+        "latency_ms": 225.472,
+        "method": "POST",
+        "raw_cidv1": "bafkreie7s5n7ofmdxnabjcfjrpsy3uyabvbpkzcximv6rqfn2jblsc4oxq",
+        "raw_sha256_hex": "9f975bf71583bb401488a98be58dd3000d42f56457432be8c0add242b90b8ebc",
+        "stream_id": "sentinel1_sar_element84_stac",
+        "url": "https://earth-search.aws.element84.com/v1/search"
+      },
+      {
+        "byte_length": 43849141,
+        "error": null,
+        "fetched_at_utc": "2026-12-16T13:20:50.585Z",
+        "http_status": 200,
+        "latency_ms": 393.451,
+        "method": "GET",
+        "raw_cidv1": "bafkreiblito5v25ckfklhdbljelhptwn3ahlypamyeddyo2rkndbcydmiy",
+        "raw_sha256_hex": "2b44dddaeba25154b38c2b491677cecdd80ebc3c0cc1063c3b51534611606c46",
+        "stream_id": "eia930_six_month_balance_csv",
+        "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv"
+      }
+    ]
+  },
+  "integrity_verification": {
+    "active_merkle_tree_head": "30ffad9b9db3db489ada951f8c37c11e2ccba0b5d91eb716261450d43e4b9819",
+    "genesis_protocol_id": "a8f3c9d2e1b40571",
+    "ipld_blocks_verified": 39,
+    "policy_anchor": "FLA-POL-2026-ZA01",
+    "rfc9162_total_leaves_verified": 19,
+    "scitt_statements_verified": 16,
+    "verified": true,
+    "worm_journal_entries": 18,
+    "worm_tip_hash": "e4be6e8f5d9dc4fb9284154128c132ec1f5cfd8a4eee66ae1cde14dcd0a8449f"
+  },
+  "pipeline_status": "VERIFIED_COMPLETE",
+  "reconciliations": [
+    {
+      "declaration": {
+        "declaration_id": "decl-permian-erco-basin-2026-q4",
+        "declared_envelope": [
+          56728.0,
+          56728.0,
+          31748.0,
+          120.0
+        ],
+        "domain_scope": "energy-basin:us-tx-permian-erco",
+        "ipld_cid": "bafyreibgf3dchtkvx7yavoskuqbipt4ola32bxdpmieemim62og7m4zuw4",
+        "mtc_cert_cid": "bafyreigrhlszoa452y6b3jo42xpuvycd55otoukpnxfeurbna3r7o4wkam",
+        "mtc_leaf_index": 14,
+        "operator_did": "did:web:permian-basin-operator.example:facility-1b2",
+        "operator_uid": 4102,
+        "parameter_names": [
+          "erco_demand_plus_interchange_mw",
+          "erco_net_generation_mw",
+          "erco_natural_gas_generation_mw",
+          "facility_ch4_emission_flux_kg_h"
+        ],
+        "prior_uncertainties": [
+          500.0,
+          500.0,
+          400.0,
+          2500.0
+        ],
+        "scitt_receipt": {
+          "inclusion_path_hex": [
+            "0b98cfa48f22fde31dcfedc751daf12e257d300e1ceabb349ba88246d0ff8a61",
+            "4dcf4900b8f1965a8fc9acf9377fb3a034dffcb629b4d8849e973aca1b860ab1",
+            "41649587a75d644c3e63b900ef2995cbbb8994133578711a4a75d6d5984aaeb8",
+            "a5a8aedb8ecd2b8f7c8ddde93c7090d5d09277dc4dff5a7e93f672fdfa164ffd"
+          ],
+          "leaf_index": 15,
+          "log_id": "did:web:scitt.zero-azimuth.org:global-causal-log-v1",
+          "payload_ipld_cid": "bafyreibgf3dchtkvx7yavoskuqbipt4ola32bxdpmieemim62og7m4zuw4",
+          "quorum_threshold": 3,
+          "receipt_cid": "bafyreibdw47vkgwrtch5m5d6dg3ui66uulvadz5q7xthxj5dpus3itssd4",
+          "receipt_cose_hex": "d28458b9a401270458336469643a7765623a73636974742e7a65726f2d617a696d7574682e6f72673a676c6f62616c2d63617573616c2d6c6f672d76310fa30178336469643a7765623a73636974742e7a65726f2d617a696d7574682e6f72673a676c6f62616c2d63617573616c2d6c6f672d763102783b6261667972656962676633646368746b7678377961766f736b757162697074346f6c613332627864706d6965656d696d36326f67376d347a757734061a6b22903219018b01a16f696e636c7573696f6e5f70726f6f66a469747265655f73697a65106a6c6561665f696e6465780f6e696e636c7573696f6e5f706174688458200b98cfa48f22fde31dcfedc751daf12e257d300e1ceabb349ba88246d0ff8a6158204dcf4900b8f1965a8fc9acf9377fb3a034dffcb629b4d8849e973aca1b860ab1582041649587a75d644c3e63b900ef2995cbbb8994133578711a4a75d6d5984aaeb85820a5a8aedb8ecd2b8f7c8ddde93c7090d5d09277dc4dff5a7e93f672fdfa164ffd747769746e6573735f636f7369676e61747572657385a56a7075626b65795f6865787840633363636439383930633938386563633635626332613639396636373662613633353337386136376164373865383730326532643730663566636663333138656a7769746e6573735f696478197769746e6573733a65752d636f7065726e696375732d6672616c6a7572697364696374696f6e6545552d44456d7369676e61747572655f686578788031343130633038313563303465373432376366336465363837623031326235613564656262616131633338386464663835383065643331386162656162623730633635666335653165663835616337613730386462616333646338343439363235323234353630323331323731636262666336663932306333363666663530306d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3836345aa56a7075626b65795f6865787840633838333630393937373035646464383462623737626561313335613532303538643363376263343636646237373830353630363161666337613030653365396a7769746e6573735f6964747769746e6573733a75732d6572636f742d6175736c6a7572697364696374696f6e6555532d54586d7369676e61747572655f686578788066393363326431633038646638303566653965323736643230306638383339316539366537663339663864373933383539303730636561386639663864366163353632636536356261316237353166373739336165326430313231313439626539646231366535376437373064363336336431396261333130363632636530616d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3836345aa56a7075626b65795f6865787840653834363535313761353665646164373861633432373634666334363135663437353661316537383631633431623965643363633364656163386533333265316a7769746e6573735f696478197769746e6573733a6e6f726469632d62616c7469632d68656c6c6a7572697364696374696f6e6545552d46496d7369676e61747572655f686578788061666339623939366639643266353366626239633839643032636532656638306538323136333963353835386638333339626435626530663031613563383564636335666630303830363339366633313266326436313236353066306663643939336263626132643434313063326635306638383064323332653039316230396d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3836345aa56a7075626b65795f6865787840306532373638323463326366653863613334326364613366383736333031633965386138383437616535353561646338333762356430663434633839313362656a7769746e6573735f6964737769746e6573733a63682d6365726e2d6776616c6a7572697364696374696f6e6543482d47456d7369676e61747572655f686578788065363639306532626137386139376164393438313937646265383765343963643831333938643561636265663834366563326330646465623565383864626164323939613235663066336331316464636639383936393064313631393963343831373564396464313034626531383965353832333739343466363565613230326d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3836345aa56a7075626b65795f6865787840323333623861323431393331326337373135386232303936396462363464626364643565636664393431343936353861653033323834306263633538373137366a7769746e6573735f6964757769746e6573733a617061632d6a6178612d74796f6c6a7572697364696374696f6e654a502d31336d7369676e61747572655f686578788039313736396436323263333936663539323638376165313939613932313663633832343366623333336432643566373630646235386461323533626339393630626535653235646536633530613333626431633961366263366231363736326336343262623865663761326632373938343933326635613435353662323930316d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3836345af65840841de9cebd50bf0c306863bf0b91db753e966f7543bda17477a464b009af48ee36e6f9e2d83d1431ef96826365f1eb309f2e2fc02809e036c8c89c0ae7bb6208",
+          "statement_cid": "bafkreid6ivyybjoxbrij3tu44trrg5eldhlpukk73achv73wavnua76v5y",
+          "tree_head_hex": "0517b53eb37496e938362b4cefa6b1e8ec9245a1fd5abcaaba22f2dc4cd26c07",
+          "tree_size": 16,
+          "witness_cosignatures": [
+            {
+              "jurisdiction": "EU-DE",
+              "pubkey_hex": "c3ccd9890c988ecc65bc2a699f676ba635378a67ad78e8702e2d70f5fcfc318e",
+              "signature_hex": "1410c0815c04e7427cf3de687b012b5a5debbaa1c388ddf8580ed318abeabb70c65fc5e1ef85ac7a708dbac3dc8449625224560231271cbbfc6f920c366ff500",
+              "timestamp_utc": "2026-12-16T13:20:50.864Z",
+              "witness_id": "witness:eu-copernicus-fra"
+            },
+            {
+              "jurisdiction": "US-TX",
+              "pubkey_hex": "c88360997705ddd84bb77bea135a52058d3c7bc466db778056061afc7a00e3e9",
+              "signature_hex": "f93c2d1c08df805fe9e276d200f88391e96e7f39f8d793859070cea8f9f8d6ac562ce65ba1b751f7793ae2d0121149be9db16e57d770d6363d19ba310662ce0a",
+              "timestamp_utc": "2026-12-16T13:20:50.864Z",
+              "witness_id": "witness:us-ercot-aus"
+            },
+            {
+              "jurisdiction": "EU-FI",
+              "pubkey_hex": "e8465517a56edad78ac42764fc4615f4756a1e7861c41b9ed3cc3deac8e332e1",
+              "signature_hex": "afc9b996f9d2f53fbb9c89d02ce2ef80e821639c5858f8339bd5be0f01a5c85dcc5ff00806396f312f2d612650f0fcd993bcba2d4410c2f50f880d232e091b09",
+              "timestamp_utc": "2026-12-16T13:20:50.864Z",
+              "witness_id": "witness:nordic-baltic-hel"
+            },
+            {
+              "jurisdiction": "CH-GE",
+              "pubkey_hex": "0e276824c2cfe8ca342cda3f876301c9e8a8847ae555adc837b5d0f44c8913be",
+              "signature_hex": "e6690e2ba78a97ad948197dbe87e49cd81398d5acbef846ec2c0ddeb5e88dbad299a25f0f3c11ddcf989690d16199c48175d9dd104be189e58237944f65ea202",
+              "timestamp_utc": "2026-12-16T13:20:50.864Z",
+              "witness_id": "witness:ch-cern-gva"
+            },
+            {
+              "jurisdiction": "JP-13",
+              "pubkey_hex": "233b8a2419312c77158b20969db64dbcdd5ecfd94149658ae032840bcc587176",
+              "signature_hex": "91769d622c396f592687ae199a9216cc8243fb333d2d5f760db58da253bc9960be5e25de6c50a33bd1c9a6bc6b16762c642bb8ef7a2f27984932f5a4556b2901",
+              "timestamp_utc": "2026-12-16T13:20:50.864Z",
+              "witness_id": "witness:apac-jaxa-tyo"
+            }
+          ]
+        },
+        "valid_from_utc": "2026-12-16T13:20:50.856Z",
+        "valid_until_utc": "2027-12-31T23:59:59Z"
+      },
+      "reconciliation": {
+        "alerting_certificate_cid": "bafyreifq66fximp6i3flnwgsbhmr6352miksnsb45c3z54ompm7dblq66e",
+        "alerting_scitt_receipt": {
+          "inclusion_path_hex": [
+            "0517b53eb37496e938362b4cefa6b1e8ec9245a1fd5abcaaba22f2dc4cd26c07"
+          ],
+          "leaf_index": 16,
+          "log_id": "did:web:scitt.zero-azimuth.org:global-causal-log-v1",
+          "payload_ipld_cid": "bafyreifq66fximp6i3flnwgsbhmr6352miksnsb45c3z54ompm7dblq66e",
+          "quorum_threshold": 3,
+          "receipt_cid": "bafyreic34qwjxnsr4t2yy6pzav6fevry332nbmqnpoi4er2yzb5aabu2ia",
+          "receipt_cose_hex": "d28458b9a401270458336469643a7765623a73636974742e7a65726f2d617a696d7574682e6f72673a676c6f62616c2d63617573616c2d6c6f672d76310fa30178336469643a7765623a73636974742e7a65726f2d617a696d7574682e6f72673a676c6f62616c2d63617573616c2d6c6f672d763102783b62616679726569667136366678696d70366933666c6e77677362686d72363335326d696b736e7362343563337a35346f6d706d3764626c71363665061a6b22903219018b01a16f696e636c7573696f6e5f70726f6f66a469747265655f73697a65116a6c6561665f696e646578106e696e636c7573696f6e5f706174688158200517b53eb37496e938362b4cefa6b1e8ec9245a1fd5abcaaba22f2dc4cd26c07747769746e6573735f636f7369676e61747572657385a56a7075626b65795f6865787840633363636439383930633938386563633635626332613639396636373662613633353337386136376164373865383730326532643730663566636663333138656a7769746e6573735f696478197769746e6573733a65752d636f7065726e696375732d6672616c6a7572697364696374696f6e6545552d44456d7369676e61747572655f686578788038356633336238343562326534616462646332373433653062316135306339633635663166656432343865313932303836363237633933376534366264366234616630613532633565313830373561373533616563626366656365336335646164383531383235363561346538366533313839663838643261353033633330336d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3931385aa56a7075626b65795f6865787840633838333630393937373035646464383462623737626561313335613532303538643363376263343636646237373830353630363161666337613030653365396a7769746e6573735f6964747769746e6573733a75732d6572636f742d6175736c6a7572697364696374696f6e6555532d54586d7369676e61747572655f686578788064656338653333613661653166616563313461343464373266373437313934633266393035316638376530303265313964313639613866313766643461646133333963623538656339303336653036633933613666663436336134616566643662616335353464396464353364643336396665646433343266646637366230356d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3931385aa56a7075626b65795f6865787840653834363535313761353665646164373861633432373634666334363135663437353661316537383631633431623965643363633364656163386533333265316a7769746e6573735f696478197769746e6573733a6e6f726469632d62616c7469632d68656c6c6a7572697364696374696f6e6545552d46496d7369676e61747572655f686578788036313836616235626434333964323139633637303936313965336534313638613433626236333936633763653661386637383030336462633563623335303061663234636432323164616439363436663837353934666665373031393363653037386563356633326563666239633932336435646536633331376631356430306d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3931385aa56a7075626b65795f6865787840306532373638323463326366653863613334326364613366383736333031633965386138383437616535353561646338333762356430663434633839313362656a7769746e6573735f6964737769746e6573733a63682d6365726e2d6776616c6a7572697364696374696f6e6543482d47456d7369676e61747572655f686578788034323531353734646166646130303630316663313762353032396662666530323965363266613538393837353363376464373939363433356433396437613262363333383136646434343733643762663161323233346132663766333135646661383363353937333633643863646264316261366563383735383666633330306d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3931385aa56a7075626b65795f6865787840323333623861323431393331326337373135386232303936396462363464626364643565636664393431343936353861653033323834306263633538373137366a7769746e6573735f6964757769746e6573733a617061632d6a6178612d74796f6c6a7572697364696374696f6e654a502d31336d7369676e61747572655f686578788033373038363536646634353635313533326266306431656437643230626333303330356339316239646566383433663534613061363334313334646166306164313838316336303938303131623030666263303362663835366633386564666432386336316664343664663661333131373032373733623937303032353030626d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3931385af65840b08e4d9f51541fa9e703e692a2f619b3d28e9bb0d194a98a7ca2139dab2f370d1c4ead6ef13027a0ca0b8646a626ce8a947f8e59f28dd150b82b12ddb277690d",
+          "statement_cid": "bafkreicc7wvuw6uiosfc7ik65qy53smxh2wuqbqhmmqde3s4vyzqmd3dsq",
+          "tree_head_hex": "8304b8b71aead7b27a13a8a70c9c64abb81f16d2562fbcfb24e580f9a99569b5",
+          "tree_size": 17,
+          "witness_cosignatures": [
+            {
+              "jurisdiction": "EU-DE",
+              "pubkey_hex": "c3ccd9890c988ecc65bc2a699f676ba635378a67ad78e8702e2d70f5fcfc318e",
+              "signature_hex": "85f33b845b2e4adbdc2743e0b1a50c9c65f1fed248e192086627c937e46bd6b4af0a52c5e18075a753aecbcfece3c5dad85182565a4e86e3189f88d2a503c303",
+              "timestamp_utc": "2026-12-16T13:20:50.918Z",
+              "witness_id": "witness:eu-copernicus-fra"
+            },
+            {
+              "jurisdiction": "US-TX",
+              "pubkey_hex": "c88360997705ddd84bb77bea135a52058d3c7bc466db778056061afc7a00e3e9",
+              "signature_hex": "dec8e33a6ae1faec14a44d72f747194c2f9051f87e002e19d169a8f17fd4ada339cb58ec9036e06c93a6ff463a4aefd6bac554d9dd53dd369fedd342fdf76b05",
+              "timestamp_utc": "2026-12-16T13:20:50.918Z",
+              "witness_id": "witness:us-ercot-aus"
+            },
+            {
+              "jurisdiction": "EU-FI",
+              "pubkey_hex": "e8465517a56edad78ac42764fc4615f4756a1e7861c41b9ed3cc3deac8e332e1",
+              "signature_hex": "6186ab5bd439d219c6709619e3e4168a43bb6396c7ce6a8f78003dbc5cb3500af24cd221dad9646f87594ffe70193ce078ec5f32ecfb9c923d5de6c317f15d00",
+              "timestamp_utc": "2026-12-16T13:20:50.918Z",
+              "witness_id": "witness:nordic-baltic-hel"
+            },
+            {
+              "jurisdiction": "CH-GE",
+              "pubkey_hex": "0e276824c2cfe8ca342cda3f876301c9e8a8847ae555adc837b5d0f44c8913be",
+              "signature_hex": "4251574dafda00601fc17b5029fbfe029e62fa5898753c7dd7996435d39d7a2b633816dd4473d7bf1a2234a2f7f315dfa83c597363d8cdbd1ba6ec87586fc300",
+              "timestamp_utc": "2026-12-16T13:20:50.918Z",
+              "witness_id": "witness:ch-cern-gva"
+            },
+            {
+              "jurisdiction": "JP-13",
+              "pubkey_hex": "233b8a2419312c77158b20969db64dbcdd5ecfd94149658ae032840bcc587176",
+              "signature_hex": "3708656df45651532bf0d1ed7d20bc30305c91b9def843f54a0a634134daf0ad1881c6098011b00fbc03bf856f38edfd28c61fd46df6a311702773b97002500b",
+              "timestamp_utc": "2026-12-16T13:20:50.918Z",
+              "witness_id": "witness:apac-jaxa-tyo"
+            }
+          ]
+        },
+        "causal_attribution_graph_cid": "bafyreidyvar4yvuhjdhm2hzovlsfqyyciqsxewvur7ip6byr5mqay76cqa",
+        "corroborated_modalities": [
+          "GRID_EIA930_HOURLY_BALANCE",
+          "SWIR_SENTINEL5P_TROPOMI_CH4",
+          "SWIR_TANAGER_HYPERSPECTRAL_CH4"
+        ],
+        "critical_threshold_epsilon": 3.0,
+        "declaration_cid": "bafyreibgf3dchtkvx7yavoskuqbipt4ola32bxdpmieemim62og7m4zuw4",
+        "divergence_interlock_triggered": true,
+        "ebpf_lsm_policy_state": 2,
+        "evaluated_at_utc": "2026-12-16T13:20:50.896Z",
+        "mahalanobis_delta": 4.355183,
+        "min_required_modalities": 2,
+        "mtc_revoked": true,
+        "operator_did": "did:web:permian-basin-operator.example:facility-1b2",
+        "operator_uid": 4102,
+        "reconciliation_id": "reconcile-permian-s5p-tanager-eia930",
+        "solution_summary": {
+          "conservation_residual_l2": 0.0,
+          "converged": true,
+          "corroborated_modalities": [
+            "GRID_EIA930_HOURLY_BALANCE",
+            "SWIR_SENTINEL5P_TROPOMI_CH4",
+            "SWIR_TANAGER_HYPERSPECTRAL_CH4"
+          ],
+          "corroborated_modality_count": 3,
+          "declared_state": [
+            56728.0,
+            56728.0,
+            31748.0,
+            120.0
+          ],
+          "iterations_used": 2,
+          "mahalanobis_discrepancy_delta": 4.355183,
+          "null_space_closed": true,
+          "observability_rank": 4,
+          "per_channel_residuals": [
+            {
+              "channel_mahalanobis_z": 0.0,
+              "declared_projection": [
+                56728.0,
+                56728.0,
+                31748.0
+              ],
+              "modality_id": "GRID_EIA930_HOURLY_BALANCE",
+              "physical_observed": [
+                56728.0,
+                56728.0,
+                31748.0
+              ],
+              "reconstructed_projection": [
+                56728.0,
+                56728.0,
+                31748.0013
+              ],
+              "sigma_uncertainty": [
+                75.0,
+                75.0,
+                60.0
+              ],
+              "stac_item_cid": "bafyreiewcvn5xsorffuoeabr6zvv5kuhz4wwf6p4wy7i43xx3wdj643ky4"
+            },
+            {
+              "channel_mahalanobis_z": 2.52662,
+              "declared_projection": [
+                120.0
+              ],
+              "modality_id": "SWIR_TANAGER_HYPERSPECTRAL_CH4",
+              "physical_observed": [
+                997.8473
+              ],
+              "reconstructed_projection": [
+                992.17773
+              ],
+              "sigma_uncertainty": [
+                347.439
+              ],
+              "stac_item_cid": "bafyreibeiq2sjtw56ztj3g6wiqp6xxd65qbhsujm3bhe7rgfarmvir5dsm"
+            },
+            {
+              "channel_mahalanobis_z": 3.54736,
+              "declared_projection": [
+                246.992
+              ],
+              "modality_id": "SWIR_SENTINEL5P_TROPOMI_CH4",
+              "physical_observed": [
+                1124.8393
+              ],
+              "reconstructed_projection": [
+                1119.16973
+              ],
+              "sigma_uncertainty": [
+                247.46465
+              ],
+              "stac_item_cid": "bafyreic7julwy3cocekx3n6aq5obs3tacyyqjulaa6w2gamzeae6ffcamm"
+            }
+          ],
+          "posterior_covariance": [
+            [
+              2750.61119655,
+              2750.61119155,
+              0.0,
+              0.0
+            ],
+            [
+              2750.61119155,
+              2750.61119655,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              3520.78129218,
+              -9.28290484
+            ],
+            [
+              0.0,
+              0.0,
+              -9.28290484,
+              40365.6032302
+            ]
+          ],
+          "posterior_data_misfit_chi2": 0.000791,
+          "posterior_std_errors": [
+            52.44627,
+            52.44627,
+            59.336172,
+            200.911929
+          ],
+          "reconstructed_state": [
+            56728.0,
+            56728.0,
+            31748.001304,
+            992.177726
+          ],
+          "state_dimension_p": 4,
+          "state_parameter_names": [
+            "erco_demand_plus_interchange_mw",
+            "erco_net_generation_mw",
+            "erco_natural_gas_generation_mw",
+            "facility_ch4_emission_flux_kg_h"
+          ]
+        },
+        "solver_solution_cid": "bafyreigsyngirpbo4bp7gyrifrkixckn4hruw7kwy7rt3npp33gdegyv2y",
+        "witness_quorum_verified": true
+      },
+      "scenario": "PERMIAN_ERCOT_S5P_TANAGER_EIA930",
+      "tanager_geotiff_ime_verification": {
+        "computed_multihash": "12204070493fffb938a102193e0c0cae16cd7d2190d277788ce2cf1883934669f62a",
+        "expected_multihash": "12204070493fffb938a102193e0c0cae16cd7d2190d277788ce2cf1883934669f62a",
+        "geotiff_byte_length": 16757,
+        "multihash_verified": true,
+        "pixel_area_m2": 900,
+        "raster_dimensions": [
+          68,
+          68
+        ],
+        "varon_ime_flux_kg_h": 1898.113,
+        "varon_ime_mass_kg": 256.26,
+        "varon_length_scale_m": 1004.888,
+        "varon_u_eff_m_s": 2.0676
+      }
+    },
+    {
+      "declaration": {
+        "declaration_id": "decl-baltic-maritime-ais-continuity-2026",
+        "declared_envelope": [
+          20.0,
+          20.0,
+          0.0
+        ],
+        "domain_scope": "maritime-corridor:eu-baltic-gof",
+        "ipld_cid": "bafyreihilz7dudclud3wv36s75f6bm62ezhe3hbqbctjcitkxf3czx5bue",
+        "mtc_cert_cid": "bafyreibts6lqpmmyzi23nuxig6f57oaufhwwidw2u4ciummuw23fle4h6q",
+        "mtc_leaf_index": 17,
+        "operator_did": "did:web:baltic-corridor-clearinghouse.example:fleet",
+        "operator_uid": 5201,
+        "parameter_names": [
+          "total_corridor_vessels",
+          "ais_reporting_vessels",
+          "ais_dark_unmatched_vessels"
+        ],
+        "prior_uncertainties": [
+          15.0,
+          15.0,
+          10.0
+        ],
+        "scitt_receipt": {
+          "inclusion_path_hex": [
+            "701c7339fa79b812152db1d0b4425d68a3338e14270fcbed8ee029837366ca6a",
+            "0517b53eb37496e938362b4cefa6b1e8ec9245a1fd5abcaaba22f2dc4cd26c07"
+          ],
+          "leaf_index": 18,
+          "log_id": "did:web:scitt.zero-azimuth.org:global-causal-log-v1",
+          "payload_ipld_cid": "bafyreihilz7dudclud3wv36s75f6bm62ezhe3hbqbctjcitkxf3czx5bue",
+          "quorum_threshold": 3,
+          "receipt_cid": "bafyreid6almkcnbicfavjdbrj6bapfpjj67ucb65o7ieby2udhzmukgsra",
+          "receipt_cose_hex": "d28458b9a401270458336469643a7765623a73636974742e7a65726f2d617a696d7574682e6f72673a676c6f62616c2d63617573616c2d6c6f672d76310fa30178336469643a7765623a73636974742e7a65726f2d617a696d7574682e6f72673a676c6f62616c2d63617573616c2d6c6f672d763102783b6261667972656968696c7a37647564636c756433777633367337356636626d3632657a6865336862716263746a6369746b786633637a7835627565061a6b22903219018b01a16f696e636c7573696f6e5f70726f6f66a469747265655f73697a65136a6c6561665f696e646578126e696e636c7573696f6e5f70617468825820701c7339fa79b812152db1d0b4425d68a3338e14270fcbed8ee029837366ca6a58200517b53eb37496e938362b4cefa6b1e8ec9245a1fd5abcaaba22f2dc4cd26c07747769746e6573735f636f7369676e61747572657385a56a7075626b65795f6865787840633363636439383930633938386563633635626332613639396636373662613633353337386136376164373865383730326532643730663566636663333138656a7769746e6573735f696478197769746e6573733a65752d636f7065726e696375732d6672616c6a7572697364696374696f6e6545552d44456d7369676e61747572655f686578788039393532326236343734353132383934633231336530643066376536333362356264306462396639643339633530343239343934303534316534353531666137326336666164613261366262643861313936363430623039346431386365353036633564333362373437306666346364623165383735396661303161613330656d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3935385aa56a7075626b65795f6865787840633838333630393937373035646464383462623737626561313335613532303538643363376263343636646237373830353630363161666337613030653365396a7769746e6573735f6964747769746e6573733a75732d6572636f742d6175736c6a7572697364696374696f6e6555532d54586d7369676e61747572655f686578788036613335333766613139323234353465343333333864393566393862653661366562643039633266346232353064633934353235323761356365336338326665656531383663366361346234333763393661306434313230393732393231323762303166363131313933383834383035323834623665313263343033366130376d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3935385aa56a7075626b65795f6865787840653834363535313761353665646164373861633432373634666334363135663437353661316537383631633431623965643363633364656163386533333265316a7769746e6573735f696478197769746e6573733a6e6f726469632d62616c7469632d68656c6c6a7572697364696374696f6e6545552d46496d7369676e61747572655f686578788032303732656330326633333032363834663264393635343462333534636262303264393634666630346666363837366331393634326363663566653234643966656230643262313538393635326435316266623631656433386262633162666538303264613562336338653234656130656631333731646332663365313030386d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3935385aa56a7075626b65795f6865787840306532373638323463326366653863613334326364613366383736333031633965386138383437616535353561646338333762356430663434633839313362656a7769746e6573735f6964737769746e6573733a63682d6365726e2d6776616c6a7572697364696374696f6e6543482d47456d7369676e61747572655f686578788065393031366331376236623965623737303834356166663766303366396361386434373263356636333934303763636534373839386430396236323637326139323865636462653335643439313836306439643862633839393332373636363833376364393963363832613034323163666464656334323839316635626530316d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3935385aa56a7075626b65795f6865787840323333623861323431393331326337373135386232303936396462363464626364643565636664393431343936353861653033323834306263633538373137366a7769746e6573735f6964757769746e6573733a617061632d6a6178612d74796f6c6a7572697364696374696f6e654a502d31336d7369676e61747572655f686578788036313537303563376566343063353661643537663132336232633061393337636633386661633063633464306339356336383062323131663830313865383664663237333663343065323732383937373637383366383939336335666334356330313331616332613130336130373633666334626430393538343036323230366d74696d657374616d705f7574637818323032362d31322d31365431333a32303a35302e3935385af65840f6d9b452f5135af20abfe83a0c26360451dbe250e50eed4a9996b5345516ef575b79521f0e43a0d4539a8d4274e5b2af190dbed910a76355874be86cdaf90d02",
+          "statement_cid": "bafkreibehjwabzjifxlkbltocs5dvt6b2lkx7jy4e5nr5q6urfzxrvutae",
+          "tree_head_hex": "30ffad9b9db3db489ada951f8c37c11e2ccba0b5d91eb716261450d43e4b9819",
+          "tree_size": 19,
+          "witness_cosignatures": [
+            {
+              "jurisdiction": "EU-DE",
+              "pubkey_hex": "c3ccd9890c988ecc65bc2a699f676ba635378a67ad78e8702e2d70f5fcfc318e",
+              "signature_hex": "99522b6474512894c213e0d0f7e633b5bd0db9f9d39c504294940541e4551fa72c6fada2a6bbd8a196640b094d18ce506c5d33b7470ff4cdb1e8759fa01aa30e",
+              "timestamp_utc": "2026-12-16T13:20:50.958Z",
+              "witness_id": "witness:eu-copernicus-fra"
+            },
+            {
+              "jurisdiction": "US-TX",
+              "pubkey_hex": "c88360997705ddd84bb77bea135a52058d3c7bc466db778056061afc7a00e3e9",
+              "signature_hex": "6a3537fa1922454e43338d95f98be6a6ebd09c2f4b250dc9452527a5ce3c82feee186c6ca4b437c96a0d412097292127b01f611193884805284b6e12c4036a07",
+              "timestamp_utc": "2026-12-16T13:20:50.958Z",
+              "witness_id": "witness:us-ercot-aus"
+            },
+            {
+              "jurisdiction": "EU-FI",
+              "pubkey_hex": "e8465517a56edad78ac42764fc4615f4756a1e7861c41b9ed3cc3deac8e332e1",
+              "signature_hex": "2072ec02f3302684f2d96544b354cbb02d964ff04ff6876c19642ccf5fe24d9feb0d2b1589652d51bfb61ed38bbc1bfe802da5b3c8e24ea0ef1371dc2f3e1008",
+              "timestamp_utc": "2026-12-16T13:20:50.958Z",
+              "witness_id": "witness:nordic-baltic-hel"
+            },
+            {
+              "jurisdiction": "CH-GE",
+              "pubkey_hex": "0e276824c2cfe8ca342cda3f876301c9e8a8847ae555adc837b5d0f44c8913be",
+              "signature_hex": "e9016c17b6b9eb770845aff7f03f9ca8d472c5f639407cce47898d09b62672a928ecdbe35d491860d9d8bc899327666837cd99c682a0421cfddec42891f5be01",
+              "timestamp_utc": "2026-12-16T13:20:50.958Z",
+              "witness_id": "witness:ch-cern-gva"
+            },
+            {
+              "jurisdiction": "JP-13",
+              "pubkey_hex": "233b8a2419312c77158b20969db64dbcdd5ecfd94149658ae032840bcc587176",
+              "signature_hex": "615705c7ef40c56ad57f123b2c0a937cf38fac0cc4d0c95c680b211f8018e86df2736c40e27289776783f8993c5fc45c0131ac2a103a0763fc4bd09584062206",
+              "timestamp_utc": "2026-12-16T13:20:50.958Z",
+              "witness_id": "witness:apac-jaxa-tyo"
+            }
+          ]
+        },
+        "valid_from_utc": "2026-12-16T13:20:50.951Z",
+        "valid_until_utc": "2027-12-31T23:59:59Z"
+      },
+      "paolo_sar_ais_pairing": {
+        "ais_dark_count": 0,
+        "ais_matched_count": 20,
+        "total_sar_detections": 20
+      },
+      "reconciliation": {
+        "alerting_certificate_cid": null,
+        "alerting_scitt_receipt": null,
+        "causal_attribution_graph_cid": "bafyreiepjl4bs64h7dzsmxi2v4cdeixwfrewyw35wmnj55nnbs5rz5aqxy",
+        "corroborated_modalities": [
+          "MARITIME_AIS_TRANSPONDER",
+          "SAR_SENTINEL1_C_BAND"
+        ],
+        "critical_threshold_epsilon": 3.0,
+        "declaration_cid": "bafyreihilz7dudclud3wv36s75f6bm62ezhe3hbqbctjcitkxf3czx5bue",
+        "divergence_interlock_triggered": false,
+        "ebpf_lsm_policy_state": 1,
+        "evaluated_at_utc": "2026-12-16T13:20:50.992Z",
+        "mahalanobis_delta": 0.0,
+        "min_required_modalities": 2,
+        "mtc_revoked": false,
+        "operator_did": "did:web:baltic-corridor-clearinghouse.example:fleet",
+        "operator_uid": 5201,
+        "reconciliation_id": "reconcile-baltic-ais-sentinel1-sar",
+        "solution_summary": {
+          "conservation_residual_l2": 0.0,
+          "converged": true,
+          "corroborated_modalities": [
+            "MARITIME_AIS_TRANSPONDER",
+            "SAR_SENTINEL1_C_BAND"
+          ],
+          "corroborated_modality_count": 2,
+          "declared_state": [
+            20.0,
+            20.0,
+            0.0
+          ],
+          "iterations_used": 1,
+          "mahalanobis_discrepancy_delta": 0.0,
+          "null_space_closed": true,
+          "observability_rank": 3,
+          "per_channel_residuals": [
+            {
+              "channel_mahalanobis_z": 0.0,
+              "declared_projection": [
+                20.0
+              ],
+              "modality_id": "MARITIME_AIS_TRANSPONDER",
+              "physical_observed": [
+                20.0
+              ],
+              "reconstructed_projection": [
+                20.0
+              ],
+              "sigma_uncertainty": [
+                1.0
+              ],
+              "stac_item_cid": "bafyreicd2nj75uqls3f37csjpxp3h62kzjhrnic3rtegahpzy3hyzulnba"
+            },
+            {
+              "channel_mahalanobis_z": 0.0,
+              "declared_projection": [
+                20.0,
+                0.0
+              ],
+              "modality_id": "SAR_SENTINEL1_C_BAND",
+              "physical_observed": [
+                20.0,
+                0.0
+              ],
+              "reconstructed_projection": [
+                20.0,
+                0.0
+              ],
+              "sigma_uncertainty": [
+                1.2,
+                0.8
+              ],
+              "stac_item_cid": "bafyreicznyeepoqwa6n3sjos3n7u5polqsat22ob2lzeb7ssojlscp5iem"
+            }
+          ],
+          "posterior_covariance": [
+            [
+              0.76230201,
+              0.46516818,
+              0.29712915
+            ],
+            [
+              0.46516818,
+              0.67191285,
+              -0.20674141
+            ],
+            [
+              0.29712915,
+              -0.20674141,
+              0.50387265
+            ]
+          ],
+          "posterior_data_misfit_chi2": 0.0,
+          "posterior_std_errors": [
+            0.873099,
+            0.819703,
+            0.70984
+          ],
+          "reconstructed_state": [
+            20.0,
+            20.0,
+            0.0
+          ],
+          "state_dimension_p": 3,
+          "state_parameter_names": [
+            "total_corridor_vessels",
+            "ais_reporting_vessels",
+            "ais_dark_unmatched_vessels"
+          ]
+        },
+        "solver_solution_cid": "bafyreiecusxm2hfc7hlxe2gs436xacnbdwuccvicmjreckd22zhm6pqwym",
+        "witness_quorum_verified": true
+      },
+      "scenario": "BALTIC_MARITIME_AIS_SENTINEL1_SAR"
+    }
+  ],
+  "sqlite_worm_db": "runtime\\global_scitt_causal_fabric.sqlite3"
+}

@@ -1,0 +1,60 @@
+services:
+  scitt-graph-indexer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: zero-azimuth/global-ipld-scitt-fabric:1.0.0
+    platform: linux/amd64
+    user: "5001:5001"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    cpus: 2.0
+    mem_limit: 1024m
+    pids_limit: 128
+    ports:
+      - "127.0.0.1:8790:8790"
+    environment:
+      - POLICY_ANCHOR=FLA-POL-2026-ZA01
+      - PROTOCOL_ID=a8f3c9d2e1b40571
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    volumes:
+      - scitt_worm_ledger:/var/lib/scitt-worm
+    command:
+      - serve
+      - --db
+      - /var/lib/scitt-worm/global_scitt_causal_fabric.sqlite3
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8790"
+    restart: unless-stopped
+
+  scitt-live-reconciler-oneshot:
+    image: zero-azimuth/global-ipld-scitt-fabric:1.0.0
+    platform: linux/amd64
+    user: "5001:5001"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    cpus: 2.0
+    mem_limit: 1024m
+    pids_limit: 64
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    volumes:
+      - scitt_worm_ledger:/var/lib/scitt-worm
+    command:
+      - pipeline-live
+      - --runtime-dir
+      - /var/lib/scitt-worm
+    depends_on:
+      - scitt-graph-indexer
+
+volumes:
+  scitt_worm_ledger:

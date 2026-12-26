@@ -1,0 +1,37 @@
+Bootstrap: docker
+From: python:3.12.8-slim-bookworm
+
+%labels
+    Author Davyd Kochuhur (Zero Azimuth)
+    OriginatorURN urn:orcon:originator:zero-azimuth-davyd-kochuhur
+    PolicyAnchor FLA-POL-2026-ZA01
+    ProtocolID a8f3c9d2e1b40571
+    Version 1.0.0
+    Architecture linux/amd64
+
+%files
+    requirements.txt /opt/scitt-causal-fabric/requirements.txt
+    pyproject.toml /opt/scitt-causal-fabric/pyproject.toml
+    fabric /opt/scitt-causal-fabric/fabric
+    streams /opt/scitt-causal-fabric/streams
+    solver /opt/scitt-causal-fabric/solver
+    service /opt/scitt-causal-fabric/service
+    tests /opt/scitt-causal-fabric/tests
+
+%post
+    export PYTHONDONTWRITEBYTECODE=1
+    pip install --no-cache-dir -r /opt/scitt-causal-fabric/requirements.txt
+    chmod -R a+rX /opt/scitt-causal-fabric
+
+%environment
+    export PYTHONDONTWRITEBYTECODE=1
+    export PYTHONUNBUFFERED=1
+    export POLICY_ANCHOR=FLA-POL-2026-ZA01
+    export PROTOCOL_ID=a8f3c9d2e1b40571
+    export PYTHONPATH=/opt/scitt-causal-fabric
+
+%runscript
+    exec python3 /opt/scitt-causal-fabric/service/cli.py "$@"
+
+%test
+    python3 -m unittest discover -s /opt/scitt-causal-fabric/tests -p "test_*.py" -v
